@@ -1,0 +1,12 @@
+name: Report a script | 举报脚本
+description: Harmful, broken or copied without permission | 有害、不能用或盗用
+labels: [report]
+body:
+  - type: input
+    id: script
+    attributes: { label: "Which script? | 哪个脚本？" }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: "What is wrong? | 有什么问题？", description: "Do not include keys or personal data. | 不要写密钥和个人信息。" }
+    validations: { required: true }

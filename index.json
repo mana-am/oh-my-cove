@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "scripts": [
+    {
+      "id": "day-off",
+      "version": "1.0.0",
+      "name": {
+        "en": "Day Off?",
+        "zh": "明天上班吗"
+      },
+      "summary": {
+        "en": "See at a glance whether tomorrow is a workday, with China's public holidays and make-up workdays.",
+        "zh": "一眼看到明天上不上班，放假和调休补班都算好了。"
+      },
+      "author": "mana-am",
+      "icon": "calendar.badge.checkmark",
+      "color": "#2E9E6B",
+      "main": "day-off.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "calendars.icloud.com"
+      ],
+      "preview": {
+        "bytes": 290524,
+        "sha256": "5087b8dc72ccdcfdc172ee370bfa3f653040b5eac5e9727bb07ab6afa092200b"
+      },
+      "files": [
+        {
+          "path": "day-off.mjs",
+          "bytes": 3586,
+          "sha256": "52ba23faddaa9d61beb55e437ffdfc3f86adc8bb3f18a1207ebf0e153c2d0e21"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 10427,
+          "sha256": "f7c358f27ca37e978291eafdce2734e2bc29773a1bf74795f4bb8b2a406fce2e"
+        }
+      ]
+    },
+    {
+      "id": "network-status",
+      "version": "1.0.0",
+      "name": {
+        "en": "Network Status",
+        "zh": "网络状态"
+      },
+      "summary": {
+        "en": "Your public IP, its region, the response time, and whether ChatGPT, YouTube, GitHub and others can be reached. Tap to check again.",
+        "zh": "出口 IP、所在地区、响应时间，还有 ChatGPT、YouTube、GitHub 等能不能连上。点一下重新检测。"
+      },
+      "author": "mana-am",
+      "icon": "network",
+      "color": "#2F7DE1",
+      "main": "network-status.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "www.cloudflare.com",
+        "chatgpt.com",
+        "claude.ai",
+        "www.google.com",
+        "www.youtube.com",
+        "github.com"
+      ],
+      "preview": {
+        "bytes": 62447,
+        "sha256": "972ef8fed922621f861f12316f916614473f7409dec41c40f8ee102d10fbf864"
+      },
+      "files": [
+        {
+          "path": "network-status.mjs",
+          "bytes": 6423,
+          "sha256": "7acfe97eb5eeeaf3eb930b4330895857ed05fa2558729ce979d1d904336e829b"
+        }
+      ]
+    }
+  ]
+}

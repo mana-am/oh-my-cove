@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "name": { "en": "Network Status", "zh": "网络状态" },
+  "summary": {
+    "en": "Your public IP, its region, the response time, and whether ChatGPT, YouTube, GitHub and others can be reached. Tap to check again.",
+    "zh": "出口 IP、所在地区、响应时间，还有 ChatGPT、YouTube、GitHub 等能不能连上。点一下重新检测。"
+  },
+  "author": "mana-am",
+  "icon": "network",
+  "color": "#2F7DE1",
+  "main": "network-status.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": ["www.cloudflare.com", "chatgpt.com", "claude.ai", "www.google.com", "www.youtube.com", "github.com"]
+}

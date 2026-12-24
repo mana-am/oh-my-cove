@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "name": { "en": "Day Off?", "zh": "明天上班吗" },
+  "summary": {
+    "en": "See at a glance whether tomorrow is a workday, with China's public holidays and make-up workdays.",
+    "zh": "一眼看到明天上不上班，放假和调休补班都算好了。"
+  },
+  "author": "mana-am",
+  "icon": "calendar.badge.checkmark",
+  "color": "#2E9E6B",
+  "main": "day-off.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": ["calendars.icloud.com"]
+}
