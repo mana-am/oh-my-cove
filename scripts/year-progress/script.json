@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Year Progress",
+    "zh": "今年进度"
+  },
+  "summary": {
+    "en": "A dot for every day of the year, so you see how much of it is left.",
+    "zh": "一天一个点，一眼看到今年过了多少、还剩几天。"
+  },
+  "about": {
+    "en": "The bright dots are the days that have passed, the orange one is today. It moves on at midnight by itself. There is a ring for the Lock Screen too.",
+    "zh": "亮的点是已经过去的日子，橙色的是今天，过了零点会自己往前走。锁屏上也能放一个圆环版。"
+  },
+  "author": "mana-am",
+  "icon": "circle.grid.3x3.fill",
+  "color": "#2B303C",
+  "category": "life",
+  "main": "year-progress.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

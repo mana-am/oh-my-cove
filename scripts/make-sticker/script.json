@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Photo Sticker",
+    "zh": "照片变贴纸"
+  },
+  "summary": {
+    "en": "Cuts out your pet, friend or lunch and gives it a sticker’s white edge.",
+    "zh": "把猫、朋友、午饭从照片里抠出来，加一圈白边，变成贴纸。"
+  },
+  "about": {
+    "en": "Works best with one clear subject. Five kinds of edge, and the background is really transparent. The cutting out is done by your iPhone, so the photo never leaves it. All stickers are kept in Cove SDK/Stickers.",
+    "zh": "主体越清楚，抠得越干净。有五种描边，背景是真正透明的。抠图由手机自己完成，照片不会上传。做过的贴纸都存在 Cove SDK/Stickers 文件夹里。"
+  },
+  "usage": {
+    "en": [
+      "Run it and choose a color for the edge.",
+      "Choose a photo or take one.",
+      "Copy the sticker and paste it into a chat."
+    ],
+    "zh": [
+      "运行，选描边的颜色。",
+      "选一张照片，或者现拍一张。",
+      "点“拷贝”，粘贴到聊天里。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "face.smiling.inverse",
+  "color": "#F2A516",
+  "category": "fun",
+  "featured": true,
+  "main": "make-sticker.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "camera",
+    "photos"
+  ],
+  "network": []
+}

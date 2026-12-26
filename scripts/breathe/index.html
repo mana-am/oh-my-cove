@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Breathe</title>
+<style>
+  * { box-sizing: border-box; margin: 0; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  body { height: 100dvh; background: linear-gradient(#12404A, #0F2A33 60%, #0B1C24); color: #fff; font-family: ui-rounded, -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: calc(env(safe-area-inset-top) + 72px) 20px calc(env(safe-area-inset-bottom) + 28px); overflow: hidden; }
+  #line { font-size: 15px; opacity: .7; min-height: 20px; text-align: center; }
+  #stage { position: relative; width: min(78vw, 46dvh); aspect-ratio: 1; display: flex; align-items: center; justify-content: center; }
+  .ring { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #A7F3E0, #3FB8A7 60%, #238a80); transform: scale(.45); will-change: transform; }
+  .ring:nth-child(1) { opacity: .18; } .ring:nth-child(2) { inset: 9%; opacity: .32; } .ring:nth-child(3) { inset: 18%; opacity: .95; }
+  #word { position: relative; text-align: center; font-size: 25px; font-weight: 700; color: #06322d; } #word b { display: block; font-size: 38px; font-variant-numeric: tabular-nums; line-height: 1.05; }
+  #kinds { display: flex; gap: 10px; width: 100%; max-width: 460px; }
+  button { font: inherit; color: #fff; border: 0; background: #ffffff17; border-radius: 18px; padding: 12px 6px; flex: 1; font-weight: 700; font-size: 15px; } button small { display: block; font-weight: 500; font-size: 12px; opacity: .65; margin-top: 3px; }
+  button.on { background: #ffffff38; } #go { background: #7DE3CF; color: #06322d; font-size: 18px; padding: 17px; width: 100%; max-width: 460px; flex: none; margin-top: 12px; }
+  #below { width: 100%; display: flex; flex-direction: column; align-items: center; }
+</style>
+</head>
+<body>
+<p id="line" aria-live="polite"></p>
+<div id="stage"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div id="word" aria-live="polite"></div></div>
+<div id="below"><div id="kinds"></div><button id="go"></button></div>
+<script>
+const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+const $ = (id) => document.getElementById(id), rings = [...document.querySelectorAll('.ring')];
+// Seconds to breathe in, hold, breathe out, hold; and how many rounds.
+const KINDS = [[say('平静', 'Calm'), '4-0-6', [4, 0, 6, 0], 6], [say('专注', 'Focus'), '4-4-4-4', [4, 4, 4, 4], 4], [say('入睡', 'Sleep'), '4-7-8', [4, 7, 8, 0], 4]];
+const WORDS = [say('吸气', 'In'), say('屏住', 'Hold'), say('呼气', 'Out'), say('停', 'Hold')];
+let kind = 0, started = 0, step = -1, frame, lock;
+const size = (value) => rings.forEach((ring, i) => { ring.style.transform = `scale(${0.45 + 0.55 * value * (1 - i * 0.04)})`; });
+const smooth = (t) => (1 - Math.cos(t * Math.PI)) / 2;
+const rest = (message) => { $('word').textContent = ''; $('line').textContent = message; $('go').textContent = say('开始', 'Start'); size(0.25); };
+KINDS.forEach(([name, rhythm], i) => { const button = document.createElement('button'); button.innerHTML = `${name}<small>${rhythm}</small>`; button.onclick = () => { stop(); kind = i; [...$('kinds').children].forEach((b, n) => b.classList.toggle('on', n === i)); }; $('kinds').append(button); });
+$('kinds').children[0].classList.add('on');
+
+function stop(message = say('跟着圆圈呼吸，一分钟就好', 'Breathe with the circle for a minute')) { cancelAnimationFrame(frame); started = 0; step = -1; window.cove?.device?.screen?.keepAwake?.({ enabled: false })?.catch?.(() => {}); rest(message); }
+function tick() {
+  const [, , parts, rounds] = KINDS[kind], round = parts.reduce((a, b) => a + b), passed = (performance.now() - started) / 1000;
+  if (passed >= round * rounds) { window.cove?.device?.haptics?.notification?.({ type: 'success' })?.catch?.(() => {}); stop(say('很好。感觉怎么样？', 'Well done. How do you feel?')); return; }
+  let t = passed % round, now = 0;
+  while (t >= parts[now]) t -= parts[now++];
+  if (now !== step) { step = now; window.cove?.device?.haptics?.impact?.({ style: now === 0 ? 'medium' : 'light' })?.catch?.(() => {}); }
+  size(now === 0 ? smooth(t / parts[0]) : now === 1 ? 1 : now === 2 ? 1 - smooth(t / parts[2]) : 0);
+  const word = `${WORDS[now]}<b>${Math.ceil(parts[now] - t)}</b>`; if ($('word').innerHTML !== word) $('word').innerHTML = word;
+  $('line').textContent = say(`第 ${Math.floor(passed / round) + 1} 轮，共 ${rounds} 轮`, `Round ${Math.floor(passed / round) + 1} of ${rounds}`);
+  frame = requestAnimationFrame(tick);
+}
+$('go').onclick = () => { if (started) { stop(); return; } started = performance.now(); $('go').textContent = say('停下', 'Stop'); window.cove?.device?.screen?.keepAwake?.({ enabled: true })?.catch?.(() => {}); tick(); };
+stop();
+</script>
+</body>
+</html>

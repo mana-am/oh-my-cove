@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Expenses",
+    "zh": "随手记账"
+  },
+  "summary": {
+    "en": "Note what you spend in seconds. Today and this month stay in view on the Home Screen.",
+    "zh": "花钱随手记一笔，桌面上看今天和这个月一共花了多少。"
+  },
+  "about": {
+    "en": "Run it, type the amount, choose what it was for: done. Tap the widget to add the next one. Everything is a plain table, expenses.csv, that Numbers and Excel open, and it never leaves your device.",
+    "zh": "运行、写金额、选类别，三步记完。点小组件就能记下一笔。所有记录都在 expenses.csv 这张普通表格里，用 Numbers、Excel 都能打开，不会离开你的手机。记错了，打开表格改掉那一行就行。"
+  },
+  "author": "mana-am",
+  "icon": "creditcard.fill",
+  "color": "#2F6FDE",
+  "category": "productivity",
+  "main": "expenses.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

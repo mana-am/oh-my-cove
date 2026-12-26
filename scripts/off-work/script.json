@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Off Work",
+    "zh": "几点下班"
+  },
+  "summary": {
+    "en": "A countdown to the end of your working day.",
+    "zh": "离下班还有多久，今天赚了多少，一秒一秒看着走。"
+  },
+  "about": {
+    "en": "Counts Monday to Friday; change WORKDAYS at the top of widget.js if yours are others. If you enter your monthly pay, it is divided by 21.75 working days. Your hours and pay stay in settings.json on this device.",
+    "zh": "周一到周五算上班，想改的话，换掉 widget.js 开头的 WORKDAYS。月薪可以不填；填了就按每月 21.75 个工作日来算。时间和月薪只存在你手机里。节假日和调休看“明天上班吗”。"
+  },
+  "author": "mana-am",
+  "icon": "figure.walk.departure",
+  "color": "#E2533A",
+  "category": "fun",
+  "main": "off-work.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

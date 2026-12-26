@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Lunar Calendar",
+    "zh": "农历"
+  },
+  "summary": {
+    "en": "Today in the Chinese calendar, with solar terms and traditional festivals.",
+    "zh": "今天是农历几月初几，离下一个节气和传统节日还有几天。"
+  },
+  "about": {
+    "en": "Everything is worked out on your device, so it needs no internet. The large widget shows the whole month with every day’s lunar date.",
+    "zh": "全部在手机上算，不用联网。大号小组件会显示整个月，每一天都标着农历、节气和传统节日。放假安排看“明天上班吗”。"
+  },
+  "author": "mana-am",
+  "icon": "calendar.circle.fill",
+  "color": "#B3322B",
+  "category": "life",
+  "main": "lunar-calendar.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

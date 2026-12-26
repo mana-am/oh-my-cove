@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Today",
+    "zh": "今天要做"
+  },
+  "summary": {
+    "en": "What is left of today: events and due reminders in one list. Finish a reminder with a tap.",
+    "zh": "今天剩下的日程和到期的提醒事项排在一起，点一下就能勾掉。"
+  },
+  "about": {
+    "en": "Events that are over disappear; reminders that are late come first, in red. Tapping the circle finishes the reminder in the Reminders app too, without opening Cove. Nothing leaves your device.",
+    "zh": "已经结束的日程会自动消失，过期的提醒排在前面，用红色标出来。点圆圈就算完成，“提醒事项”里也会同步勾掉，不用打开 Cove。日程和提醒都不会离开你的手机。"
+  },
+  "author": "mana-am",
+  "icon": "checklist",
+  "color": "#2563EB",
+  "category": "productivity",
+  "featured": true,
+  "main": "agenda.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "calendar",
+    "reminders"
+  ],
+  "network": []
+}

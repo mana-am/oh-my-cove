@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "GitHub Graph",
+    "zh": "GitHub 贡献图"
+  },
+  "summary": {
+    "en": "Your green squares and your streak on the Home Screen. No sign-in needed.",
+    "zh": "把绿格子和连续天数放到桌面，不用登录。"
+  },
+  "about": {
+    "en": "Works for any public GitHub profile, yours or someone else’s. It reads the same graph the profile page shows, so private contributions count only when the profile shows them.",
+    "zh": "任何公开的 GitHub 主页都能用，看自己或别人的都行。读的就是主页上那张图；私有仓库的贡献，要主页上显示了才会算进来。"
+  },
+  "author": "mana-am",
+  "icon": "square.grid.3x3.fill",
+  "color": "#26A641",
+  "category": "developer",
+  "main": "github-graph.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": [
+    "github.com"
+  ]
+}

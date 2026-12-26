@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Birthdays",
+    "zh": "生日提醒"
+  },
+  "summary": {
+    "en": "Whose birthday is next, from your contacts, with a message on the day.",
+    "zh": "从通讯录里找出接下来谁过生日，当天早上提醒你。"
+  },
+  "about": {
+    "en": "Uses the birthdays saved in your contacts; nothing is sent anywhere. The messages cover the next ten birthdays, so run the script again now and then to add later ones.",
+    "zh": "用的是通讯录里填好的生日，不会发到任何地方。提醒只设最近的 10 个，隔一阵子再运行一次，就会补上后面的。只认公历生日，农历生日请用“倒数日”记。"
+  },
+  "author": "mana-am",
+  "icon": "birthday.cake.fill",
+  "color": "#D9467A",
+  "category": "life",
+  "main": "birthdays.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "contacts",
+    "notifications"
+  ],
+  "network": []
+}

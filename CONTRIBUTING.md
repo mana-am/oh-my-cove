@@ -15,11 +15,14 @@
 ```json
 {
   "version": "1.0.0",
+  "updated": "2026-12-26",
   "name": { "en": "Day Off?", "zh": "明天上班吗" },
   "summary": { "en": "One sentence about what it does.", "zh": "一句话说明它做什么。" },
+  "about": { "en": "A few more sentences.", "zh": "多说几句。" },
   "author": "your-github-name",
   "icon": "calendar",
   "color": "#2E9E6B",
+  "category": "life",
   "main": "day-off.mjs",
   "kind": "widget",
   "minimumCove": "2.60",
@@ -30,10 +33,15 @@
 
 - `en` is required, `zh` is welcome. `icon` is an SF Symbol name.
 - `kind`: `widget`, `script` or `app`.
+- `category`: `life`, `productivity`, `developer` or `fun`.
+- `updated`: the day of this version. When you publish a new version, raise `version` and say what is new in `changes`: `{ "en": "…", "zh": "…" }`.
+- `about` (optional): more about the script. `usage` (optional): the steps to use it, as a list for each language. A widget needs none: Cove shows how to add it to the Home Screen.
+- A widget uses the folder's name as its widget id, so Cove can tell people which one to choose.
+- More pictures (optional) go in `previews/`, named `en-1.jpg`, `en-2.jpg`, `zh-1.jpg` and so on, up to 6 for each language and 400 KB each.
 - `permissions`: what the script asks iOS for: `calendar`, `reminders`, `contacts`, `photos`, `camera`, `microphone`, `speech`, `location`, `motion`, `health`, `bluetooth`, `notifications`.
 - `network`: every server it talks to.
 
-`en` 必填，最好也写 `zh`。`icon` 用 SF Symbol 的名字。`permissions` 写它会申请哪些系统权限，`network` 写它会连接哪些服务器，都要写全。
+`en` 必填，最好也写 `zh`。`icon` 用 SF Symbol 的名字。`permissions` 写它会申请哪些系统权限，`network` 写它会连接哪些服务器，都要写全。`category` 选一个分类。发新版本时改 `version` 和 `updated`，在 `changes` 里写更新了什么。更多预览图放在 `previews/`，文件名用 `zh-1.jpg`、`en-1.jpg` 这样的格式。小组件的名字（id）要和文件夹同名。
 
 ## Rules | 规则
 

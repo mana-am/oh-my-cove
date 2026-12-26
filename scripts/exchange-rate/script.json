@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Exchange Rate",
+    "zh": "汇率"
+  },
+  "summary": {
+    "en": "The rate between two currencies you choose, with the last 30 days as a line.",
+    "zh": "选两种货币，看今天的汇率和最近 30 天的走势。"
+  },
+  "about": {
+    "en": "25 currencies. The rates are the European Central Bank’s daily reference rates, which come out once every working day, so they are a guide and not what a bank will charge you.",
+    "zh": "支持 25 种货币。用的是欧洲央行每天公布的参考汇率，工作日更新一次。它只是参考价，和银行实际换汇的价格会有一点差别。"
+  },
+  "author": "mana-am",
+  "icon": "dollarsign.arrow.circlepath",
+  "color": "#0F7B6C",
+  "category": "life",
+  "main": "exchange-rate.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": [
+    "api.frankfurter.dev"
+  ]
+}

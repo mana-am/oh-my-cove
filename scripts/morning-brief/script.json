@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Morning Brief",
+    "zh": "早安播报"
+  },
+  "summary": {
+    "en": "Reads you the weather, today’s events and what is due, while you get ready.",
+    "zh": "穿衣服的工夫，听它念一遍天气、日程和今天要做的事。"
+  },
+  "about": {
+    "en": "Say no to any permission and that part is simply left out. It reminds you of an umbrella or a jacket when you need one. Ask Siri or a Shortcuts automation to run it at your alarm. Weather from Apple Weather.",
+    "zh": "哪项权限不想给就不给，那一段会自动跳过。要下雨会提醒带伞，温差大会提醒加衣服。可以在“快捷指令”里设成闹钟响后自动运行。天气来自苹果天气，日程只在手机上读。"
+  },
+  "usage": {
+    "en": [
+      "Run it and allow what you want to hear about.",
+      "Listen. The text is in the terminal too.",
+      "To hear it every morning, add a Shortcuts automation that runs this script."
+    ],
+    "zh": [
+      "运行，允许你想听的那几项。",
+      "听它念就行，文字也会显示在终端里。",
+      "想每天自动听，在“快捷指令”里加一个自动化来运行它。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "sun.horizon.fill",
+  "color": "#F08A24",
+  "category": "life",
+  "main": "morning-brief.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "location",
+    "calendar",
+    "reminders"
+  ],
+  "network": []
+}

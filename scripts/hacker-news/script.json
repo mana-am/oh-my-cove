@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Hacker News",
+    "zh": "Hacker News"
+  },
+  "summary": {
+    "en": "The stories on the front page now. Tap one to read it.",
+    "zh": "程序员爱看的技术新闻，首页热门随时看，点一下就能打开。"
+  },
+  "about": {
+    "en": "Stories are ordered by points. In the medium and large widgets every line opens its own story; the small one opens the top story.",
+    "zh": "按得分从高到低排。中号和大号小组件里，点哪一条就打开哪一条；小号打开得分最高的那条。标题是英文原文。"
+  },
+  "author": "mana-am",
+  "icon": "newspaper.fill",
+  "color": "#FF6600",
+  "category": "developer",
+  "main": "hacker-news.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": [
+    "hn.algolia.com",
+    "news.ycombinator.com"
+  ]
+}

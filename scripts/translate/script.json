@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Translate",
+    "zh": "随手翻译"
+  },
+  "summary": {
+    "en": "Translates the text you copied, on your device, and copies the result.",
+    "zh": "拷贝一段外语，运行一下就变成中文，译文自动拷贝好。"
+  },
+  "about": {
+    "en": "Uses the translation built into iOS 26, so it is private and works on a plane once the languages are downloaded. Text in your own language can be turned into eleven others.",
+    "zh": "用的是 iOS 26 自带的翻译，语言下载好以后，没有网络也能用，内容不会发给别人。拷贝的是中文时，可以翻译成 11 种外语。第一次用某种语言，系统会问你要不要下载。"
+  },
+  "usage": {
+    "en": [
+      "Copy some text.",
+      "Run this script.",
+      "Read the translation, or paste it somewhere."
+    ],
+    "zh": [
+      "拷贝一段文字。",
+      "运行这个脚本。",
+      "看译文，或者直接粘贴到别处。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "translate",
+  "color": "#2563A8",
+  "category": "productivity",
+  "main": "translate.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

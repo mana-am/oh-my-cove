@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Focus Timer",
+    "zh": "专注计时"
+  },
+  "summary": {
+    "en": "A countdown on the Lock Screen and in the Dynamic Island, with a message at the end.",
+    "zh": "锁屏和灵动岛上倒计时，时间到了提醒你休息。"
+  },
+  "about": {
+    "en": "Choose 25, 45, 60, 15 or 5 minutes, then put the iPhone down: iOS keeps counting even when Cove is closed. Run it again to stop early. The Lock Screen countdown is for iPhone; iPad gets the message.",
+    "zh": "25、45、60 分钟，或者 15、5 分钟，选一个就开始。锁屏、关掉 Cove 都不影响。想提前结束，再运行一次就行。锁屏倒计时只有 iPhone 有，iPad 上到点会发通知。"
+  },
+  "usage": {
+    "en": [
+      "Run it and choose how long.",
+      "Lock the iPhone or use another app. The time stays in view.",
+      "Run it again to stop early."
+    ],
+    "zh": [
+      "运行，选要专注多久。",
+      "锁屏或者去用别的 App，倒计时会一直显示。",
+      "想提前结束，再运行一次。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "timer",
+  "color": "#F2603C",
+  "category": "productivity",
+  "main": "focus-timer.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "notifications"
+  ],
+  "network": []
+}

@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Scan to PDF",
+    "zh": "扫描成 PDF"
+  },
+  "summary": {
+    "en": "Scan contracts, receipts and notes with the camera into one PDF.",
+    "zh": "合同、发票、笔记，用相机扫一扫，多页合成一个 PDF。"
+  },
+  "about": {
+    "en": "Uses the scanner built into iOS: it finds the edges and straightens the page by itself. No watermark, no page limit to pay for, and nothing leaves your device. The files are kept in oh-my-cove/scan-pdf/scans.",
+    "zh": "用的是系统自带的扫描功能，会自动找边、拉正。没有水印，不限页数，也不会上传。文件存在 oh-my-cove/scan-pdf/scans 里，在“文件”App 里也能找到。"
+  },
+  "usage": {
+    "en": [
+      "Run it and hold the camera over the page.",
+      "Scan as many pages as you like, then tap Save.",
+      "Name the file and share it."
+    ],
+    "zh": [
+      "运行，把相机对准纸张。",
+      "想扫几页都行，扫完点“存储”。",
+      "给文件起个名字，再分享出去。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "doc.viewfinder.fill",
+  "color": "#C2410C",
+  "category": "productivity",
+  "main": "scan-pdf.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "camera"
+  ],
+  "network": []
+}

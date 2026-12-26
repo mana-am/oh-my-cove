@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>2048</title>
+<style>
+  :root { --gap: 10px; --size: min(calc(100vw - 40px), calc(100dvh - 330px), 460px); }
+  * { box-sizing: border-box; margin: 0; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  body { height: 100dvh; background: linear-gradient(#2A2050, #140F26); color: #fff; font-family: ui-rounded, -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; touch-action: none; overflow: hidden; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+  header { width: var(--size); display: flex; align-items: flex-end; gap: 10px; }
+  h1 { font-size: 46px; font-weight: 800; letter-spacing: -1px; flex: 1; line-height: 1; }
+  .score { background: #ffffff1a; border-radius: 14px; padding: 8px 14px; text-align: center; min-width: 76px; }
+  .score small { display: block; font-size: 11px; opacity: .65; }
+  .score b { font-size: 19px; font-variant-numeric: tabular-nums; }
+  #board { position: relative; width: var(--size); height: var(--size); background: #ffffff12; border-radius: 22px; }
+  .hole, .tile { position: absolute; width: calc((100% - var(--gap) * 5) / 4); height: calc((100% - var(--gap) * 5) / 4); border-radius: 14px; }
+  .hole { background: #ffffff0f; }
+  .tile { display: flex; align-items: center; justify-content: center; font-weight: 800; transition: left .11s ease-out, top .11s ease-out; }
+  .tile.new { animation: new .16s ease-out; } .tile.joined { animation: joined .18s ease-out; z-index: 2; }
+  @keyframes new { from { transform: scale(.4); opacity: 0; } } @keyframes joined { 50% { transform: scale(1.14); } }
+  @media (prefers-reduced-motion: reduce) { .tile { transition: none; animation: none !important; } }
+  #over { position: absolute; inset: 0; border-radius: 22px; background: #140f26d9; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 16px; font-size: 26px; font-weight: 700; z-index: 5; }
+  #over.on { display: flex; }
+  footer { width: var(--size); display: flex; gap: 10px; }
+  button { font: inherit; font-size: 16px; font-weight: 700; color: #fff; background: #ffffff1f; border: 0; border-radius: 16px; padding: 14px 18px; flex: 1; }
+  button:active { background: #ffffff38; } button:disabled { opacity: .35; } .main { background: #F2B63C; color: #2A2050; }
+</style>
+</head>
+<body>
+<header><h1>2048</h1><div class="score"><small id="scoreName"></small><b id="score" aria-live="polite">0</b></div><div class="score"><small id="bestName"></small><b id="best">0</b></div></header>
+<div id="board" role="img"><div id="over"><span id="overText"></span><button class="main" id="again" style="flex:0"></button></div></div>
+<footer><button id="undo"></button><button id="restart"></button></footer>
+<script>
+const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+const $ = (id) => document.getElementById(id), board = $('board');
+$('scoreName').textContent = say('得分', 'Score'); $('bestName').textContent = say('最高', 'Best');
+$('undo').textContent = say('退一步', 'Undo'); $('restart').textContent = say('重新开始', 'New Game'); $('again').textContent = say('再来一局', 'Play Again');
+const COLORS = { 2: ['#EFE7FF', '#3B2F66'], 4: ['#DCCBFF', '#3B2F66'], 8: ['#FFC48C', '#4A2A10'], 16: ['#FFA25F', '#fff'], 32: ['#FF7F5C', '#fff'], 64: ['#F2574B', '#fff'], 128: ['#F7D35E', '#4A3A08'], 256: ['#F5C53B', '#4A3A08'], 512: ['#EFB420', '#fff'], 1024: ['#4CC9A7', '#fff'], 2048: ['#22A7F0', '#fff'] };
+for (let i = 0; i < 16; i++) board.insertBefore(place(Object.assign(document.createElement('div'), { className: 'hole' }), i), $('over'));
+
+let state, before, best = 0, busy = false, nextID = 1;
+const elements = new Map();
+function place(element, cell) { const at = (n) => `calc(var(--gap) + ${n} * ((100% - var(--gap) * 5) / 4 + var(--gap)))`; element.style.left = at(cell % 4); element.style.top = at(cell >> 2); return element; }
+const save = () => { try { localStorage.setItem('game', JSON.stringify({ state, best })); } catch {} };
+const buzz = (style) => window.cove?.device?.haptics?.impact?.({ style })?.catch?.(() => {});
+
+function add() {
+  const free = [...Array(16).keys()].filter((cell) => !state.tiles.some((tile) => tile.cell === cell));
+  if (free.length) state.tiles.push({ id: nextID++, cell: free[Math.floor(Math.random() * free.length)], value: Math.random() < 0.9 ? 2 : 4, look: 'new' });
+}
+function draw() {
+  const present = new Set(state.tiles.map((tile) => tile.id));
+  for (const [id, element] of elements) if (!present.has(id)) { element.remove(); elements.delete(id); }
+  for (const tile of state.tiles) {
+    let element = elements.get(tile.id);
+    if (!element) { element = document.createElement('div'); elements.set(tile.id, element); board.insertBefore(element, $('over')); }
+    element.className = `tile ${tile.look ?? ''}`; tile.look = undefined;
+    const [background, color] = COLORS[tile.value] ?? ['#7B5CF5', '#fff'];
+    Object.assign(element.style, { background, color, fontSize: `calc(var(--size) * ${[0, .11, .1, .083, .066, .056][String(tile.value).length] ?? .05})` });
+    element.textContent = tile.value; place(element, tile.cell);
+  }
+  best = Math.max(best, state.score); $('score').textContent = state.score; $('best').textContent = best; $('undo').disabled = !before;
+  const grid = Array(16).fill(0); for (const tile of state.tiles) grid[tile.cell] = tile.value;
+  board.setAttribute('aria-label', [0, 4, 8, 12].map((r) => grid.slice(r, r + 4).map((v) => v || say('空', 'empty')).join(' ')).join(', '));
+  $('over').classList.toggle('on', !!state.end); $('overText').textContent = state.end === 'won' ? say('到 2048 了！', 'You got 2048!') : say('没有能走的了', 'No moves left');
+  $('again').textContent = state.end === 'won' ? say('继续玩', 'Keep Going') : say('再来一局', 'Play Again');
+  save();
+}
+/** The four lines of a direction, each from the edge the tiles move to. */
+const lines = (way) => [0, 1, 2, 3].map((n) => [0, 1, 2, 3].map((k) => ({ left: n * 4 + k, right: n * 4 + 3 - k, up: k * 4 + n, down: (3 - k) * 4 + n })[way]));
+function plan(way) {
+  const moves = []; let moved = false, gained = 0;
+  for (const line of lines(way)) {
+    let slot = 0, last;
+    for (const cell of line) {
+      const tile = state.tiles.find((t) => t.cell === cell);
+      if (!tile) continue;
+      if (last && last.tile.value === tile.value && !last.joins) { last.joins = tile; moves.push({ tile, to: last.to, gone: true }); gained += tile.value * 2; moved = true; continue; }
+      last = { tile, to: line[slot++] }; moves.push(last); moved ||= last.to !== cell;
+    }
+  }
+  return { moves, moved, gained };
+}
+function move(way) {
+  if (busy || state.end) return;
+  const { moves, moved, gained } = plan(way);
+  if (!moved) return;
+  before = structuredClone(state); busy = true;
+  for (const { tile, to } of moves) { tile.cell = to; place(elements.get(tile.id), to); }
+  setTimeout(() => {
+    const gone = new Set(moves.filter((m) => m.gone).map((m) => m.tile));
+    state.tiles = state.tiles.filter((tile) => !gone.has(tile));
+    for (const { tile, joins } of moves) if (joins) { tile.value *= 2; tile.look = 'joined'; }
+    state.score += gained; add();
+    if (!state.won && state.tiles.some((tile) => tile.value >= 2048)) { state.won = true; state.end = 'won'; }
+    else if (state.tiles.length === 16 && !['left', 'right', 'up', 'down'].some((w) => plan(w).moved)) state.end = 'lost';
+    buzz(gained ? 'medium' : 'light'); busy = false; draw();
+  }, 115);
+}
+function start() { state = { tiles: [], score: 0 }; before = undefined; add(); add(); draw(); }
+$('undo').onclick = () => { if (before && !busy) { state = before; before = undefined; draw(); } };
+$('restart').onclick = () => { if (!busy) start(); };
+$('again').onclick = () => { if (state.end === 'won') { state.end = undefined; draw(); } else start(); };
+let from;
+addEventListener('pointerdown', (e) => { from = e.target.closest('button') ? undefined : [e.clientX, e.clientY]; });
+addEventListener('pointermove', (e) => { if (!from) return; const x = e.clientX - from[0], y = e.clientY - from[1]; if (Math.max(Math.abs(x), Math.abs(y)) < 24) return; from = undefined; move(Math.abs(x) > Math.abs(y) ? (x > 0 ? 'right' : 'left') : (y > 0 ? 'down' : 'up')); });
+addEventListener('keydown', (e) => { const way = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down' }[e.key]; if (way) { e.preventDefault(); move(way); } });
+try { const kept = JSON.parse(localStorage.getItem('game')); best = kept.best || 0; state = kept.state; nextID = Math.max(0, ...state.tiles.map((t) => t.id)) + 1; draw(); } catch { start(); }
+</script>
+</body>
+</html>

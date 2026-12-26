@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Clean Link",
+    "zh": "清理链接"
+  },
+  "summary": {
+    "en": "Takes the tracking codes out of the link you copied, so it is short and private.",
+    "zh": "拷贝来的链接又长又乱？去掉里面的跟踪码，再分享给别人。"
+  },
+  "about": {
+    "en": "Knows the codes of common ads and newsletters, and those of Amazon, X, YouTube, Bilibili, Taobao and others. Whatever it does not know stays, so links keep working. Works with a whole message too. Short links (such as b23.tv) are not opened, so they stay as they are.",
+    "zh": "认得淘宝、京东、B 站、小红书、X、亚马逊和常见广告的跟踪码，不认识的一律保留，免得链接打不开。整段带链接的文字也能处理。短链接（比如 b23.tv）不会去打开它，所以保持原样。"
+  },
+  "usage": {
+    "en": [
+      "Copy a link, or a message with a link in it.",
+      "Run this script.",
+      "Paste. The clean link has taken its place."
+    ],
+    "zh": [
+      "拷贝一个链接，或者带链接的一段话。",
+      "运行这个脚本。",
+      "直接粘贴，已经是干净的链接了。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "link",
+  "color": "#0E8A9C",
+  "category": "productivity",
+  "main": "clean-link.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Site Monitor",
+    "zh": "网站监控"
+  },
+  "summary": {
+    "en": "Watches up to five websites and sends a message when one goes down.",
+    "zh": "盯着你的网站，打不开了马上发通知，恢复了也告诉你。"
+  },
+  "about": {
+    "en": "Tries twice before it says a website is down, and does not blame your websites when your own phone is offline (it asks apple.com to tell). iOS decides when the check runs, so it can be late: use it beside a real monitoring service. Besides apple.com it connects only to the addresses you enter.",
+    "zh": "会连试两次才算打不开；手机自己断网时，也不会冤枉你的网站（这时会访问一下 apple.com 来判断）。后台检查的时间由系统决定，可能会晚，所以重要的网站请同时用专业的监控服务。除了 apple.com，只会连接你自己填的网址。"
+  },
+  "author": "mana-am",
+  "icon": "waveform.path.ecg",
+  "color": "#16A34A",
+  "category": "developer",
+  "main": "site-monitor.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "notifications"
+  ],
+  "network": [
+    "www.apple.com"
+  ]
+}

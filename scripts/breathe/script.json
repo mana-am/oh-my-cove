@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Breathe",
+    "zh": "呼吸练习"
+  },
+  "summary": {
+    "en": "Follow the circle for a minute and calm down. The iPhone taps along.",
+    "zh": "紧张、睡不着的时候，跟着圆圈呼吸一分钟，手机会轻轻提醒你。"
+  },
+  "about": {
+    "en": "Three well-known rhythms: a slow one to calm down, equal parts to focus, and 4-7-8 for falling asleep. You can close your eyes: a tap tells you when to change. Stop if you feel dizzy. This is for relaxing and is not medical advice.",
+    "zh": "三种常见的节奏：放慢呼吸让自己平静、四拍相等帮助专注、4-7-8 帮助入睡。可以闭着眼睛做，该换气的时候手机会轻轻震一下。如果觉得头晕，就停下来。只用来放松，不能代替看病。"
+  },
+  "usage": {
+    "en": [
+      "Run it and choose a rhythm.",
+      "Tap Start and breathe with the circle.",
+      "Close your eyes if you like; the taps guide you."
+    ],
+    "zh": [
+      "运行，选一种节奏。",
+      "点“开始”，跟着圆圈呼吸。",
+      "可以闭上眼睛，靠震动提示就行。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "wind",
+  "color": "#2A9D8F",
+  "category": "life",
+  "main": "breathe.mjs",
+  "kind": "app",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

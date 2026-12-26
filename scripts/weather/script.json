@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Weather",
+    "zh": "天气"
+  },
+  "summary": {
+    "en": "The weather where you are and the next six days, from Apple Weather.",
+    "zh": "现在多少度、未来六天怎么样，数据来自苹果天气。"
+  },
+  "about": {
+    "en": "Your location is asked for once, rounded to about a kilometer and kept on this device. It goes only to Apple, to look up the weather and the name of the place. Run the script again when you are in another city.",
+    "zh": "只在运行时定位一次，精确到大约一公里，存在手机里，只发给苹果用来查天气和地名。换了城市，再运行一次就行。美国地区自动用华氏度。"
+  },
+  "author": "mana-am",
+  "icon": "cloud.sun.fill",
+  "color": "#2E7FE0",
+  "category": "life",
+  "featured": true,
+  "main": "weather.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "location"
+  ],
+  "network": []
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "White Noise",
+    "zh": "白噪音"
+  },
+  "summary": {
+    "en": "Rain, waves, wind and a fire to work or sleep to. Mix them and set a timer.",
+    "zh": "雨声、海浪、篝火，几种混着放。专心工作、哄自己睡觉都好用。"
+  },
+  "about": {
+    "en": "Six sounds, each with its own volume. The timer fades out slowly instead of stopping at once. The sounds are made by the script while you listen, so nothing is downloaded and they never repeat in an obvious way. Keep the page open while you listen.",
+    "zh": "六种声音，各自调音量。定时结束会慢慢变小，不会突然没声把人惊醒。声音是边听边算出来的，不用下载，也不用联网。听的时候请让页面开着。"
+  },
+  "usage": {
+    "en": [
+      "Run it and tap a sound. Tap more to mix them.",
+      "Move the slider for how loud each one is.",
+      "Choose a timer to have it fade out by itself."
+    ],
+    "zh": [
+      "运行，点一种声音，多点几种就能混在一起。",
+      "拖滑杆，调每种声音的大小。",
+      "想自动停，在下面选时间。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "cloud.rain.fill",
+  "color": "#2F6E8C",
+  "category": "life",
+  "main": "white-noise.mjs",
+  "kind": "app",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

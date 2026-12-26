@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "QR Code",
+    "zh": "生成二维码"
+  },
+  "summary": {
+    "en": "Turns a link, some text or your Wi-Fi into a QR code to save or share.",
+    "zh": "把链接、文字或者家里的 Wi-Fi 做成二维码，客人扫一下就能连网。"
+  },
+  "about": {
+    "en": "The code is made on your device by qr.js, which you can read; no website is involved, so your Wi-Fi password stays with you. It holds up to about 660 letters. The picture is black on white and sharp enough to print.",
+    "zh": "二维码由 qr.js 在手机上直接生成，不经过任何网站，Wi-Fi 密码不会传出去。大约能放 660 个英文字母，或者 220 个汉字。图片是黑白的，够清晰，可以打印出来贴在墙上。"
+  },
+  "usage": {
+    "en": [
+      "Run it and choose a link, text or Wi-Fi.",
+      "Check the code on the screen.",
+      "Save it to Photos or share it."
+    ],
+    "zh": [
+      "运行，选“文字或链接”或者 Wi-Fi。",
+      "看一眼做好的二维码。",
+      "存到相册，或者直接分享。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "qrcode",
+  "color": "#1F2937",
+  "category": "productivity",
+  "main": "qr-code.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "photos"
+  ],
+  "network": []
+}

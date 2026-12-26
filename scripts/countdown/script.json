@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Countdown",
+    "zh": "倒数日"
+  },
+  "summary": {
+    "en": "How many days until the dates that matter to you: trips, exams, birthdays.",
+    "zh": "离重要的日子还有几天：旅行、考试、生日都能记。"
+  },
+  "about": {
+    "en": "Add as many days as you like. The nearest one is shown large; the medium and large widgets list the others beside it. Birthdays and anniversaries start again every year, and a day that has passed counts up.",
+    "zh": "想记几个日子都行。最近的一个用大字显示，中号和大号小组件会把其他的列在旁边。生日和纪念日每年自动重新算；已经过去的日子会改成“过了几天”。"
+  },
+  "author": "mana-am",
+  "icon": "calendar",
+  "color": "#6B5BE0",
+  "category": "life",
+  "main": "countdown.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

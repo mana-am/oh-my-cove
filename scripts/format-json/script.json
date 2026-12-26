@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Format JSON",
+    "zh": "整理 JSON"
+  },
+  "summary": {
+    "en": "Checks the JSON you copied, lays it out neatly and shows where a mistake is.",
+    "zh": "检查拷贝来的 JSON，排整齐；写错了，告诉你错在第几行。"
+  },
+  "about": {
+    "en": "Neat, with names in order, or on one line. It warns you before long numbers, such as some IDs, would change. No website sees your data.",
+    "zh": "可以排整齐、按字母顺序排，或者压成一行。遇到很长的数字（比如有些订单号），会先提醒你末尾可能会变。不用再把数据贴到来路不明的网站上了。"
+  },
+  "usage": {
+    "en": [
+      "Copy some JSON.",
+      "Run this script and choose a layout.",
+      "Paste the result."
+    ],
+    "zh": [
+      "拷贝一段 JSON。",
+      "运行，选要排成什么样。",
+      "直接粘贴结果。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "curlybraces",
+  "color": "#475569",
+  "category": "developer",
+  "main": "format-json.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

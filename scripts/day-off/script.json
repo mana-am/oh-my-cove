@@ -1,16 +1,28 @@
 {
   "version": "1.0.0",
-  "name": { "en": "Day Off?", "zh": "明天上班吗" },
+  "updated": "2026-12-24",
+  "name": {
+    "en": "Day Off?",
+    "zh": "明天上班吗"
+  },
   "summary": {
     "en": "See at a glance whether tomorrow is a workday, with China's public holidays and make-up workdays.",
     "zh": "一眼看到明天上不上班，放假和调休补班都算好了。"
   },
+  "about": {
+    "en": "Choose your week: Saturday and Sunday off, only Sunday, or every other Saturday. In the morning it shows today, from noon on tomorrow. The holidays and make-up workdays come from Apple’s public calendar for China.",
+    "zh": "双休、单休、大小周都支持。上午看今天，中午以后看明天。放假和调休来自苹果公开的中国节假日日历，国务院公布新一年的安排后会自动更新。"
+  },
   "author": "mana-am",
   "icon": "calendar.badge.checkmark",
   "color": "#2E9E6B",
+  "category": "life",
+  "featured": true,
   "main": "day-off.mjs",
   "kind": "widget",
   "minimumCove": "2.60",
   "permissions": [],
-  "network": ["calendars.icloud.com"]
+  "network": [
+    "calendars.icloud.com"
+  ]
 }

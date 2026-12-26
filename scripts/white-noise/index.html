@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>White Noise</title>
+<style>
+  * { box-sizing: border-box; margin: 0; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  body { min-height: 100dvh; background: radial-gradient(120% 80% at 50% 0, #1E4256, #0E1A24 70%); color: #fff; font-family: ui-rounded, -apple-system, system-ui, sans-serif; display: flex; flex-direction: column; justify-content: center; gap: 26px; padding: calc(env(safe-area-inset-top) + 64px) 20px calc(env(safe-area-inset-bottom) + 28px); max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 30px; } h1 small { display: block; font-size: 14px; font-weight: 500; opacity: .6; margin-top: 6px; }
+  #sounds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .sound { background: #ffffff12; border-radius: 22px; padding: 16px; display: flex; flex-direction: column; gap: 12px; transition: background .25s; }
+  .sound.on { background: #ffffff30; }
+  .sound button { all: unset; display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 700; }
+  .sound button:focus-visible { outline: 2px solid #8fd3f4; border-radius: 8px; }
+  .sound span { font-size: 27px; }
+  input { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 3px; background: #ffffff33; opacity: .35; transition: opacity .25s; }
+  .on input { opacity: 1; } input::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #fff; }
+  #timer { display: flex; gap: 8px; } #timer button { flex: 1; font: inherit; font-weight: 600; font-size: 14px; color: #fff; background: #ffffff14; border: 0; border-radius: 14px; padding: 12px 4px; }
+  #timer button.on { background: #8fd3f4; color: #0E1A24; }
+</style>
+</head>
+<body>
+<h1><span id="title"></span><small id="line" aria-live="polite"></small></h1>
+<div id="sounds"></div>
+<div id="timer"></div>
+<script>
+const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+const $ = (id) => document.getElementById(id);
+$('title').textContent = say('白噪音', 'White Noise');
+let audio, out;
+
+/** Ten seconds of noise that joins up with its own beginning. `color` 0 is white, 1 pink, 2 brown. */
+function noise(color) {
+  const rate = audio.sampleRate, length = rate * 10, fade = rate, raw = new Float32Array(length + fade), buffer = audio.createBuffer(1, length, rate), data = buffer.getChannelData(0);
+  const p = [0, 0, 0]; let brown = 0;
+  for (let i = 0; i < raw.length; i++) {
+    const w = Math.random() * 2 - 1;
+    if (color === 0) raw[i] = w * 0.35;
+    else if (color === 1) { p[0] = 0.99765 * p[0] + w * 0.099046; p[1] = 0.963 * p[1] + w * 0.2965164; p[2] = 0.57 * p[2] + w * 1.0526913; raw[i] = (p[0] + p[1] + p[2] + w * 0.1848) * 0.11; }
+    else { brown = (brown + 0.02 * w) / 1.02; raw[i] = brown * 3; }
+  }
+  for (let i = 0; i < length; i++) { const t = i / fade; data[i] = t < 1 ? raw[i] * Math.sqrt(t) + raw[length + i] * Math.sqrt(1 - t) : raw[i]; }
+  return buffer;
+}
+const kept = {};
+const source = (color, to) => { const s = audio.createBufferSource(); s.buffer = kept[color] ??= noise(color); s.loop = true; s.connect(to); s.start(0, Math.random() * 9); return s; };
+const filter = (type, frequency, to, q = 0.7) => { const f = audio.createBiquadFilter(); f.type = type; f.frequency.value = frequency; f.Q.value = q; f.connect(to); return f; };
+const gain = (value, to) => { const g = audio.createGain(); g.gain.value = value; g.connect(to); return g; };
+/** Slowly moves a setting up and down. */
+const sway = (setting, seconds, depth) => { const o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 1 / seconds; g.gain.value = depth; o.connect(g).connect(setting); o.start(); return o; };
+
+// How each sound is made. Every one returns what must be stopped again.
+const SOUNDS = [
+  ['🌧️', '下雨', 'Rain', (to) => [source(1, filter('highpass', 900, gain(1.1, to))), source(2, filter('lowpass', 500, gain(0.35, to))), drops(to, 0.05, 2600, 0.05)]],
+  ['🌊', '海浪', 'Waves', (to) => { const g = gain(0.55, to), f = filter('lowpass', 900, g); return [source(1, f), source(2, gain(0.4, to)), sway(g.gain, 9, 0.42), sway(f.frequency, 9, 550)]; }],
+  ['🍃', '风声', 'Wind', (to) => { const g = gain(0.8, to), f = filter('bandpass', 420, g, 1.6); return [source(1, f), sway(f.frequency, 13, 200), sway(g.gain, 7, 0.35)]; }],
+  ['🔥', '篝火', 'Fire', (to) => [source(2, filter('lowpass', 320, gain(0.7, to))), drops(to, 0.16, 1500, 0.35)]],
+  ['✈️', '飞机舱', 'Airplane', (to) => [source(2, filter('lowpass', 700, gain(1, to))), source(1, filter('bandpass', 240, gain(0.5, to), 2))]],
+  ['📻', '白噪音', 'White Noise', (to) => [source(0, gain(0.45, to))]],
+];
+/** Short clicks at random moments: drops of rain, crackling wood. */
+function drops(to, pause, pitch, loud) {
+  let timer;
+  const one = () => {
+    const now = audio.currentTime, g = audio.createGain(), s = audio.createBufferSource();
+    s.buffer = kept[0] ??= noise(0); g.gain.setValueAtTime(loud * (0.3 + Math.random()), now); g.gain.exponentialRampToValueAtTime(0.0001, now + 0.03 + Math.random() * 0.04);
+    s.connect(filter('bandpass', pitch * (0.6 + Math.random()), g, 3)); g.connect(to); s.start(now, Math.random() * 9, 0.09); s.onended = () => g.disconnect();
+    timer = setTimeout(one, pause * 1000 * (0.2 + Math.random() * 2.2));
+  };
+  one();
+  return { stop: () => clearTimeout(timer) };
+}
+
+const playing = new Map();
+let levels = {}, until = 0, clock;
+try { levels = JSON.parse(localStorage.getItem('levels')) ?? {}; } catch {}
+async function toggle(i, card) {
+  audio ??= new AudioContext(); out ??= gain(0.9, audio.destination);
+  if (audio.state !== 'running') await audio.resume();
+  window.cove?.device?.haptics?.impact?.({ style: 'light' })?.catch?.(() => {});
+  const now = audio.currentTime;
+  if (playing.has(i)) {
+    const { to, parts } = playing.get(i); playing.delete(i);
+    to.gain.cancelScheduledValues(now); to.gain.setTargetAtTime(0, now, 0.2);
+    setTimeout(() => { parts.forEach((part) => part.stop()); to.disconnect(); }, 1200);
+  } else {
+    out.gain.cancelScheduledValues(now); out.gain.setTargetAtTime(0.9, now, 0.1);
+    const to = gain(0, out); to.gain.setTargetAtTime(levels[i] ?? 0.6, now, 0.4);
+    playing.set(i, { to, parts: SOUNDS[i][3](to) });
+  }
+  card.classList.toggle('on', playing.has(i)); card.querySelector('button').setAttribute('aria-pressed', playing.has(i)); tell();
+}
+SOUNDS.forEach(([icon, a, b], i) => {
+  const card = document.createElement('div'); card.className = 'sound';
+  card.innerHTML = `<button aria-pressed="false"><span aria-hidden="true">${icon}</span>${say(a, b)}</button><input type="range" min="0.05" max="1" step="0.01" aria-label="${say(a + '的音量', b + ' volume')}">`;
+  const slider = card.querySelector('input'); slider.value = levels[i] ?? 0.6;
+  slider.oninput = () => { levels[i] = Number(slider.value); playing.get(i)?.to.gain.setTargetAtTime(levels[i], audio.currentTime, 0.05); try { localStorage.setItem('levels', JSON.stringify(levels)); } catch {} };
+  card.querySelector('button').onclick = () => toggle(i, card); $('sounds').append(card);
+});
+function stopAll() {
+  // Gets quieter over ten seconds, so that nobody wakes up from the silence.
+  out?.gain.setTargetAtTime(0, audio.currentTime, 3);
+  setTimeout(() => { if (!until) document.querySelectorAll('.sound').forEach((card, i) => { if (playing.has(i)) toggle(i, card); }); }, 10000);
+}
+for (const minutes of [0, 15, 30, 60]) {
+  const button = document.createElement('button'); button.textContent = minutes ? say(`${minutes} 分钟`, `${minutes} min`) : say('一直放', 'No timer'); if (!minutes) button.className = 'on';
+  button.onclick = () => { until = minutes ? Date.now() + minutes * 60000 : 0; document.querySelectorAll('#timer button').forEach((b) => b.classList.toggle('on', b === button)); tell(); };
+  $('timer').append(button);
+}
+function tell() {
+  clearTimeout(clock);
+  const left = Math.ceil((until - Date.now()) / 60000);
+  if (until && left <= 0) { until = 0; document.querySelectorAll('#timer button').forEach((b, i) => b.classList.toggle('on', i === 0)); stopAll(); }
+  $('line').textContent = !playing.size ? say('点一下就开始，可以几种一起放', 'Tap to start. You can mix several.') : until ? say(`${left} 分钟后慢慢停下`, `Fades out in ${left} min`) : say('正在播放', 'Playing');
+  if (until) clock = setTimeout(tell, 5000);
+}
+tell();
+</script>
+</body>
+</html>

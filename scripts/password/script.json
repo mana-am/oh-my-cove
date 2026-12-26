@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Password",
+    "zh": "生成密码"
+  },
+  "summary": {
+    "en": "Makes a strong password, copies it and forgets it.",
+    "zh": "一键生成安全的密码，拷贝就能用，不留任何记录。"
+  },
+  "about": {
+    "en": "Long ones with signs, plain letters and digits, six words you can remember, or six digits for a lock. Letters that look alike are left out. It uses the device’s source of chance for secrets, and the password is not written to a file or to the terminal.",
+    "zh": "可以带符号，也可以只有字母和数字；要自己记的，就选六个英文单词；还能生成 6 位数字。容易看错的字符（比如 0 和 O）已经去掉。密码不会写进文件，也不会出现在终端里。"
+  },
+  "usage": {
+    "en": [
+      "Run it and choose a kind.",
+      "Tap Another until you like it, then Copy.",
+      "Paste it and save it in the Passwords app."
+    ],
+    "zh": [
+      "运行，选一种密码。",
+      "不喜欢就点“换一个”，满意了点“拷贝”。",
+      "粘贴到网站，再存进“密码”App。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "key.fill",
+  "color": "#0F766E",
+  "category": "productivity",
+  "main": "password.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

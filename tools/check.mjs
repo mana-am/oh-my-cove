@@ -9,11 +9,14 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const WRITE = process.argv.includes('--write');
 const KINDS = ['widget', 'script', 'app'];
+const CATEGORIES = { life: 'Everyday | 生活', productivity: 'Productivity | 效率', developer: 'Developer | 开发', fun: 'Fun | 趣味' };
 const PERMISSIONS = ['calendar', 'reminders', 'contacts', 'photos', 'camera', 'microphone', 'speech', 'location', 'motion', 'health', 'bluetooth', 'notifications'];
 const SOURCE = /\.(mjs|js|ts|tsx|jsx|py|sh|rb|php|json|md|txt|css|html)$/;
 const MAX_FILE = 256 * 1024;
 const MAX_FILES = 40;
-const FIELDS = ['version', 'name', 'summary', 'author', 'icon', 'color', 'main', 'kind', 'minimumCove', 'permissions', 'network'];
+const MAX_PICTURE = 400 * 1024;
+const MAX_PICTURES = 6; // in each language
+const FIELDS = ['version', 'updated', 'name', 'summary', 'about', 'usage', 'changes', 'author', 'icon', 'color', 'category', 'featured', 'main', 'kind', 'minimumCove', 'permissions', 'network'];
 const SECRETS = [
   [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, 'a private key'],
   [/\b(ghp|gho|ghs|ghu)_[A-Za-z0-9]{30,}|\bgithub_pat_[A-Za-z0-9_]{40,}/, 'a GitHub token'],
@@ -53,6 +56,12 @@ for (const id of readdirSync(path.join(ROOT, 'scripts')).sort()) {
     if (!info[key]?.en) problem(at, `${key}.en is missing`);
     for (const [language, text] of Object.entries(info[key] ?? {})) if (typeof text !== 'string' || !text.trim() || text.length > limit) problem(at, `${key}.${language} must be 1 to ${limit} characters`);
   }
+  if (!/^\d{4}-\d\d-\d\d$/.test(info.updated ?? '')) problem(at, 'updated must be a day such as 2026-12-26');
+  for (const key of ['about', 'changes']) for (const [language, text] of Object.entries(info[key] ?? {})) if (typeof text !== 'string' || !text.trim() || text.length > 800) problem(at, `${key}.${language} must be 1 to 800 characters`);
+  for (const [language, steps] of Object.entries(info.usage ?? {})) if (!Array.isArray(steps) || !steps.length || steps.length > 6 || steps.some((step) => typeof step !== 'string' || !step.trim() || step.length > 200)) problem(at, `usage.${language} must be 1 to 6 steps of at most 200 characters`);
+  for (const key of ['about', 'usage', 'changes']) if (info[key] && !info[key].en) problem(at, `${key}.en is missing`);
+  if (!Object.hasOwn(CATEGORIES, info.category ?? '')) problem(at, `category must be one of ${Object.keys(CATEGORIES).join(', ')}`);
+  if (info.featured !== undefined && info.featured !== true) problem(at, 'featured can only be true');
   if (!/^[A-Za-z0-9-]{1,39}$/.test(info.author ?? '')) problem(at, 'author must be a GitHub name');
   if (!/^[a-z0-9.]{1,60}$/.test(info.icon ?? '')) problem(at, 'icon must be an SF Symbol name');
   if (!/^#[0-9A-Fa-f]{6}$/.test(info.color ?? '')) problem(at, 'color must look like #2E9E6B');
@@ -64,7 +73,21 @@ for (const id of readdirSync(path.join(ROOT, 'scripts')).sort()) {
   const all = files(folder);
   if (!all.includes('preview.png')) problem(at, 'preview.png is missing');
   if (!all.includes(info.main)) problem(at, `main: there is no ${info.main}`);
-  const shipped = all.filter((name) => !['script.json', 'preview.png', 'README.md'].includes(name));
+  // previews/en-1.jpg, previews/zh-1.jpg, ...: more pictures for the script's page.
+  const pictures = all.filter((name) => name.startsWith('previews/'));
+  const gallery = {};
+  for (const name of pictures.sort()) {
+    const language = /^previews\/([a-z]{2,3})-\d\.(png|jpg)$/.exec(name)?.[1];
+    if (!language) { problem(at, `${name}: name pictures like previews/en-1.jpg`); continue; }
+    const data = readFileSync(path.join(folder, name));
+    const png = data.subarray(0, 4).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47])), jpg = data[0] === 0xff && data[1] === 0xd8;
+    if (name.endsWith('.png') ? !png : !jpg) problem(at, `${name} is not the kind of picture its name says`);
+    if (data.length > MAX_PICTURE) problem(at, `${name} is larger than ${MAX_PICTURE / 1024} KB`);
+    (gallery[language] ??= []).push({ path: name, bytes: data.length, sha256: createHash('sha256').update(data).digest('hex') });
+  }
+  for (const [language, list] of Object.entries(gallery)) if (list.length > MAX_PICTURES) problem(at, `more than ${MAX_PICTURES} pictures for ${language}`);
+  if (pictures.length && !gallery.en) problem(at, 'previews: there are none for en');
+  const shipped = all.filter((name) => !['script.json', 'preview.png', 'README.md'].includes(name) && !pictures.includes(name));
   if (shipped.length > MAX_FILES) problem(at, `more than ${MAX_FILES} files`);
   const list = shipped.map((name) => {
     const data = readFileSync(path.join(folder, name));
@@ -84,16 +107,20 @@ for (const id of readdirSync(path.join(ROOT, 'scripts')).sort()) {
   }
   const preview = all.includes('preview.png') ? readFileSync(path.join(folder, 'preview.png')) : Buffer.alloc(0);
   if (preview.length > 1024 * 1024) problem(at, 'preview.png is larger than 1 MB');
-  scripts.push({ id, ...info, preview: { bytes: preview.length, sha256: createHash('sha256').update(preview).digest('hex') }, files: list });
+  scripts.push({ id, ...info, preview: { bytes: preview.length, sha256: createHash('sha256').update(preview).digest('hex') }, ...(pictures.length ? { gallery } : {}), files: list });
 }
 
 const index = JSON.stringify({ schema: 1, scripts }, null, 2) + '\n';
-const table = scripts.map((s) => [
+const entry = (s) => [
   `### ${s.name.en}${s.name.zh ? ` | ${s.name.zh}` : ''}`, '',
   s.summary.en, '', ...(s.summary.zh ? [s.summary.zh, ''] : []),
   `<img src="scripts/${s.id}/preview.png" alt="${s.name.en}" width="420">`, '',
   `[Source · 源码](scripts/${s.id}) · ${s.version} · ${s.author}`, '',
-].join('\n')).join('\n');
+].join('\n');
+const table = Object.entries(CATEGORIES).map(([key, title]) => {
+  const list = scripts.filter((s) => s.category === key);
+  return list.length ? [`## ${title}`, '', ...list.map(entry)].join('\n') : '';
+}).filter(Boolean).join('\n');
 const readmePath = path.join(ROOT, 'README.md');
 const readme = readFileSync(readmePath, 'utf8');
 const nextReadme = readme.replace(/<!-- scripts:start -->[\s\S]*<!-- scripts:end -->/, () => `<!-- scripts:start -->\n${table}\n<!-- scripts:end -->`);

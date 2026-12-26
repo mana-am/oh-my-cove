@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Daily Poem",
+    "zh": "每日诗词"
+  },
+  "summary": {
+    "en": "Two famous lines on your Home Screen, new every day.",
+    "zh": "每天一句古诗词，竖着排，像翻开一本旧书。"
+  },
+  "about": {
+    "en": "Lines by Shakespeare, Dickinson, Frost, Keats and others; on a device in Chinese, classical Chinese verse set in upright columns. All of it is in poems.js, where you can add your own.",
+    "zh": "收了 42 句唐诗宋词里的名句，每天换一句，全部轮完才会重复。诗句都在 poems.js 里，想加自己喜欢的，照着格式写一行就行。"
+  },
+  "author": "mana-am",
+  "icon": "text.book.closed.fill",
+  "color": "#A63A2E",
+  "category": "fun",
+  "main": "daily-poem.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "What to Eat",
+    "zh": "今天吃什么"
+  },
+  "summary": {
+    "en": "Cannot decide? Tap the dice and it decides for you.",
+    "zh": "选不出来就点骰子，让它替你决定。不满意再点一下。"
+  },
+  "about": {
+    "en": "Starts with 16 ideas; add your favorite places when you run it, or edit menu.txt. The dice works on the Home Screen without opening Cove, and never gives the same answer twice in a row. It decides other things just as well.",
+    "zh": "自带 16 样，运行时可以加上楼下常吃的几家，也可以直接改 menu.txt。骰子在桌面上就能点，不用打开 Cove，也不会连着两次给同一样。把菜单换成别的，也能帮你决定看什么电影、谁去洗碗。"
+  },
+  "author": "mana-am",
+  "icon": "fork.knife",
+  "color": "#E8452C",
+  "category": "fun",
+  "featured": true,
+  "main": "what-to-eat.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

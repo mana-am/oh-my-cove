@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Text from a Photo",
+    "zh": "图片取字"
+  },
+  "summary": {
+    "en": "Reads the text in a photo or screenshot and copies it. The picture stays on your device.",
+    "zh": "把照片、截图里的文字读出来，一点就拷贝。图片不会上传。"
+  },
+  "about": {
+    "en": "Takes the picture you just copied, one from your photos, or a new one. You choose the photo yourself, so it does not ask for your whole library. Lines of Chinese that were broken by the page can be joined before copying.",
+    "zh": "可以读刚拷贝的图片、相册里的照片，或者现拍一张。照片是你自己挑的，不用允许访问整个相册。书上、海报上断开的行，可以先接起来再拷贝。"
+  },
+  "usage": {
+    "en": [
+      "Run this script and choose a picture.",
+      "Check the text it found.",
+      "Tap Copy or Share."
+    ],
+    "zh": [
+      "运行脚本，选一张图片。",
+      "看一眼读到的文字。",
+      "点“拷贝”或者“分享”。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "text.viewfinder",
+  "color": "#7A5AF0",
+  "category": "productivity",
+  "main": "photo-text.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "camera"
+  ],
+  "network": []
+}

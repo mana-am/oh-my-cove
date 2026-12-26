@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Habits",
+    "zh": "每日打卡"
+  },
+  "summary": {
+    "en": "Tick off up to four habits on the Home Screen and keep the streak going.",
+    "zh": "桌面上点一下就打卡，最多四件事，看看能连续坚持几天。"
+  },
+  "about": {
+    "en": "Tap a circle to tick, tap again to take it back; Cove does not open. The medium widget shows the last seven days and the streak of each habit. Your records stay in habits.json on this device.",
+    "zh": "点圆圈打卡，点错了再点一下就取消，不用打开 Cove。中号小组件会显示最近七天和连续天数。记录存在手机里的 habits.json，改了名字的习惯会重新开始算。"
+  },
+  "author": "mana-am",
+  "icon": "checkmark.seal.fill",
+  "color": "#35B37E",
+  "category": "productivity",
+  "featured": true,
+  "main": "habits.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

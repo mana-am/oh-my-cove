@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Steps",
+    "zh": "今天走了多少"
+  },
+  "summary": {
+    "en": "Today’s steps, how far you are from your goal, and the last seven days.",
+    "zh": "今天走了多少步、离目标还差多少，还有最近七天的对比。"
+  },
+  "about": {
+    "en": "Reads only your steps from the Health app, and they stay on your device. Choose a goal from 5,000 to 15,000. While the iPhone is locked, iOS keeps Health closed, so the number catches up after you unlock it.",
+    "zh": "只读取“健康”里的步数，不会离开你的手机。目标可以选 5000 到 15000 步。手机锁着的时候，系统不让读健康数据，解锁以后数字才会跟上。"
+  },
+  "author": "mana-am",
+  "icon": "figure.walk",
+  "color": "#1FA35C",
+  "category": "life",
+  "main": "steps.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "health"
+  ],
+  "network": []
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "2048",
+    "zh": "2048"
+  },
+  "summary": {
+    "en": "The classic: slide, add up, reach 2048. Your game waits for you.",
+    "zh": "经典小游戏：滑一滑，把相同的数字合起来，看能不能到 2048。"
+  },
+  "about": {
+    "en": "Full screen, with a tap you can feel. Your game is kept when you close it, and you can take back one move. It is a single readable file, so it is a good place to start if you want to make a game of your own. After the idea by Gabriele Cirulli; this version is written from scratch.",
+    "zh": "全屏玩，合并时手机会轻轻震一下。关掉再打开还能接着玩，走错了可以退一步。整个游戏就一个看得懂的文件，想自己做小游戏，可以从改它开始。玩法来自 Gabriele Cirulli 的 2048，代码是重新写的。"
+  },
+  "usage": {
+    "en": [
+      "Run it and slide in any direction.",
+      "Equal numbers add up when they meet.",
+      "Use Undo when a move goes wrong."
+    ],
+    "zh": [
+      "运行，朝任意方向滑。",
+      "相同的数字碰到一起会合并。",
+      "走错了点“退一步”。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "square.grid.2x2.fill",
+  "color": "#7B5CF5",
+  "category": "fun",
+  "featured": true,
+  "main": "game-2048.mjs",
+  "kind": "app",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

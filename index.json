@@ -2,8 +2,551 @@
   "schema": 1,
   "scripts": [
     {
+      "id": "agenda",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Today",
+        "zh": "今天要做"
+      },
+      "summary": {
+        "en": "What is left of today: events and due reminders in one list. Finish a reminder with a tap.",
+        "zh": "今天剩下的日程和到期的提醒事项排在一起，点一下就能勾掉。"
+      },
+      "about": {
+        "en": "Events that are over disappear; reminders that are late come first, in red. Tapping the circle finishes the reminder in the Reminders app too, without opening Cove. Nothing leaves your device.",
+        "zh": "已经结束的日程会自动消失，过期的提醒排在前面，用红色标出来。点圆圈就算完成，“提醒事项”里也会同步勾掉，不用打开 Cove。日程和提醒都不会离开你的手机。"
+      },
+      "author": "mana-am",
+      "icon": "checklist",
+      "color": "#2563EB",
+      "category": "productivity",
+      "featured": true,
+      "main": "agenda.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "calendar",
+        "reminders"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 60181,
+        "sha256": "3a4278957efab78e90188cf98f53ad055617f902ccdca047cb2bb7580fe34d06"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 66262,
+            "sha256": "b5fbb5c58998fca1b07b7bb5e1071a93ddc264d844599f09a695d61452b1f504"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 48943,
+            "sha256": "416b9e87b039139a8b9f8229022300095ad6e1bdab091a4b5e6cdb438793f6ba"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 62992,
+            "sha256": "9b7791c28d355ad6aeafa8eb3b1830feff04d8684906e8b7950efa1d4a76d1d9"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 59216,
+            "sha256": "9d3fb7f285dac82fd1cde9588e56ac19221b759cff994879228564278d15d3f9"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 43172,
+            "sha256": "c78dbb0fe39b335c76fcad886a0a2a0b21e1f52523e215a84ee11b1679f06aea"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 56106,
+            "sha256": "5994017fb189d23e98b7dcb784d55b5ff0660a71f9a559a347d719221a50b3da"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "agenda.mjs",
+          "bytes": 7437,
+          "sha256": "09447a463664a6464ad9af53537013d66daafb7527c080dd4dbf81cf54d86fe7"
+        }
+      ]
+    },
+    {
+      "id": "birthdays",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Birthdays",
+        "zh": "生日提醒"
+      },
+      "summary": {
+        "en": "Whose birthday is next, from your contacts, with a message on the day.",
+        "zh": "从通讯录里找出接下来谁过生日，当天早上提醒你。"
+      },
+      "about": {
+        "en": "Uses the birthdays saved in your contacts; nothing is sent anywhere. The messages cover the next ten birthdays, so run the script again now and then to add later ones.",
+        "zh": "用的是通讯录里填好的生日，不会发到任何地方。提醒只设最近的 10 个，隔一阵子再运行一次，就会补上后面的。只认公历生日，农历生日请用“倒数日”记。"
+      },
+      "author": "mana-am",
+      "icon": "birthday.cake.fill",
+      "color": "#D9467A",
+      "category": "life",
+      "main": "birthdays.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "contacts",
+        "notifications"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 50102,
+        "sha256": "c33e2cb674d58fef8f73f305e2d77c9d0a5d20d69ec51d812c35c784334132a0"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 47834,
+            "sha256": "7753b27670a5fd752af8d7c78ca55d6adaecbac2d7e4c25f888613e35aa26b8e"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 44184,
+            "sha256": "1ee49dfb45d102fc503942ff23e1315201605e22e154568884cd27cbf98152cb"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 47446,
+            "sha256": "36118b67d144f792e378e47046a0bac6dde61e3eed0d34d4b1716c0596c83ff3"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47440,
+            "sha256": "e330e639e49430b63abfd6303e2b2b0a63d48bb562af02e1108918215f852fcc"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 44593,
+            "sha256": "2a65a2d3c0b980c1463f3dfea7912c6d382c01b29403fc0d981f0859048e54b4"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 46903,
+            "sha256": "386a9f654aca2ceab8899a606b52f6fe12cf4fb573e988d435ab1f201853ed86"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "birthdays.mjs",
+          "bytes": 6469,
+          "sha256": "a6e0fe08bdef7777503cf8e2f09a9e1a12fd73e02cff22bb73f3820dcda4de9e"
+        }
+      ]
+    },
+    {
+      "id": "breathe",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Breathe",
+        "zh": "呼吸练习"
+      },
+      "summary": {
+        "en": "Follow the circle for a minute and calm down. The iPhone taps along.",
+        "zh": "紧张、睡不着的时候，跟着圆圈呼吸一分钟，手机会轻轻提醒你。"
+      },
+      "about": {
+        "en": "Three well-known rhythms: a slow one to calm down, equal parts to focus, and 4-7-8 for falling asleep. You can close your eyes: a tap tells you when to change. Stop if you feel dizzy. This is for relaxing and is not medical advice.",
+        "zh": "三种常见的节奏：放慢呼吸让自己平静、四拍相等帮助专注、4-7-8 帮助入睡。可以闭着眼睛做，该换气的时候手机会轻轻震一下。如果觉得头晕，就停下来。只用来放松，不能代替看病。"
+      },
+      "usage": {
+        "en": [
+          "Run it and choose a rhythm.",
+          "Tap Start and breathe with the circle.",
+          "Close your eyes if you like; the taps guide you."
+        ],
+        "zh": [
+          "运行，选一种节奏。",
+          "点“开始”，跟着圆圈呼吸。",
+          "可以闭上眼睛，靠震动提示就行。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "wind",
+      "color": "#2A9D8F",
+      "category": "life",
+      "main": "breathe.mjs",
+      "kind": "app",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 91307,
+        "sha256": "813429ab76f3a1d6dedfbd8c3cc22e63e524fa6293d192cd26c020871621014e"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 28426,
+            "sha256": "c2027440ec8845c7f37939eae37ffcf67284abae93d25ce66e279305296f8d47"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 32262,
+            "sha256": "058bf2abf6be2dea306cc38576fac26435264c7c167dff0632d9be16d479273d"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 28350,
+            "sha256": "2163898c2459a8f3e84dd18e8cc88cc731cde03a639ea45adc35d6b76dff4375"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 33036,
+            "sha256": "95c2172f77672c3660232d7f9a785fb9f6a12d437bcf743b780426df3734be08"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "breathe.mjs",
+          "bytes": 505,
+          "sha256": "af882d1adb9b14f237eee4ac8dc908c4ca71f2d27ea2d6f2a3116ef36759619d"
+        },
+        {
+          "path": "index.html",
+          "bytes": 5071,
+          "sha256": "ed7417ff9a7411c072554ced1632745cb6bc8bdedcb4a92530043952d2d3242f"
+        }
+      ]
+    },
+    {
+      "id": "clean-link",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Clean Link",
+        "zh": "清理链接"
+      },
+      "summary": {
+        "en": "Takes the tracking codes out of the link you copied, so it is short and private.",
+        "zh": "拷贝来的链接又长又乱？去掉里面的跟踪码，再分享给别人。"
+      },
+      "about": {
+        "en": "Knows the codes of common ads and newsletters, and those of Amazon, X, YouTube, Bilibili, Taobao and others. Whatever it does not know stays, so links keep working. Works with a whole message too. Short links (such as b23.tv) are not opened, so they stay as they are.",
+        "zh": "认得淘宝、京东、B 站、小红书、X、亚马逊和常见广告的跟踪码，不认识的一律保留，免得链接打不开。整段带链接的文字也能处理。短链接（比如 b23.tv）不会去打开它，所以保持原样。"
+      },
+      "usage": {
+        "en": [
+          "Copy a link, or a message with a link in it.",
+          "Run this script.",
+          "Paste. The clean link has taken its place."
+        ],
+        "zh": [
+          "拷贝一个链接，或者带链接的一段话。",
+          "运行这个脚本。",
+          "直接粘贴，已经是干净的链接了。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "link",
+      "color": "#0E8A9C",
+      "category": "productivity",
+      "main": "clean-link.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 242028,
+        "sha256": "6233c5bd7ba0fa1dbf3ff541ffff5c36ac2298b2929f46b4838c7bc4ce227b82"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 65760,
+            "sha256": "c4a2f0bd2e5005c746ebfb183b131d2479844f4102cc076187b09f07d22ae404"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 65665,
+            "sha256": "632b086a66a2386b60bb81bbf68fa1c5f9ee5ca84d59245568d666537ae35fbf"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "clean-link.mjs",
+          "bytes": 3327,
+          "sha256": "dc92ceb1e56760dc1ecec5fe1a510da52ca3e9eeaacc85e5292167bc786b4221"
+        }
+      ]
+    },
+    {
+      "id": "countdown",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Countdown",
+        "zh": "倒数日"
+      },
+      "summary": {
+        "en": "How many days until the dates that matter to you: trips, exams, birthdays.",
+        "zh": "离重要的日子还有几天：旅行、考试、生日都能记。"
+      },
+      "about": {
+        "en": "Add as many days as you like. The nearest one is shown large; the medium and large widgets list the others beside it. Birthdays and anniversaries start again every year, and a day that has passed counts up.",
+        "zh": "想记几个日子都行。最近的一个用大字显示，中号和大号小组件会把其他的列在旁边。生日和纪念日每年自动重新算；已经过去的日子会改成“过了几天”。"
+      },
+      "author": "mana-am",
+      "icon": "calendar",
+      "color": "#6B5BE0",
+      "category": "life",
+      "main": "countdown.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 523231,
+        "sha256": "1c0e204915438bdd8a0a8ebce17242733a7159ccd025054d6a3413312c902f0c"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 69293,
+            "sha256": "4bef5ef930489fb4a53381ed1afe54d7ab42a3bbd1fef497872584d63599e812"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 58343,
+            "sha256": "d6474c15e9c9321f14f14b7aa07afae0c31b0edc1a166deb3090e8118503d3b8"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 68284,
+            "sha256": "c8fc977ad00b89bf14de88bfc57a9e842797b4f3c17081703f3e14a922852105"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 67348,
+            "sha256": "8c3a386333aee9fe3e6662bccdb5950fc0f35001b7d832b7dc5da8bb777c1572"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 56964,
+            "sha256": "9d54e528a545aacbf4484733ce789d2ad829d8433fd0fc74e5f630ad21aa6663"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 66341,
+            "sha256": "faf4459680168e3c4901dbee3b191316095bbc26114323b632dc1d8ca44f637e"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "countdown.mjs",
+          "bytes": 2601,
+          "sha256": "1cb585c5c7d4fb3901d0682659e1dba329e77ee6d438753bb945ca578ab9c390"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 5696,
+          "sha256": "214d940f5b9c1ad63e4c302c5c8e261da0d922fceefa5b4172b18c167d1d764d"
+        }
+      ]
+    },
+    {
+      "id": "daily-poem",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Daily Poem",
+        "zh": "每日诗词"
+      },
+      "summary": {
+        "en": "Two famous lines on your Home Screen, new every day.",
+        "zh": "每天一句古诗词，竖着排，像翻开一本旧书。"
+      },
+      "about": {
+        "en": "Lines by Shakespeare, Dickinson, Frost, Keats and others; on a device in Chinese, classical Chinese verse set in upright columns. All of it is in poems.js, where you can add your own.",
+        "zh": "收了 42 句唐诗宋词里的名句，每天换一句，全部轮完才会重复。诗句都在 poems.js 里，想加自己喜欢的，照着格式写一行就行。"
+      },
+      "author": "mana-am",
+      "icon": "text.book.closed.fill",
+      "color": "#A63A2E",
+      "category": "fun",
+      "main": "daily-poem.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 102685,
+        "sha256": "917ae518ca1ad4b809699d2200f41d4b258de9cd0cced59bf6c58fbc18d0484d"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 71051,
+            "sha256": "2a8a92a332b28d7a6c6f08266ebbe974e6d3d5639136ae81a867dc438cc7390a"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 63771,
+            "sha256": "f269c4aadb0bb9d7970096f2fb9959b132ef6b36163d4e232d846a30b1ab8cfb"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 70513,
+            "sha256": "d67b757b3fd9f55eb5865da60cf0268eddb27fff7a93a70d1a9ddaaddb3ea56d"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 49894,
+            "sha256": "02051724dcd1c3ca0c9a2c2f326a912f0f62671fcf3990979988e3e57507046f"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 53083,
+            "sha256": "0f9eac918dd4f8eed44eaa4039343452274501a0f96cebf3b80fc30aeb0cb783"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 48576,
+            "sha256": "77d0515855dfd77c1f290236f9066b95b79dbe8cedfdfbc847f48f16e3d04fae"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "daily-poem.mjs",
+          "bytes": 1192,
+          "sha256": "1af6598ae4b262f33ccff8356d17f99198358c122d369a0cd9670a9159191162"
+        },
+        {
+          "path": "poems.js",
+          "bytes": 5007,
+          "sha256": "a2fab1e8668bbf7b88d426b466fb5018805b4c0eea5622e4bd186e5cd5ca1b9f"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 4432,
+          "sha256": "36a2d0c6799b7b538ae3eee6616556c486d1b859ec017d6b50bad70bc9271d55"
+        }
+      ]
+    },
+    {
+      "id": "daily-word",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Daily Word",
+        "zh": "每天一个词"
+      },
+      "summary": {
+        "en": "A useful Chinese word every day, with its sound, meaning and a sentence.",
+        "zh": "每天一个实用的英语单词，带音标、释义和例句。"
+      },
+      "about": {
+        "en": "Twenty words and phrases people really say. All of them come round before one is repeated. Add your own in words.js, for any language you are learning.",
+        "zh": "选的都是平时真用得上的词，30 个轮完才会重复。单词都在 words.js 里，可以换成自己要背的，学别的语言也行。"
+      },
+      "author": "mana-am",
+      "icon": "character.book.closed.fill",
+      "color": "#6D4AC9",
+      "category": "fun",
+      "main": "daily-word.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 83808,
+        "sha256": "26e50e414eccac92f86195018639a42fb8a1a9f8dffc0e5ab2fc50ef455a802c"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 43684,
+            "sha256": "22f6f6bdfe360a77272675214e02fa9cce9cb479ddc803454dd07317db8d7b4f"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 47722,
+            "sha256": "e48d815137bae4cf225838cea877816c00f97d3cfe04def4020fac6c3c192ba0"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 42706,
+            "sha256": "7df815d12f374202e782d18fc3ac58a1d3706bfd55742b790730163503d35996"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 62427,
+            "sha256": "000bc1358fd59ca781a421d537098994db871a632f8805ed1009d645e676e0d2"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 60097,
+            "sha256": "5b12fad205eb29e7f5983dcfdf5792e65ce822c68a49e5371809445d71d7ea26"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 62292,
+            "sha256": "965448238d659181a96dcb8ffe036c0c5f03eee64a47ed84b956c04220e78270"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "daily-word.mjs",
+          "bytes": 1315,
+          "sha256": "6aacb9f477b9515df691d5e2e0915daf4ac93e5b138afd7dc8aa9347b4f27b32"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 2997,
+          "sha256": "585a6d5c3ba3b34413277ad816c5dc741a3740c6e3b05201b32a22e96236c33a"
+        },
+        {
+          "path": "words.js",
+          "bytes": 5953,
+          "sha256": "a3326769e95dc4d90e0090d1a43bae38ac22f31a5f9054b7e0518b42efd677b6"
+        }
+      ]
+    },
+    {
       "id": "day-off",
       "version": "1.0.0",
+      "updated": "2026-12-24",
       "name": {
         "en": "Day Off?",
         "zh": "明天上班吗"
@@ -12,9 +555,15 @@
         "en": "See at a glance whether tomorrow is a workday, with China's public holidays and make-up workdays.",
         "zh": "一眼看到明天上不上班，放假和调休补班都算好了。"
       },
+      "about": {
+        "en": "Choose your week: Saturday and Sunday off, only Sunday, or every other Saturday. In the morning it shows today, from noon on tomorrow. The holidays and make-up workdays come from Apple’s public calendar for China.",
+        "zh": "双休、单休、大小周都支持。上午看今天，中午以后看明天。放假和调休来自苹果公开的中国节假日日历，国务院公布新一年的安排后会自动更新。"
+      },
       "author": "mana-am",
       "icon": "calendar.badge.checkmark",
       "color": "#2E9E6B",
+      "category": "life",
+      "featured": true,
       "main": "day-off.mjs",
       "kind": "widget",
       "minimumCove": "2.60",
@@ -25,6 +574,42 @@
       "preview": {
         "bytes": 290524,
         "sha256": "5087b8dc72ccdcfdc172ee370bfa3f653040b5eac5e9727bb07ab6afa092200b"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 77970,
+            "sha256": "c8e70ba033e4782fc1fb52f7564d46437340183c87ec404baac95e8a4bf3a85b"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 93147,
+            "sha256": "2d8e7183990ff23d99ec629f8fc035cab6d487d9f506acccd0380d5fd5f3eaad"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 79559,
+            "sha256": "78329c83f8970aa24c1197316ce759d67010746e976b89bef7f8a4b01a5fab63"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 72499,
+            "sha256": "7d09a542906cc033b610738dea07658fad19b7dd0e259b89845ac22496778966"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 90716,
+            "sha256": "d852c1b4d416cb3e5e004daac4703681b95d40a5a17230fae073ce6c2ca7bc55"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 74140,
+            "sha256": "57d25ef708311614a41cc01fef0517e2a867d24bd9b7aee56d6afe560c64ff7c"
+          }
+        ]
       },
       "files": [
         {
@@ -40,8 +625,905 @@
       ]
     },
     {
+      "id": "exchange-rate",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Exchange Rate",
+        "zh": "汇率"
+      },
+      "summary": {
+        "en": "The rate between two currencies you choose, with the last 30 days as a line.",
+        "zh": "选两种货币，看今天的汇率和最近 30 天的走势。"
+      },
+      "about": {
+        "en": "25 currencies. The rates are the European Central Bank’s daily reference rates, which come out once every working day, so they are a guide and not what a bank will charge you.",
+        "zh": "支持 25 种货币。用的是欧洲央行每天公布的参考汇率，工作日更新一次。它只是参考价，和银行实际换汇的价格会有一点差别。"
+      },
+      "author": "mana-am",
+      "icon": "dollarsign.arrow.circlepath",
+      "color": "#0F7B6C",
+      "category": "life",
+      "main": "exchange-rate.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "api.frankfurter.dev"
+      ],
+      "preview": {
+        "bytes": 47369,
+        "sha256": "96fae0c604aedea57eb57f77b8b3ed5516caf5689f7785187da69d5eeee48e6f"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 54131,
+            "sha256": "892d179698441d9fc7c72ae21051638aa0593b76e462bf0c7edb3311db10a7f2"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 45363,
+            "sha256": "edff0ee83e2c0c603e48aec86c2461ce2a0cfff5451e3f937b328b185e596d0d"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 52037,
+            "sha256": "497bf05be04784920b6bfb3e90099ba38ca6adb6a272cc2c7599cde49eb742d0"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 55149,
+            "sha256": "420df887059ffc6710d72291db17f26ecd6df99024774b72ad111fbd730087a3"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 46893,
+            "sha256": "3a3ec1080494a8f159574cc423951aa3ce24955a50841c4967ef4f45a8bcc4be"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 52791,
+            "sha256": "8fc8ac158feb2278148b7047a3bdfc6e950283ec5826306fb7c01f861a052c1b"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "exchange-rate.mjs",
+          "bytes": 2443,
+          "sha256": "9f5ebb6686ca92422acf929f6a51c158884b96922c923d281edf7a42dffafd11"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 4721,
+          "sha256": "20a42c4009c4e627c3d94662a05fcb46f3f329763a8c08dc728fdd4feac0651b"
+        }
+      ]
+    },
+    {
+      "id": "expenses",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Expenses",
+        "zh": "随手记账"
+      },
+      "summary": {
+        "en": "Note what you spend in seconds. Today and this month stay in view on the Home Screen.",
+        "zh": "花钱随手记一笔，桌面上看今天和这个月一共花了多少。"
+      },
+      "about": {
+        "en": "Run it, type the amount, choose what it was for: done. Tap the widget to add the next one. Everything is a plain table, expenses.csv, that Numbers and Excel open, and it never leaves your device.",
+        "zh": "运行、写金额、选类别，三步记完。点小组件就能记下一笔。所有记录都在 expenses.csv 这张普通表格里，用 Numbers、Excel 都能打开，不会离开你的手机。记错了，打开表格改掉那一行就行。"
+      },
+      "author": "mana-am",
+      "icon": "creditcard.fill",
+      "color": "#2F6FDE",
+      "category": "productivity",
+      "main": "expenses.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 43075,
+        "sha256": "25359d38951527ee8a214a501ee5fdc0782888c9139ae6fd46f393aea3c43043"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 59981,
+            "sha256": "340e38c1b5a325112ee3053ef96405743e424f26b746e17c628976674a05e009"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 53532,
+            "sha256": "7b6a27169e0cc5c8bbfa635d8b3440571015f8617158ae42118cc7cbfe5909f6"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 56334,
+            "sha256": "c779b0ca43229929da95760e39415e6a351a836877ba8c1da83ae58c3aff058e"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 58924,
+            "sha256": "92e686f450e579edb8ab7b30f2a02a9a2ceb57690c37fb1ed743d5c27db88751"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 52483,
+            "sha256": "d9eb53c7c7fd05c010fd847ee50766c169ba4050b8f6f2f5185d1f5978ad2f07"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 55150,
+            "sha256": "1fd8fcc2ec1cfb8596d191a1be46ce56e7e40778e335b3d3b8b6b7433b8d09a7"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "expenses.mjs",
+          "bytes": 6356,
+          "sha256": "ffb2bc65945f040a31cff28d81723e4724868b66282f29a5df7cab16f9e182d2"
+        }
+      ]
+    },
+    {
+      "id": "focus-timer",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Focus Timer",
+        "zh": "专注计时"
+      },
+      "summary": {
+        "en": "A countdown on the Lock Screen and in the Dynamic Island, with a message at the end.",
+        "zh": "锁屏和灵动岛上倒计时，时间到了提醒你休息。"
+      },
+      "about": {
+        "en": "Choose 25, 45, 60, 15 or 5 minutes, then put the iPhone down: iOS keeps counting even when Cove is closed. Run it again to stop early. The Lock Screen countdown is for iPhone; iPad gets the message.",
+        "zh": "25、45、60 分钟，或者 15、5 分钟，选一个就开始。锁屏、关掉 Cove 都不影响。想提前结束，再运行一次就行。锁屏倒计时只有 iPhone 有，iPad 上到点会发通知。"
+      },
+      "usage": {
+        "en": [
+          "Run it and choose how long.",
+          "Lock the iPhone or use another app. The time stays in view.",
+          "Run it again to stop early."
+        ],
+        "zh": [
+          "运行，选要专注多久。",
+          "锁屏或者去用别的 App，倒计时会一直显示。",
+          "想提前结束，再运行一次。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "timer",
+      "color": "#F2603C",
+      "category": "productivity",
+      "main": "focus-timer.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "notifications"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 244577,
+        "sha256": "41efe8b7babe6e0251f7bfacb2177d5b7fe78786288963500f6d1d8dea82d05c"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 55444,
+            "sha256": "b1e9272f65dd3976738ae6555be3614baaba364fa77bf896432ef25bbdb73cf7"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 53924,
+            "sha256": "0f318fc3f54e379e186f1563fe7f9da6edc45d0697edbd405db495bdaff28051"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "focus-timer.mjs",
+          "bytes": 3238,
+          "sha256": "e14f4ea796fee43473b1c732358f6e782d1a446e1674581a2c354a1ae1b0ede1"
+        }
+      ]
+    },
+    {
+      "id": "format-json",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Format JSON",
+        "zh": "整理 JSON"
+      },
+      "summary": {
+        "en": "Checks the JSON you copied, lays it out neatly and shows where a mistake is.",
+        "zh": "检查拷贝来的 JSON，排整齐；写错了，告诉你错在第几行。"
+      },
+      "about": {
+        "en": "Neat, with names in order, or on one line. It warns you before long numbers, such as some IDs, would change. No website sees your data.",
+        "zh": "可以排整齐、按字母顺序排，或者压成一行。遇到很长的数字（比如有些订单号），会先提醒你末尾可能会变。不用再把数据贴到来路不明的网站上了。"
+      },
+      "usage": {
+        "en": [
+          "Copy some JSON.",
+          "Run this script and choose a layout.",
+          "Paste the result."
+        ],
+        "zh": [
+          "拷贝一段 JSON。",
+          "运行，选要排成什么样。",
+          "直接粘贴结果。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "curlybraces",
+      "color": "#475569",
+      "category": "developer",
+      "main": "format-json.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 214659,
+        "sha256": "e952b4efdb8adfaa98489642ff7ff50c934424330466e3e68921ecb85cdd571c"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 48073,
+            "sha256": "42d71642c61089e7f97d8363f1fbd8c952cf58cfd0cf9f674e296b3457c0d0bc"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47284,
+            "sha256": "638d0b54dc6d3a124528db366c24e9d23c5a97ebee79cef7e9c7fd78d758b0ec"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "format-json.mjs",
+          "bytes": 3362,
+          "sha256": "b0c808d14769ad19c729e737f2fbedb65a3d1d086026c3466b5535d03c19b5a8"
+        }
+      ]
+    },
+    {
+      "id": "game-2048",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "2048",
+        "zh": "2048"
+      },
+      "summary": {
+        "en": "The classic: slide, add up, reach 2048. Your game waits for you.",
+        "zh": "经典小游戏：滑一滑，把相同的数字合起来，看能不能到 2048。"
+      },
+      "about": {
+        "en": "Full screen, with a tap you can feel. Your game is kept when you close it, and you can take back one move. It is a single readable file, so it is a good place to start if you want to make a game of your own. After the idea by Gabriele Cirulli; this version is written from scratch.",
+        "zh": "全屏玩，合并时手机会轻轻震一下。关掉再打开还能接着玩，走错了可以退一步。整个游戏就一个看得懂的文件，想自己做小游戏，可以从改它开始。玩法来自 Gabriele Cirulli 的 2048，代码是重新写的。"
+      },
+      "usage": {
+        "en": [
+          "Run it and slide in any direction.",
+          "Equal numbers add up when they meet.",
+          "Use Undo when a move goes wrong."
+        ],
+        "zh": [
+          "运行，朝任意方向滑。",
+          "相同的数字碰到一起会合并。",
+          "走错了点“退一步”。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "square.grid.2x2.fill",
+      "color": "#7B5CF5",
+      "category": "fun",
+      "featured": true,
+      "main": "game-2048.mjs",
+      "kind": "app",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 126827,
+        "sha256": "d77b95506d2932b17a8c78a4d3b7f2975cfb4f7b1576b093a5d9c35cdfb4fb18"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 53728,
+            "sha256": "d8f163853118217b36dd3fe42b23b27ae833508d0c8b882c0a10977a96dce262"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 72669,
+            "sha256": "ee9586f3a195e2f3d0b209bea3be16a38eb7d2ad9b69783952d0207a982115ea"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 53067,
+            "sha256": "847c850443e1be285c49911bfddd0464c327bb333d6988155062d6334d816850"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 72314,
+            "sha256": "d234ff6cf3c5a909d253ef4a7bcc73b34612610e9a8a00fcf65b80412c1f80c8"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "game-2048.mjs",
+          "bytes": 503,
+          "sha256": "61d756b4ace5b9eb41c472fbf021bb30d3858828a7e7eb288911bb3642ff32bb"
+        },
+        {
+          "path": "index.html",
+          "bytes": 8930,
+          "sha256": "6f86e0b38259584f29de76586fa659c278e4b3c6d4bce0c3405df5db077fa361"
+        }
+      ]
+    },
+    {
+      "id": "github-graph",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "GitHub Graph",
+        "zh": "GitHub 贡献图"
+      },
+      "summary": {
+        "en": "Your green squares and your streak on the Home Screen. No sign-in needed.",
+        "zh": "把绿格子和连续天数放到桌面，不用登录。"
+      },
+      "about": {
+        "en": "Works for any public GitHub profile, yours or someone else’s. It reads the same graph the profile page shows, so private contributions count only when the profile shows them.",
+        "zh": "任何公开的 GitHub 主页都能用，看自己或别人的都行。读的就是主页上那张图；私有仓库的贡献，要主页上显示了才会算进来。"
+      },
+      "author": "mana-am",
+      "icon": "square.grid.3x3.fill",
+      "color": "#26A641",
+      "category": "developer",
+      "main": "github-graph.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "github.com"
+      ],
+      "preview": {
+        "bytes": 40743,
+        "sha256": "8f386fe7ebba3f395b5f51623dd3aa2a7718641bfe4d389b6782c0d442b3a608"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 96007,
+            "sha256": "72f96614bc1933a4feab83f22c1ff69c50db377407fa05147180dfe3b9da1487"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 103090,
+            "sha256": "1323545ecc7266ca05fc71aa874d23da3cca6407e060d0969addcb1b1825ed46"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 89304,
+            "sha256": "bfa4a06e7b37a8c88cc9ee872a0bf1e0cc3213819c5672182b3dca659b1d18d1"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 95046,
+            "sha256": "df3b25b20048a94d2154db036855443f93896a88cbf2e0f6c6cdb2dc28522600"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 102956,
+            "sha256": "f4f63fba273b224f4c07fa0605fa943ef3b5c281fb93ebc238a5053cb30d34a8"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 88319,
+            "sha256": "32304684e8a1a7ef21b56c4988014b8edcbfa609d0602cf051a17fdf00171f6d"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "github-graph.mjs",
+          "bytes": 1857,
+          "sha256": "88959cd4072a333ca66748391505f232ea620152355144ba41231b1ebab2cf65"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 5128,
+          "sha256": "332dace7d0abbab288bdda211f5a448dca901c0d77281dfd028d17a0e78a92f6"
+        }
+      ]
+    },
+    {
+      "id": "habits",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Habits",
+        "zh": "每日打卡"
+      },
+      "summary": {
+        "en": "Tick off up to four habits on the Home Screen and keep the streak going.",
+        "zh": "桌面上点一下就打卡，最多四件事，看看能连续坚持几天。"
+      },
+      "about": {
+        "en": "Tap a circle to tick, tap again to take it back; Cove does not open. The medium widget shows the last seven days and the streak of each habit. Your records stay in habits.json on this device.",
+        "zh": "点圆圈打卡，点错了再点一下就取消，不用打开 Cove。中号小组件会显示最近七天和连续天数。记录存在手机里的 habits.json，改了名字的习惯会重新开始算。"
+      },
+      "author": "mana-am",
+      "icon": "checkmark.seal.fill",
+      "color": "#35B37E",
+      "category": "productivity",
+      "featured": true,
+      "main": "habits.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 49542,
+        "sha256": "4b9a85a9fbe3ffde51ec2da006780f3152419bb65c1f4296c870d9acc9041f07"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 66083,
+            "sha256": "30ded2dd464f70f3f16aa99e67ea9c0d0fa0093f8a9d30b89b0e94e031672fcc"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 49740,
+            "sha256": "233ae44576045936e7b94ddf981dab28285ff298b39605ab1806965663d96205"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 64059,
+            "sha256": "fda0a1fe992d2d5efba41acf1e883a78be890d46d3acd5e6b724ef3119aa6e24"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 60346,
+            "sha256": "6060c5b292e4ec1fe5cb8b5f87d6fe3c0706f080c743e259b61f3e2fc0dd2186"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 44482,
+            "sha256": "7c96a8a07a134b224dbd61b64cfd8f901a7404efaa48488315449cdd19c7dd0e"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 58311,
+            "sha256": "044adbacd4f792a0f3ed3b616e5cccd86f125b9bceb61b22bea0721fc470e32d"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "habits.mjs",
+          "bytes": 6221,
+          "sha256": "75594c02917de37b4554c12c0e21ae6836445c9bb0d552d20a5aa1ddb23b3d5a"
+        }
+      ]
+    },
+    {
+      "id": "hacker-news",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Hacker News",
+        "zh": "Hacker News"
+      },
+      "summary": {
+        "en": "The stories on the front page now. Tap one to read it.",
+        "zh": "程序员爱看的技术新闻，首页热门随时看，点一下就能打开。"
+      },
+      "about": {
+        "en": "Stories are ordered by points. In the medium and large widgets every line opens its own story; the small one opens the top story.",
+        "zh": "按得分从高到低排。中号和大号小组件里，点哪一条就打开哪一条；小号打开得分最高的那条。标题是英文原文。"
+      },
+      "author": "mana-am",
+      "icon": "newspaper.fill",
+      "color": "#FF6600",
+      "category": "developer",
+      "main": "hacker-news.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "hn.algolia.com",
+        "news.ycombinator.com"
+      ],
+      "preview": {
+        "bytes": 68448,
+        "sha256": "7d667255c77bf7dc7c86f1c12934befb74ec61e9ac2c386bf411b04c6d3e3a7a"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 86286,
+            "sha256": "0c5aef76ed463a4c72f1b6fd5ff056d6200e54512d2f0f993e673f50810411b7"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 105288,
+            "sha256": "5c655938406555f496dbc4c7ed78b5ad372aa1601a9dae87927ea2e5d25c841a"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 85508,
+            "sha256": "a1442819ae86d5ed3cd9391db2837960486e8ceb65c541a5fcc341177eb442d4"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 85815,
+            "sha256": "18835f871315acf6338b4e6150e26580b6b6c79a5207e723095f087bd2f0328c"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 104766,
+            "sha256": "34db143009184ec46868cd803939f434f2b281e7a7144b89983cbceca8cc0b5d"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 85064,
+            "sha256": "5d5239a834041b9af776a2ebaff83a84d21aa748f627edfad52f62e728007aa8"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "hacker-news.mjs",
+          "bytes": 1015,
+          "sha256": "35d17b95584f9e59f881f81662f60e5e1d9615fa99ff9185ba88a6bb4561ff43"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 3776,
+          "sha256": "0071dbc9e855c800c6c796e83eed24082401ab8df4d4b7685c4b014af1e39090"
+        }
+      ]
+    },
+    {
+      "id": "lunar-calendar",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Lunar Calendar",
+        "zh": "农历"
+      },
+      "summary": {
+        "en": "Today in the Chinese calendar, with solar terms and traditional festivals.",
+        "zh": "今天是农历几月初几，离下一个节气和传统节日还有几天。"
+      },
+      "about": {
+        "en": "Everything is worked out on your device, so it needs no internet. The large widget shows the whole month with every day’s lunar date.",
+        "zh": "全部在手机上算，不用联网。大号小组件会显示整个月，每一天都标着农历、节气和传统节日。放假安排看“明天上班吗”。"
+      },
+      "author": "mana-am",
+      "icon": "calendar.circle.fill",
+      "color": "#B3322B",
+      "category": "life",
+      "main": "lunar-calendar.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 47670,
+        "sha256": "86cb9b6892a72433ace7843d84d3263eda928e02cb9f4c73abe61edf7f8fb8ad"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 65727,
+            "sha256": "5b1aea8a6fa4da85de30a4d807242eacad6fff1743822bdf34a59b08ab0d8c42"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 70120,
+            "sha256": "04a9509926aeccf8d65a20975d0a853a56c9e225e0558726fa39177cc1309330"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 64725,
+            "sha256": "340d2510281f100c1af68edb256bce8718e62c3d6a0dcf86a0c5b8aeb2801a28"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 59223,
+            "sha256": "f5b4cd22e750f7cb7b34cb3150ad2b9c0a61e105e1671341c96cdc68be65eee6"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 74804,
+            "sha256": "81ecd98f72c76b9a17abadd2cf9508b37dc7724a1c1875e18faadf63173dfe31"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 58295,
+            "sha256": "23a17a9179bce4e3349588cc9ffedc9098e77acb4188c7ec8559098de95eecbe"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "lunar-calendar.mjs",
+          "bytes": 1116,
+          "sha256": "762d23f7c9748abd21488719f10fcab0cdb938744967263ddd1cf3c5f8f2973b"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 9612,
+          "sha256": "10b06157eb37f59cc8a5308ea23e0350bcc2418b95a9914bdbf1bacb639bf12a"
+        }
+      ]
+    },
+    {
+      "id": "make-sticker",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Photo Sticker",
+        "zh": "照片变贴纸"
+      },
+      "summary": {
+        "en": "Cuts out your pet, friend or lunch and gives it a sticker’s white edge.",
+        "zh": "把猫、朋友、午饭从照片里抠出来，加一圈白边，变成贴纸。"
+      },
+      "about": {
+        "en": "Works best with one clear subject. Five kinds of edge, and the background is really transparent. The cutting out is done by your iPhone, so the photo never leaves it. All stickers are kept in Cove SDK/Stickers.",
+        "zh": "主体越清楚，抠得越干净。有五种描边，背景是真正透明的。抠图由手机自己完成，照片不会上传。做过的贴纸都存在 Cove SDK/Stickers 文件夹里。"
+      },
+      "usage": {
+        "en": [
+          "Run it and choose a color for the edge.",
+          "Choose a photo or take one.",
+          "Copy the sticker and paste it into a chat."
+        ],
+        "zh": [
+          "运行，选描边的颜色。",
+          "选一张照片，或者现拍一张。",
+          "点“拷贝”，粘贴到聊天里。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "face.smiling.inverse",
+      "color": "#F2A516",
+      "category": "fun",
+      "featured": true,
+      "main": "make-sticker.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "camera",
+        "photos"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 409524,
+        "sha256": "60ddd624cc0a1f5fdcf56f02e56b61a6167508b00f056864fb26e03ad481b8ef"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 50613,
+            "sha256": "db45aafe898052f6dbbb92366491690553a798a0ed4baea78bdc8491770b30f1"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47695,
+            "sha256": "6d5e738fee69db464528f045732ae1ae3641077d052eb4847df9fe2e7560240c"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "make-sticker.mjs",
+          "bytes": 2115,
+          "sha256": "8c230c247230746edbdde162f894f5f9f84d0b3a3f11719f64f4ebf628ffa432"
+        }
+      ]
+    },
+    {
+      "id": "moon-phase",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Moon Phase",
+        "zh": "今晚月亮"
+      },
+      "summary": {
+        "en": "Tonight’s moon, drawn as it looks, and the date of the next full moon.",
+        "zh": "画出今晚月亮的样子，还告诉你下一次满月是哪天。"
+      },
+      "about": {
+        "en": "The phase is worked out on your device from the date, so it needs no internet. It is drawn as seen from the northern hemisphere. The large widget also shows the next seven nights.",
+        "zh": "月相是在手机上按日期算出来的，不用联网。画的是北半球看到的样子。大号小组件还会画出接下来七个晚上的月亮。"
+      },
+      "author": "mana-am",
+      "icon": "moon.stars.fill",
+      "color": "#33376B",
+      "category": "fun",
+      "featured": true,
+      "main": "moon-phase.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 222709,
+        "sha256": "a6e4e5f45fc2bba172ef9c987e3542e67f32b8af2dddbbfcce2deb71bbe5886b"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 67693,
+            "sha256": "0e84ef3c5e6cbdfdc800fec4677d0a8b7f630454a7e0e49f3b925864527aa118"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 76731,
+            "sha256": "92c34d6e859f60e3954302129c3e0e80e14b3d19805e6f2928a1f6d0432e268a"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 63791,
+            "sha256": "4bdcf83f1b15de82b76f188fca40c126dfe92ce00950c302014f4732e8d59ece"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 60152,
+            "sha256": "484d44ccbee1b17b66dce20abf2d26357b0ecd483d374c67f0b7ffe491f5f8fd"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 72265,
+            "sha256": "e6efb35ed83a13822ecc3ab665e4f5ff2568006ecfc79449af2f6ff9debb1f4a"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 56246,
+            "sha256": "4047c13387db556579087484172f17df93f996ade81ee21e938653395c59f1a7"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "moon-phase.mjs",
+          "bytes": 1051,
+          "sha256": "48d40f590a453a82a0901fa02663ad92c364b2d71ec442e01e100a49de7491d7"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 6401,
+          "sha256": "e3ca24f6bd4b91330c0c102f4b889d3c07f3e7ca1bb640829e2695dc7e5ecdf2"
+        }
+      ]
+    },
+    {
+      "id": "morning-brief",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Morning Brief",
+        "zh": "早安播报"
+      },
+      "summary": {
+        "en": "Reads you the weather, today’s events and what is due, while you get ready.",
+        "zh": "穿衣服的工夫，听它念一遍天气、日程和今天要做的事。"
+      },
+      "about": {
+        "en": "Say no to any permission and that part is simply left out. It reminds you of an umbrella or a jacket when you need one. Ask Siri or a Shortcuts automation to run it at your alarm. Weather from Apple Weather.",
+        "zh": "哪项权限不想给就不给，那一段会自动跳过。要下雨会提醒带伞，温差大会提醒加衣服。可以在“快捷指令”里设成闹钟响后自动运行。天气来自苹果天气，日程只在手机上读。"
+      },
+      "usage": {
+        "en": [
+          "Run it and allow what you want to hear about.",
+          "Listen. The text is in the terminal too.",
+          "To hear it every morning, add a Shortcuts automation that runs this script."
+        ],
+        "zh": [
+          "运行，允许你想听的那几项。",
+          "听它念就行，文字也会显示在终端里。",
+          "想每天自动听，在“快捷指令”里加一个自动化来运行它。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "sun.horizon.fill",
+      "color": "#F08A24",
+      "category": "life",
+      "main": "morning-brief.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "location",
+        "calendar",
+        "reminders"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 223646,
+        "sha256": "6b5a98d6c5d657ca0378ad87a22146639b32b296721c2440738033011de1c95a"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 68184,
+            "sha256": "7205b034d63768d58280eaee2bd2e0d01c79bbfe4af135f528ca9dfec73b980d"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 57564,
+            "sha256": "bb451307cb6585b6aa0c305743f4c4f2a505edd9b60d87e31bffdd50176e837c"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "morning-brief.mjs",
+          "bytes": 4330,
+          "sha256": "a6630e5fa5013d4388a63044a1b3dd8b7b006ebdacfa570eea52a271ff7b81d2"
+        }
+      ]
+    },
+    {
       "id": "network-status",
       "version": "1.0.0",
+      "updated": "2026-12-24",
       "name": {
         "en": "Network Status",
         "zh": "网络状态"
@@ -50,9 +1532,14 @@
         "en": "Your public IP, its region, the response time, and whether ChatGPT, YouTube, GitHub and others can be reached. Tap to check again.",
         "zh": "出口 IP、所在地区、响应时间，还有 ChatGPT、YouTube、GitHub 等能不能连上。点一下重新检测。"
       },
+      "about": {
+        "en": "Shows your public IP address, its region, the response time, and whether ChatGPT, Claude, Google, YouTube and GitHub answer. You can change the list at the top of the script. “Reachable” means the server answered, not that your account may use it.",
+        "zh": "显示出口 IP、地区、响应时间，还有 ChatGPT、Claude、Google、YouTube、GitHub 能不能连上。想换成别的网站，改脚本开头的列表就行。“能连上”只表示服务器有回应，不代表你的账号能用。"
+      },
       "author": "mana-am",
       "icon": "network",
       "color": "#2F7DE1",
+      "category": "developer",
       "main": "network-status.mjs",
       "kind": "widget",
       "minimumCove": "2.60",
@@ -69,11 +1556,1356 @@
         "bytes": 62447,
         "sha256": "972ef8fed922621f861f12316f916614473f7409dec41c40f8ee102d10fbf864"
       },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 70273,
+            "sha256": "b757369b48470335d8a5b4656a77f6642b4c182eb0f253416086edfea3793f42"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 50801,
+            "sha256": "6ac5aad08cb1973533d6c7bc2ed2852d786a7f0cfbebcb87c2ae613d4150ab17"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 67744,
+            "sha256": "034b734cfdcf59109caf2bdb434945c8a50ccdff977b13735b0d2f5860643f5e"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 64133,
+            "sha256": "684dac59873d9dca46353ac8ba43f6880358df4462d90641e212d8e9ec432514"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 49445,
+            "sha256": "2040431988a857631d84f1737e126d54d50ed2985b9ebe4d2509488a2b35b43d"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 61689,
+            "sha256": "bdd5b105366cef72563fda9b0b96cc69c4904811149c96197d8a4223ea5ca883"
+          }
+        ]
+      },
       "files": [
         {
           "path": "network-status.mjs",
           "bytes": 6423,
           "sha256": "7acfe97eb5eeeaf3eb930b4330895857ed05fa2558729ce979d1d904336e829b"
+        }
+      ]
+    },
+    {
+      "id": "off-work",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Off Work",
+        "zh": "几点下班"
+      },
+      "summary": {
+        "en": "A countdown to the end of your working day.",
+        "zh": "离下班还有多久，今天赚了多少，一秒一秒看着走。"
+      },
+      "about": {
+        "en": "Counts Monday to Friday; change WORKDAYS at the top of widget.js if yours are others. If you enter your monthly pay, it is divided by 21.75 working days. Your hours and pay stay in settings.json on this device.",
+        "zh": "周一到周五算上班，想改的话，换掉 widget.js 开头的 WORKDAYS。月薪可以不填；填了就按每月 21.75 个工作日来算。时间和月薪只存在你手机里。节假日和调休看“明天上班吗”。"
+      },
+      "author": "mana-am",
+      "icon": "figure.walk.departure",
+      "color": "#E2533A",
+      "category": "fun",
+      "main": "off-work.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 502888,
+        "sha256": "c072759f728fa9aeeddaccd228c636dbcc106e6ac3e762fddcb1277ebae3e853"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 70286,
+            "sha256": "1ca04978edaf642ce3bfe0b6cef36363171a2c15f54bd6850cb4f74c8bbc9c48"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 57089,
+            "sha256": "9b12012a24cb1e7235afc1bca5c243d81184aa131312b9c261ff6106261fb849"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 70399,
+            "sha256": "81d16df457930d8fe695f551779d24f05ed7d069f735a47cdb0e635acae979c4"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 73083,
+            "sha256": "d32476fb10a4ed5e1ed0c55a5f0aa07ad5621ff4f12a97d5442a08534f5700c5"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 59486,
+            "sha256": "6b08b6144ca1aac9ec4afe53929831b023ab36ca29ac49347f2105f5a3dfbc0f"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 74141,
+            "sha256": "11134d3e96b63b8e006386237819ffabf765182a7408d606f07d602a062bd603"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "off-work.mjs",
+          "bytes": 2661,
+          "sha256": "e8c65cf7f789b7953f91a9fdba8de0b3125791cf7eb9fd5a48f8061e024f659c"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 5101,
+          "sha256": "a4263641a95e9da8feedf4464e3f6bce95b2a346da64fd02d0f2be9652491133"
+        }
+      ]
+    },
+    {
+      "id": "password",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Password",
+        "zh": "生成密码"
+      },
+      "summary": {
+        "en": "Makes a strong password, copies it and forgets it.",
+        "zh": "一键生成安全的密码，拷贝就能用，不留任何记录。"
+      },
+      "about": {
+        "en": "Long ones with signs, plain letters and digits, six words you can remember, or six digits for a lock. Letters that look alike are left out. It uses the device’s source of chance for secrets, and the password is not written to a file or to the terminal.",
+        "zh": "可以带符号，也可以只有字母和数字；要自己记的，就选六个英文单词；还能生成 6 位数字。容易看错的字符（比如 0 和 O）已经去掉。密码不会写进文件，也不会出现在终端里。"
+      },
+      "usage": {
+        "en": [
+          "Run it and choose a kind.",
+          "Tap Another until you like it, then Copy.",
+          "Paste it and save it in the Passwords app."
+        ],
+        "zh": [
+          "运行，选一种密码。",
+          "不喜欢就点“换一个”，满意了点“拷贝”。",
+          "粘贴到网站，再存进“密码”App。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "key.fill",
+      "color": "#0F766E",
+      "category": "productivity",
+      "main": "password.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 235233,
+        "sha256": "c0570208afdde2a9f9b80493d491aaec166f32c5b8713b23112a54e031b8bbb9"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 50071,
+            "sha256": "0787a7d2eb7618d7cb6e93c408787807721a89c6610e37020faf5cb96b6f3136"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47105,
+            "sha256": "3c253a68c29705b8ca8a7009d76a7828b11dc215af8ab184af41d23bb8939477"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "password.mjs",
+          "bytes": 3502,
+          "sha256": "89ad50f8403275e6c51c15cef1b11bef55faad595cb9b917616084a3e14c9cf3"
+        }
+      ]
+    },
+    {
+      "id": "photo-text",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Text from a Photo",
+        "zh": "图片取字"
+      },
+      "summary": {
+        "en": "Reads the text in a photo or screenshot and copies it. The picture stays on your device.",
+        "zh": "把照片、截图里的文字读出来，一点就拷贝。图片不会上传。"
+      },
+      "about": {
+        "en": "Takes the picture you just copied, one from your photos, or a new one. You choose the photo yourself, so it does not ask for your whole library. Lines of Chinese that were broken by the page can be joined before copying.",
+        "zh": "可以读刚拷贝的图片、相册里的照片，或者现拍一张。照片是你自己挑的，不用允许访问整个相册。书上、海报上断开的行，可以先接起来再拷贝。"
+      },
+      "usage": {
+        "en": [
+          "Run this script and choose a picture.",
+          "Check the text it found.",
+          "Tap Copy or Share."
+        ],
+        "zh": [
+          "运行脚本，选一张图片。",
+          "看一眼读到的文字。",
+          "点“拷贝”或者“分享”。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "text.viewfinder",
+      "color": "#7A5AF0",
+      "category": "productivity",
+      "main": "photo-text.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "camera"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 139545,
+        "sha256": "6a7f1c1e18f824e3187af71473e523530f68cd969d6af9c24a8c76518afc94ef"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 46545,
+            "sha256": "a1c9a447de93353e45b49eea301e9cb036207a3d3ca5e04695916f15b2dc0d79"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 48579,
+            "sha256": "9091c9e82f77ce47c022ae75716bc0d02eb6336bf20fac2f0e81ae7aae729bae"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "photo-text.mjs",
+          "bytes": 2483,
+          "sha256": "33beca096558316f7e6dc61a5a82e9778ce829ccf32a64c710c9b9c9d427cbdd"
+        }
+      ]
+    },
+    {
+      "id": "qr-code",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "QR Code",
+        "zh": "生成二维码"
+      },
+      "summary": {
+        "en": "Turns a link, some text or your Wi-Fi into a QR code to save or share.",
+        "zh": "把链接、文字或者家里的 Wi-Fi 做成二维码，客人扫一下就能连网。"
+      },
+      "about": {
+        "en": "The code is made on your device by qr.js, which you can read; no website is involved, so your Wi-Fi password stays with you. It holds up to about 660 letters. The picture is black on white and sharp enough to print.",
+        "zh": "二维码由 qr.js 在手机上直接生成，不经过任何网站，Wi-Fi 密码不会传出去。大约能放 660 个英文字母，或者 220 个汉字。图片是黑白的，够清晰，可以打印出来贴在墙上。"
+      },
+      "usage": {
+        "en": [
+          "Run it and choose a link, text or Wi-Fi.",
+          "Check the code on the screen.",
+          "Save it to Photos or share it."
+        ],
+        "zh": [
+          "运行，选“文字或链接”或者 Wi-Fi。",
+          "看一眼做好的二维码。",
+          "存到相册，或者直接分享。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "qrcode",
+      "color": "#1F2937",
+      "category": "productivity",
+      "main": "qr-code.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "photos"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 204364,
+        "sha256": "d616bb62dfec7cdfe844cde9eb9345779320689897de8a30b32ea8d2a0fb1d95"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 69108,
+            "sha256": "a128ec1d7385f51addb4dd7a19d9435a4efc02f73c402ca379cce5384e8faf55"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 68887,
+            "sha256": "6dccfbdda82d71f96f6b610d9a6e3a26c2d89a5eb92d55fd210489cabb2636aa"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "qr-code.mjs",
+          "bytes": 2531,
+          "sha256": "30d6679cfdb7ac83874986a381e744a9c6d8200ba4a0d0904788020d8877b07a"
+        },
+        {
+          "path": "qr.js",
+          "bytes": 7484,
+          "sha256": "db57cb89fae3d89f86fa5e5646b34fc12691edf690777b43a6a97d5af181d08a"
+        }
+      ]
+    },
+    {
+      "id": "repo-stars",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Repo Stars",
+        "zh": "仓库星标"
+      },
+      "summary": {
+        "en": "The stars, forks and open issues of a GitHub repository on your Home Screen.",
+        "zh": "盯着自己的开源项目：星标、分支、待处理的问题各有多少。"
+      },
+      "about": {
+        "en": "Any public repository, without signing in. Tap the widget to open the repository. The count of open issues includes pull requests, as GitHub counts them.",
+        "zh": "任何公开的仓库都行，不用登录。点小组件会打开仓库页面。“待处理的问题”里包含合并申请，这是 GitHub 自己的算法。"
+      },
+      "author": "mana-am",
+      "icon": "star.fill",
+      "color": "#D99A00",
+      "category": "developer",
+      "main": "repo-stars.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [
+        "api.github.com",
+        "github.com"
+      ],
+      "preview": {
+        "bytes": 45738,
+        "sha256": "97e23bde8feb0aec9e3b7c2f6f57b013ab0960ef907521140d16312e8d65252c"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 56312,
+            "sha256": "13f4bd2b835e7f15c44e07b437449b471b0cfb7ad254f5d5c48e79d79c8e936b"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 43470,
+            "sha256": "d8d5acdb0eee0f7ac1a30fe6b557e0e99cb1e9c1f171e742638484b1cc19338b"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 55927,
+            "sha256": "d3d3a7001efe93bc0e7115f2ed2341891537b50c481c4236d462007bfc4e8a8f"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 56671,
+            "sha256": "866d35dc27a01fe3766b320d63c0072ce96862ad9bac085a0572409d75d3a1e9"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 43960,
+            "sha256": "97c33897858ac46789f96115c2e13f45955764cafe1ebe1061d0bd1145867b5c"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 56296,
+            "sha256": "96c4ee62e355bfb5789ee59eb44ed3419626d50cb4b90e02d312a479ff8d78b1"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "repo-stars.mjs",
+          "bytes": 1962,
+          "sha256": "fbfac6c789c4f3ef24d1954dc96aa8b62b217241e7114bab237aa6efd13fe4ef"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 4066,
+          "sha256": "13dfb0fa7d84726ca8493ef6862cbaa0ef86ca9d887835ec56be78fae822f140"
+        }
+      ]
+    },
+    {
+      "id": "scan-pdf",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Scan to PDF",
+        "zh": "扫描成 PDF"
+      },
+      "summary": {
+        "en": "Scan contracts, receipts and notes with the camera into one PDF.",
+        "zh": "合同、发票、笔记，用相机扫一扫，多页合成一个 PDF。"
+      },
+      "about": {
+        "en": "Uses the scanner built into iOS: it finds the edges and straightens the page by itself. No watermark, no page limit to pay for, and nothing leaves your device. The files are kept in oh-my-cove/scan-pdf/scans.",
+        "zh": "用的是系统自带的扫描功能，会自动找边、拉正。没有水印，不限页数，也不会上传。文件存在 oh-my-cove/scan-pdf/scans 里，在“文件”App 里也能找到。"
+      },
+      "usage": {
+        "en": [
+          "Run it and hold the camera over the page.",
+          "Scan as many pages as you like, then tap Save.",
+          "Name the file and share it."
+        ],
+        "zh": [
+          "运行，把相机对准纸张。",
+          "想扫几页都行，扫完点“存储”。",
+          "给文件起个名字，再分享出去。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "doc.viewfinder.fill",
+      "color": "#C2410C",
+      "category": "productivity",
+      "main": "scan-pdf.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "camera"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 174883,
+        "sha256": "3e0abbcff1b190bddc4fad963bb985c5f75296609751df88b0ab02d0ae130c70"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 52150,
+            "sha256": "8f5b159c4a28695631cfbac0b3f9ac207dc1f2cf77d70071b5838e93e7dcdeff"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 53301,
+            "sha256": "b7eea0b1822be8db1b783f5188ca55d320fd0eb35f353b62fc522c6894f44c93"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "scan-pdf.mjs",
+          "bytes": 4118,
+          "sha256": "9c2e2e7be4498abc62b9f62ab59fa2ef0229a22b70e9edc07fdf5667eebb47b3"
+        }
+      ]
+    },
+    {
+      "id": "site-monitor",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Site Monitor",
+        "zh": "网站监控"
+      },
+      "summary": {
+        "en": "Watches up to five websites and sends a message when one goes down.",
+        "zh": "盯着你的网站，打不开了马上发通知，恢复了也告诉你。"
+      },
+      "about": {
+        "en": "Tries twice before it says a website is down, and does not blame your websites when your own phone is offline (it asks apple.com to tell). iOS decides when the check runs, so it can be late: use it beside a real monitoring service. Besides apple.com it connects only to the addresses you enter.",
+        "zh": "会连试两次才算打不开；手机自己断网时，也不会冤枉你的网站（这时会访问一下 apple.com 来判断）。后台检查的时间由系统决定，可能会晚，所以重要的网站请同时用专业的监控服务。除了 apple.com，只会连接你自己填的网址。"
+      },
+      "author": "mana-am",
+      "icon": "waveform.path.ecg",
+      "color": "#16A34A",
+      "category": "developer",
+      "main": "site-monitor.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "notifications"
+      ],
+      "network": [
+        "www.apple.com"
+      ],
+      "preview": {
+        "bytes": 45652,
+        "sha256": "4050e62431ba42944eeb69cb64323e6a5baac0256f5c49a7701572e3d42e747a"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 53667,
+            "sha256": "50a4e87eb31274738ccd5e5be46c155e9c174bf327a57a996039c123a5ccf42d"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 46667,
+            "sha256": "567617ff9a45fd05ae8d8d4d50ee69b7e4ff00917e391828e6ceaf58da6dfbaf"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 50283,
+            "sha256": "d278643a795d5182ca88e932a18993780e47e939a16e7322e30f209ba1247304"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 55413,
+            "sha256": "6fe6624e36cf255f512c1d0d7100f1ccbc26335910093da7804e370964d588b7"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 46991,
+            "sha256": "be506d311242be0682b9658a472d93c96af43cb2033003b08b53267fb1e14d03"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 52077,
+            "sha256": "da9eb2f76c96d56455bfd02ccd1be11558ed38b8c62ca6bf7b2cf82830361990"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "site-monitor.mjs",
+          "bytes": 7195,
+          "sha256": "8aa21f9b5488c590771a39f7b7fb2744ec54fb4d9fc274d34ace7017d947541d"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Steps",
+        "zh": "今天走了多少"
+      },
+      "summary": {
+        "en": "Today’s steps, how far you are from your goal, and the last seven days.",
+        "zh": "今天走了多少步、离目标还差多少，还有最近七天的对比。"
+      },
+      "about": {
+        "en": "Reads only your steps from the Health app, and they stay on your device. Choose a goal from 5,000 to 15,000. While the iPhone is locked, iOS keeps Health closed, so the number catches up after you unlock it.",
+        "zh": "只读取“健康”里的步数，不会离开你的手机。目标可以选 5000 到 15000 步。手机锁着的时候，系统不让读健康数据，解锁以后数字才会跟上。"
+      },
+      "author": "mana-am",
+      "icon": "figure.walk",
+      "color": "#1FA35C",
+      "category": "life",
+      "main": "steps.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "health"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 36352,
+        "sha256": "1b5e12acc6599d10b8cca32d2d562df0125eadf9327ca140e47f09753861419d"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 51625,
+            "sha256": "b6ce9e340159faf6f81a1f3f7449354318f1d6bd42239a45e3ef78559aa3571e"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 45394,
+            "sha256": "a88f164d75165c1d34c77db968e11dc14a7c4f926cf3d023ad5149bca4463a45"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 49517,
+            "sha256": "c6584505af82b58ac3966ce165443c76e65a5193112bd73555a7004c6247d44e"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 52602,
+            "sha256": "66ee7027e0d55d8da5b4c3a2c4204535acdf7265fa738a6177cfe9b620741990"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 45682,
+            "sha256": "9be337a1ff821dffc1a594f076d7a21bf0768727692da16e496c351a54b71b11"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 50403,
+            "sha256": "c66db181fa339ae9c14be9b9358b04838f5f6451febf2967c32098f80cd56b17"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "steps.mjs",
+          "bytes": 5881,
+          "sha256": "fa4aa74dc4734c99c87e603bd706bc899eb4fc81d09eee1ef63200df8c0f2216"
+        }
+      ]
+    },
+    {
+      "id": "summarize",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Summarize",
+        "zh": "一句话总结"
+      },
+      "summary": {
+        "en": "Makes the long text you copied short, with the private AI in your iPhone.",
+        "zh": "文章太长不想看？拷贝下来，让手机里的 AI 帮你讲重点。"
+      },
+      "about": {
+        "en": "One sentence, three points, a simple explanation, or a reply to a message. It uses Apple’s model on your device: free, private and offline. It is a small model, so check facts that matter. Needs iOS 26 on an iPhone or iPad with Apple Intelligence turned on.",
+        "zh": "可以总结成一句话、三个要点，也可以讲得更简单，或者替你写一段回复。用的是苹果装在手机里的模型，免费，不联网，内容不会外传。模型比较小，重要的事请再核对一下。需要 iOS 26，并且打开“Apple 智能”。"
+      },
+      "usage": {
+        "en": [
+          "Copy an article or a long message.",
+          "Run this and choose what you want.",
+          "Read the result and copy it."
+        ],
+        "zh": [
+          "拷贝一篇文章，或者一条很长的消息。",
+          "运行，选要哪一种结果。",
+          "看完可以直接拷贝。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "text.append",
+      "color": "#8B45D6",
+      "category": "productivity",
+      "main": "summarize.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 223197,
+        "sha256": "aa570e78e543cf633262898bfa71c677acacf75b1f963a8c17b9c5f3a2b44ec9"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 68346,
+            "sha256": "986157e6e83dd9e71a562d5c0d581558170fce045e21cc3b3e5c3de9f0e6af1e"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 53431,
+            "sha256": "6e0717eb3cf55db8e58b37a29c8e9c66407d935b1039c339ee0e451d78fe717a"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "summarize.mjs",
+          "bytes": 3618,
+          "sha256": "c027ff5aca92b6b7a1aad073c357eeebd8e1b3de661d0b4f31b43e064fc05e81"
+        }
+      ]
+    },
+    {
+      "id": "sun-times",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Sunrise & Sunset",
+        "zh": "日出日落"
+      },
+      "summary": {
+        "en": "When the sun rises and sets where you are, and when the light is golden for photos.",
+        "zh": "今天几点日出、几点日落，几点拍照的光线最好看。"
+      },
+      "about": {
+        "en": "The golden hour is the time in the evening when the sun is low and the light warm; the widget shows when it starts. Everything is worked out on your device. Run the script again after you travel.",
+        "zh": "“黄金时刻”是傍晚太阳压低、光线变暖的那段时间，最适合拍照，这里写的是开始的时间。全部在手机上算，不用联网。出远门以后，再运行一次就行。"
+      },
+      "author": "mana-am",
+      "icon": "sunset.fill",
+      "color": "#E8893C",
+      "category": "life",
+      "main": "sun-times.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "location"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 98475,
+        "sha256": "5ba5731d9ec40804bfff3b8a760077ea2215c5aad752a33919b76250fa1c8e80"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 66928,
+            "sha256": "987bee1e9b97021ef8ba608a951043629261a3a3605021f8a10f2fb1ad52f6e5"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 69359,
+            "sha256": "2eed8c0489156a0a2843f9ef8c30fe90729d1f3e841c8934af6dab783645fc3b"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 68057,
+            "sha256": "c3ac3090d9774a30637dc1f646c4e3dda9783f2211a1f1520aca97a378d05a86"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 63259,
+            "sha256": "0eca36e4861267b9e125b1cd6149737e36dcb3b5f59a9231ed97816d40e43887"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 66276,
+            "sha256": "c018104df9564973586733bc3b1b70a3252931853eec3e932edb4408347a11c2"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 64361,
+            "sha256": "69c75b1fda57ed06e7bd8a0b3f971ed75a932f0c13c4cdbb3efcd5c877998f88"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "sun-times.mjs",
+          "bytes": 1797,
+          "sha256": "e975fc93958f9867c9c911a39b518d069f1f9d5776e5a42c31521463af4b58fd"
+        },
+        {
+          "path": "widget.js",
+          "bytes": 6648,
+          "sha256": "879ccb7284449c85e1cc65fce7fb8d1471f9b988cd4d353ea91e8b9fd49c91ed"
+        }
+      ]
+    },
+    {
+      "id": "translate",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Translate",
+        "zh": "随手翻译"
+      },
+      "summary": {
+        "en": "Translates the text you copied, on your device, and copies the result.",
+        "zh": "拷贝一段外语，运行一下就变成中文，译文自动拷贝好。"
+      },
+      "about": {
+        "en": "Uses the translation built into iOS 26, so it is private and works on a plane once the languages are downloaded. Text in your own language can be turned into eleven others.",
+        "zh": "用的是 iOS 26 自带的翻译，语言下载好以后，没有网络也能用，内容不会发给别人。拷贝的是中文时，可以翻译成 11 种外语。第一次用某种语言，系统会问你要不要下载。"
+      },
+      "usage": {
+        "en": [
+          "Copy some text.",
+          "Run this script.",
+          "Read the translation, or paste it somewhere."
+        ],
+        "zh": [
+          "拷贝一段文字。",
+          "运行这个脚本。",
+          "看译文，或者直接粘贴到别处。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "translate",
+      "color": "#2563A8",
+      "category": "productivity",
+      "main": "translate.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 224377,
+        "sha256": "7f03f4d3b09ddca88cd03ec0d6d691f5d1729205aad12d5d572a73d23719d7e7"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 64868,
+            "sha256": "b4c6b987dd4bd6a30ba9ec59236928f208ac743103fd4456d411b29cea6b2762"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 63096,
+            "sha256": "a2e2dba999f5c9c40ce0a38a49fc59c29bc05458d9cc8cea54868af7cbff937d"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "translate.mjs",
+          "bytes": 3102,
+          "sha256": "ef5379c086f66f80b6b3f69bf4d596de561968f6137672a02e0b2d90a58ccf1c"
+        }
+      ]
+    },
+    {
+      "id": "voice-note",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Voice Note",
+        "zh": "说话记事"
+      },
+      "summary": {
+        "en": "Say it and it is written down, with the time. Good for ideas on the move.",
+        "zh": "走在路上有想法，说一句就变成文字记下来，还带着时间。"
+      },
+      "about": {
+        "en": "You can correct the text before it is kept. The notes are plain text in notes.md, and the last one is copied so you can paste it right away. iOS may send the sound to Apple to recognize it; the script keeps no recording.",
+        "zh": "记下之前可以先改几个字。所有记录都在 notes.md 里，是普通文字；刚说的这一条也会自动拷贝，直接就能粘贴。识别语音时，系统可能会把声音发给苹果处理；脚本本身不保存录音。"
+      },
+      "usage": {
+        "en": [
+          "Run it and speak.",
+          "Pause for two seconds to finish.",
+          "Correct the text if needed, then tap Keep."
+        ],
+        "zh": [
+          "运行，开始说话。",
+          "说完停两秒，会自动结束。",
+          "有错字就改一下，再点“记下”。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "mic.fill",
+      "color": "#DC2F55",
+      "category": "productivity",
+      "main": "voice-note.mjs",
+      "kind": "script",
+      "minimumCove": "2.60",
+      "permissions": [
+        "microphone",
+        "speech"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 218548,
+        "sha256": "2054565003e35b94417932fcd0da26debd100c5de2f2ac3bdd7369180e45deea"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 54513,
+            "sha256": "8863155ccdcd23289101c49e6c1921d70e797f9e958393218b1afffd188387a1"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47540,
+            "sha256": "a9378a5aae0c843132f195fa2b2fe2d0de201ed989e40ea86631e3c2a89a2ae8"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "voice-note.mjs",
+          "bytes": 1887,
+          "sha256": "5ae98db3d822853e642df7eb57ead879fdaf1acbd39f8028427b3beb5a0a8f9e"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Water",
+        "zh": "喝水"
+      },
+      "summary": {
+        "en": "Count the glasses you drink with a tap on the widget. Starts again every day.",
+        "zh": "喝一杯点一下，看看离今天的目标还差几杯，第二天自动清零。"
+      },
+      "about": {
+        "en": "Choose a goal of 4 to 12 glasses. The plus and minus buttons work on the Home Screen without opening Cove. There is a ring for the Lock Screen too.",
+        "zh": "目标可以选 4 到 12 杯。桌面上直接点加号、减号就行，不用打开 Cove。锁屏上也能放一个圆环。"
+      },
+      "author": "mana-am",
+      "icon": "drop.fill",
+      "color": "#1C7ED6",
+      "category": "life",
+      "main": "water.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 79860,
+        "sha256": "3ae7b72ea843daec5409477b0ed19b3badacd3e80ad3e1d859904ea7c64def6a"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 48061,
+            "sha256": "b951dc2b8ef7526903ace596f39e509bceaa0c786813ee7405139fdb5b4e5828"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 43075,
+            "sha256": "8365ebf9b19a17c09bee55830152602b365dc82d3457c900b263ad5ee122e5f5"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 47488,
+            "sha256": "603ac65b2461592b8209771d3d554361cf1699978dba6e69f39402363c869091"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 47845,
+            "sha256": "66ff402ee0f68f0aff5b1ae6845c7f571e2b92b4a3b7b31ef8c7324741ded53c"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 42809,
+            "sha256": "cacab8d38b5062f16efdd17405108702a637517034e658cb49854b2997fa76ea"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 47284,
+            "sha256": "2d0d5a86cd9517630a30236153188323eab4508b2a99d48c87c463e75df64541"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "water.mjs",
+          "bytes": 5320,
+          "sha256": "338f52b6687714805f7f0bd5d785d1aa560b293a21d986003ea45b268894a1a2"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Weather",
+        "zh": "天气"
+      },
+      "summary": {
+        "en": "The weather where you are and the next six days, from Apple Weather.",
+        "zh": "现在多少度、未来六天怎么样，数据来自苹果天气。"
+      },
+      "about": {
+        "en": "Your location is asked for once, rounded to about a kilometer and kept on this device. It goes only to Apple, to look up the weather and the name of the place. Run the script again when you are in another city.",
+        "zh": "只在运行时定位一次，精确到大约一公里，存在手机里，只发给苹果用来查天气和地名。换了城市，再运行一次就行。美国地区自动用华氏度。"
+      },
+      "author": "mana-am",
+      "icon": "cloud.sun.fill",
+      "color": "#2E7FE0",
+      "category": "life",
+      "featured": true,
+      "main": "weather.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [
+        "location"
+      ],
+      "network": [],
+      "preview": {
+        "bytes": 107636,
+        "sha256": "ae293ea94cec04ee568bdb45ed5dca05c2fd55607705cf6912f75e252c6918be"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 79612,
+            "sha256": "f6e1a24e3fd64919586bd32ca1f3a63511f320e78e8a0486efafb7e15bd8cd50"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 74954,
+            "sha256": "c1f11409069f4f7a5f9d1ce8273c7f64d928bdea4c8e9719cf7de9b719b85e26"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 80566,
+            "sha256": "15deb7cabecb7bfc55efcb2e35f17fbc70a19737d090fff1420ae0159910498d"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 73614,
+            "sha256": "15ebb9d21be28d4987af8d90b1838755bc91298686749727698790e5d1002058"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 70174,
+            "sha256": "d674da8f2b19f484e69373d9bebf2873c40e3af6afc1db6dacfe9c131055d115"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 74573,
+            "sha256": "38c6b801a4a3525fbb75eaaf8540913233f98fd24b3680dfc05f8bba857c56cf"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "weather.mjs",
+          "bytes": 7174,
+          "sha256": "186603d1c6e4dbc1d25bd68b18333b29c6fe3ce07c1127b7886362855dbd08b4"
+        }
+      ]
+    },
+    {
+      "id": "what-to-eat",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "What to Eat",
+        "zh": "今天吃什么"
+      },
+      "summary": {
+        "en": "Cannot decide? Tap the dice and it decides for you.",
+        "zh": "选不出来就点骰子，让它替你决定。不满意再点一下。"
+      },
+      "about": {
+        "en": "Starts with 16 ideas; add your favorite places when you run it, or edit menu.txt. The dice works on the Home Screen without opening Cove, and never gives the same answer twice in a row. It decides other things just as well.",
+        "zh": "自带 16 样，运行时可以加上楼下常吃的几家，也可以直接改 menu.txt。骰子在桌面上就能点，不用打开 Cove，也不会连着两次给同一样。把菜单换成别的，也能帮你决定看什么电影、谁去洗碗。"
+      },
+      "author": "mana-am",
+      "icon": "fork.knife",
+      "color": "#E8452C",
+      "category": "fun",
+      "featured": true,
+      "main": "what-to-eat.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 515812,
+        "sha256": "ed59eded3b0e4585064723fdfa125374da16b0961850b1d6cbc20ce498fac390"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 59567,
+            "sha256": "9621ceb1b30660d3b41b3862e447087fe4fac3532ae28c6005ad9006c8aae065"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 59998,
+            "sha256": "7c7948fa136bcc50d88306685c5afe47d575caa8c2bd3c175336aa3d6d414305"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 64392,
+            "sha256": "3c7df638573d5db9e5cb5798ca97edbfbb715d656a34c6af40103317b87a4d7e"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 64865,
+            "sha256": "fd967428bb4faf2af39c4842b994a5ebae6370c3101fb21e75dd2ce435f58ed8"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "what-to-eat.mjs",
+          "bytes": 5140,
+          "sha256": "b4267eb9d5e05762828ea9aa9ce8bdbdf120bb5bdaad7800150673ac8ddabdb1"
+        }
+      ]
+    },
+    {
+      "id": "white-noise",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "White Noise",
+        "zh": "白噪音"
+      },
+      "summary": {
+        "en": "Rain, waves, wind and a fire to work or sleep to. Mix them and set a timer.",
+        "zh": "雨声、海浪、篝火，几种混着放。专心工作、哄自己睡觉都好用。"
+      },
+      "about": {
+        "en": "Six sounds, each with its own volume. The timer fades out slowly instead of stopping at once. The sounds are made by the script while you listen, so nothing is downloaded and they never repeat in an obvious way. Keep the page open while you listen.",
+        "zh": "六种声音，各自调音量。定时结束会慢慢变小，不会突然没声把人惊醒。声音是边听边算出来的，不用下载，也不用联网。听的时候请让页面开着。"
+      },
+      "usage": {
+        "en": [
+          "Run it and tap a sound. Tap more to mix them.",
+          "Move the slider for how loud each one is.",
+          "Choose a timer to have it fade out by itself."
+        ],
+        "zh": [
+          "运行，点一种声音，多点几种就能混在一起。",
+          "拖滑杆，调每种声音的大小。",
+          "想自动停，在下面选时间。"
+        ]
+      },
+      "author": "mana-am",
+      "icon": "cloud.rain.fill",
+      "color": "#2F6E8C",
+      "category": "life",
+      "main": "white-noise.mjs",
+      "kind": "app",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 107275,
+        "sha256": "1d03fc23a7d6e64a616687bf42f22fa019069ad69bec4c2a4bb93ee41231cf72"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 37389,
+            "sha256": "40c537f337a1f2c7fded555f8c80295d6c42c2e11b2d39734d7295dadb7e2a9b"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 46622,
+            "sha256": "3fc17b6c48f946f50cd2fed79146b8d2edf612aabf1f442031e720011447d311"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 35074,
+            "sha256": "d89b0dce3b3703695449326e72eaccf3c4d1c8cc9945b942f5b22087dcf089cc"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 44667,
+            "sha256": "67857c8f5779d25719fef4ceb41822691608d686eb4272995ffe24fe404d1c02"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "index.html",
+          "bytes": 8678,
+          "sha256": "b349b9aa3afd2fec9c665abe1b3c2170488c3061e89a89fd919d0eeb3a8f1332"
+        },
+        {
+          "path": "white-noise.mjs",
+          "bytes": 588,
+          "sha256": "7999e13f6892424148678e017577dc1b4f159149ffbc8f2488807367d8c86299"
+        }
+      ]
+    },
+    {
+      "id": "world-clock",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "World Clock",
+        "zh": "世界时间"
+      },
+      "summary": {
+        "en": "The time in up to four cities, and whether it is day or night there.",
+        "zh": "最多四个城市的时间，一眼看出那边是白天还是半夜。"
+      },
+      "about": {
+        "en": "Handy before you call someone far away. 24 cities to choose from, and you can add more at the top of world-clock.mjs. Summer time is taken care of.",
+        "zh": "给国外的家人朋友打电话之前看一眼。有 24 个城市可选，想加别的，在 world-clock.mjs 开头照着写一行就行。夏令时会自动算好。"
+      },
+      "author": "mana-am",
+      "icon": "globe.asia.australia.fill",
+      "color": "#2C3E73",
+      "category": "life",
+      "main": "world-clock.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 502420,
+        "sha256": "ee28b84c7ad5c023adf86d1fa8247c43878c993b9c3cfb1937a5f831a6e4202a"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 78024,
+            "sha256": "e3b1846653c1563a92a787e04305c61aae88ffd2076eeaf2a97f8db7022eba94"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 73191,
+            "sha256": "afbde08b89172e3379c0de4590ee0469b1795e96fb2eb20103b29087d4b85c2d"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 73357,
+            "sha256": "0620cded05ad4ca353aa1b9671f2c32b349e91523538aff3950d0d1f29e07593"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 74135,
+            "sha256": "fdcc95fdf2831d2c95f4e4f037b8197513756e438b617759414412b95e5b7ef9"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 72553,
+            "sha256": "bc6205bfc474a243678197e253a73f6bf2b3d10a7ee430054225819f8fc59382"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 69434,
+            "sha256": "a7f51c5f296cf15bebf23c5b6ad772ff06e608fb61c8aaca6a80151f232483ec"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "widget.js",
+          "bytes": 4519,
+          "sha256": "2afbfc89d24f12a71e4879d03710382984cfdeaef33629064cd8ea637cf08db1"
+        },
+        {
+          "path": "world-clock.mjs",
+          "bytes": 3247,
+          "sha256": "dfb6f82efadb7fa55e6929662baace455fbb2dc959387ac6d1a5cb12d9fbd4f0"
+        }
+      ]
+    },
+    {
+      "id": "year-progress",
+      "version": "1.0.0",
+      "updated": "2026-12-26",
+      "name": {
+        "en": "Year Progress",
+        "zh": "今年进度"
+      },
+      "summary": {
+        "en": "A dot for every day of the year, so you see how much of it is left.",
+        "zh": "一天一个点，一眼看到今年过了多少、还剩几天。"
+      },
+      "about": {
+        "en": "The bright dots are the days that have passed, the orange one is today. It moves on at midnight by itself. There is a ring for the Lock Screen too.",
+        "zh": "亮的点是已经过去的日子，橙色的是今天，过了零点会自己往前走。锁屏上也能放一个圆环版。"
+      },
+      "author": "mana-am",
+      "icon": "circle.grid.3x3.fill",
+      "color": "#2B303C",
+      "category": "life",
+      "main": "year-progress.mjs",
+      "kind": "widget",
+      "minimumCove": "2.60",
+      "permissions": [],
+      "network": [],
+      "preview": {
+        "bytes": 461350,
+        "sha256": "b91fb603122a4c69f2f306b911c3164dd88779eea440686db3b87c9ddcf50ef0"
+      },
+      "gallery": {
+        "en": [
+          {
+            "path": "previews/en-1.jpg",
+            "bytes": 142876,
+            "sha256": "095ce158679da4f75f2d8cfddb8752ae6d4a6a25001ae1d6b4322aab3595cfcb"
+          },
+          {
+            "path": "previews/en-2.jpg",
+            "bytes": 168178,
+            "sha256": "e670eb98d158ed1420cbb6d8e6cf8c4c5dafa8d664cb78ad3becf2c2e814ed0a"
+          },
+          {
+            "path": "previews/en-3.jpg",
+            "bytes": 137700,
+            "sha256": "eedd3b77d10b021e4a5f9bc422ca20adb04ed7c1daa2d2c81feb762de4a1dfc0"
+          }
+        ],
+        "zh": [
+          {
+            "path": "previews/zh-1.jpg",
+            "bytes": 142316,
+            "sha256": "6a478489eb069717e1838f421f8b9f973d3b1ab9a7a5287410e7eb9751cea8c2"
+          },
+          {
+            "path": "previews/zh-2.jpg",
+            "bytes": 168290,
+            "sha256": "ebdbd213e25b13438a166a59ff388606d2a14e54a3e00233b9612738ba162209"
+          },
+          {
+            "path": "previews/zh-3.jpg",
+            "bytes": 137146,
+            "sha256": "95591470f5a48d637383ca8cdf1cbcd42e60c749c65ec4bdf05ad7ee41b4fcfa"
+          }
+        ]
+      },
+      "files": [
+        {
+          "path": "widget.js",
+          "bytes": 3868,
+          "sha256": "a3913d1a77176d0d202553cc22d295635e13f053e299ae2380577b1df76e9762"
+        },
+        {
+          "path": "year-progress.mjs",
+          "bytes": 1038,
+          "sha256": "af2916af7b78c6843eb7c77e1a4b7460e856c31882b7ac4be2ec2d864c1f1a24"
         }
       ]
     }

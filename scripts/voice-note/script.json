@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Voice Note",
+    "zh": "说话记事"
+  },
+  "summary": {
+    "en": "Say it and it is written down, with the time. Good for ideas on the move.",
+    "zh": "走在路上有想法，说一句就变成文字记下来，还带着时间。"
+  },
+  "about": {
+    "en": "You can correct the text before it is kept. The notes are plain text in notes.md, and the last one is copied so you can paste it right away. iOS may send the sound to Apple to recognize it; the script keeps no recording.",
+    "zh": "记下之前可以先改几个字。所有记录都在 notes.md 里，是普通文字；刚说的这一条也会自动拷贝，直接就能粘贴。识别语音时，系统可能会把声音发给苹果处理；脚本本身不保存录音。"
+  },
+  "usage": {
+    "en": [
+      "Run it and speak.",
+      "Pause for two seconds to finish.",
+      "Correct the text if needed, then tap Keep."
+    ],
+    "zh": [
+      "运行，开始说话。",
+      "说完停两秒，会自动结束。",
+      "有错字就改一下，再点“记下”。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "mic.fill",
+  "color": "#DC2F55",
+  "category": "productivity",
+  "main": "voice-note.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [
+    "microphone",
+    "speech"
+  ],
+  "network": []
+}

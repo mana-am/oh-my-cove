@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Sunrise & Sunset",
+    "zh": "日出日落"
+  },
+  "summary": {
+    "en": "When the sun rises and sets where you are, and when the light is golden for photos.",
+    "zh": "今天几点日出、几点日落，几点拍照的光线最好看。"
+  },
+  "about": {
+    "en": "The golden hour is the time in the evening when the sun is low and the light warm; the widget shows when it starts. Everything is worked out on your device. Run the script again after you travel.",
+    "zh": "“黄金时刻”是傍晚太阳压低、光线变暖的那段时间，最适合拍照，这里写的是开始的时间。全部在手机上算，不用联网。出远门以后，再运行一次就行。"
+  },
+  "author": "mana-am",
+  "icon": "sunset.fill",
+  "color": "#E8893C",
+  "category": "life",
+  "main": "sun-times.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [
+    "location"
+  ],
+  "network": []
+}

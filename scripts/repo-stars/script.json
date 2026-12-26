@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Repo Stars",
+    "zh": "仓库星标"
+  },
+  "summary": {
+    "en": "The stars, forks and open issues of a GitHub repository on your Home Screen.",
+    "zh": "盯着自己的开源项目：星标、分支、待处理的问题各有多少。"
+  },
+  "about": {
+    "en": "Any public repository, without signing in. Tap the widget to open the repository. The count of open issues includes pull requests, as GitHub counts them.",
+    "zh": "任何公开的仓库都行，不用登录。点小组件会打开仓库页面。“待处理的问题”里包含合并申请，这是 GitHub 自己的算法。"
+  },
+  "author": "mana-am",
+  "icon": "star.fill",
+  "color": "#D99A00",
+  "category": "developer",
+  "main": "repo-stars.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": [
+    "api.github.com",
+    "github.com"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Daily Word",
+    "zh": "每天一个词"
+  },
+  "summary": {
+    "en": "A useful Chinese word every day, with its sound, meaning and a sentence.",
+    "zh": "每天一个实用的英语单词，带音标、释义和例句。"
+  },
+  "about": {
+    "en": "Twenty words and phrases people really say. All of them come round before one is repeated. Add your own in words.js, for any language you are learning.",
+    "zh": "选的都是平时真用得上的词，30 个轮完才会重复。单词都在 words.js 里，可以换成自己要背的，学别的语言也行。"
+  },
+  "author": "mana-am",
+  "icon": "character.book.closed.fill",
+  "color": "#6D4AC9",
+  "category": "fun",
+  "main": "daily-word.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

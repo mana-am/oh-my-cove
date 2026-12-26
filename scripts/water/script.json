@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Water",
+    "zh": "喝水"
+  },
+  "summary": {
+    "en": "Count the glasses you drink with a tap on the widget. Starts again every day.",
+    "zh": "喝一杯点一下，看看离今天的目标还差几杯，第二天自动清零。"
+  },
+  "about": {
+    "en": "Choose a goal of 4 to 12 glasses. The plus and minus buttons work on the Home Screen without opening Cove. There is a ring for the Lock Screen too.",
+    "zh": "目标可以选 4 到 12 杯。桌面上直接点加号、减号就行，不用打开 Cove。锁屏上也能放一个圆环。"
+  },
+  "author": "mana-am",
+  "icon": "drop.fill",
+  "color": "#1C7ED6",
+  "category": "life",
+  "main": "water.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

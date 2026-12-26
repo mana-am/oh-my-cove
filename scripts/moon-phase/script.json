@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Moon Phase",
+    "zh": "今晚月亮"
+  },
+  "summary": {
+    "en": "Tonight’s moon, drawn as it looks, and the date of the next full moon.",
+    "zh": "画出今晚月亮的样子，还告诉你下一次满月是哪天。"
+  },
+  "about": {
+    "en": "The phase is worked out on your device from the date, so it needs no internet. It is drawn as seen from the northern hemisphere. The large widget also shows the next seven nights.",
+    "zh": "月相是在手机上按日期算出来的，不用联网。画的是北半球看到的样子。大号小组件还会画出接下来七个晚上的月亮。"
+  },
+  "author": "mana-am",
+  "icon": "moon.stars.fill",
+  "color": "#33376B",
+  "category": "fun",
+  "featured": true,
+  "main": "moon-phase.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

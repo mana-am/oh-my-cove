@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "World Clock",
+    "zh": "世界时间"
+  },
+  "summary": {
+    "en": "The time in up to four cities, and whether it is day or night there.",
+    "zh": "最多四个城市的时间，一眼看出那边是白天还是半夜。"
+  },
+  "about": {
+    "en": "Handy before you call someone far away. 24 cities to choose from, and you can add more at the top of world-clock.mjs. Summer time is taken care of.",
+    "zh": "给国外的家人朋友打电话之前看一眼。有 24 个城市可选，想加别的，在 world-clock.mjs 开头照着写一行就行。夏令时会自动算好。"
+  },
+  "author": "mana-am",
+  "icon": "globe.asia.australia.fill",
+  "color": "#2C3E73",
+  "category": "life",
+  "main": "world-clock.mjs",
+  "kind": "widget",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}

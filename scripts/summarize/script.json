@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "name": {
+    "en": "Summarize",
+    "zh": "一句话总结"
+  },
+  "summary": {
+    "en": "Makes the long text you copied short, with the private AI in your iPhone.",
+    "zh": "文章太长不想看？拷贝下来，让手机里的 AI 帮你讲重点。"
+  },
+  "about": {
+    "en": "One sentence, three points, a simple explanation, or a reply to a message. It uses Apple’s model on your device: free, private and offline. It is a small model, so check facts that matter. Needs iOS 26 on an iPhone or iPad with Apple Intelligence turned on.",
+    "zh": "可以总结成一句话、三个要点，也可以讲得更简单，或者替你写一段回复。用的是苹果装在手机里的模型，免费，不联网，内容不会外传。模型比较小，重要的事请再核对一下。需要 iOS 26，并且打开“Apple 智能”。"
+  },
+  "usage": {
+    "en": [
+      "Copy an article or a long message.",
+      "Run this and choose what you want.",
+      "Read the result and copy it."
+    ],
+    "zh": [
+      "拷贝一篇文章，或者一条很长的消息。",
+      "运行，选要哪一种结果。",
+      "看完可以直接拷贝。"
+    ]
+  },
+  "author": "mana-am",
+  "icon": "text.append",
+  "color": "#8B45D6",
+  "category": "productivity",
+  "main": "summarize.mjs",
+  "kind": "script",
+  "minimumCove": "2.60",
+  "permissions": [],
+  "network": []
+}
