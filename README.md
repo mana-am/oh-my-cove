@@ -25,7 +25,7 @@ Follow the circle for a minute and calm down. The iPhone taps along.
 
 <img src="scripts/breathe/preview.png" alt="Breathe" width="420">
 
-[Source · 源码](scripts/breathe) · 1.0.1 · mana-am
+[Source · 源码](scripts/breathe) · 1.0.2 · mana-am
 
 ### Countdown | 倒数日
 
@@ -125,7 +125,7 @@ Rain, waves, wind and a fire to work or sleep to. Mix them and set a timer.
 
 <img src="scripts/white-noise/preview.png" alt="White Noise" width="420">
 
-[Source · 源码](scripts/white-noise) · 1.0.1 · mana-am
+[Source · 源码](scripts/white-noise) · 1.0.2 · mana-am
 
 ### World Clock | 世界时间
 
@@ -361,7 +361,7 @@ The classic: slide, add up, reach 2048. Your game waits for you.
 
 <img src="scripts/game-2048/preview.png" alt="2048" width="420">
 
-[Source · 源码](scripts/game-2048) · 1.0.1 · mana-am
+[Source · 源码](scripts/game-2048) · 1.0.2 · mana-am
 
 ### Photo Sticker | 照片变贴纸
 

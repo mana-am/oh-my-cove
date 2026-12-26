@@ -73,6 +73,10 @@ for (const id of readdirSync(path.join(ROOT, 'scripts')).sort()) {
   const all = files(folder);
   if (!all.includes('preview.png')) problem(at, 'preview.png is missing');
   if (!all.includes(info.main)) problem(at, `main: there is no ${info.main}`);
+  // The terminal can be in any folder when a script is run from its page.
+  else if (/\bpath:\s*['"`]\.{0,2}\/?[^/'"`]*['"`]/.test(readFileSync(path.join(folder, info.main), 'utf8'))) {
+    problem(at, `${info.main}: give files next to the script as fileURLToPath(new URL('./name', import.meta.url)); './name' is looked for in the folder the terminal is in`);
+  }
   // previews/en-1.jpg, previews/zh-1.jpg, ...: more pictures for the script's page.
   const pictures = all.filter((name) => name.startsWith('previews/'));
   const gallery = {};

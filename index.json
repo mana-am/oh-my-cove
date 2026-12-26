@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "languages": {
     "af": {
       "bytes": 16868,
@@ -469,7 +469,7 @@
     },
     {
       "id": "breathe",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "2026-12-26",
       "name": {
         "en": "Breathe",
@@ -537,8 +537,8 @@
       "files": [
         {
           "path": "breathe.mjs",
-          "bytes": 1035,
-          "sha256": "2238e974730f36ac2d78a5fd26c3a0f447b9c9893bc2cd3a1d3c2ccaebd64a27"
+          "bytes": 1118,
+          "sha256": "7f4b8fad50d355202e1efe88ed3011e3f1e08bd8b432b4d9b2ee33127532e2e6"
         },
         {
           "path": "index.html",
@@ -1278,7 +1278,7 @@
     },
     {
       "id": "game-2048",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "2026-12-26",
       "name": {
         "en": "2048",
@@ -1347,8 +1347,8 @@
       "files": [
         {
           "path": "game-2048.mjs",
-          "bytes": 1033,
-          "sha256": "a58f47fc83f38067a65dfd7d2f4fc85cbccea4802295c3bd563a3190712fbd8e"
+          "bytes": 1116,
+          "sha256": "e8ede6370a5c3e5f474ab5b2398a759fc2f8892a5a9de563adc8121cd8e95a9b"
         },
         {
           "path": "index.html",
@@ -3162,7 +3162,7 @@
     },
     {
       "id": "white-noise",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "2026-12-26",
       "name": {
         "en": "White Noise",
@@ -3240,8 +3240,8 @@
         },
         {
           "path": "white-noise.mjs",
-          "bytes": 1118,
-          "sha256": "f0702de56b0a16d79c0465fab4b01f81920d131456f52f78214c85d5a97692a8"
+          "bytes": 1201,
+          "sha256": "001e82699218e5c556f77ecafdcbbe563e854c406c41e081e36c5ae69875d220"
         }
       ]
     },
