@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Viðburðir sem eru búnir hverfa; áminningar sem eru komnar fram yfir tíma koma fyrst, rauðar. Að ýta á hringinn klárar áminninguna líka í Áminningaappinu, án þess að opna Cove. Ekkert fer út af tækinu þínu.",
+  "name": "Dagurinn í dag",
+  "summary": "Það sem eftir er af deginum: viðburðir og áminningar á einum lista. Kláraðu áminningu með einu tapi."
+ },
+ "birthdays": {
+  "about": "Notar afmælin sem vistuð eru í tengiliðunum þínum; ekkert er sent neitt. Tilkynningarnar ná yfir næstu tíu afmæli, svo keyrðu skriftuna aftur öðru hvoru til að bæta við þeim sem koma á eftir.",
+  "name": "Afmæli",
+  "summary": "Hver á næst afmæli, úr tengiliðunum þínum, með tilkynningu á deginum."
+ },
+ "breathe": {
+  "about": "Þrír þekktir taktar: hægur til að róa sig, jafnir hlutar til að einbeita sér, og 4-7-8 til að sofna. Þú getur lokað augunum: léttur titringur segir þér hvenær á að skipta. Hættu ef þú finnur fyrir svima. Þetta er til slökunar og er ekki læknisráð.",
+  "name": "Anda",
+  "summary": "Fylgdu hringnum í eina mínútu og róaðu þig. iPhone titrar með.",
+  "usage": [
+   "Keyrðu hana og veldu takt.",
+   "Ýttu á Byrja og andaðu með hringnum.",
+   "Lokaðu augunum ef þú vilt; titringurinn leiðbeinir þér."
+  ]
+ },
+ "clean-link": {
+  "about": "Þekkir kóða algengra auglýsinga og fréttabréfa, og frá Amazon, X, YouTube, Bilibili, Taobao og fleirum. Allt sem hún þekkir ekki helst, svo tenglar virki áfram. Virkar líka með heilu skilaboðunum. Stuttir tenglar (eins og b23.tv) eru ekki opnaðir og haldast því óbreyttir.",
+  "name": "Hreinsa tengil",
+  "summary": "Tekur rakningarkóða út úr tenglinum sem þú afritaðir, svo hann sé stuttur og einkamál.",
+  "usage": [
+   "Afritaðu tengil, eða skilaboð með tengli í.",
+   "Keyrðu þessa skriftu.",
+   "Límdu. Hreini tengillinn er kominn í staðinn."
+  ]
+ },
+ "countdown": {
+  "about": "Bættu við eins mörgum dögum og þú vilt. Sá næsti birtist stór; miðlungs og stórar græjur telja hina upp við hliðina. Afmæli og ártíðir byrja aftur á hverju ári, og dagur sem er liðinn telur upp.",
+  "name": "Niðurtalning",
+  "summary": "Hversu margir dagar eru í dagana sem skipta þig máli: ferðalög, próf, afmæli."
+ },
+ "daily-poem": {
+  "about": "Línur eftir Shakespeare, Dickinson, Frost, Keats og fleiri; á tæki á kínversku, klassísk kínversk ljóð í lóðréttum dálkum. Þetta er allt í poems.js, þar sem þú getur bætt við þínum eigin.",
+  "name": "Ljóð dagsins",
+  "summary": "Tvær frægar línur á Heimaskjánum þínum, nýjar á hverjum degi."
+ },
+ "daily-word": {
+  "about": "Yfir sextíu orð og orðasambönd sem fólk segir í alvörunni. Öll koma fyrir áður en eitt endurtekur sig. Bættu við þínum eigin í words.js, fyrir hvaða tungumál sem þú ert að læra.",
+  "changes": "Mun fleiri orð: 64 kínversk og 235 ensk, svo ekkert kemur aftur mánuðum saman.",
+  "name": "Orð dagsins",
+  "summary": "Gagnlegt kínverskt orð á hverjum degi, með framburði, merkingu og setningu."
+ },
+ "day-off": {
+  "about": "Veldu vikuna þína: laugar- og sunnudagur í fríi, aðeins sunnudagur, eða annar hver laugardagur. Á morgnana sýnir hún daginn í dag, frá hádegi morgundaginn. Frídagarnir og uppbótarvinnudagarnir koma frá opinbera dagatali Apple fyrir Kína.",
+  "name": "Frídagur?",
+  "summary": "Sjáðu í fljótu bragði hvort morgundagurinn sé vinnudagur, með opinberum frídögum í Kína og uppbótarvinnudögum."
+ },
+ "exchange-rate": {
+  "about": "25 gjaldmiðlar. Gengið er daglegt viðmiðunargengi Seðlabanka Evrópu, sem kemur út einu sinni á hverjum virkum degi, svo það er til viðmiðunar en ekki það sem banki rukkar þig.",
+  "name": "Gengi",
+  "summary": "Gengið milli tveggja gjaldmiðla að þínu vali, með síðustu 30 daga sem línu."
+ },
+ "expenses": {
+  "about": "Keyrðu hana, sláðu inn upphæðina, veldu í hvað hún fór: búið. Ýttu á græjuna til að bæta við næstu. Allt er í einfaldri töflu, expenses.csv, sem Numbers og Excel opna, og hún fer aldrei út af tækinu þínu.",
+  "name": "Útgjöld",
+  "summary": "Skráðu það sem þú eyðir á nokkrum sekúndum. Dagurinn í dag og þessi mánuður sjást á Heimaskjánum."
+ },
+ "focus-timer": {
+  "about": "Veldu 25, 45, 60, 15 eða 5 mínútur og leggðu svo iPhone frá þér: iOS heldur áfram að telja jafnvel þótt Cove sé lokað. Keyrðu hana aftur til að hætta fyrr. Niðurtalningin á Láskjánum er fyrir iPhone; iPad fær skilaboðin.",
+  "name": "Einbeitingarteljar",
+  "summary": "Niðurtalning á Láskjánum og í Dynamic Island, með skilaboðum í lokin.",
+  "usage": [
+   "Keyrðu hana og veldu hversu lengi.",
+   "Læstu iPhone eða notaðu annað app. Tíminn helst í augsýn.",
+   "Keyrðu hana aftur til að hætta fyrr."
+  ]
+ },
+ "format-json": {
+  "about": "Snyrtilegt, með heiti í röð, eða í einni línu. Hún varar þig við áður en langar tölur, eins og sum auðkenni, breytast. Engin vefsíða sér gögnin þín.",
+  "name": "Sníða JSON",
+  "summary": "Athugar JSON sem þú afritaðir, setur það snyrtilega upp og sýnir hvar villa er.",
+  "usage": [
+   "Afritaðu smá JSON.",
+   "Keyrðu þessa skriftu og veldu uppsetningu.",
+   "Límdu niðurstöðuna."
+  ]
+ },
+ "game-2048": {
+  "about": "Á öllum skjánum, með léttum titringi sem þú finnur fyrir. Leikurinn geymist þegar þú lokar honum, og þú getur tekið einn leik til baka. Hann er í einni læsilegri skrá, svo það er góður staður til að byrja ef þú vilt búa til þinn eigin leik. Eftir hugmynd Gabriele Cirulli; þessi útgáfa er skrifuð frá grunni.",
+  "name": "2048",
+  "summary": "Klassíkin: renndu, leggðu saman, náðu 2048. Leikurinn bíður eftir þér.",
+  "usage": [
+   "Keyrðu hana og renndu í hvaða átt sem er.",
+   "Jafnar tölur leggjast saman þegar þær mætast.",
+   "Notaðu Afturkalla þegar leikur fer úrskeiðis."
+  ]
+ },
+ "github-graph": {
+  "about": "Virkar fyrir hvaða opinbera GitHub prófíl sem er, þinn eða einhvers annars. Hún les sama graf og prófílsíðan sýnir, svo einkaframlög telja aðeins þegar prófíllinn sýnir þau.",
+  "name": "GitHub Graf",
+  "summary": "Grænu reitirnir þínir og lotan þín á Heimaskjánum. Engin innskráning nauðsynleg."
+ },
+ "habits": {
+  "about": "Ýttu á hring til að haka við, ýttu aftur til að taka það til baka; Cove opnast ekki. Miðlungs græjan sýnir síðustu sjö daga og lotu hverrar venju. Skráningarnar þínar geymast í habits.json á þessu tæki.",
+  "name": "Venjur",
+  "summary": "Hakaðu við allt að fjórar venjur á Heimaskjánum og haltu lotunni gangandi."
+ },
+ "hacker-news": {
+  "about": "Fréttum er raðað eftir stigum. Í miðlungs og stórum græjum opnar hver lína sína eigin frétt; sú litla opnar efstu fréttina.",
+  "name": "Hacker News",
+  "summary": "Fréttirnar á forsíðunni núna. Ýttu á eina til að lesa hana."
+ },
+ "lunar-calendar": {
+  "about": "Allt er reiknað á tækinu þínu, svo það þarf ekkert internet. Stóra græjan sýnir allan mánuðinn með tungldagsetningu hvers dags.",
+  "name": "Tungldagatal",
+  "summary": "Dagurinn í dag í kínverska dagatalinu, með sóltímabilum og hefðbundnum hátíðum."
+ },
+ "make-sticker": {
+  "about": "Virkar best með eitt skýrt myndefni. Fimm gerðir af brúnum, og bakgrunnurinn er í alvöru gegnsær. Úrklippingin er gerð af iPhone símanum þínum, svo myndin fer aldrei út af honum. Allir límmiðar eru geymdir í Cove SDK/Stickers.",
+  "name": "Myndalímmiði",
+  "summary": "Klippir út gæludýrið, vin þinn eða hádegismatinn og gefur því hvíta límmiðarönd.",
+  "usage": [
+   "Keyrðu hana og veldu lit fyrir brúnina.",
+   "Veldu mynd eða taktu eina.",
+   "Afritaðu límmiðann og límdu hann í spjall."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fasinn er reiknaður á tækinu þínu út frá dagsetningunni, svo það þarf ekkert internet. Það er teiknað eins og það sést frá norðurhveli jarðar. Stóra græjan sýnir einnig næstu sjö nætur.",
+  "name": "Tunglfasi",
+  "summary": "Tunglið í kvöld, teiknað eins og það lítur út, og dagsetning næsta fulla tungls."
+ },
+ "morning-brief": {
+  "about": "Segðu nei við hvaða heimild sem er og þeim hluta er einfaldlega sleppt. Hún minnir þig á regnhlíf eða jakka þegar þú þarft. Biddu Siri eða sjálfvirkni í Flýtileiðum um að keyra hana við vekjaraklukkuna. Veður frá Apple Weather.",
+  "name": "Morgunyfirlit",
+  "summary": "Les fyrir þig veðrið, viðburði dagsins og það sem á að gera, á meðan þú býrð þig.",
+  "usage": [
+   "Keyrðu hana og leyfðu það sem þú vilt heyra um.",
+   "Hlustaðu. Textinn er líka í útstöðinni.",
+   "Til að heyra þetta á hverjum morgni skaltu bæta við sjálfvirkni í Flýtileiðum sem keyrir þessa skriftu."
+  ]
+ },
+ "network-status": {
+  "about": "Sýnir opinberu IP-töluna þína, svæði hennar, svartíma, og hvort ChatGPT, Claude, Google, YouTube og GitHub svari. Þú getur breytt listanum efst í skriftunni. „Næst“ þýðir að netþjónninn svaraði, ekki að aðgangurinn þinn megi nota hann.",
+  "name": "Netstaða",
+  "summary": "Opinbera IP-talan þín, svæði hennar, svartími, og hvort hægt er að ná í ChatGPT, YouTube, GitHub og fleiri. Ýttu til að athuga aftur."
+ },
+ "off-work": {
+  "about": "Telur mánudag til föstudags; breyttu WORKDAYS efst í widget.js ef þínir dagar eru aðrir. Ef þú slærð inn mánaðarlaun þín er þeim deilt með 21,75 vinnudögum. Tímar þínir og laun geymast í settings.json á þessu tæki.",
+  "name": "Búinn í vinnunni",
+  "summary": "Niðurtalning til loka vinnudagsins."
+ },
+ "password": {
+  "about": "Löng með táknum, einfaldir stafir og tölustafir, sex orð sem þú getur munað, eða sex tölustafir fyrir lás. Stafir sem líkjast hvor öðrum eru skildir útundan. Hún notar slembigjafa tækisins fyrir leyndarmál, og lykilorðið er ekki skrifað í skrá eða í útstöðina.",
+  "name": "Lykilorð",
+  "summary": "Býr til sterkt lykilorð, afritar það og gleymir því.",
+  "usage": [
+   "Keyrðu hana og veldu gerð.",
+   "Ýttu á Annað þar til þér líkar það, svo Afrita.",
+   "Límdu það og vistaðu í Lykilorðaappinu."
+  ]
+ },
+ "photo-text": {
+  "about": "Tekur myndina sem þú afritaðir rétt í þessu, eina úr Myndum, eða nýja. Þú velur myndina sjálfur, svo hún biður ekki um allt safnið þitt. Línur á kínversku sem síðan sleit í sundur er hægt að tengja saman áður en þær eru afritaðar.",
+  "name": "Texti úr mynd",
+  "summary": "Les textann í mynd eða skjáskoti og afritar hann. Myndin helst á tækinu þínu.",
+  "usage": [
+   "Keyrðu þessa skriftu og veldu mynd.",
+   "Athugaðu textann sem hún fann.",
+   "Ýttu á Afrita eða Deila."
+  ]
+ },
+ "qr-code": {
+  "about": "Kóðinn er búinn til á tækinu þínu af qr.js, sem þú getur lesið; engin vefsíða kemur við sögu, svo Wi-Fi lykilorðið þitt helst hjá þér. Hann geymir allt að um 660 stafi. Myndin er svört á hvítu og nógu skörp til að prenta.",
+  "name": "QR-kóði",
+  "summary": "Breytir tengli, smá texta eða Wi-Fi netinu þínu í QR-kóða til að vista eða deila.",
+  "usage": [
+   "Keyrðu hana og veldu tengil, texta eða Wi-Fi.",
+   "Athugaðu kóðann á skjánum.",
+   "Vistaðu hann í Myndir eða deildu honum."
+  ]
+ },
+ "repo-stars": {
+  "about": "Hvaða opinbera geymsla sem er, án innskráningar. Ýttu á græjuna til að opna geymsluna. Talning opinna mála inniheldur togfyrirspurnir, eins og GitHub telur þær.",
+  "name": "Stjörnur geymslu",
+  "summary": "Stjörnur, kvíslar og opin mál í GitHub geymslu á Heimaskjánum þínum."
+ },
+ "scan-pdf": {
+  "about": "Notar skannann sem er innbyggður í iOS: hann finnur brúnirnar og réttir síðuna af sjálfum sér. Ekkert vatnsmerki, engin síðutakmörk til að borga fyrir, og ekkert fer út af tækinu þínu. Skrárnar eru geymdar í oh-my-cove/scan-pdf/scans.",
+  "name": "Skanna í PDF",
+  "summary": "Skannaðu samninga, kvittanir og glósur með myndavélinni í eitt PDF-skjal.",
+  "usage": [
+   "Keyrðu hana og haltu myndavélinni yfir síðunni.",
+   "Skannaðu eins margar síður og þú vilt og pikkaðu síðan á Vista.",
+   "Nefndu skrána og deildu henni."
+  ]
+ },
+ "site-monitor": {
+  "about": "Reynir tvisvar áður en hún segir að vefsíða sé niðri og kennir ekki vefsíðunum um þegar síminn þinn er ótengdur (hún spyr apple.com til að athuga það). iOS ræður því hvenær athugunin keyrir, svo hún getur verið sein: notaðu hana við hliðina á raunverulegri vöktunarþjónustu. Fyrir utan apple.com tengist hún aðeins þeim vefslóðum sem þú slærð inn.",
+  "name": "Vefvöktun",
+  "summary": "Fylgist með allt að fimm vefsíðum og sendir skilaboð ef einhver þeirra fer niður."
+ },
+ "steps": {
+  "about": "Les aðeins skrefin þín úr Heilsa-appinu og þau fara aldrei af tækinu þínu. Veldu markmið frá 5.000 til 15.000. Á meðan iPhone er læstur heldur iOS Heilsa-appinu lokuðu, svo talan uppfærist þegar þú aflæsir honum.",
+  "name": "Skref",
+  "summary": "Skref dagsins, hversu langt þú átt eftir í markmiðið og síðustu sjö dagar."
+ },
+ "summarize": {
+  "about": "Ein setning, þrjú atriði, einföld útskýring eða svar við skilaboðum. Hún notar líkan frá Apple á tækinu þínu: ókeypis, með persónuvernd og án nettengingar. Þetta er lítið líkan, svo athugaðu staðreyndir sem skipta máli. Krefst iOS 26 á iPhone eða iPad með kveikt á Apple Intelligence.",
+  "name": "Samantekt",
+  "summary": "Styttir langan texta sem þú afritaðir með innbyggðri gervigreind í iPhone.",
+  "usage": [
+   "Afritaðu grein eða löng skilaboð.",
+   "Keyrðu þessa skriftu og veldu hvað þú vilt.",
+   "Lestu niðurstöðuna og afritaðu hana."
+  ]
+ },
+ "sun-times": {
+  "about": "Gullna stundin er sá tími á kvöldin þegar sólin er lágt á lofti og birtan er hlý; græjan sýnir hvenær hún hefst. Allt er reiknað á tækinu þínu. Keyrðu skriftuna aftur þegar þú hefur ferðast.",
+  "name": "Sólarupprás og sólsetur",
+  "summary": "Hvenær sólin rís og sest þar sem þú ert og hvenær gullna stundin er fyrir ljósmyndir."
+ },
+ "translate": {
+  "about": "Notar innbyggðu þýðinguna í iOS 26, svo hún er einkamál og virkar í flugvél þegar búið er að sækja tungumálin. Hægt er að þýða texta á þínu eigin tungumáli yfir á ellefu önnur.",
+  "name": "Þýða",
+  "summary": "Þýðir textann sem þú afritaðir á tækinu þínu og afritar niðurstöðuna.",
+  "usage": [
+   "Afritaðu einhvern texta.",
+   "Keyrðu þessa skriftu.",
+   "Lestu þýðinguna eða límdu hana einhvers staðar."
+  ]
+ },
+ "voice-note": {
+  "about": "Þú getur leiðrétt textann áður en hann er vistaður. Nóturnar eru venjulegur texti í notes.md og sú síðasta er afrituð svo þú getir límt hana strax. iOS gæti sent hljóðið til Apple til að þekkja það; skriftan geymir enga upptöku.",
+  "name": "Raddnótur",
+  "summary": "Segðu það og það er skrifað niður ásamt tímasetningu. Gott fyrir hugmyndir á ferðinni.",
+  "usage": [
+   "Keyrðu hana og talaðu.",
+   "Gerðu hlé í tvær sekúndur til að ljúka.",
+   "Leiðréttu textann ef þarf og pikkaðu síðan á Vista."
+  ]
+ },
+ "water": {
+  "about": "Veldu markmið frá 4 til 12 glösum. Plús- og mínushnapparnir virka á heimaskjánum án þess að opna Cove. Einnig er til hringur fyrir læsiskjáinn.",
+  "name": "Vatn",
+  "summary": "Teldu glösin sem þú drekkur með því að pikka á græjuna. Byrjar upp á nýtt á hverjum degi."
+ },
+ "weather": {
+  "about": "Beðið er um staðsetninguna þína einu sinni, hún er námunduð að um einum kílómetra og geymd á þessu tæki. Hún fer aðeins til Apple til að fletta upp veðrinu og örnefninu. Keyrðu skriftuna aftur þegar þú ert í annarri borg.",
+  "name": "Veður",
+  "summary": "Veðrið þar sem þú ert og næstu sex daga, frá Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Byrjar með 16 hugmyndum; bættu við uppáhaldsstöðunum þínum þegar þú keyrir hana eða breyttu menu.txt. Teningurinn virkar á heimaskjánum án þess að opna Cove og gefur aldrei sama svarið tvisvar í röð. Hún ákveður aðra hluti jafn vel.",
+  "name": "Hvað í matinn?",
+  "summary": "Geturðu ekki ákveðið þig? Pikkaðu á teninginn og hann ákveður fyrir þig."
+ },
+ "white-noise": {
+  "about": "Sex hljóð, hvert með sinn eigin hljóðstyrk. Teljarinn lækkar hljóðið smám saman í stað þess að stöðva það skyndilega. Hljóðin eru búin til af skriftunni á meðan þú hlustar, svo ekkert er sótt og þau endurtaka sig aldrei á augljósan hátt. Hafðu síðuna opna á meðan þú hlustar.",
+  "name": "Hvítt suð",
+  "summary": "Rigning, öldur, vindur og eldur til að vinna eða sofa við. Blandaðu þeim saman og stilltu teljara.",
+  "usage": [
+   "Keyrðu hana og pikkaðu á hljóð. Pikkaðu á fleiri til að blanda þeim saman.",
+   "Færðu sleðann til að stilla hversu hátt hvert hljóð er.",
+   "Veldu teljara til að láta hljóðið fjara út sjálfkrafa."
+  ]
+ },
+ "world-clock": {
+  "about": "Þægileg áður en þú hringir í einhvern langt í burtu. 24 borgir til að velja úr og þú getur bætt við fleirum efst í world-clock.mjs. Sumartími er sjálfkrafa reiknaður inn.",
+  "name": "Heimsklukka",
+  "summary": "Tíminn í allt að fjórum borgum og hvort það er dagur eða nótt þar."
+ },
+ "year-progress": {
+  "about": "Björtu punktarnir eru dagarnir sem eru liðnir og sá appelsínuguli er dagurinn í dag. Hún færist sjálfkrafa áfram á miðnætti. Einnig er til hringur fyrir læsiskjáinn.",
+  "name": "Framvinda ársins",
+  "summary": "Punktur fyrir hvern dag ársins, svo þú sjáir hversu mikið er eftir af því."
+ }
+}

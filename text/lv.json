@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Beigušies notikumi pazūd; nokavētie atgādinājumi tiek rādīti pirmie, sarkanā krāsā. Pieskaroties aplim, atgādinājums tiek atzīmēts kā pabeigts arī lietotnē Atgādinājumi, pat neatverot Cove. Nekas nepamet tavu ierīci.",
+  "name": "Šodien",
+  "summary": "Kas šodien vēl atlicis: notikumi un gaidāmie atgādinājumi vienā sarakstā. Atzīmē atgādinājumu kā pabeigtu ar vienu pieskārienu."
+ },
+ "birthdays": {
+  "about": "Izmanto tavos kontaktos saglabātās dzimšanas dienas; nekas nekur netiek sūtīts. Ziņas aptver nākamās desmit dzimšanas dienas, tāpēc ik pa laikam palaid skriptu vēlreiz, lai pievienotu pārējās.",
+  "name": "Dzimšanas dienas",
+  "summary": "Kuram no kontaktiem nākamajam ir dzimšanas diena, ar ziņu svētku dienā."
+ },
+ "breathe": {
+  "about": "Trīs labi zināmi ritmi: lēns nomierināšanai, vienāda garuma daļas koncentrēšanās spējai un 4-7-8 iemigšanai. Vari aizvērt acis: pieskāriena vibrācija pateiks, kad jāmaina elpa. Apstājies, ja jūti reiboni. Tas ir domāts atslābināšanai un nav medicīnisks padoms.",
+  "name": "Elpo",
+  "summary": "Seko aplim minūti un nomierinies. iPhone viegli vibrē ritmā.",
+  "usage": [
+   "Palaid to un izvēlies ritmu.",
+   "Pieskaries Sākt un elpo kopā ar apli.",
+   "Ja vēlies, aizver acis; vibrācijas palīdzēs orientēties."
+  ]
+ },
+ "clean-link": {
+  "about": "Atpazīst biežāko reklāmu un jaunumu vēstuļu kodus, kā arī Amazon, X, YouTube, Bilibili, Taobao un citu vietņu kodus. Viss nepazīstamais paliek, lai saites turpinātu darboties. Strādā arī ar veselu ziņu. Īsās saites (piemēram, b23.tv) netiek atvērtas, tāpēc tās paliek nemainītas.",
+  "name": "Tīra saite",
+  "summary": "Izņem izsekošanas kodus no nokopētās saites, lai tā būtu īsa un privāta.",
+  "usage": [
+   "Nokopē saiti vai ziņu ar saiti.",
+   "Palaid šo skriptu.",
+   "Ielīmē. Tīrā saite jau ir aizstājusi iepriekšējo."
+  ]
+ },
+ "countdown": {
+  "about": "Pievieno tik dienu, cik vēlies. Tuvākā tiek rādīta liela; vidējais un lielais logrīks blakus parāda pārējās. Dzimšanas dienas un gadadienas sākas no jauna katru gadu, bet pagājusī diena skaita pagājušās dienas uz priekšu.",
+  "name": "Laika atskaite",
+  "summary": "Cik dienu līdz svarīgākajiem datumiem: ceļojumiem, eksāmeniem, dzimšanas dienām."
+ },
+ "daily-poem": {
+  "about": "Šekspīra, Dikinsones, Frosta, Kītsa un citu autoru rindas; ierīcē ķīniešu valodā — klasiskā ķīniešu dzeja vertikālās slejās. Viss atrodas failā poems.js, kur vari pievienot arī savas rindas.",
+  "name": "Dienas dzejolis",
+  "summary": "Divas slavenas rindas tavā Sākuma ekrānā, katru dienu jaunas."
+ },
+ "daily-word": {
+  "about": "Vairāk nekā sešdesmit vārdi un frāzes, ko cilvēki patiešām lieto. Visi tiek parādīti pirms kāds atkārtojas. Pievieno savus vārdus failā words.js jebkurai valodai, ko mācies.",
+  "changes": "Daudz vairāk vārdu: 64 ķīniešu un 235 angļu, lai neviens neatkārtotos mēnešiem ilgi.",
+  "name": "Dienas vārds",
+  "summary": "Katru dienu viens noderīgs ķīniešu vārds ar izrunu, nozīmi un teikumu."
+ },
+ "day-off": {
+  "about": "Izvēlies savu nedēļu: brīva sestdiena un svētdiena, tikai svētdiena vai katra otrā sestdiena. No rīta tas rāda šodienu, no pusdienlaika — rītdienu. Svētku un pārceltās darba dienas nāk no Apple publiskā Ķīnas kalendāra.",
+  "name": "Brīvdiena?",
+  "summary": "Uzreiz redzi, vai rīt ir darba diena, ieskaitot Ķīnas valsts svētkus un pārceltās darba dienas."
+ },
+ "exchange-rate": {
+  "about": "25 valūtas. Kursi ir Eiropas Centrālās bankas ikdienas atsauces kursi, kas tiek publicēti reizi darba dienā, tāpēc tie ir tikai orientieris, nevis bankas piemērotā cena.",
+  "name": "Valūtas kurss",
+  "summary": "Kurss starp divām tavām izvēlētajām valūtām ar pēdējo 30 dienu grafiku."
+ },
+ "expenses": {
+  "about": "Palaid, ievadi summu, izvēlies mērķi — gatavs. Pieskaries logrīkam, lai pievienotu nākamo. Viss glabājas vienkāršā tabulā expenses.csv, ko atver gan Numbers, gan Excel, un nekas nepamet tavu ierīci.",
+  "name": "Izdevumi",
+  "summary": "Pieraksti izdevumus dažās sekundēs. Šodienas un šī mēneša kopsumma vienmēr ir redzama Sākuma ekrānā."
+ },
+ "focus-timer": {
+  "about": "Izvēlies 25, 45, 60, 15 vai 5 minūtes un noliec iPhone malā: iOS turpina skaitīt arī tad, kad Cove ir aizvērts. Palaid vēlreiz, lai apturētu agrāk. Bloķēšanas ekrāna atskaite darbojas iPhone; iPad saņem paziņojumu.",
+  "name": "Fokusa taimeris",
+  "summary": "Laika atskaite Bloķēšanas ekrānā un Dynamic Island ar ziņu beigās.",
+  "usage": [
+   "Palaid to un izvēlies ilgumu.",
+   "Bloķē iPhone vai lieto citu lietotni. Laiks paliek redzams.",
+   "Palaid to vēlreiz, lai apturētu agrāk."
+  ]
+ },
+ "format-json": {
+  "about": "Glīti, ar sakārtotiem nosaukumiem vai vienā rindā. Tas brīdina pirms garu skaitļu (piemēram, dažu ID) maiņas. Neviena tīmekļa vietne neredz tavus datus.",
+  "name": "Formatēt JSON",
+  "summary": "Pārbauda nokopēto JSON, glīti to sakārto un parāda, kur ir kļūda.",
+  "usage": [
+   "Nokopē kādu JSON.",
+   "Palaid šo skriptu un izvēlies izkārtojumu.",
+   "Ielīmē rezultātu."
+  ]
+ },
+ "game-2048": {
+  "about": "Pilnekrāna režīms ar patīkamu vibrāciju. Spēle saglabājas, kad to aizver, un vari atcelt vienu gājienu. Tas ir viens viegli saprotams fails, tāpēc laba vieta, kur sākt, ja vēlies izveidot savu spēli. Pēc Gabriele Cirulli idejas; šī versija ir uzrakstīta no nulles.",
+  "name": "2048",
+  "summary": "Klasika: bīdi, saskaiti, sasniedz 2048. Tava spēle tevi gaida.",
+  "usage": [
+   "Palaid to un bīdi jebkurā virzienā.",
+   "Vienādie skaitļi saskaitās, kad tie satiekas.",
+   "Lieto Atsaukt, ja gājiens neizdevās."
+  ]
+ },
+ "github-graph": {
+  "about": "Darbojas jebkuram publiskam GitHub profilam — tavam vai kāda cita. Tas nolasa to pašu grafiku, ko rāda profila lapa, tāpēc privātie ieguldījumi tiek skaitīti tikai tad, ja profils tos rāda.",
+  "name": "GitHub grafiks",
+  "summary": "Tavi zaļie kvadrātiņi un nepārtrauktā sērija Sākuma ekrānā. Nav jāpierakstās."
+ },
+ "habits": {
+  "about": "Pieskaries aplim, lai atzīmētu, pieskaries vēlreiz, lai noņemtu; Cove netiek atvērts. Vidējais logrīks rāda pēdējās septiņas dienas un katra ieraduma sēriju. Tavi ieraksti paliek failā habits.json šajā ierīcē.",
+  "name": "Ieradumi",
+  "summary": "Atzīmē līdz četriem ieradumiem Sākuma ekrānā un turpini sēriju."
+ },
+ "hacker-news": {
+  "about": "Stāsti ir sakārtoti pēc punktiem. Vidējā un lielajā logrīkā katra rinda atver savu stāstu; mazais atver populārāko stāstu.",
+  "name": "Hacker News",
+  "summary": "Stāsti, kas šobrīd ir sākumlapā. Pieskaries kādam, lai to izlasītu."
+ },
+ "lunar-calendar": {
+  "about": "Viss tiek aprēķināts tavā ierīcē, tāpēc nav vajadzīgs internets. Lielais logrīks rāda visu mēnesi ar katras dienas mēness datumu.",
+  "name": "Mēness kalendārs",
+  "summary": "Šodiena ķīniešu kalendārā ar saules termiņiem un tradicionālajiem svētkiem."
+ },
+ "make-sticker": {
+  "about": "Vislabāk darbojas ar vienu skaidru objektu. Pieci apmales veidi, un fons ir patiesi caurspīdīgs. Izgriešanu veic tavs iPhone, tāpēc fotoattēls to nekad nepamet. Visas uzlīmes glabājas mapē Cove SDK/Stickers.",
+  "name": "Foto uzlīme",
+  "summary": "Izgriež tavu mīluli, draugu vai pusdienas un pievieno baltu uzlīmes apmali.",
+  "usage": [
+   "Palaid to un izvēlies apmales krāsu.",
+   "Izvēlies fotoattēlu vai uzņem jaunu.",
+   "Nokopē uzlīmi un ielīmē to čatā."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fāze tiek aprēķināta tavā ierīcē pēc datuma, tāpēc nav vajadzīgs internets. Tas ir uzzīmēts tā, kā tas redzams no ziemeļu puslodes. Lielais logrīks rāda arī nākamās septiņas naktis.",
+  "name": "Mēness fāze",
+  "summary": "Šīvakara mēness, uzzīmēts tā, kā tas izskatās, un nākamā pilnmēness datums."
+ },
+ "morning-brief": {
+  "about": "Noraidi jebkuru atļauju, un šī daļa vienkārši tiks izlaista. Tas atgādina par lietussargu vai jaku, kad tas ir nepieciešams. Palūdz Siri vai Saīsnes automatizācijai to palaist pie modinātāja. Laikapstākļi no Apple Weather.",
+  "name": "Rīta kopsavilkums",
+  "summary": "Nolasa tev laikapstākļus, šodienas notikumus un gaidāmos darbus, kamēr tu gatavojies.",
+  "usage": [
+   "Palaid to un atļauj to, ko vēlies dzirdēt.",
+   "Klausies. Teksts ir redzams arī terminālī.",
+   "Lai to dzirdētu katru rītu, pievieno Saīsnes automatizāciju, kas palaiž šo skriptu."
+  ]
+ },
+ "network-status": {
+  "about": "Rāda tavu publisko IP adresi, tās reģionu, atbildes laiku un vai ChatGPT, Claude, Google, YouTube un GitHub atbild. Sarakstu vari mainīt skripta augšpusē. “Sasniedzams” nozīmē, ka serveris atbildēja, nevis ka tavs konts to drīkst izmantot.",
+  "name": "Tīkla statuss",
+  "summary": "Tava publiskā IP adrese, tās reģions, atbildes laiks un vai var sasniegt ChatGPT, YouTube, GitHub un citus. Pieskaries, lai pārbaudītu vēlreiz."
+ },
+ "off-work": {
+  "about": "Skaita no pirmdienas līdz piektdienai; maini WORKDAYS faila widget.js augšpusē, ja tev ir citas dienas. Ja ievadi mēnešalgu, tā tiek dalīta ar 21,75 darba dienām. Tavas stundas un alga paliek failā settings.json šajā ierīcē.",
+  "name": "Darba beigas",
+  "summary": "Laika atskaite līdz tavas darba dienas beigām."
+ },
+ "password": {
+  "about": "Garas ar simboliem, vienkārši burti un cipari, seši iegaumējami vārdi vai seši cipari slēdzenei. Līdzīgi burti tiek izlaisti. Tas izmanto ierīces nejaušības avotu noslēpumiem, un parole netiek ierakstīta ne failā, ne terminālī.",
+  "name": "Parole",
+  "summary": "Izveido drošu paroli, nokopē to un aizmirst.",
+  "usage": [
+   "Palaid to un izvēlies veidu.",
+   "Pieskaries Citu, līdz tev tā patīk, tad Kopēt.",
+   "Ielīmē to un saglabā lietotnē Paroles."
+  ]
+ },
+ "photo-text": {
+  "about": "Ņem tikko nokopēto attēlu, vienu no taviem fotoattēliem vai jaunu. Fotoattēlu izvēlies pats, tāpēc tas neprasa piekļuvi visai bibliotēkai. Lapas pārrautās ķīniešu teksta rindas pirms kopēšanas var apvienot.",
+  "name": "Teksts no fotoattēla",
+  "summary": "Nolasa tekstu no fotoattēla vai ekrānuzņēmuma un nokopē to. Attēls paliek tavā ierīcē.",
+  "usage": [
+   "Palaid šo skriptu un izvēlies attēlu.",
+   "Pārbaudi atrasto tekstu.",
+   "Pieskaries Kopēt vai Kopīgot."
+  ]
+ },
+ "qr-code": {
+  "about": "Kodu tavā ierīcē izveido qr.js, kuru vari izlasīt; neviena vietne nav iesaistīta, tāpēc tava Wi-Fi parole paliek pie tevis. Tajā var ievietot līdz aptuveni 660 burtiem. Attēls ir melns uz balta fona un pietiekami ass drukāšanai.",
+  "name": "QR kods",
+  "summary": "Pārvērš saiti, tekstu vai tavu Wi-Fi par QR kodu, ko saglabāt vai kopīgot.",
+  "usage": [
+   "Palaid to un izvēlies saiti, tekstu vai Wi-Fi.",
+   "Pārbaudi kodu ekrānā.",
+   "Saglabā to lietotnē Fotoattēli vai kopīgo."
+  ]
+ },
+ "repo-stars": {
+  "about": "Jebkurš publisks repozitorijs, bez pierakstīšanās. Pieskaries logrīkam, lai atvērtu repozitoriju. Atvērto problēmu skaitā ir iekļauti pieprasījumi (pull requests), tāpat kā tos skaita GitHub.",
+  "name": "Repozitorija zvaigznes",
+  "summary": "GitHub repozitorija zvaigznes, atzarojumi un atvērtās problēmas tavā Sākuma ekrānā."
+ },
+ "scan-pdf": {
+  "about": "Izmanto iOS iebūvēto skeneri: tas pats atrod malas un iztaisno lapu. Bez ūdenszīmēm, bez maksas lapu ierobežojuma, un nekas nepamet tavu ierīci. Faili glabājas mapē oh-my-cove/scan-pdf/scans.",
+  "name": "Skenēt uz PDF",
+  "summary": "Skenē līgumus, čekus un piezīmes ar kameru vienā PDF failā.",
+  "usage": [
+   "Palaid to un turi kameru virs lapas.",
+   "Skenējiet, cik lappušu vēlaties, pēc tam pieskarieties “Saglabāt”.",
+   "Piešķiriet failam nosaukumu un kopīgojiet to."
+  ]
+ },
+ "site-monitor": {
+  "about": "Pirms paziņo, ka vietne nav pieejama, mēģina divreiz un nevaino jūsu vietnes, ja jūsu tālrunis ir bezsaistē (lai to pārbaudītu, tas vaicā apple.com). iOS izlemj, kad notiek pārbaude, tāpēc tā var kavēties: lietojiet to līdzās īstam uzraudzības pakalpojumam. Papildus apple.com tas izveido savienojumu tikai ar jūsu ievadītajām adresēm.",
+  "name": "Vietņu uzraugs",
+  "summary": "Uzrauga līdz piecām vietnēm un nosūta ziņojumu, ja kāda no tām nav pieejama."
+ },
+ "steps": {
+  "about": "Lasa tikai jūsu soļus no lietotnes “Veselība”, un tie paliek jūsu ierīcē. Izvēlieties mērķi no 5000 līdz 15 000. Kamēr iPhone ir bloķēts, iOS tur “Veselība” slēgtu, tāpēc skaits atjaunojas pēc atbloķēšanas.",
+  "name": "Soļi",
+  "summary": "Šodienas soļi, cik tālu esat no mērķa un pēdējās septiņas dienas."
+ },
+ "summarize": {
+  "about": "Viens teikums, trīs punkti, vienkāršs skaidrojums vai atbilde uz ziņojumu. Tas izmanto Apple modeli jūsu ierīcē: bezmaksas, privāts un bezsaistē. Tas ir neliels modelis, tāpēc pārbaudiet svarīgos faktus. Nepieciešama iOS 26 ierīcē iPhone vai iPad ar ieslēgtu Apple Intelligence.",
+  "name": "Kopsavilkums",
+  "summary": "Saīsina jūsu nokopēto garo tekstu, izmantojot privāto MI jūsu iPhone.",
+  "usage": [
+   "Nokopējiet rakstu vai garu ziņojumu.",
+   "Palaidiet šo un izvēlieties, ko vēlaties.",
+   "Izlasiet rezultātu un nokopējiet to."
+  ]
+ },
+ "sun-times": {
+  "about": "Zelta stunda ir laiks vakarā, kad saule ir zemu un gaisma ir silta; logrīks rāda, kad tā sākas. Viss tiek aprēķināts jūsu ierīcē. Palaidiet skriptu vēlreiz pēc ceļojuma.",
+  "name": "Saullēkts un saulriets",
+  "summary": "Kad saule lec un riet jūsu atrašanās vietā un kad ir zelta stunda fotogrāfijām."
+ },
+ "translate": {
+  "about": "Izmanto iOS 26 iebūvēto tulkošanu, tāpēc tā ir privāta un darbojas lidmašīnā, kad valodas ir lejupielādētas. Tekstu jūsu valodā var pārtulkot vienpadsmit citās.",
+  "name": "Tulkot",
+  "summary": "Ierīcē iztulko jūsu nokopēto tekstu un nokopē rezultātu.",
+  "usage": [
+   "Nokopējiet tekstu.",
+   "Palaidiet šo skriptu.",
+   "Izlasiet tulkojumu vai ielīmējiet to kaut kur."
+  ]
+ },
+ "voice-note": {
+  "about": "Pirms saglabāšanas tekstu varat izlabot. Piezīmes ir vienkāršs teksts failā notes.md, un pēdējā tiek nokopēta, lai jūs to varētu uzreiz ielīmēt. iOS var nosūtīt skaņu uz Apple, lai to atpazītu; skripts nesaglabā ierakstu.",
+  "name": "Balss piezīme",
+  "summary": "Pasakiet to, un tas tiks pierakstīts ar laiku. Lieliski piemērots idejām ceļā.",
+  "usage": [
+   "Palaidiet to un runājiet.",
+   "Ievelciet pauzi uz divām sekundēm, lai pabeigtu.",
+   "Ja nepieciešams, izlabojiet tekstu un pieskarieties “Saglabāt”."
+  ]
+ },
+ "water": {
+  "about": "Izvēlieties mērķi no 4 līdz 12 glāzēm. Plusa un mīnusa pogas darbojas Sākuma ekrānā, neatverot Cove. Ir arī gredzens Bloķēšanas ekrānam.",
+  "name": "Ūdens",
+  "summary": "Skaitiet izdzertās glāzes ar vienu pieskārienu logrīkam. Katru dienu sākas no jauna."
+ },
+ "weather": {
+  "about": "Jūsu atrašanās vieta tiek pieprasīta vienreiz, noapaļota līdz aptuveni kilometram un saglabāta šajā ierīcē. Tā tiek nosūtīta tikai Apple, lai meklētu laikapstākļus un vietas nosaukumu. Palaidiet skriptu vēlreiz, kad esat citā pilsētā.",
+  "name": "Laikapstākļi",
+  "summary": "Laikapstākļi jūsu atrašanās vietā un nākamajās sešās dienās no Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Sākas ar 16 idejām; palaidiet to, lai pievienotu iecienītākās vietas, vai rediģējiet menu.txt. Metamais kauliņš darbojas Sākuma ekrānā, neatverot Cove, un nekad nesniedz vienu un to pašu atbildi divreiz pēc kārtas. Tas tikpat labi palīdz izlemt arī citas lietas.",
+  "name": "Ko ēst",
+  "summary": "Nevarat izlemt? Pieskarieties metamajam kauliņam, un tas izlems jūsu vietā."
+ },
+ "white-noise": {
+  "about": "Sešas skaņas, katrai ar savu skaļumu. Taimeris pakāpeniski izslēdz skaņu, nevis apstājas uzreiz. Skaņas tiek radītas skriptā, kamēr klausāties, tāpēc nekas netiek lejupielādēts un tās nekad acīmredzami neatkārtojas. Klausoties turiet lapu atvērtu.",
+  "name": "Baltais troksnis",
+  "summary": "Lietus, viļņi, vējš un ugunskurs darbam vai miegam. Sajauciet tos un iestatiet taimeri.",
+  "usage": [
+   "Palaidiet to un pieskarieties skaņai. Pieskarieties vairākām, lai tās sajauktu.",
+   "Pārvietojiet slīdni, lai regulētu katras skaņas skaļumu.",
+   "Izvēlieties taimeri, lai skaņa pati izdzistu."
+  ]
+ },
+ "world-clock": {
+  "about": "Ērti, pirms zvanāt kādam tālu prom. Izvēlei ir 24 pilsētas, un jūs varat pievienot citas faila world-clock.mjs augšdaļā. Vasaras laiks tiek ņemts vērā automātiski.",
+  "name": "Pasaules pulkstenis",
+  "summary": "Laiks līdz četrām pilsētām un vai tur ir diena vai nakts."
+ },
+ "year-progress": {
+  "about": "Spilgtie punkti ir pagājušās dienas, oranžais ir šodiena. Pusnaktī tas pats pārvietojas uz priekšu. Ir arī gredzens Bloķēšanas ekrānam.",
+  "name": "Gada progress",
+  "summary": "Punkts katrai gada dienai, lai redzētu, cik daudz vēl ir atlicis."
+ }
+}

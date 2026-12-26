@@ -105,12 +105,39 @@ for (const id of readdirSync(path.join(ROOT, 'scripts')).sort()) {
     const text = readFileSync(path.join(folder, name), 'utf8');
     for (const [pattern, what] of SECRETS) if (pattern.test(text)) problem(at, `${name} has ${what}`);
   }
+  // languages.json: { language: { English text: translation } }. Every {0} of the English must be there.
+  if (all.includes('languages.json')) {
+    let tables = {};
+    try { tables = JSON.parse(readFileSync(path.join(folder, 'languages.json'), 'utf8')); } catch (error) { problem(at, `languages.json: ${error.message}`); }
+    const holes = (value) => [...new Set(value.match(/\{\d\}/g) ?? [])].sort().join();
+    for (const [language, table] of Object.entries(tables)) for (const [english, value] of Object.entries(table)) if (typeof value !== 'string' || holes(value) !== holes(english)) problem(at, `languages.json: ${language}: ${english}`);
+  }
   const preview = all.includes('preview.png') ? readFileSync(path.join(folder, 'preview.png')) : Buffer.alloc(0);
   if (preview.length > 1024 * 1024) problem(at, 'preview.png is larger than 1 MB');
   scripts.push({ id, ...info, preview: { bytes: preview.length, sha256: createHash('sha256').update(preview).digest('hex') }, ...(pictures.length ? { gallery } : {}), files: list });
 }
 
-const index = JSON.stringify({ schema: 1, scripts }, null, 2) + '\n';
+// The texts in other languages: text/<language>.json, { id: { name, summary, about, usage, changes } }.
+const languages = {};
+const textFolder = path.join(ROOT, 'text');
+for (const name of existsSync(textFolder) ? readdirSync(textFolder).filter((n) => n !== '.DS_Store').sort() : []) {
+  const at = `text/${name}`, language = /^([A-Za-z]{2,3}(-[A-Za-z]{2,4})?)\.json$/.exec(name)?.[1];
+  if (!language) { problem(at, 'name it by its language, such as ja.json'); continue; }
+  const data = readFileSync(path.join(textFolder, name));
+  let words = {};
+  try { words = JSON.parse(data); } catch (error) { problem(at, error.message); }
+  for (const [id, fields] of Object.entries(words)) for (const [field, value] of Object.entries(fields)) {
+    if (field === 'usage' ? !Array.isArray(value) || value.some((step) => typeof step !== 'string') : !['name', 'summary', 'about', 'changes'].includes(field) || typeof value !== 'string') problem(at, `${id}.${field} is not a text`);
+  }
+  languages[language] = { bytes: data.length, sha256: createHash('sha256').update(data).digest('hex') };
+}
+
+// The revision goes up with every change, so that an app knows an old copy of the list when it gets one.
+const indexPath = path.join(ROOT, 'index.json');
+let before = {};
+try { before = JSON.parse(readFileSync(indexPath, 'utf8')); } catch {}
+const changed = JSON.stringify([before.languages, before.scripts]) !== JSON.stringify([languages, scripts]);
+const index = JSON.stringify({ schema: 1, revision: (before.revision ?? 0) + (changed || !before.revision ? 1 : 0), languages, scripts }, null, 2) + '\n';
 const entry = (s) => [
   `### ${s.name.en}${s.name.zh ? ` | ${s.name.zh}` : ''}`, '',
   s.summary.en, '', ...(s.summary.zh ? [s.summary.zh, ''] : []),
@@ -124,7 +151,6 @@ const table = Object.entries(CATEGORIES).map(([key, title]) => {
 const readmePath = path.join(ROOT, 'README.md');
 const readme = readFileSync(readmePath, 'utf8');
 const nextReadme = readme.replace(/<!-- scripts:start -->[\s\S]*<!-- scripts:end -->/, () => `<!-- scripts:start -->\n${table}\n<!-- scripts:end -->`);
-const indexPath = path.join(ROOT, 'index.json');
 if (!problems.length) {
   if (WRITE) { writeFileSync(indexPath, index); writeFileSync(readmePath, nextReadme); }
   else if (!existsSync(indexPath) || readFileSync(indexPath, 'utf8') !== index || nextReadme !== readme) problem('index.json / README.md', 'not up to date: run node tools/check.mjs --write');

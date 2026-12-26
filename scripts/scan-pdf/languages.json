@@ -1,0 +1,752 @@
+{
+ "af": {
+  "1 page": "1 bladsy",
+  "Done": "Klaar",
+  "It is in oh-my-cove/scan-pdf/scans.": "Dit is in oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Noem die lêer",
+  "Scan ": "Skandeer",
+  "Share": "Deel",
+  "The PDF is ready": "Die PDF is gereed",
+  "{0} pages": "{0} bladsye"
+ },
+ "am": {
+  "1 page": "1 ገጽ",
+  "Done": "ተከናውኗል",
+  "It is in oh-my-cove/scan-pdf/scans.": "በ oh-my-cove/scan-pdf/scans ውስጥ ይገኛል።",
+  "Name the file": "ለፋይሉ ስም ስጥ",
+  "Scan ": "ቃኝ",
+  "Share": "አጋራ",
+  "The PDF is ready": "PDF ዝግጁ ነው",
+  "{0} pages": "{0} ገጾች"
+ },
+ "ar": {
+  "1 page": "صفحة واحدة",
+  "Done": "تم",
+  "It is in oh-my-cove/scan-pdf/scans.": "موجود في oh-my-cove/scan-pdf/scans.",
+  "Name the file": "سمِّ الملف",
+  "Scan ": "مسح ضوئي",
+  "Share": "مشاركة",
+  "The PDF is ready": "ملف PDF جاهز",
+  "{0} pages": "{0} صفحات"
+ },
+ "az": {
+  "1 page": "1 səhifə",
+  "Done": "Hazır",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans qovluğundadır.",
+  "Name the file": "Fayla ad verin",
+  "Scan ": "Skan",
+  "Share": "Paylaş",
+  "The PDF is ready": "PDF hazırdır",
+  "{0} pages": "{0} səhifə"
+ },
+ "be": {
+  "1 page": "1 старонка",
+  "Done": "Гатова",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ён у oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Назавіце файл",
+  "Scan ": "Скан",
+  "Share": "Падзяліцца",
+  "The PDF is ready": "PDF гатовы",
+  "{0} pages": "{0} стар."
+ },
+ "bg": {
+  "1 page": "1 страница",
+  "Done": "Готово",
+  "It is in oh-my-cove/scan-pdf/scans.": "Намира се в oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Именувайте файла",
+  "Scan ": "Сканиране",
+  "Share": "Сподели",
+  "The PDF is ready": "PDF файлът е готов",
+  "{0} pages": "{0} страници"
+ },
+ "bn": {
+  "1 page": "১টি পৃষ্ঠা",
+  "Done": "সম্পন্ন",
+  "It is in oh-my-cove/scan-pdf/scans.": "এটি oh-my-cove/scan-pdf/scans-এ আছে।",
+  "Name the file": "ফাইলের নাম দিন",
+  "Scan ": "স্ক্যান",
+  "Share": "শেয়ার",
+  "The PDF is ready": "PDF প্রস্তুত",
+  "{0} pages": "{0}টি পৃষ্ঠা"
+ },
+ "bs": {
+  "1 page": "1 stranica",
+  "Done": "Gotovo",
+  "It is in oh-my-cove/scan-pdf/scans.": "Nalazi se u oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Imenujte datoteku",
+  "Scan ": "Sken",
+  "Share": "Podijeli",
+  "The PDF is ready": "PDF je spreman",
+  "{0} pages": "{0} stranica"
+ },
+ "ca": {
+  "1 page": "1 pàgina",
+  "Done": "Fet",
+  "It is in oh-my-cove/scan-pdf/scans.": "És a oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Posa un nom al fitxer",
+  "Scan ": "Escaneig",
+  "Share": "Comparteix",
+  "The PDF is ready": "El PDF és a punt",
+  "{0} pages": "{0} pàgines"
+ },
+ "cs": {
+  "1 page": "1 stránka",
+  "Done": "Hotovo",
+  "It is in oh-my-cove/scan-pdf/scans.": "Najdete ho v oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Pojmenujte soubor",
+  "Scan ": "Sken",
+  "Share": "Sdílet",
+  "The PDF is ready": "PDF je hotové",
+  "{0} pages": "{0} stránek"
+ },
+ "cy": {
+  "1 page": "1 tudalen",
+  "Done": "Wedi gwneud",
+  "It is in oh-my-cove/scan-pdf/scans.": "Mae yn oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Enwch y ffeil",
+  "Scan ": "Sganio",
+  "Share": "Rhannu",
+  "The PDF is ready": "Mae'r PDF yn barod",
+  "{0} pages": "{0} tudalen"
+ },
+ "da": {
+  "1 page": "1 side",
+  "Done": "Færdig",
+  "It is in oh-my-cove/scan-pdf/scans.": "Den ligger i oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Navngiv arkivet",
+  "Scan ": "Scan",
+  "Share": "Del",
+  "The PDF is ready": "PDF'en er klar",
+  "{0} pages": "{0} sider"
+ },
+ "de": {
+  "1 page": "1 Seite",
+  "Done": "Fertig",
+  "It is in oh-my-cove/scan-pdf/scans.": "Es liegt unter oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Dateiname",
+  "Scan ": "Scan",
+  "Share": "Teilen",
+  "The PDF is ready": "Das PDF ist fertig",
+  "{0} pages": "{0} Seiten"
+ },
+ "el": {
+  "1 page": "1 σελίδα",
+  "Done": "Τέλος",
+  "It is in oh-my-cove/scan-pdf/scans.": "Βρίσκεται στο oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Ονομάστε το αρχείο",
+  "Scan ": "Σάρωση",
+  "Share": "Κοινή χρήση",
+  "The PDF is ready": "Το PDF είναι έτοιμο",
+  "{0} pages": "{0} σελίδες"
+ },
+ "es": {
+  "1 page": "1 página",
+  "Done": "Listo",
+  "It is in oh-my-cove/scan-pdf/scans.": "Está en oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nombra el archivo",
+  "Scan ": "Escanear",
+  "Share": "Compartir",
+  "The PDF is ready": "El PDF está listo",
+  "{0} pages": "{0} páginas"
+ },
+ "et": {
+  "1 page": "1 leht",
+  "Done": "Valmis",
+  "It is in oh-my-cove/scan-pdf/scans.": "See asub kaustas oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Pane failile nimi",
+  "Scan ": "Skanni",
+  "Share": "Jaga",
+  "The PDF is ready": "PDF on valmis",
+  "{0} pages": "{0} lehte"
+ },
+ "eu": {
+  "1 page": "Orrialde 1",
+  "Done": "Eginda",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans karpetan dago.",
+  "Name the file": "Eman izena fitxategiari",
+  "Scan ": "Eskaneatu",
+  "Share": "Partekatu",
+  "The PDF is ready": "PDFa prest dago",
+  "{0} pages": "{0} orrialde"
+ },
+ "fa": {
+  "1 page": "۱ صفحه",
+  "Done": "تمام",
+  "It is in oh-my-cove/scan-pdf/scans.": "در oh-my-cove/scan-pdf/scans است.",
+  "Name the file": "نام فایل را بگذارید",
+  "Scan ": "اسکن",
+  "Share": "اشتراک‌گذاری",
+  "The PDF is ready": "PDF آماده است",
+  "{0} pages": "{0} صفحه"
+ },
+ "fi": {
+  "1 page": "1 sivu",
+  "Done": "Valmis",
+  "It is in oh-my-cove/scan-pdf/scans.": "Se on kansiossa oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nimeä tiedosto",
+  "Scan ": "Skannaus",
+  "Share": "Jaa",
+  "The PDF is ready": "PDF on valmis",
+  "{0} pages": "{0} sivua"
+ },
+ "fil": {
+  "1 page": "1 pahina",
+  "Done": "Tapos na",
+  "It is in oh-my-cove/scan-pdf/scans.": "Nasa oh-my-cove/scan-pdf/scans ito.",
+  "Name the file": "Pangalanan ang file",
+  "Scan ": "Scan",
+  "Share": "Ibahagi",
+  "The PDF is ready": "Handa na ang PDF",
+  "{0} pages": "{0} pahina"
+ },
+ "fr": {
+  "1 page": "1 page",
+  "Done": "Terminé",
+  "It is in oh-my-cove/scan-pdf/scans.": "Il se trouve dans oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nommer le fichier",
+  "Scan ": "Scan",
+  "Share": "Partager",
+  "The PDF is ready": "Le PDF est prêt",
+  "{0} pages": "{0} pages"
+ },
+ "ga": {
+  "1 page": "1 leathanach",
+  "Done": "Déanta",
+  "It is in oh-my-cove/scan-pdf/scans.": "Tá sé in oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Ainmnigh an comhad",
+  "Scan ": "Scan",
+  "Share": "Roinn",
+  "The PDF is ready": "Tá an PDF réidh",
+  "{0} pages": "{0} leathanach"
+ },
+ "gl": {
+  "1 page": "1 páxina",
+  "Done": "Feito",
+  "It is in oh-my-cove/scan-pdf/scans.": "Está en oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Dálle un nome ao ficheiro",
+  "Scan ": "Escanear",
+  "Share": "Compartir",
+  "The PDF is ready": "O PDF está listo",
+  "{0} pages": "{0} páxinas"
+ },
+ "gu": {
+  "1 page": "1 પેજ",
+  "Done": "થઈ ગયું",
+  "It is in oh-my-cove/scan-pdf/scans.": "તે oh-my-cove/scan-pdf/scans માં છે.",
+  "Name the file": "ફાઇલને નામ આપો",
+  "Scan ": "સ્કૅન",
+  "Share": "શેર કરો",
+  "The PDF is ready": "PDF તૈયાર છે",
+  "{0} pages": "{0} પેજ"
+ },
+ "he": {
+  "1 page": "עמוד אחד",
+  "Done": "סיום",
+  "It is in oh-my-cove/scan-pdf/scans.": "הוא נמצא ב-oh-my-cove/scan-pdf/scans.",
+  "Name the file": "שם לקובץ",
+  "Scan ": "סריקה",
+  "Share": "שיתוף",
+  "The PDF is ready": "קובץ ה-PDF מוכן",
+  "{0} pages": "{0} עמודים"
+ },
+ "hi": {
+  "1 page": "1 पृष्ठ",
+  "Done": "हो गया",
+  "It is in oh-my-cove/scan-pdf/scans.": "यह oh-my-cove/scan-pdf/scans में है।",
+  "Name the file": "फ़ाइल को नाम दें",
+  "Scan ": "स्कैन",
+  "Share": "शेयर करें",
+  "The PDF is ready": "PDF तैयार है",
+  "{0} pages": "{0} पृष्ठ"
+ },
+ "hr": {
+  "1 page": "1 stranica",
+  "Done": "Gotovo",
+  "It is in oh-my-cove/scan-pdf/scans.": "Nalazi se u oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Imenujte datoteku",
+  "Scan ": "Sken",
+  "Share": "Dijeli",
+  "The PDF is ready": "PDF je spreman",
+  "{0} pages": "{0} stranica"
+ },
+ "hu": {
+  "1 page": "1 oldal",
+  "Done": "Kész",
+  "It is in oh-my-cove/scan-pdf/scans.": "Itt található: oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Add meg a fájl nevét",
+  "Scan ": "Szkennelés",
+  "Share": "Megosztás",
+  "The PDF is ready": "A PDF elkészült",
+  "{0} pages": "{0} oldal"
+ },
+ "hy": {
+  "1 page": "1 էջ",
+  "Done": "Պատրաստ է",
+  "It is in oh-my-cove/scan-pdf/scans.": "Այն oh-my-cove/scan-pdf/scans պանակում է։",
+  "Name the file": "Անվանեք ֆայլը",
+  "Scan ": "Սկան",
+  "Share": "Կիսվել",
+  "The PDF is ready": "PDF-ը պատրաստ է",
+  "{0} pages": "{0} էջ"
+ },
+ "id": {
+  "1 page": "1 halaman",
+  "Done": "Selesai",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ada di oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Beri nama file",
+  "Scan ": "Pindai",
+  "Share": "Bagikan",
+  "The PDF is ready": "PDF siap",
+  "{0} pages": "{0} halaman"
+ },
+ "is": {
+  "1 page": "1 síða",
+  "Done": "Lokið",
+  "It is in oh-my-cove/scan-pdf/scans.": "Það er í oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nefndu skrána",
+  "Scan ": "Skanna",
+  "Share": "Deila",
+  "The PDF is ready": "PDF-skjalið er tilbúið",
+  "{0} pages": "{0} síður"
+ },
+ "it": {
+  "1 page": "1 pagina",
+  "Done": "Fine",
+  "It is in oh-my-cove/scan-pdf/scans.": "È in oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Dai un nome al file",
+  "Scan ": "Scansione",
+  "Share": "Condividi",
+  "The PDF is ready": "Il PDF è pronto",
+  "{0} pages": "{0} pagine"
+ },
+ "ja": {
+  "1 page": "1ページ",
+  "Done": "完了",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans に保存されました。",
+  "Name the file": "ファイル名",
+  "Scan ": "スキャン",
+  "Share": "共有",
+  "The PDF is ready": "PDFができました",
+  "{0} pages": "{0}ページ"
+ },
+ "ka": {
+  "1 page": "1 გვერდი",
+  "Done": "მზადაა",
+  "It is in oh-my-cove/scan-pdf/scans.": "შენახულია აქ: oh-my-cove/scan-pdf/scans.",
+  "Name the file": "დაარქვით ფაილს სახელი",
+  "Scan ": "სკანირება",
+  "Share": "გაზიარება",
+  "The PDF is ready": "PDF მზადაა",
+  "{0} pages": "{0} გვერდი"
+ },
+ "kk": {
+  "1 page": "1 бет",
+  "Done": "Дайын",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ол oh-my-cove/scan-pdf/scans ішінде.",
+  "Name the file": "Файлға ат қойыңыз",
+  "Scan ": "Сканерлеу",
+  "Share": "Бөлісу",
+  "The PDF is ready": "PDF дайын",
+  "{0} pages": "{0} бет"
+ },
+ "km": {
+  "1 page": "1 ទំព័រ",
+  "Done": "រួចរាល់",
+  "It is in oh-my-cove/scan-pdf/scans.": "វានៅក្នុង oh-my-cove/scan-pdf/scans។",
+  "Name the file": "ដាក់ឈ្មោះឯកសារ",
+  "Scan ": "ស្កេន",
+  "Share": "ចែករំលែក",
+  "The PDF is ready": "PDF រួចរាល់ហើយ",
+  "{0} pages": "{0} ទំព័រ"
+ },
+ "kn": {
+  "1 page": "1 ಪುಟ",
+  "Done": "ಮುಗಿಯಿತು",
+  "It is in oh-my-cove/scan-pdf/scans.": "ಇದು oh-my-cove/scan-pdf/scans ನಲ್ಲಿದೆ.",
+  "Name the file": "ಫೈಲ್‌ಗೆ ಹೆಸರಿಡಿ",
+  "Scan ": "ಸ್ಕ್ಯಾನ್",
+  "Share": "ಹಂಚಿಕೊಳ್ಳಿ",
+  "The PDF is ready": "PDF ಸಿದ್ಧವಾಗಿದೆ",
+  "{0} pages": "{0} ಪುಟಗಳು"
+ },
+ "ko": {
+  "1 page": "1페이지",
+  "Done": "완료",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans에 저장되었습니다.",
+  "Name the file": "파일 이름",
+  "Scan ": "스캔",
+  "Share": "공유",
+  "The PDF is ready": "PDF가 준비되었습니다",
+  "{0} pages": "{0}페이지"
+ },
+ "ky": {
+  "1 page": "1 бет",
+  "Done": "Бүттү",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ал oh-my-cove/scan-pdf/scans ичинде.",
+  "Name the file": "Файлды атаңыз",
+  "Scan ": "Скан",
+  "Share": "Бөлүшүү",
+  "The PDF is ready": "PDF даяр",
+  "{0} pages": "{0} бет"
+ },
+ "lo": {
+  "1 page": "1 ໜ້າ",
+  "Done": "ແລ້ວໆ",
+  "It is in oh-my-cove/scan-pdf/scans.": "ຢູ່ໃນ oh-my-cove/scan-pdf/scans.",
+  "Name the file": "ຕັ້ງຊື່ໄຟລ໌",
+  "Scan ": "ສະແກນ",
+  "Share": "ແບ່ງປັນ",
+  "The PDF is ready": "PDF ພ້ອມແລ້ວ",
+  "{0} pages": "{0} ໜ້າ"
+ },
+ "lt": {
+  "1 page": "1 psl.",
+  "Done": "Atlikta",
+  "It is in oh-my-cove/scan-pdf/scans.": "Jis yra oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Pavadinkite failą",
+  "Scan ": "Nuskaityti",
+  "Share": "Bendrinti",
+  "The PDF is ready": "PDF paruoštas",
+  "{0} pages": "{0} psl."
+ },
+ "lv": {
+  "1 page": "1 lappuse",
+  "Done": "Gatavs",
+  "It is in oh-my-cove/scan-pdf/scans.": "Tas atrodas oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nosauciet failu",
+  "Scan ": "Skenēšana",
+  "Share": "Kopīgot",
+  "The PDF is ready": "PDF ir gatavs",
+  "{0} pages": "{0} lappuses"
+ },
+ "mk": {
+  "1 page": "1 страница",
+  "Done": "Готово",
+  "It is in oh-my-cove/scan-pdf/scans.": "Се наоѓа во oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Именувајте ја датотеката",
+  "Scan ": "Скенирање",
+  "Share": "Сподели",
+  "The PDF is ready": "PDF е готов",
+  "{0} pages": "{0} страници"
+ },
+ "ml": {
+  "1 page": "1 പേജ്",
+  "Done": "പൂർത്തിയായി",
+  "It is in oh-my-cove/scan-pdf/scans.": "ഇത് oh-my-cove/scan-pdf/scans-ൽ ഉണ്ട്.",
+  "Name the file": "ഫയലിന് പേര് നൽകുക",
+  "Scan ": "സ്കാൻ",
+  "Share": "പങ്കിടുക",
+  "The PDF is ready": "PDF തയ്യാറാണ്",
+  "{0} pages": "{0} പേജുകൾ"
+ },
+ "mn": {
+  "1 page": "1 хуудас",
+  "Done": "Боллоо",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans дотор байна.",
+  "Name the file": "Файлын нэр өгөх",
+  "Scan ": "Скан",
+  "Share": "Хуваалцах",
+  "The PDF is ready": "PDF бэлэн боллоо",
+  "{0} pages": "{0} хуудас"
+ },
+ "mr": {
+  "1 page": "1 पान",
+  "Done": "पूर्ण",
+  "It is in oh-my-cove/scan-pdf/scans.": "ते oh-my-cove/scan-pdf/scans मध्ये आहे.",
+  "Name the file": "फाइलला नाव द्या",
+  "Scan ": "स्कॅन",
+  "Share": "शेअर करा",
+  "The PDF is ready": "PDF तयार आहे",
+  "{0} pages": "{0} पाने"
+ },
+ "ms": {
+  "1 page": "1 halaman",
+  "Done": "Selesai",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ia berada di dalam oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Namakan fail",
+  "Scan ": "Imbas",
+  "Share": "Kongsi",
+  "The PDF is ready": "PDF sudah sedia",
+  "{0} pages": "{0} halaman"
+ },
+ "my": {
+  "1 page": "1 မျက်နှာ",
+  "Done": "ပြီးပြီ",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans တွင် ရှိပါသည်။",
+  "Name the file": "ဖိုင်အမည် ပေးပါ",
+  "Scan ": "စကင်န်",
+  "Share": "မျှဝေရန်",
+  "The PDF is ready": "PDF အဆင်သင့်ဖြစ်ပါပြီ",
+  "{0} pages": "{0} မျက်နှာ"
+ },
+ "nb": {
+  "1 page": "1 side",
+  "Done": "Ferdig",
+  "It is in oh-my-cove/scan-pdf/scans.": "Den ligger i oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Gi filen et navn",
+  "Scan ": "Skann",
+  "Share": "Del",
+  "The PDF is ready": "PDF-en er klar",
+  "{0} pages": "{0} sider"
+ },
+ "ne": {
+  "1 page": "१ पृष्ठ",
+  "Done": "सम्पन्न",
+  "It is in oh-my-cove/scan-pdf/scans.": "यो oh-my-cove/scan-pdf/scans मा छ।",
+  "Name the file": "फाइलको नाम राख्नुहोस्",
+  "Scan ": "स्क्यान",
+  "Share": "सेयर गर्नुहोस्",
+  "The PDF is ready": "PDF तयार छ",
+  "{0} pages": "{0} पृष्ठ"
+ },
+ "nl": {
+  "1 page": "1 pagina",
+  "Done": "Gereed",
+  "It is in oh-my-cove/scan-pdf/scans.": "Hij staat in oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Geef het bestand een naam",
+  "Scan ": "Scan",
+  "Share": "Deel",
+  "The PDF is ready": "De PDF is klaar",
+  "{0} pages": "{0} pagina's"
+ },
+ "or": {
+  "1 page": "1 ପୃଷ୍ଠା",
+  "Done": "ସମ୍ପନ୍ନ",
+  "It is in oh-my-cove/scan-pdf/scans.": "ଏହା oh-my-cove/scan-pdf/scans ରେ ଅଛି।",
+  "Name the file": "ଫାଇଲ୍‌ର ନାମ ଦିଅନ୍ତୁ",
+  "Scan ": "ସ୍କାନ୍",
+  "Share": "ସେୟାର୍ କରନ୍ତୁ",
+  "The PDF is ready": "PDF ପ୍ରସ୍ତୁତ",
+  "{0} pages": "{0} ପୃଷ୍ଠା"
+ },
+ "pa": {
+  "1 page": "1 ਪੰਨਾ",
+  "Done": "ਹੋ ਗਿਆ",
+  "It is in oh-my-cove/scan-pdf/scans.": "ਇਹ oh-my-cove/scan-pdf/scans ਵਿੱਚ ਹੈ।",
+  "Name the file": "ਫ਼ਾਈਲ ਦਾ ਨਾਮ ਦਿਓ",
+  "Scan ": "ਸਕੈਨ",
+  "Share": "ਸ਼ੇਅਰ ਕਰੋ",
+  "The PDF is ready": "PDF ਤਿਆਰ ਹੈ",
+  "{0} pages": "{0} ਪੰਨੇ"
+ },
+ "pl": {
+  "1 page": "1 strona",
+  "Done": "Gotowe",
+  "It is in oh-my-cove/scan-pdf/scans.": "Znajduje się w oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nazwij plik",
+  "Scan ": "Skan",
+  "Share": "Udostępnij",
+  "The PDF is ready": "Plik PDF jest gotowy",
+  "{0} pages": "Stron: {0}"
+ },
+ "pt-BR": {
+  "1 page": "1 página",
+  "Done": "Concluído",
+  "It is in oh-my-cove/scan-pdf/scans.": "Está em oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Nomeie o arquivo",
+  "Scan ": "Escaneamento",
+  "Share": "Compartilhar",
+  "The PDF is ready": "O PDF está pronto",
+  "{0} pages": "{0} páginas"
+ },
+ "pt-PT": {
+  "1 page": "1 página",
+  "Done": "Concluído",
+  "It is in oh-my-cove/scan-pdf/scans.": "Está em oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Dê um nome ao ficheiro",
+  "Scan ": "Digitalização",
+  "Share": "Partilhar",
+  "The PDF is ready": "O PDF está pronto",
+  "{0} pages": "{0} páginas"
+ },
+ "ro": {
+  "1 page": "1 pagină",
+  "Done": "Gata",
+  "It is in oh-my-cove/scan-pdf/scans.": "Este în oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Denumește fișierul",
+  "Scan ": "Scanare",
+  "Share": "Partajează",
+  "The PDF is ready": "PDF-ul este gata",
+  "{0} pages": "{0} pagini"
+ },
+ "ru": {
+  "1 page": "1 страница",
+  "Done": "Готово",
+  "It is in oh-my-cove/scan-pdf/scans.": "Он сохранён в oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Название файла",
+  "Scan ": "Скан",
+  "Share": "Поделиться",
+  "The PDF is ready": "PDF готов",
+  "{0} pages": "Стр.: {0}"
+ },
+ "si": {
+  "1 page": "පිටු 1",
+  "Done": "අවසන්",
+  "It is in oh-my-cove/scan-pdf/scans.": "එය oh-my-cove/scan-pdf/scans හි ඇත.",
+  "Name the file": "ගොනුවට නමක් දෙන්න",
+  "Scan ": "ස්කෑන්",
+  "Share": "බෙදා ගන්න",
+  "The PDF is ready": "PDF සූදානම්",
+  "{0} pages": "පිටු {0}"
+ },
+ "sk": {
+  "1 page": "1 strana",
+  "Done": "Hotovo",
+  "It is in oh-my-cove/scan-pdf/scans.": "Nachádza sa v oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Pomenujte súbor",
+  "Scan ": "Sken",
+  "Share": "Zdieľať",
+  "The PDF is ready": "PDF je hotové",
+  "{0} pages": "{0} strán"
+ },
+ "sl": {
+  "1 page": "1 stran",
+  "Done": "Končano",
+  "It is in oh-my-cove/scan-pdf/scans.": "Nahaja se v oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Poimenujte datoteko",
+  "Scan ": "Sken",
+  "Share": "Deli",
+  "The PDF is ready": "PDF je pripravljen",
+  "{0} pages": "Št. strani: {0}"
+ },
+ "sq": {
+  "1 page": "1 faqe",
+  "Done": "U krye",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ndodhet në oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Emërtoni skedarin",
+  "Scan ": "Skano",
+  "Share": "Ndaj",
+  "The PDF is ready": "PDF-ja është gati",
+  "{0} pages": "{0} faqe"
+ },
+ "sr": {
+  "1 page": "1 страница",
+  "Done": "Готово",
+  "It is in oh-my-cove/scan-pdf/scans.": "Налази се у oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Дајте назив датотеци",
+  "Scan ": "Скен",
+  "Share": "Дели",
+  "The PDF is ready": "PDF је спреман",
+  "{0} pages": "{0} страница"
+ },
+ "sv": {
+  "1 page": "1 sida",
+  "Done": "Klar",
+  "It is in oh-my-cove/scan-pdf/scans.": "Den finns i oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Namnge filen",
+  "Scan ": "Skanna",
+  "Share": "Dela",
+  "The PDF is ready": "PDF:en är klar",
+  "{0} pages": "{0} sidor"
+ },
+ "sw": {
+  "1 page": "Ukurasa 1",
+  "Done": "Imemaliza",
+  "It is in oh-my-cove/scan-pdf/scans.": "Ipo kwenye oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Ipe faili jina",
+  "Scan ": "Changanua",
+  "Share": "Shiriki",
+  "The PDF is ready": "PDF iko tayari",
+  "{0} pages": "Kurasa {0}"
+ },
+ "ta": {
+  "1 page": "1 பக்கம்",
+  "Done": "முடிந்தது",
+  "It is in oh-my-cove/scan-pdf/scans.": "இது oh-my-cove/scan-pdf/scans இல் உள்ளது.",
+  "Name the file": "கோப்புக்குப் பெயரிடுங்கள்",
+  "Scan ": "ஸ்கேன்",
+  "Share": "பகிர்",
+  "The PDF is ready": "PDF தயார்",
+  "{0} pages": "{0} பக்கங்கள்"
+ },
+ "te": {
+  "1 page": "1 పేజీ",
+  "Done": "పూర్తయింది",
+  "It is in oh-my-cove/scan-pdf/scans.": "ఇది oh-my-cove/scan-pdf/scans లో ఉంది.",
+  "Name the file": "ఫైల్‌కు పేరు పెట్టండి",
+  "Scan ": "స్కాన్",
+  "Share": "షేర్",
+  "The PDF is ready": "PDF సిద్ధంగా ఉంది",
+  "{0} pages": "{0} పేజీలు"
+ },
+ "th": {
+  "1 page": "1 หน้า",
+  "Done": "เสร็จสิ้น",
+  "It is in oh-my-cove/scan-pdf/scans.": "เก็บไว้ใน oh-my-cove/scan-pdf/scans",
+  "Name the file": "ตั้งชื่อไฟล์",
+  "Scan ": "สแกน",
+  "Share": "แชร์",
+  "The PDF is ready": "PDF พร้อมแล้ว",
+  "{0} pages": "{0} หน้า"
+ },
+ "tr": {
+  "1 page": "1 sayfa",
+  "Done": "Bitti",
+  "It is in oh-my-cove/scan-pdf/scans.": "oh-my-cove/scan-pdf/scans konumunda.",
+  "Name the file": "Dosyayı adlandırın",
+  "Scan ": "Tarama",
+  "Share": "Paylaş",
+  "The PDF is ready": "PDF hazır",
+  "{0} pages": "{0} sayfa"
+ },
+ "uk": {
+  "1 page": "1 сторінка",
+  "Done": "Готово",
+  "It is in oh-my-cove/scan-pdf/scans.": "Він знаходиться в oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Назвіть файл",
+  "Scan ": "Скан",
+  "Share": "Поширити",
+  "The PDF is ready": "PDF готовий",
+  "{0} pages": "{0} стор."
+ },
+ "ur": {
+  "1 page": "1 صفحہ",
+  "Done": "ہو گیا",
+  "It is in oh-my-cove/scan-pdf/scans.": "یہ oh-my-cove/scan-pdf/scans میں ہے۔",
+  "Name the file": "فائل کا نام رکھیں",
+  "Scan ": "اسکین",
+  "Share": "شیئر کریں",
+  "The PDF is ready": "PDF تیار ہے",
+  "{0} pages": "{0} صفحات"
+ },
+ "uz": {
+  "1 page": "1 bet",
+  "Done": "Tayyor",
+  "It is in oh-my-cove/scan-pdf/scans.": "U oh-my-cove/scan-pdf/scans ichida.",
+  "Name the file": "Faylga nom bering",
+  "Scan ": "Skanerlash",
+  "Share": "Ulashish",
+  "The PDF is ready": "PDF tayyor",
+  "{0} pages": "{0} bet"
+ },
+ "vi": {
+  "1 page": "1 trang",
+  "Done": "Xong",
+  "It is in oh-my-cove/scan-pdf/scans.": "Đã lưu tại oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Đặt tên tệp",
+  "Scan ": "Bản quét",
+  "Share": "Chia sẻ",
+  "The PDF is ready": "PDF đã sẵn sàng",
+  "{0} pages": "{0} trang"
+ },
+ "zh-Hant": {
+  "1 page": "1 頁",
+  "Done": "完成",
+  "It is in oh-my-cove/scan-pdf/scans.": "已儲存在 oh-my-cove/scan-pdf/scans。",
+  "Name the file": "檔案名稱",
+  "Scan ": "掃描",
+  "Share": "分享",
+  "The PDF is ready": "PDF 做好了",
+  "{0} pages": "{0} 頁"
+ },
+ "zu": {
+  "1 page": "Ikhasi eli-1",
+  "Done": "Kwenziwe",
+  "It is in oh-my-cove/scan-pdf/scans.": "Iku-oh-my-cove/scan-pdf/scans.",
+  "Name the file": "Qamba ifayela",
+  "Scan ": "Skena",
+  "Share": "Yabelana",
+  "The PDF is ready": "I-PDF isilungile",
+  "{0} pages": "Amakhasi angu-{0}"
+ }
+}

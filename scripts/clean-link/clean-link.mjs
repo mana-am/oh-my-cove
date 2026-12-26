@@ -1,10 +1,14 @@
 // Clean Link / 清理链接: takes the tracking codes out of the link you copied and puts the clean one back.
 // Copy a link (or a message with a link in it), then run this (▶). Nothing is opened and nothing is sent.
+import { readFileSync } from 'node:fs';
 import { data, device, ui } from 'cove';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 // Names that only follow you around. Anything else stays, because the page may need it.
 const TRACKING = /^(utm_.+|spm|scm|pvid|fbclid|gclid|gbraid|wbraid|dclid|msclkid|yclid|twclid|ttclid|igshid|igsh|mc_cid|mc_eid|_hsenc|_hsmi|mkt_tok|vero_id|oly_(anon|enc)_id|share_(source|medium|plat|session_id|tag|times|from_module|token|id|link_id)|sharer_share_(time|id)|xsec_source|xhsshare|appuid|apptime|unique_k|from_spmid|spm_id_from|is_story_h5|bbid|ts_code|vd_source|si|ref_src|ref_url|_branch_.+)$/i;
@@ -48,7 +52,7 @@ if (!removed.length) {
 } else {
   await data.clipboard.write({ text });
   await device.haptics.notification({ type: 'success' });
-  await ui.toast({ text: say('干净的链接已经拷贝好了', 'The clean link is copied'), description: say(`去掉了 ${removed.length} 个跟踪码`, `${removed.length} tracking ${removed.length === 1 ? 'code' : 'codes'} removed`), style: 'success' });
+  await ui.toast({ text: say('干净的链接已经拷贝好了', 'The clean link is copied'), description: removed.length === 1 ? say('去掉了 1 个跟踪码', '1 tracking code removed') : say('去掉了 {0} 个跟踪码', '{0} tracking codes removed', removed.length), style: 'success' });
   console.log(text);
   console.log(say('去掉了：', 'Removed:'), removed.join(', '));
 }

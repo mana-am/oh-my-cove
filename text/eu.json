@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Amaitu diren gertaerak desagertu egiten dira; berandu datozen oroigarriak lehenengo agertzen dira, gorriz. Zirkulua sakatzeak oroigarria Oroigarriak aplikazioan ere osatzen du, Cove ireki gabe. Ezer ez da zure gailutik ateratzen.",
+  "name": "Gaur",
+  "summary": "Gaurko geratzen dena: gertaerak eta epea duten oroigarriak zerrenda bakarrean. Osatu oroigarri bat sakatu batekin."
+ },
+ "birthdays": {
+  "about": "Zure kontaktuetan gordetako urtebetetzeak erabiltzen ditu; ez da ezer inora bidaltzen. Mezuek hurrengo hamar urtebetetzeak hartzen dituzte, beraz exekutatu scripta berriro noizean behin geroagokoak gehitzeko.",
+  "name": "Urtebetetzeak",
+  "summary": "Hurrengo urtebetetzea norena den, zure kontaktuetatik, egunean bertan mezu batekin."
+ },
+ "breathe": {
+  "about": "Hiru erritmo ezagun: bat motela lasaitzeko, zati berdinekoa kontzentratzeko eta 4-7-8 loak hartzeko. Begiak itxi ditzakezu: bibrazio batek esango dizu noiz aldatu. Gelditu zorabiatuta sentitzen bazara. Hau erlaxatzeko da eta ez da mediku-aholkua.",
+  "name": "Arnasa",
+  "summary": "Jarraitu zirkulua minutu batez eta lasaitu. iPhone-ak erritmoa markatzen du bibrazioekin.",
+  "usage": [
+   "Exekutatu eta aukeratu erritmo bat.",
+   "Sakatu Hasi eta hartu arnasa zirkuluarekin.",
+   "Nahi baduzu itxi begiak; bibrazioek gidatzen zaituzte."
+  ]
+ },
+ "clean-link": {
+  "about": "Iragarki eta buletin arrunten kodeak ezagutzen ditu, baita Amazon, X, YouTube, Bilibili, Taobao eta beste batzuenak ere. Ezagutzen ez duena bere horretan geratzen da, estekek funtzionatzen jarrai dezaten. Mezu oso batekin ere balio du. Esteka laburrak (b23.tv bezalakoak) ez dira irekitzen, beraz diren bezala geratzen dira.",
+  "name": "Esteka garbia",
+  "summary": "Kopiatu duzun estekatik jarraipen-kodeak kentzen ditu, laburra eta pribatua izan dadin.",
+  "usage": [
+   "Kopiatu esteka bat, edo esteka bat duen mezu bat.",
+   "Exekutatu script hau.",
+   "Itsatsi. Esteka garbiak hartu du bere lekua."
+  ]
+ },
+ "countdown": {
+  "about": "Gehitu nahi dituzun egun guztiak. Hurbilena handi erakusten da; tamaina ertaineko eta handiko widgetek besteak haren ondoan zerrendatzen dituzte. Urtebetetzeak eta urteurrenak urtero berriz hasten dira, eta pasatako egun batek gora kontatzen du.",
+  "name": "Atzerako kontaketa",
+  "summary": "Zenbat egun falta diren zuretzat garrantzitsuak diren datetarako: bidaiak, azterketak, urtebetetzeak."
+ },
+ "daily-poem": {
+  "about": "Shakespeare, Dickinson, Frost, Keats eta beste batzuen bertsoak; txineraz dagoen gailu batean, txinatar poesia klasikoa zutabe bertikaletan. Dena poems.js fitxategian dago, eta bertan zureak gehi ditzakezu.",
+  "name": "Eguneko poema",
+  "summary": "Bi bertso ospetsu zure Hasierako pantailan, egunero berriak."
+ },
+ "daily-word": {
+  "about": "Jendeak benetan esaten dituen hirurogei hitz eta esaldi baino gehiago. Guztiak pasatzen dira bat errepikatu aurretik. Gehitu zureak words.js fitxategian, ikasten ari zaren edozein hizkuntzatarako.",
+  "changes": "Hitz askoz gehiago: 64 txinerazko eta 235 ingelesezko, hilabeteetan bat ere ez errepikatzeko.",
+  "name": "Eguneko hitza",
+  "summary": "Txinerazko hitz erabilgarri bat egunero, soinuarekin, esanahiarekin eta esaldi batekin."
+ },
+ "day-off": {
+  "about": "Aukeratu zure astea: larunbat eta igande jai, igandea bakarrik edo larunbat bat bai eta bat ez. Goizean gaurkoa erakusten du, eguerditik aurrera biharkoa. Jaiegunak eta konpentsazio-lanegunak Apple-ren Txinako egutegi publikotik datoz.",
+  "name": "Jai al da?",
+  "summary": "Ikusi begirada batean bihar laneguna den, Txinako jaiegunekin eta konpentsazio-lanegunekin."
+ },
+ "exchange-rate": {
+  "about": "25 moneta. Tasak Europako Banku Zentralaren eguneroko erreferentzia-tasak dira, lanegunero behin argitaratzen direnak, beraz gida bat dira eta ez bankuak kobratuko dizuna.",
+  "name": "Truke-tasa",
+  "summary": "Aukeratzen dituzun bi moneten arteko tasa, azken 30 egunetako lerroarekin."
+ },
+ "expenses": {
+  "about": "Exekutatu, idatzi zenbatekoa, aukeratu zertarako izan den: eginda. Sakatu widgeta hurrengoa gehitzeko. Dena taula sinple bat da, expenses.csv, Numbers eta Excel-ek irekitzen dutena, eta ez da inoiz zure gailutik ateratzen.",
+  "name": "Gastuak",
+  "summary": "Idatzi zer gastatzen duzun segundotan. Gaurkoa eta hilabete honetakoa ikusgai daude Hasierako pantailan."
+ },
+ "focus-timer": {
+  "about": "Aukeratu 25, 45, 60, 15 edo 5 minutu, eta utzi iPhone-a: iOS-ek zenbatzen jarraitzen du Cove itxita dagoenean ere. Exekutatu berriro lehenago gelditzeko. Blokeatutako pantailako atzerako kontaketa iPhone-rako da; iPad-ak mezua jasotzen du.",
+  "name": "Kontzentrazio-tenporizadorea",
+  "summary": "Atzerako kontaketa Blokeatutako pantailan eta Dynamic Island-en, amaieran mezu batekin.",
+  "usage": [
+   "Exekutatu eta aukeratu zenbat denbora.",
+   "Blokeatu iPhone-a edo erabili beste aplikazio bat. Denbora ikusgai mantentzen da.",
+   "Exekutatu berriro lehenago gelditzeko."
+  ]
+ },
+ "format-json": {
+  "about": "Txukun, izenak ordenatuta edo lerro bakarrean. Zenbaki luzeak (ID batzuk bezalakoak) aldatu aurretik abisatzen dizu. Ez du inolako webgunek zure datuak ikusten.",
+  "name": "Formateatu JSON",
+  "summary": "Kopiatu duzun JSON-a egiaztatzen du, txukun antolatzen du eta akats bat non dagoen erakusten du.",
+  "usage": [
+   "Kopiatu JSON zati bat.",
+   "Exekutatu script hau eta aukeratu diseinu bat.",
+   "Itsatsi emaitza."
+  ]
+ },
+ "game-2048": {
+  "about": "Pantaila osoan, senti dezakezun ukitu batekin. Zure partida gordetzen da ixtean, eta mugimendu bat atzera bota dezakezu. Fitxategi bakar irakurgarri bat da, beraz abiapuntu ona da zure joko propioa egin nahi baduzu. Gabriele Cirulli-ren ideian oinarrituta; bertsio hau hutsetik idatzita dago.",
+  "name": "2048",
+  "summary": "Klasikoa: irristatu, batu, iritsi 2048ra. Zure partida zure zain dago.",
+  "usage": [
+   "Exekutatu eta irristatu edozein norabidetan.",
+   "Zenbaki berdinak elkartzean batu egiten dira.",
+   "Erabili Desegin mugimendu bat gaizki ateratzen denean."
+  ]
+ },
+ "github-graph": {
+  "about": "GitHub-eko edozein profil publikorekin funtzionatzen du, zurearekin edo beste norbaitenarekin. Profil-orriak erakusten duen grafiko bera irakurtzen du, beraz ekarpen pribatuak profilak erakusten dituenean bakarrik kontatzen dira.",
+  "name": "GitHub grafikoa",
+  "summary": "Zure karratu berdeak eta zure bolada Hasierako pantailan. Ez da saiorik hasi behar."
+ },
+ "habits": {
+  "about": "Sakatu zirkulu bat markatzeko, sakatu berriro kentzeko; Cove ez da irekitzen. Tamaina ertaineko widgetak azken zazpi egunak eta ohitura bakoitzaren bolada erakusten ditu. Zure erregistroak habits.json fitxategian geratzen dira gailu honetan.",
+  "name": "Ohiturak",
+  "summary": "Markatu gehienez lau ohitura Hasierako pantailan eta jarraitu boladarekin."
+ },
+ "hacker-news": {
+  "about": "Istorioak puntuen arabera ordenatuta daude. Tamaina ertaineko eta handiko widgetetan lerro bakoitzak bere istorioa irekitzen du; txikiak lehen istorioa irekitzen du.",
+  "name": "Hacker News",
+  "summary": "Orain lehen orrialdean dauden istorioak. Sakatu bat irakurtzeko."
+ },
+ "lunar-calendar": {
+  "about": "Dena zure gailuan kalkulatzen da, beraz ez du internetik behar. Tamaina handiko widgetak hilabete osoa erakusten du egun bakoitzaren ilargi-datarekin.",
+  "name": "Ilargi-egutegia",
+  "summary": "Gaurkoa txinatar egutegian, eguzki-terminoekin eta jai tradizionalekin."
+ },
+ "make-sticker": {
+  "about": "Hobeto funtzionatzen du gai argi bakar batekin. Bost ertz mota, eta atzeko planoa benetan gardena da. Mozketa zure iPhone-ak egiten du, beraz argazkia ez da inoiz bertatik ateratzen. Eranskailu guztiak Cove SDK/Stickers karpetan gordetzen dira.",
+  "name": "Argazki-eranskailua",
+  "summary": "Zure maskota, laguna edo bazkaria mozten du eta eranskailu baten ertz zuria ematen dio.",
+  "usage": [
+   "Exekutatu eta aukeratu ertzaren kolorea.",
+   "Aukeratu argazki bat edo atera bat.",
+   "Kopiatu eranskailua eta itsatsi txat batean."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fasea zure gailuan kalkulatzen da datatik abiatuta, beraz ez du internetik behar. Ipar hemisferiotik ikusten den bezala marrazten da. Tamaina handiko widgetak hurrengo zazpi gauak ere erakusten ditu.",
+  "name": "Ilargiaren fasea",
+  "summary": "Gaur gaueko ilargia, itxura duen bezala marraztuta, eta hurrengo ilargi betearen data."
+ },
+ "morning-brief": {
+  "about": "Ezetz esan edozein baimeni eta zati hori kanpoan utziko da besterik gabe. Aterkia edo jaka gogorarazten dizu behar duzunean. Eskatu Siri-ri edo Lasterbideak automatizazio bati zure alarmarekin exekutatzeko. Eguraldia Apple Weather-etik.",
+  "name": "Goizeko laburpena",
+  "summary": "Eguraldia, gaurko gertaerak eta epea dutenak irakurtzen dizkizu, prestatzen zaren bitartean.",
+  "usage": [
+   "Exekutatu eta baimendu entzun nahi duzuna.",
+   "Entzun. Testua terminalean ere badago.",
+   "Goizero entzuteko, gehitu script hau exekutatzen duen Lasterbideak automatizazio bat."
+  ]
+ },
+ "network-status": {
+  "about": "Zure IP helbide publikoa, haren eskualdea, erantzun-denbora eta ChatGPT, Claude, Google, YouTube eta GitHub-ek erantzuten duten erakusten du. Zerrenda scriptaren goialdean alda dezakezu. \"Irisgarri\" esan nahi du zerbitzariak erantzun duela, ez zure kontuak erabil dezakeela.",
+  "name": "Sarearen egoera",
+  "summary": "Zure IP publikoa, haren eskualdea, erantzun-denbora eta ChatGPT, YouTube, GitHub eta beste batzuetara irits daitekeen. Sakatu berriro egiaztatzeko."
+ },
+ "off-work": {
+  "about": "Astelehenetik ostiralera kontatzen du; aldatu WORKDAYS widget.js fitxategiaren goialdean zureak beste batzuk badira. Zure hileko soldata sartzen baduzu, 21,75 lanegunetan zatitzen da. Zure orduak eta soldata settings.json fitxategian geratzen dira gailu honetan.",
+  "name": "Lanetik irteteko",
+  "summary": "Atzerako kontaketa zure lanaldia amaitzeko."
+ },
+ "password": {
+  "about": "Luzeak ikurrekin, letra eta zifra arruntak, gogora ditzakezun sei hitz edo sei zifra blokeo baterako. Antzeko itxura duten letrak kentzen dira. Gailuaren ausazko iturria erabiltzen du sekretuetarako, eta pasahitza ez da fitxategi batean edo terminalean idazten.",
+  "name": "Pasahitza",
+  "summary": "Pasahitz sendo bat sortzen du, kopiatzen du eta ahazten du.",
+  "usage": [
+   "Exekutatu eta aukeratu mota bat.",
+   "Sakatu Beste bat gustatu arte, gero Kopiatu.",
+   "Itsatsi eta gorde Pasahitzak aplikazioan."
+  ]
+ },
+ "photo-text": {
+  "about": "Kopiatu berri duzun irudia, zure argazkietako bat edo berri bat hartzen du. Argazkia zuk zeuk aukeratzen duzu, beraz ez dizu liburutegi osoa eskatzen. Orrialdeak hautsitako txinerazko lerroak elkar daitezke kopiatu aurretik.",
+  "name": "Argazkitik testura",
+  "summary": "Argazki edo pantaila-argazki bateko testua irakurtzen du eta kopiatzen du. Irudia zure gailuan geratzen da.",
+  "usage": [
+   "Exekutatu script hau eta aukeratu irudi bat.",
+   "Egiaztatu aurkitu duen testua.",
+   "Sakatu Kopiatu edo Partekatu."
+  ]
+ },
+ "qr-code": {
+  "about": "Kodea zure gailuan egiten du qr.js fitxategiak, irakur dezakezuna; ez dago webgunerik tartean, beraz zure Wi-Fi pasahitza zurekin geratzen da. Gehienez 660 letra inguru gordetzen ditu. Irudia beltza da hondo zuriaren gainean eta inprimatzeko bezain garbia.",
+  "name": "QR kodea",
+  "summary": "Esteka bat, testu pixka bat edo zure Wi-Fi-a QR kode bihurtzen du gordetzeko edo partekatzeko.",
+  "usage": [
+   "Exekutatu eta aukeratu esteka, testua edo Wi-Fi.",
+   "Egiaztatu kodea pantailan.",
+   "Gorde Argazkiak aplikazioan edo partekatu."
+  ]
+ },
+ "repo-stars": {
+  "about": "Edozein biltegi publiko, saiorik hasi gabe. Sakatu widgeta biltegia irekitzeko. Arazo irekien kopuruak pull requestak barne hartzen ditu, GitHub-ek kontatzen dituen bezala.",
+  "name": "Biltegiko izarrak",
+  "summary": "GitHub biltegi baten izarrak, forkak eta arazo irekiak zure Hasierako pantailan."
+ },
+ "scan-pdf": {
+  "about": "iOS-en barneko eskanerra erabiltzen du: ertzak aurkitzen ditu eta orrialdea bere kabuz zuzentzen du. Ur-markarik gabe, ordaindu beharreko orrialde-mugarik gabe eta ezer ez da zure gailutik ateratzen. Fitxategiak oh-my-cove/scan-pdf/scans karpetan gordetzen dira.",
+  "name": "Eskaneatu PDFra",
+  "summary": "Eskaneatu kontratuak, ordainagiriak eta oharrak kamerarekin PDF bakar batean.",
+  "usage": [
+   "Exekutatu eta jarri kamera orrialdearen gainean.",
+   "Eskaneatu nahi adina orrialde, eta gero sakatu Gorde.",
+   "Jarri izena fitxategiari eta partekatu."
+  ]
+ },
+ "site-monitor": {
+  "about": "Bi aldiz saiatzen da webgune bat erorita dagoela esan aurretik, eta ez die errua botatzen zure webguneei zure telefonoa konexiorik gabe badago (apple.com-i galdetzen dio jakiteko). iOS-ek erabakitzen du noiz egiten den egiaztapena, beraz berandu irits daiteke: erabili benetako monitorizazio-zerbitzu baten ondoan. apple.com-ez gain, zuk sartutako helbideetara bakarrik konektatzen da.",
+  "name": "Webgune-monitorea",
+  "summary": "Bost webgune arte zaintzen ditu eta mezu bat bidaltzen du bat erortzen denean."
+ },
+ "steps": {
+  "about": "Osasuna aplikazioko zure pausoak bakarrik irakurtzen ditu, eta zure gailuan geratzen dira. Aukeratu 5.000 eta 15.000 arteko helburu bat. iPhonea blokeatuta dagoen bitartean, iOS-ek itxita mantentzen du Osasuna, beraz kopurua desblokeatu ondoren eguneratzen da.",
+  "name": "Pausoak",
+  "summary": "Gaurko pausoak, helburutik zenbatera zauden eta azken zazpi egunak."
+ },
+ "summarize": {
+  "about": "Esaldi bat, hiru puntu, azalpen erraz bat edo mezu bati erantzun bat. Appleren gailuko eredua erabiltzen du: doakoa, pribatua eta lineaz kanpokoa. Eredu txikia da, beraz egiaztatu datu garrantzitsuak. iOS 26 behar du, Apple Intelligence aktibatuta duen iPhone edo iPad batean.",
+  "name": "Laburtu",
+  "summary": "Kopiatu duzun testu luzea laburtzen du, zure iPhoneko IA pribatuarekin.",
+  "usage": [
+   "Kopiatu artikulu bat edo mezu luze bat.",
+   "Exekutatu hau eta aukeratu zer nahi duzun.",
+   "Irakurri emaitza eta kopiatu."
+  ]
+ },
+ "sun-times": {
+  "about": "Urrezko ordua arratsaldean eguzkia baxu eta argia epel dagoen garaia da; widgetak noiz hasten den erakusten du. Dena zure gailuan kalkulatzen da. Exekutatu scripta berriro bidaiatu ondoren.",
+  "name": "Egunsentia eta ilunabarra",
+  "summary": "Noiz ateratzen eta sartzen den eguzkia zauden lekuan, eta noiz den argia urrekara argazkiak egiteko."
+ },
+ "translate": {
+  "about": "iOS 26-n integratutako itzulpena erabiltzen du, beraz pribatua da eta hegazkinean ere badabil hizkuntzak deskargatuta daudenean. Zure hizkuntzako testua beste hamaika hizkuntzatara itzul daiteke.",
+  "name": "Itzuli",
+  "summary": "Kopiatu duzun testua itzultzen du, zure gailuan, eta emaitza kopiatzen du.",
+  "usage": [
+   "Kopiatu testu pixka bat.",
+   "Exekutatu script hau.",
+   "Irakurri itzulpena, edo itsatsi nonbait."
+  ]
+ },
+ "voice-note": {
+  "about": "Testua zuzendu dezakezu gorde aurretik. Oharrak testu arruntean daude notes.md fitxategian, eta azkena kopiatu egiten da berehala itsatsi ahal izateko. Baliteke iOS-ek soinua Appleri bidaltzea ezagutzeko; scriptak ez du grabaziorik gordetzen.",
+  "name": "Ahots-oharra",
+  "summary": "Esan eta idatzita geratzen da, orduarekin. Ona da ideietarako mugitzen ari zaren bitartean.",
+  "usage": [
+   "Exekutatu eta hitz egin.",
+   "Egin bi segundoko etenaldia amaitzeko.",
+   "Zuzendu testua behar izanez gero, eta gero sakatu Gorde."
+  ]
+ },
+ "water": {
+  "about": "Aukeratu 4 eta 12 baso arteko helburu bat. Gehi eta ken botoiek Hasierako pantailan funtzionatzen dute Cove ireki gabe. Blokeatutako pantailarako eraztun bat ere badago.",
+  "name": "Ura",
+  "summary": "Zenbatu edaten dituzun basoak widgeta sakatuz. Egunero hasten da berriro."
+ },
+ "weather": {
+  "about": "Zure kokapena behin eskatzen da, kilometro bat ingurura biribildu eta gailu honetan gordetzen da. Appleri bakarrik bidaltzen zaio, eguraldia eta lekuaren izena bilatzeko. Exekutatu scripta berriro beste hiri batean zaudenean.",
+  "name": "Eguraldia",
+  "summary": "Zauden lekuko eguraldia eta hurrengo sei egunak, Apple Eguralditik."
+ },
+ "what-to-eat": {
+  "about": "16 ideiarekin hasten da; gehitu zure leku gogokoenak exekutatzean, edo editatu menu.txt. Dadoak Hasierako pantailan funtzionatzen du Cove ireki gabe, eta ez du inoiz erantzun bera bi aldiz jarraian ematen. Beste gauza batzuk ere berdin erabakitzen ditu.",
+  "name": "Zer jan",
+  "summary": "Ezin duzu erabaki? Sakatu dadoa eta berak erabakiko du zure ordez."
+ },
+ "white-noise": {
+  "about": "Sei soinu, bakoitza bere bolumenarekin. Tenporizadorea poliki-poliki itzaltzen da bat-batean gelditu beharrean. Soinuak scriptak sortzen ditu entzuten ari zaren bitartean, beraz ez da ezer deskargatzen eta ez dira nabarmen errepikatzen. Mantendu orria irekita entzuten duzun bitartean.",
+  "name": "Zarata zuria",
+  "summary": "Euria, olatuak, haizea eta sua lan egiteko edo lo egiteko. Nahastu eta jarri tenporizadorea.",
+  "usage": [
+   "Exekutatu eta sakatu soinu bat. Sakatu gehiago nahasteko.",
+   "Mugitu graduatzailea bakoitzaren bolumena doitzeko.",
+   "Aukeratu tenporizadore bat bakarrik itzaltzeko."
+  ]
+ },
+ "world-clock": {
+  "about": "Erabilgarria urruneko norbaiti deitu aurretik. 24 hiri aukeratzeko, eta gehiago gehi ditzakezu world-clock.mjs fitxategiaren goialdean. Udako ordutegia kontuan hartzen da.",
+  "name": "Munduko ordularia",
+  "summary": "Lau hiri arterainoko ordua, eta han eguna edo gaua den."
+ },
+ "year-progress": {
+  "about": "Puntu distiratsuak pasatako egunak dira, laranja gaurkoa da. Gauerdian aurrera egiten du berez. Blokeatutako pantailarako eraztun bat ere badago.",
+  "name": "Urtearen aurrerapena",
+  "summary": "Puntu bat urteko egun bakoitzeko, zenbat geratzen den ikusteko."
+ }
+}

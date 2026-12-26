@@ -1,10 +1,14 @@
 // Format JSON / 整理 JSON: checks the JSON you copied, lays it out neatly and copies it back.
 // Copy some JSON, then run this (▶). When something is wrong it shows the line and column. Nothing is sent.
+import { readFileSync } from 'node:fs';
 import { data, device, ui } from 'cove';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 const text = (await data.clipboard.read())?.replace(/^\uFEFF/, '').trim();
 if (!text) { await ui.toast({ text: say('剪贴板里没有文字', 'There is no text on the clipboard'), style: 'warning' }); process.exit(0); }
@@ -22,7 +26,7 @@ try {
 } catch (error) {
   const { line, column, near } = mistake(text, error);
   console.log(error.message);
-  await ui.alert({ title: say(`第 ${line} 行第 ${column} 个字符有问题`, `A mistake at line ${line}, column ${column}`), message: `… ${near} …\n\n${say('常见的原因：多了一个逗号，用了单引号，或者名字没加引号。', 'Often it is an extra comma, single quotes, or a name without quotes.')}`, actions: [say('好', 'OK')] });
+  await ui.alert({ title: say('第 {0} 行第 {1} 个字符有问题', 'A mistake at line {0}, column {1}', line, column), message: `… ${near} …\n\n${say('常见的原因：多了一个逗号，用了单引号，或者名字没加引号。', 'Often it is an extra comma, single quotes, or a name without quotes.')}`, actions: [say('好', 'OK')] });
   process.exit(0);
 }
 
@@ -32,8 +36,8 @@ if (changed && await ui.alert({ title: say('里面有很长的数字', 'It has v
 
 const sorted = (v) => Array.isArray(v) ? v.map(sorted) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((key) => [key, sorted(v[key])])) : v;
 const ways = [[say('排整齐', 'Neat'), () => JSON.stringify(value, null, 2)], [say('排整齐，名字按字母顺序', 'Neat, Names in Order'), () => JSON.stringify(sorted(value), null, 2)], [say('压成一行', 'On One Line'), () => JSON.stringify(value)]];
-const count = Array.isArray(value) ? say(`${value.length} 项`, `${value.length} items`) : value && typeof value === 'object' ? say(`${Object.keys(value).length} 个名字`, `${Object.keys(value).length} names`) : typeof value;
-const picked = await ui.pickFromList({ title: say(`格式正确 · ${count}`, `Valid · ${count}`), items: ways.map(([title]) => title) });
+const count = Array.isArray(value) ? say('{0} 项', '{0} items', value.length) : value && typeof value === 'object' ? say('{0} 个名字', '{0} names', Object.keys(value).length) : typeof value;
+const picked = await ui.pickFromList({ title: say('格式正确 · {0}', 'Valid · {0}', count), items: ways.map(([title]) => title) });
 if (picked === null) process.exit(0);
 const result = ways[picked][1]();
 await data.clipboard.write({ text: result });

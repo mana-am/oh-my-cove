@@ -3,6 +3,7 @@
 // opening Cove, and Cove also checks about every 30 minutes (iOS decides when). Asks for no permission.
 //
 // "Reachable" means the service's server answered. It does not mean your account or region may use it.
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { context, device, extension } from 'cove';
 
@@ -18,9 +19,12 @@ const SHOW_IP = true; // false hides the IP address in the widget
 const TIMEOUT = 8000;
 
 const HERE = fileURLToPath(import.meta.url);
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 /** The milliseconds until the address answered (its text too), or null when it did not. */
 async function ask(url) {
@@ -37,11 +41,11 @@ async function ask(url) {
 const [trace, ...answers] = await Promise.all([ask('https://www.cloudflare.com/cdn-cgi/trace'), ...SERVICES.map(([, url]) => ask(url))]);
 const field = (name) => trace?.text.match(new RegExp(`^${name}=(.*)$`, 'm'))?.[1];
 const ip = field('ip');
-const code = field('loc');
+const country = field('loc');
 let region = '';
-if (/^[A-Z]{2}$/.test(code ?? '') && code !== 'XX') {
-  region = code;
-  try { region = new Intl.DisplayNames([chinese ? 'zh-Hans' : 'en'], { type: 'region' }).of(code) ?? code; } catch {}
+if (/^[A-Z]{2}$/.test(country ?? '') && country !== 'XX') {
+  region = country;
+  try { region = new Intl.DisplayNames([tag], { type: 'region' }).of(country) ?? country; } catch {}
 }
 const services = SERVICES.map(([name], i) => ({ name, ms: answers[i]?.ok ? answers[i].ms : null }));
 const reached = services.filter((service) => service.ms !== null).length;
@@ -76,8 +80,8 @@ const time = stack('hstack', { spacing: 3 }, [
   text(say('检测于', 'Checked'), { size: 10, color: 'secondary' }),
   { type: 'date', date: checkedAt, style: 'time', font: 'caption2', color: 'secondary' },
 ]);
-const summary = text(say(`${reached}/${services.length} 个能连上`, `${reached} of ${services.length} reachable`), { size: 12, weight: 'medium' });
-const speed = trace && text(say(`响应 ${trace.ms} ms`, `Response ${trace.ms} ms`), { size: 12, color: 'secondary' });
+const summary = text(say('{0}/{1} 个能连上', '{0} of {1} reachable', reached, services.length), { size: 12, weight: 'medium' });
+const speed = trace && text(say('响应 {0} ms', 'Response {0} ms', trace.ms), { size: 12, color: 'secondary' });
 
 await extension.widget.set({
   id: 'network-status',

@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// off-work.mjs puts one line above this code: SETTINGS (your hours, pay and language).
+// off-work.mjs puts two lines above this code: SETTINGS (your hours) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,7 +7,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => SETTINGS.chinese ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const WORKDAYS = [1, 2, 3, 4, 5]; // Monday to Friday
 const PAID_DAYS = 21.75; // working days in a month, on average
 const at = (day, clock) => { const [h, m] = clock.split(':').map(Number); return new Date(day.getFullYear(), day.getMonth(), day.getDate(), h, m); };
@@ -20,8 +20,8 @@ function layout(now, family) {
   const title = { free: say('今天休息', 'Day off'), before: say('还没上班', 'Not yet'), work: say('离下班', 'Off work in'), done: say('下班啦', 'Off work!') }[state];
   const icon = { free: 'cup.and.saucer.fill', before: 'sunrise.fill', work: 'figure.walk.departure', done: 'party.popper.fill' }[state];
   const earned = SETTINGS.pay && workday ? SETTINGS.pay / PAID_DAYS * share : 0;
-  const money = SETTINGS.pay > 0 && workday && say(`今天赚了 ${earned.toFixed(0)} 元`, `Earned today: ${earned.toFixed(0)}`);
-  const line = { free: say('好好歇着', 'Enjoy it'), before: say(`${SETTINGS.start} 开始`, `Starts at ${SETTINGS.start}`), work: say(`${SETTINGS.end} 下班`, `Until ${SETTINGS.end}`), done: say('明天的事明天再说', 'Tomorrow can wait') }[state];
+  const money = SETTINGS.pay > 0 && workday && say('今天赚了 {0} 元', 'Earned today: {0}', earned.toFixed(0));
+  const line = { free: say('好好歇着', 'Enjoy it'), before: say('{0} 开始', 'Starts at {0}', SETTINGS.start), work: say('{0} 下班', 'Until {0}', SETTINGS.end), done: say('明天的事明天再说', 'Tomorrow can wait') }[state];
   // iOS counts this one down by itself, second by second.
   const countdown = (size, props) => ({ type: 'date', date: now.toISOString(), style: 'timer', until: end.toISOString(), size, weight: 'bold', design: 'rounded', lineLimit: 1, minimumScaleFactor: 0.5, multilineTextAlignment: 'leading', ...props });
 

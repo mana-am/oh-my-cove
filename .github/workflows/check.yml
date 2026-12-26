@@ -14,3 +14,23 @@ jobs:
         with:
           node-version: 22
       - run: node tools/check.mjs
+
+  # jsDelivr, the mirror Cove falls back to, keeps files for hours: tell it what changed.
+  mirror:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Refresh the mirror
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git diff --name-only "$BEFORE" HEAD -- scripts text > changed.txt || git ls-files scripts text > changed.txt
+          # The list comes last, when the files it names are fresh.
+          echo index.json >> changed.txt
+          xargs -a changed.txt -P 8 -I{} curl -sf -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/{}" || true
+          sleep 5
+          curl -sf -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/index.json"

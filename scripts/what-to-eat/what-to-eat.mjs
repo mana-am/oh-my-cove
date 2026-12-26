@@ -9,19 +9,23 @@ import { context, device, extension, ui } from 'cove';
 const HERE = fileURLToPath(import.meta.url);
 const MENU_FILE = new URL('./menu.txt', import.meta.url), LAST_FILE = new URL('./last.json', import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
-const EXAMPLES = say(
-  ['火锅', '兰州拉面', '黄焖鸡米饭', '麻辣烫', '饺子', '盖浇饭', '螺蛳粉', '寿司', '汉堡', '披萨', '沙县小吃', '烤肉', '酸菜鱼', '炒饭', '沙拉', '自己做饭'],
-  ['Pizza', 'Sushi', 'Tacos', 'Burger', 'Ramen', 'Salad', 'Curry', 'Pasta', 'Dumplings', 'Sandwich', 'Pho', 'Falafel', 'Soup', 'Fried rice', 'Leftovers', 'Cook something new']);
+// Different tables, different dishes: these are not translations of each other.
+const EXAMPLES = [
+  say('火锅', 'Pizza'), say('兰州拉面', 'Sushi'), say('黄焖鸡米饭', 'Tacos'), say('麻辣烫', 'Burger'), say('饺子', 'Ramen'), say('盖浇饭', 'Salad'), say('螺蛳粉', 'Curry'), say('寿司', 'Pasta'), say('汉堡', 'Dumplings'), say('披萨', 'Sandwich'), say('沙县小吃', 'Pho'), say('烤肉', 'Falafel'), say('酸菜鱼', 'Soup'), say('炒饭', 'Fried rice'), say('沙拉', 'Leftovers'), say('自己做饭', 'Cook something new'),
+];
 if (!existsSync(MENU_FILE)) writeFileSync(MENU_FILE, EXAMPLES.join('\n') + '\n');
 const read = () => [...new Set(readFileSync(MENU_FILE, 'utf8').split('\n').map((line) => line.trim().slice(0, 30)).filter(Boolean))];
 let menu = read();
 
 if (context.source !== 'widget') {
-  const answer = await ui.prompt({ title: say('加点什么到菜单里？', 'Add to the menu?'), message: say(`现在有 ${menu.length} 样。想多加几样就用逗号隔开，不加直接点“好”。要删掉哪样，打开 menu.txt 改。`, `There are ${menu.length} ideas now. Separate several with commas, or leave it empty. To take one out, edit menu.txt.`), fields: [{ placeholder: say('比如：煲仔饭，冒菜', 'Such as: Bibimbap, Chili') }] });
+  const answer = await ui.prompt({ title: say('加点什么到菜单里？', 'Add to the menu?'), message: say('现在有 {0} 样。想多加几样就用逗号隔开，不加直接点“好”。要删掉哪样，打开 menu.txt 改。', 'There are {0} ideas now. Separate several with commas, or leave it empty. To take one out, edit menu.txt.', menu.length), fields: [{ placeholder: say('比如：煲仔饭，冒菜', 'Such as: Bibimbap, Chili') }] });
   const added = (answer ?? '').split(/[,，、\n]/).map((dish) => dish.trim()).filter(Boolean);
   if (added.length) { writeFileSync(MENU_FILE, [...menu, ...added].join('\n') + '\n'); menu = read(); }
 }
@@ -53,12 +57,12 @@ await extension.widget.set({
     containerBackground: LOOKS[menu.indexOf(dish) % LOOKS.length] ?? LOOKS[0],
     small: stack('vstack', { alignment: 'leading', spacing: 2, ...fill }, [question, spacer, answer(28), spacer, stack('hstack', {}, [spacer, dice(26)])]),
     medium: stack('vstack', { alignment: 'leading', spacing: 2, ...fill }, [question, spacer, answer(42), spacer, dice(17, true)]),
-    accessoryInline: text(say(`吃${dish}`, `Eat: ${dish}`)),
+    accessoryInline: text(say('吃{0}', 'Eat: {0}', dish)),
     accessoryRectangular: stack('vstack', { alignment: 'leading', spacing: 1, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(say('今天吃', 'Today'), { size: 12 }), text(dish, { size: 20, weight: 'bold', lineLimit: 1, minimumScaleFactor: 0.6 })]),
   },
 });
 if (context.source !== 'widget') {
-  console.log(say(`今天就吃：${dish}`, `Today: ${dish}`));
+  console.log(say('今天就吃：{0}', 'Today: {0}', dish));
   console.log(say('做好了。回到桌面，长按空白处 › 编辑 › 添加小组件 › Cove › “Cove Script”，', 'Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › "Cove Script",'));
   console.log(say('再长按小组件 › 编辑小组件，选 “what-to-eat”。', 'then touch and hold the widget › Edit Widget and choose "what-to-eat".'));
 }

@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Gebeurtenisse wat verby is, verdwyn; laat herinneringe kom eerste, in rooi. Tik op die sirkel om die herinnering ook in die Herinneringe-app te voltooi, sonder om Cove oop te maak. Niks verlaat jou toestel nie.",
+  "name": "Vandag",
+  "summary": "Wat nog vandag oorbly: gebeurtenisse en herinneringe in een lys. Merk ’n herinnering met ’n tik as klaar."
+ },
+ "birthdays": {
+  "about": "Gebruik die verjaarsdae wat in jou kontakte gestoor is; niks word enige plek heen gestuur nie. Die boodskappe dek die volgende tien verjaarsdae, so laat loop die skrip nou en dan weer om lateres by te voeg.",
+  "name": "Verjaarsdae",
+  "summary": "Wie se verjaarsdag volgende is, uit jou kontakte, met ’n boodskap op die dag self."
+ },
+ "breathe": {
+  "about": "Drie bekende ritmes: ’n stadige een om te kalmeer, gelyke dele om te fokus, en 4-7-8 om aan die slaap te raak. Jy kan jou oë toemaak: ’n tik sê vir jou wanneer om te verander. Stop as jy duiselig voel. Dit is vir ontspanning en is nie mediese advies nie.",
+  "name": "Asemhaal",
+  "summary": "Volg die sirkel vir ’n minuut en kalmeer. Die iPhone tik saggies saam.",
+  "usage": [
+   "Laat loop dit en kies ’n ritme.",
+   "Tik Begin en haal saam met die sirkel asem.",
+   "Maak jou oë toe as jy wil; die tikke lei jou."
+  ]
+ },
+ "clean-link": {
+  "about": "Ken die kodes van algemene advertensies en nuusbriewe, en dié van Amazon, X, YouTube, Bilibili, Taobao en ander. Alles wat dit nie ken nie, bly behoue sodat skakels aanhou werk. Werk ook met ’n hele boodskap. Kort skakels (soos b23.tv) word nie oopgemaak nie, so hulle bly soos hulle is.",
+  "name": "Skoon skakel",
+  "summary": "Haal die naspoorkodes uit die skakel wat jy gekopieer het, sodat dit kort en privaat is.",
+  "usage": [
+   "Kopieer ’n skakel, of ’n boodskap met ’n skakel daarin.",
+   "Laat loop hierdie skrip.",
+   "Plak. Die skoon skakel het sy plek ingeneem."
+  ]
+ },
+ "countdown": {
+  "about": "Voeg soveel dae by as wat jy wil. Die naaste een word groot gewys; die medium en groot legstukke lys die ander langsaan. Verjaarsdae en herdenkings begin elke jaar weer, en ’n dag wat verby is, tel op.",
+  "name": "Aftelling",
+  "summary": "Hoeveel dae tot die datums wat vir jou saak maak: reise, eksamens, verjaarsdae."
+ },
+ "daily-poem": {
+  "about": "Reëls deur Shakespeare, Dickinson, Frost, Keats en ander; op ’n toestel in Chinees word klassieke Chinese digkuns in regop kolomme geset. Alles is in poems.js, waar jy jou eie kan byvoeg.",
+  "name": "Daaglikse gedig",
+  "summary": "Twee bekende versreëls op jou Tuisskerm, elke dag nuut."
+ },
+ "daily-word": {
+  "about": "Meer as sestig woorde en frases wat mense regtig sê. Almal kom aan die beurt voordat een herhaal word. Voeg jou eie by in words.js, vir enige taal wat jy leer.",
+  "changes": "Baie meer woorde: 64 Chinese en 235 Engelse woorde, so geen woord keer maande lank terug nie.",
+  "name": "Daaglikse woord",
+  "summary": "Elke dag ’n nuttige Chinese woord, met sy klank, betekenis en ’n sin."
+ },
+ "day-off": {
+  "about": "Kies jou week: Saterdag en Sondag af, net Sondag, of elke tweede Saterdag. In die oggend wys dit vandag, van die middag af môre. Die vakansiedae en inhaalwerksdae kom uit Apple se openbare kalender vir China.",
+  "name": "Dag af?",
+  "summary": "Sien in ’n oogopslag of môre ’n werksdag is, met China se openbare vakansiedae en inhaalwerksdae."
+ },
+ "exchange-rate": {
+  "about": "25 geldeenhede. Die koerse is die Europese Sentrale Bank se daaglikse verwysingskoerse, wat een keer elke werksdag verskyn, so dit is ’n riglyn en nie wat ’n bank jou sal vra nie.",
+  "name": "Wisselkoers",
+  "summary": "Die koers tussen twee geldeenhede wat jy kies, met die laaste 30 dae as ’n lyn."
+ },
+ "expenses": {
+  "about": "Laat loop dit, tik die bedrag in, kies waarvoor dit was: klaar. Tik die legstuk om die volgende een by te voeg. Alles is ’n gewone tabel, expenses.csv, wat Numbers en Excel oopmaak, en dit verlaat nooit jou toestel nie.",
+  "name": "Uitgawes",
+  "summary": "Teken binne sekondes aan wat jy spandeer. Vandag en hierdie maand bly op die Tuisskerm sigbaar."
+ },
+ "focus-timer": {
+  "about": "Kies 25, 45, 60, 15 of 5 minute, en sit dan die iPhone neer: iOS hou aan tel selfs wanneer Cove toe is. Laat loop dit weer om vroeg te stop. Die Sluitskerm-aftelling is vir iPhone; iPad kry die boodskap.",
+  "name": "Fokustydhouer",
+  "summary": "’n Aftelling op die Sluitskerm en in die Dynamic Island, met ’n boodskap aan die einde.",
+  "usage": [
+   "Laat loop dit en kies hoe lank.",
+   "Sluit die iPhone of gebruik ’n ander app. Die tyd bly sigbaar.",
+   "Laat loop dit weer om vroeg te stop."
+  ]
+ },
+ "format-json": {
+  "about": "Netjies, met name in volgorde, of op een reël. Dit waarsku jou voordat lang syfers, soos sekere ID’s, sou verander. Geen webwerf sien jou data nie.",
+  "name": "Formateer JSON",
+  "summary": "Kontroleer die JSON wat jy gekopieer het, rangskik dit netjies en wys waar ’n fout is.",
+  "usage": [
+   "Kopieer ’n stukkie JSON.",
+   "Laat loop hierdie skrip en kies ’n uitleg.",
+   "Plak die resultaat."
+  ]
+ },
+ "game-2048": {
+  "about": "Volskerm, met ’n tik wat jy kan voel. Jou spel word gestoor wanneer jy dit toemaak, en jy kan een skuif terugneem. Dit is ’n enkele leesbare lêer, so dit is ’n goeie plek om te begin as jy jou eie speletjie wil maak. Gebaseer op die idee deur Gabriele Cirulli; hierdie weergawe is van nuuts af geskryf.",
+  "name": "2048",
+  "summary": "Die klassieke speletjie: skuif, tel op, bereik 2048. Jou spel wag vir jou.",
+  "usage": [
+   "Laat loop dit en skuif in enige rigting.",
+   "Gelyke getalle tel op wanneer hulle ontmoet.",
+   "Gebruik Ontdoen wanneer ’n skuif verkeerd loop."
+  ]
+ },
+ "github-graph": {
+  "about": "Werk vir enige openbare GitHub-profiel, joune of iemand anders s’n. Dit lees dieselfde grafiek wat die profielbladsy wys, so privaat bydraes tel net wanneer die profiel dit wys.",
+  "name": "GitHub-grafiek",
+  "summary": "Jou groen blokkies en jou reeks op die Tuisskerm. Geen aanmelding nodig nie."
+ },
+ "habits": {
+  "about": "Tik op ’n sirkel om af te merk, tik weer om dit terug te neem; Cove maak nie oop nie. Die medium legstuk wys die laaste sewe dae en die reeks van elke gewoonte. Jou rekords bly in habits.json op hierdie toestel.",
+  "name": "Gewoontes",
+  "summary": "Merk tot vier gewoontes op die Tuisskerm af en hou die reeks aan die gang."
+ },
+ "hacker-news": {
+  "about": "Stories word volgens punte gerangskik. In die medium en groot legstukke maak elke reël sy eie storie oop; die klein een maak die topstorie oop.",
+  "name": "Hacker News",
+  "summary": "Die stories wat nou op die voorblad is. Tik een om dit te lees."
+ },
+ "lunar-calendar": {
+  "about": "Alles word op jou toestel uitgewerk, so dit het geen internet nodig nie. Die groot legstuk wys die hele maand met elke dag se maandatum.",
+  "name": "Maankalender",
+  "summary": "Vandag in die Chinese kalender, met sonterme en tradisionele feeste."
+ },
+ "make-sticker": {
+  "about": "Werk die beste met een duidelike onderwerp. Vyf soorte rande, en die agtergrond is regtig deursigtig. Die uitsnywerk word deur jou iPhone gedoen, so die foto verlaat dit nooit. Alle plakkers word in Cove SDK/Stickers gestoor.",
+  "name": "Foto-plakker",
+  "summary": "Sny jou troeteldier, vriend of middagete uit en gee dit ’n plakker se wit rand.",
+  "usage": [
+   "Laat loop dit en kies ’n kleur vir die rand.",
+   "Kies ’n foto of neem een.",
+   "Kopieer die plakker en plak dit in ’n klets."
+  ]
+ },
+ "moon-phase": {
+  "about": "Die fase word op jou toestel vanaf die datum uitgewerk, so dit het geen internet nodig nie. Dit word geteken soos vanaf die noordelike halfrond gesien. Die groot legstuk wys ook die volgende sewe nagte.",
+  "name": "Maanfase",
+  "summary": "Vanaand se maan, geteken soos dit lyk, en die datum van die volgende volmaan."
+ },
+ "morning-brief": {
+  "about": "Sê nee vir enige toestemming en daardie deel word eenvoudig uitgelaat. Dit herinner jou aan ’n sambreel of ’n baadjie wanneer jy een nodig het. Vra Siri of ’n Kortpaaie-outomatisering om dit by jou wekker te laat loop. Weer kom van Apple Weer.",
+  "name": "Oggendopsomming",
+  "summary": "Lees vir jou die weer, vandag se gebeurtenisse en wat voorlê, terwyl jy regmaak.",
+  "usage": [
+   "Laat loop dit en laat toe waaroor jy wil hoor.",
+   "Luister. Die teks is ook in die terminaal.",
+   "Om dit elke oggend te hoor, voeg ’n Kortpaaie-outomatisering by wat hierdie skrip laat loop."
+  ]
+ },
+ "network-status": {
+  "about": "Wys jou openbare IP-adres, sy streek, die reaksietyd, en of ChatGPT, Claude, Google, YouTube en GitHub antwoord. Jy kan die lys boaan die skrip verander. “Bereikbaar” beteken die bediener het geantwoord, nie dat jou rekening dit mag gebruik nie.",
+  "name": "Netwerkstatus",
+  "summary": "Jou openbare IP, sy streek, die reaksietyd, en of ChatGPT, YouTube, GitHub en ander bereik kan word. Tik om weer te toets."
+ },
+ "off-work": {
+  "about": "Tel Maandag tot Vrydag; verander WORKDAYS boaan widget.js as joune anders is. As jy jou maandelikse betaling invoer, word dit deur 21,75 werksdae gedeel. Jou ure en betaling bly in settings.json op hierdie toestel.",
+  "name": "Huis toe",
+  "summary": "’n Aftelling na die einde van jou werksdag."
+ },
+ "password": {
+  "about": "Langes met tekens, gewone letters en syfers, ses woorde wat jy kan onthou, of ses syfers vir ’n slot. Letters wat eenders lyk, word uitgelaat. Dit gebruik die toestel se bron van toevalligheid vir geheime, en die wagwoord word nie na ’n lêer of na die terminaal geskryf nie.",
+  "name": "Wagwoord",
+  "summary": "Skep ’n sterk wagwoord, kopieer dit en vergeet dit.",
+  "usage": [
+   "Laat loop dit en kies ’n soort.",
+   "Tik Nog een totdat jy daarvan hou, en dan Kopieer.",
+   "Plak dit en stoor dit in die Wagwoorde-app."
+  ]
+ },
+ "photo-text": {
+  "about": "Neem die prentjie wat jy pas gekopieer het, een uit jou foto’s, of ’n nuwe een. Jy kies die foto self, so dit vra nie vir jou hele biblioteek nie. Reëls van Chinees wat deur die bladsy gebreek is, kan voor kopiëring saamgevoeg word.",
+  "name": "Teks uit ’n foto",
+  "summary": "Lees die teks in ’n foto of skermskoot en kopieer dit. Die prentjie bly op jou toestel.",
+  "usage": [
+   "Laat loop hierdie skrip en kies ’n prentjie.",
+   "Kontroleer die teks wat dit gekry het.",
+   "Tik Kopieer of Deel."
+  ]
+ },
+ "qr-code": {
+  "about": "Die kode word op jou toestel gemaak deur qr.js, wat jy kan lees; geen webwerf is betrokke nie, so jou Wi-Fi-wagwoord bly by jou. Dit hou tot ongeveer 660 letters. Die prentjie is swart op wit en skerp genoeg om te druk.",
+  "name": "QR-kode",
+  "summary": "Verander ’n skakel, teks of jou Wi-Fi in ’n QR-kode om te stoor of te deel.",
+  "usage": [
+   "Laat loop dit en kies ’n skakel, teks of Wi-Fi.",
+   "Kontroleer die kode op die skerm.",
+   "Stoor dit in Foto’s of deel dit."
+  ]
+ },
+ "repo-stars": {
+  "about": "Enige openbare bewaarplek, sonder om aan te meld. Tik die legstuk om die bewaarplek oop te maak. Die telling van oop kwessies sluit trekversoeke in, soos GitHub dit tel.",
+  "name": "Bewaarplek-sterre",
+  "summary": "Die sterre, vurke en oop kwessies van ’n GitHub-bewaarplek op jou Tuisskerm."
+ },
+ "scan-pdf": {
+  "about": "Gebruik die skandeerder wat in iOS ingebou is: dit vind die rande en maak die bladsy vanself reguit. Geen watermerk nie, geen bladsylimiet om voor te betaal nie, en niks verlaat jou toestel nie. Die lêers word in oh-my-cove/scan-pdf/scans gestoor.",
+  "name": "Skandeer na PDF",
+  "summary": "Skandeer kontrakte, kwitansies en notas met die kamera in een PDF.",
+  "usage": [
+   "Laat loop dit en hou die kamera oor die bladsy.",
+   "Skandeer soveel bladsye as wat jy wil en tik dan Stoor.",
+   "Gee die lêer 'n naam en deel dit."
+  ]
+ },
+ "site-monitor": {
+  "about": "Probeer twee keer voordat dit sê 'n webwerf is af, en blameer nie jou webwerwe wanneer jou eie foon vanlyn is nie (dit vra apple.com om seker te maak). iOS besluit wanneer die toets hardloop, so dit kan laat wees: gebruik dit saam met 'n regte moniteringsdiens. Behalwe apple.com koppel dit net aan die adresse wat jy invoer.",
+  "name": "Webwerfmonitor",
+  "summary": "Hou tot vyf webwerwe dop en stuur 'n boodskap wanneer een afgaan."
+ },
+ "steps": {
+  "about": "Lees net jou treë uit die Gesondheid-app, en dit bly op jou toestel. Kies 'n doelwit van 5 000 tot 15 000. Terwyl die iPhone gesluit is, hou iOS Gesondheid toe, so die syfer haal in nadat jy dit oopsluit.",
+  "name": "Treë",
+  "summary": "Vandag se treë, hoe ver jy van jou doelwit is en die laaste sewe dae."
+ },
+ "summarize": {
+  "about": "Een sin, drie punte, 'n eenvoudige verduideliking of 'n antwoord op 'n boodskap. Dit gebruik Apple se model op jou toestel: gratis, privaat en vanlyn. Dit is 'n klein model, so kontroleer feite wat saak maak. Benodig iOS 26 op 'n iPhone of iPad met Apple Intelligence aangeskakel.",
+  "name": "Som op",
+  "summary": "Maak die lang teks wat jy gekopieer het kort met die privaat KI op jou iPhone.",
+  "usage": [
+   "Kopieer 'n artikel of 'n lang boodskap.",
+   "Hardloop dit en kies wat jy wil hê.",
+   "Lees die resultaat en kopieer dit."
+  ]
+ },
+ "sun-times": {
+  "about": "Die goue uur is die tyd in die aand wanneer die son laag sit en die lig warm is; die legstuk wys wanneer dit begin. Alles word op jou toestel uitgewerk. Hardloop die skrip weer nadat jy gereis het.",
+  "name": "Sonsopkoms en -ondergang",
+  "summary": "Wanneer die son opkom en sak waar jy is, en wanneer die lig goud is vir foto's."
+ },
+ "translate": {
+  "about": "Gebruik die vertaling wat in iOS 26 ingebou is, so dit is privaat en werk op 'n vliegtuig sodra die tale afgelaai is. Teks in jou eie taal kan na elf ander tale omgeskakel word.",
+  "name": "Vertaal",
+  "summary": "Vertaal die teks wat jy gekopieer het op jou toestel en kopieer die resultaat.",
+  "usage": [
+   "Kopieer 'n bietjie teks.",
+   "Hardloop hierdie skrip.",
+   "Lees die vertaling, of plak dit iewers."
+  ]
+ },
+ "voice-note": {
+  "about": "Jy kan die teks regmaak voordat dit gebêre word. Die notas is gewone teks in notes.md, en die laaste een word gekopieer sodat jy dit dadelik kan plak. iOS kan die klank na Apple stuur om dit te herken; die skrip hou geen opname nie.",
+  "name": "Stemnota",
+  "summary": "Sê dit en dit word neergeskryf, met die tyd by. Ideaal vir idees op pad.",
+  "usage": [
+   "Hardloop dit en praat.",
+   "Pouseer vir twee sekondes om klaar te maak.",
+   "Maak die teks reg indien nodig en tik dan Hou."
+  ]
+ },
+ "water": {
+  "about": "Kies 'n doelwit van 4 tot 12 glase. Die plus- en minusknoppies werk op die Tuisskerm sonder om Cove oop te maak. Daar is ook 'n ring vir die Sluitskerm.",
+  "name": "Water",
+  "summary": "Tel die glase wat jy drink met 'n tik op die legstuk. Begin elke dag oor."
+ },
+ "weather": {
+  "about": "Jou ligging word een keer gevra, afgerond tot omtrent 'n kilometer en op hierdie toestel gehou. Dit gaan net na Apple om die weer en die pleknaam op te soek. Hardloop die skrip weer wanneer jy in 'n ander stad is.",
+  "name": "Weer",
+  "summary": "Die weer waar jy is en die volgende ses dae, van Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Begin met 16 idees; voeg jou gunstelingplekke by wanneer jy dit hardloop, of wysig menu.txt. Die dobbelsteen werk op die Tuisskerm sonder om Cove oop te maak, en gee nooit dieselfde antwoord twee keer in 'n ry nie. Dit besluit net so goed oor ander dinge.",
+  "name": "Wat om te eet",
+  "summary": "Kan jy nie besluit nie? Tik op die dobbelsteen en dit besluit vir jou."
+ },
+ "white-noise": {
+  "about": "Ses klanke, elk met sy eie volume. Die afteller doof stadig uit in plaas daarvan om skielik te stop. Die klanke word deur die skrip gemaak terwyl jy luister, so niks word afgelaai nie en dit herhaal nooit op 'n duidelike manier nie. Hou die bladsy oop terwyl jy luister.",
+  "name": "Witruis",
+  "summary": "Reën, branders, wind en 'n vuur om by te werk of te slaap. Meng dit en stel 'n afteller.",
+  "usage": [
+   "Hardloop dit en tik op 'n klank. Tik op nog om dit te meng.",
+   "Skuif die glyer vir hoe hard elke klank is.",
+   "Kies 'n afteller om dit vanself te laat uitdoof."
+  ]
+ },
+ "world-clock": {
+  "about": "Handig voordat jy iemand ver weg bel. 24 stede om van te kies, en jy kan nog byvoeg boaan world-clock.mjs. Somertyd word outomaties hanteer.",
+  "name": "Wêreldklok",
+  "summary": "Die tyd in tot vier stede, en of dit dag of nag daar is."
+ },
+ "year-progress": {
+  "about": "Die helder kolletjies is die dae wat verby is, die oranje een is vandag. Dit skuif vanself om middernag aan. Daar is ook 'n ring vir die Sluitskerm.",
+  "name": "Jaarvordering",
+  "summary": "'n Kolletjie vir elke dag van die jaar, sodat jy kan sien hoeveel oor is."
+ }
+}

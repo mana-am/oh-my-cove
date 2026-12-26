@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// daily-poem.mjs puts two lines above this code: POEMS (the lines) and CHINESE (the language).
+// daily-poem.mjs puts two lines above this code: POEMS (the lines) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -24,17 +24,17 @@ function poemOf(date) {
 
 function layout(date, family) {
   const { lines: [first, second, author, title], look } = poemOf(date);
-  if (family === 'accessoryInline') return { node: text(CHINESE ? `${first}，${second}` : first) };
+  if (family === 'accessoryInline') return { node: text(LANGUAGE.chinese ? `${first}，${second}` : first) };
   if (family === 'accessoryCircular') return { node: stack('zstack', {}, [{ type: 'accessoryWidgetBackground' }, symbol('text.quote', 20)]) };
   if (family === 'accessoryRectangular') return { node: stack('vstack', { alignment: 'leading', spacing: 2, maxWidth: 'infinity', frameAlignment: 'leading' }, [first, second].map((line) => text(line, { size: 14, weight: 'medium', design: 'serif', lineLimit: 1, minimumScaleFactor: 0.6 }))) };
   const line = (value, size, limit) => text(value, { size, weight: 'medium', design: 'serif', color: look.ink, lineLimit: limit, minimumScaleFactor: 0.6 });
   const source = stack('hstack', { spacing: 5 }, [
     text(author, { size: 11, weight: 'semibold', color: look.seal, lineLimit: 1, minimumScaleFactor: 0.7 }),
-    family !== 'small' && text(CHINESE ? `《${title}》` : title, { size: 11, color: look.ink, opacity: 0.6, lineLimit: 1 }),
+    family !== 'small' && text(LANGUAGE.chinese ? `《${title}》` : title, { size: 11, color: look.ink, opacity: 0.6, lineLimit: 1 }),
   ]);
 
   // Chinese is set in upright columns, read from right to left, as in old books.
-  const upright = CHINESE && family !== 'large';
+  const upright = LANGUAGE.chinese && family !== 'large';
   if (upright) {
     const longest = Math.max(first.length, second.length);
     const most = family === 'small' ? 6 : 7;

@@ -7,9 +7,12 @@ import { device, extension, ui } from 'cove';
 const SETTINGS_FILE = new URL('./settings.json', import.meta.url);
 const widgetCode = readFileSync(new URL('./widget.js', import.meta.url), 'utf8');
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 let days = [];
 try { days = JSON.parse(readFileSync(SETTINGS_FILE, 'utf8')).days ?? []; } catch {}
@@ -33,14 +36,14 @@ if (!days.length) {
 } else {
   const choice = await ui.pickFromList({
     title: say('倒数日', 'Countdown'),
-    items: [{ title: say('添加一个日子', 'Add a Day'), image: 'plus' }, ...days.map((day) => ({ title: day.name, subtitle: say(`${day.date} · 点一下删除`, `${day.date} · tap to remove`), image: 'trash' }))],
+    items: [{ title: say('添加一个日子', 'Add a Day'), image: 'plus' }, ...days.map((day) => ({ title: day.name, subtitle: say('{0} · 点一下删除', '{0} · tap to remove', day.date), image: 'trash' }))],
   });
   if (choice === 0) await add();
   else if (choice !== null) days.splice(choice - 1, 1);
 }
 
 writeFileSync(SETTINGS_FILE, JSON.stringify({ days }, null, 2) + '\n');
-await extension.widget.setModule({ id: 'countdown', code: `const DAYS = ${JSON.stringify(days)};\nconst CHINESE = ${chinese};\n${widgetCode}` });
+await extension.widget.setModule({ id: 'countdown', code: `const DAYS = ${JSON.stringify(days)};\nconst LANGUAGE = ${JSON.stringify({ tag, chinese, texts })};\n${widgetCode}` });
 for (const day of days) console.log(`${day.date}  ${day.name}`);
 
 console.log(say('做好了。回到桌面，长按空白处 › 编辑 › 添加小组件 › Cove › “Cove Script”，', 'Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › "Cove Script",'));

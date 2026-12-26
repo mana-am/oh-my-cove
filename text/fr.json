@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Les événements terminés disparaissent ; les rappels en retard s’affichent en premier, en rouge. Touchez le cercle pour terminer le rappel, y compris dans l’app Rappels, sans ouvrir Cove. Rien ne quitte votre appareil.",
+  "name": "Aujourd’hui",
+  "summary": "Ce qu’il reste de votre journée : événements et rappels dus réunis dans une seule liste. Terminez un rappel d’un simple geste."
+ },
+ "birthdays": {
+  "about": "Utilise les anniversaires enregistrés dans vos contacts ; aucune donnée n’est envoyée. Les messages couvrent les dix prochains anniversaires : relancez le script de temps en temps pour ajouter les suivants.",
+  "name": "Anniversaires",
+  "summary": "Les prochains anniversaires de vos contacts, avec un message le jour même."
+ },
+ "breathe": {
+  "about": "Trois rythmes reconnus : une respiration lente pour se détendre, un rythme régulier pour se concentrer et le 4-7-8 pour s’endormir. Vous pouvez fermer les yeux : une légère vibration vous indique quand changer de phase. Arrêtez si vous ressentez des vertiges. Cet outil est destiné à la relaxation et ne remplace pas un avis médical.",
+  "name": "Respiration",
+  "summary": "Suivez le cercle pendant une minute pour vous calmer. Votre iPhone vibre en rythme.",
+  "usage": [
+   "Lancez le script et choisissez un rythme.",
+   "Touchez Démarrer et respirez en suivant le cercle.",
+   "Fermez les yeux si vous le souhaitez ; les vibrations vous guident."
+  ]
+ },
+ "clean-link": {
+  "about": "Reconnaît les traceurs des publicités et newsletters courantes, ainsi que ceux d’Amazon, X, YouTube, Bilibili, Taobao et d’autres. Tout ce qui n’est pas reconnu reste intact pour que les liens continuent de fonctionner. Fonctionne aussi avec un message entier. Les liens courts (comme b23.tv) ne sont pas ouverts et restent donc inchangés.",
+  "name": "Nettoyer le lien",
+  "summary": "Supprime les codes de suivi du lien que vous avez copié pour le rendre plus court et plus privé.",
+  "usage": [
+   "Copiez un lien ou un message contenant un lien.",
+   "Lancez ce script.",
+   "Collez : le lien nettoyé a pris sa place."
+  ]
+ },
+ "countdown": {
+  "about": "Ajoutez autant de dates que vous le souhaitez. La plus proche s’affiche en grand ; les widgets moyen et grand listent les autres à côté. Les anniversaires recommencent chaque année, et une date passée compte les jours écoulés.",
+  "name": "Compte à rebours",
+  "summary": "Le nombre de jours restants avant les dates qui comptent pour vous : voyages, examens, anniversaires."
+ },
+ "daily-poem": {
+  "about": "Des vers de Shakespeare, Dickinson, Frost, Keats et d’autres ; sur un appareil en chinois, des poèmes classiques chinois disposés en colonnes verticales. Tout se trouve dans poems.js, où vous pouvez ajouter les vôtres.",
+  "name": "Poème du jour",
+  "summary": "Deux vers célèbres sur votre écran d’accueil, différents chaque jour."
+ },
+ "daily-word": {
+  "about": "Plus de soixante mots et expressions vraiment utilisés au quotidien. Ils défilent tous avant qu’un mot ne revienne. Ajoutez les vôtres dans words.js, pour n’importe quelle langue que vous apprenez.",
+  "changes": "Beaucoup plus de mots : 64 en chinois et 235 en anglais, pour qu’aucun ne se répète avant des mois.",
+  "name": "Mot du jour",
+  "summary": "Un mot chinois utile chaque jour, avec sa prononciation, sa définition et une phrase d’exemple."
+ },
+ "day-off": {
+  "about": "Choisissez votre semaine : samedi et dimanche de repos, dimanche uniquement, ou un samedi sur deux. Le matin, il affiche aujourd’hui ; à partir de midi, demain. Les jours fériés et les rattrapages proviennent du calendrier public d’Apple pour la Chine.",
+  "name": "Jour de repos ?",
+  "summary": "Voyez en un coup d’œil si demain est un jour travaillé, avec les jours fériés et jours de rattrapage en Chine."
+ },
+ "exchange-rate": {
+  "about": "25 devises disponibles. Les taux correspondent aux taux de référence quotidiens de la Banque centrale européenne, publiés chaque jour ouvré : ils servent d’indication et peuvent différer de ceux facturés par votre banque.",
+  "name": "Taux de change",
+  "summary": "Le taux entre deux devises de votre choix, avec la courbe des 30 derniers jours."
+ },
+ "expenses": {
+  "about": "Lancez le script, saisissez le montant, choisissez la catégorie : c’est fait. Touchez le widget pour ajouter la dépense suivante. Tout est enregistré dans un simple tableau, expenses.csv, lisible avec Numbers et Excel, et qui ne quitte jamais votre appareil.",
+  "name": "Dépenses",
+  "summary": "Notez vos dépenses en quelques secondes. Les totaux du jour et du mois restent visibles sur l’écran d’accueil."
+ },
+ "focus-timer": {
+  "about": "Choisissez 25, 45, 60, 15 ou 5 minutes, puis posez votre iPhone : iOS continue de décompter même lorsque Cove est fermé. Relancez le script pour l’arrêter plus tôt. Le compte à rebours sur l’écran verrouillé est réservé à l’iPhone ; l’iPad reçoit une notification.",
+  "name": "Minuteur focus",
+  "summary": "Un compte à rebours sur l’écran verrouillé et dans la Dynamic Island, avec un message à la fin.",
+  "usage": [
+   "Lancez le script et choisissez la durée.",
+   "Verrouillez l’iPhone ou utilisez une autre app : le temps reste affiché.",
+   "Relancez le script pour l’arrêter plus tôt."
+  ]
+ },
+ "format-json": {
+  "about": "Propre, avec les clés triées par ordre alphabétique ou sur une seule ligne. Il vous prévient avant que des nombres trop longs (comme certains identifiants) ne soient modifiés. Aucun site web ne voit vos données.",
+  "name": "Formater JSON",
+  "summary": "Vérifie le JSON que vous avez copié, le met en forme proprement et indique où se trouve une éventuelle erreur.",
+  "usage": [
+   "Copiez du JSON.",
+   "Lancez ce script et choisissez un format.",
+   "Collez le résultat."
+  ]
+ },
+ "game-2048": {
+  "about": "En plein écran, avec un retour haptique à chaque fusion. Votre partie est sauvegardée quand vous fermez le jeu et vous pouvez annuler le dernier coup. Tout tient dans un seul fichier lisible : une bonne base si vous voulez créer votre propre jeu. D’après l’idée de Gabriele Cirulli, cette version est écrite entièrement de zéro.",
+  "name": "2048",
+  "summary": "Le grand classique : glissez, additionnez et atteignez 2048. Votre partie vous attend.",
+  "usage": [
+   "Lancez le script et glissez dans n’importe quelle direction.",
+   "Les nombres identiques s’additionnent lorsqu’ils se rencontrent.",
+   "Utilisez Annuler en cas de mauvais coup."
+  ]
+ },
+ "github-graph": {
+  "about": "Fonctionne avec n’importe quel profil GitHub public, le vôtre ou celui de quelqu’un d’autre. Il lit le même graphique que la page du profil : les contributions privées ne sont comptées que si elles y sont affichées.",
+  "name": "Graphique GitHub",
+  "summary": "Vos carrés verts et votre série sur l’écran d’accueil. Aucune connexion requise."
+ },
+ "habits": {
+  "about": "Touchez un cercle pour cocher, touchez à nouveau pour annuler, sans ouvrir Cove. Le widget moyen affiche les sept derniers jours et la série de chaque habitude. Vos données restent dans habits.json sur cet appareil.",
+  "name": "Habitudes",
+  "summary": "Cochez jusqu’à quatre habitudes depuis l’écran d’accueil et entretenez votre série."
+ },
+ "hacker-news": {
+  "about": "Les articles sont classés par points. Dans les widgets moyen et grand, chaque ligne ouvre son propre article ; le petit ouvre celui qui est en tête.",
+  "name": "Hacker News",
+  "summary": "Les articles actuellement en une. Touchez-en un pour le lire."
+ },
+ "lunar-calendar": {
+  "about": "Tout est calculé sur votre appareil, aucune connexion Internet n’est nécessaire. Le grand widget affiche tout le mois avec la date lunaire de chaque jour.",
+  "name": "Calendrier lunaire",
+  "summary": "La date du jour dans le calendrier chinois, avec les termes solaires et les fêtes traditionnelles."
+ },
+ "make-sticker": {
+  "about": "Fonctionne mieux avec un sujet unique et bien dégagé. Cinq types de contours, avec un fond réellement transparent. Le détourage est effectué par votre iPhone : la photo ne le quitte jamais. Tous les autocollants sont enregistrés dans Cove SDK/Stickers.",
+  "name": "Autocollant photo",
+  "summary": "Détoure votre animal, un ami ou votre repas et ajoute un contour blanc façon autocollant.",
+  "usage": [
+   "Lancez le script et choisissez la couleur du contour.",
+   "Choisissez une photo ou prenez-en une.",
+   "Copiez l’autocollant et collez-le dans une conversation."
+  ]
+ },
+ "moon-phase": {
+  "about": "La phase est calculée sur votre appareil à partir de la date, sans connexion Internet. Elle est dessinée telle qu’elle est vue depuis l’hémisphère nord. Le grand widget affiche aussi les sept prochaines nuits.",
+  "name": "Phase lunaire",
+  "summary": "La lune de ce soir, dessinée telle qu’elle apparaît, et la date de la prochaine pleine lune."
+ },
+ "morning-brief": {
+  "about": "Refusez une autorisation et cette partie sera simplement ignorée. Il vous rappelle de prendre un parapluie ou une veste si nécessaire. Demandez à Siri ou à une automatisation Raccourcis de le lancer à votre réveil. Météo fournie par Apple Weather.",
+  "name": "Brief matinal",
+  "summary": "Vous lit la météo, vos événements du jour et vos rappels pendant que vous vous préparez.",
+  "usage": [
+   "Lancez le script et autorisez les éléments que vous voulez entendre.",
+   "Écoutez. Le texte s’affiche aussi dans le terminal.",
+   "Pour l’entendre chaque matin, ajoutez une automatisation Raccourcis qui lance ce script."
+  ]
+ },
+ "network-status": {
+  "about": "Affiche votre adresse IP publique, sa région, le temps de réponse, et si ChatGPT, Claude, Google, YouTube et GitHub répondent. Vous pouvez modifier la liste en haut du script. « Accessible » signifie que le serveur a répondu, pas que votre compte est autorisé à l’utiliser.",
+  "name": "État du réseau",
+  "summary": "Votre IP publique, sa région, le temps de réponse, et l’accessibilité de ChatGPT, YouTube, GitHub et autres. Touchez pour revérifier."
+ },
+ "off-work": {
+  "about": "Compte du lundi au vendredi ; modifiez WORKDAYS en haut de widget.js si vos jours travaillés sont différents. Si vous saisissez votre salaire mensuel, il est divisé par 21,75 jours ouvrés. Vos horaires et votre salaire restent dans settings.json sur cet appareil.",
+  "name": "Fin de journée",
+  "summary": "Un compte à rebours jusqu’à la fin de votre journée de travail."
+ },
+ "password": {
+  "about": "Mots de passe longs avec symboles, lettres et chiffres simples, six mots faciles à retenir ou six chiffres pour un code. Les caractères qui se ressemblent sont exclus. Utilise le générateur aléatoire sécurisé de l’appareil : le mot de passe n’est écrit ni dans un fichier ni dans le terminal.",
+  "name": "Mot de passe",
+  "summary": "Génère un mot de passe robuste, le copie et l’oublie aussitôt.",
+  "usage": [
+   "Lancez le script et choisissez un type.",
+   "Touchez Autre jusqu’à ce qu’il vous convienne, puis Copier.",
+   "Collez-le et enregistrez-le dans l’app Mots de passe."
+  ]
+ },
+ "photo-text": {
+  "about": "Prend l’image que vous venez de copier, une image de vos photos ou une nouvelle photo. Vous choisissez vous-même l’image : le script ne demande pas l’accès à toute votre photothèque. Les lignes de chinois coupées par la mise en page peuvent être réunies avant la copie.",
+  "name": "Texte depuis une photo",
+  "summary": "Lit le texte d’une photo ou d’une capture d’écran et le copie. L’image reste sur votre appareil.",
+  "usage": [
+   "Lancez ce script et choisissez une image.",
+   "Vérifiez le texte détecté.",
+   "Touchez Copier ou Partager."
+  ]
+ },
+ "qr-code": {
+  "about": "Le code est généré sur votre appareil par qr.js, que vous pouvez inspecter ; aucun site web n’est utilisé, votre mot de passe Wi-Fi reste donc chez vous. Il peut contenir jusqu’à environ 660 caractères. L’image est en noir sur blanc et assez nette pour être imprimée.",
+  "name": "Code QR",
+  "summary": "Transforme un lien, du texte ou votre Wi-Fi en code QR à enregistrer ou partager.",
+  "usage": [
+   "Lancez le script et choisissez un lien, du texte ou le Wi-Fi.",
+   "Vérifiez le code à l’écran.",
+   "Enregistrez-le dans Photos ou partagez-le."
+  ]
+ },
+ "repo-stars": {
+  "about": "Fonctionne avec n’importe quel dépôt public, sans connexion. Touchez le widget pour ouvrir le dépôt. Le nombre de problèmes ouverts inclut les pull requests, comme sur GitHub.",
+  "name": "Étoiles GitHub",
+  "summary": "Les étoiles, forks et problèmes ouverts d’un dépôt GitHub sur votre écran d’accueil."
+ },
+ "scan-pdf": {
+  "about": "Utilise le scanner intégré à iOS : il détecte automatiquement les bords et redresse la page. Sans filigrane, sans limite de pages payante, et rien ne quitte votre appareil. Les fichiers sont enregistrés dans oh-my-cove/scan-pdf/scans.",
+  "name": "Scanner en PDF",
+  "summary": "Numérisez contrats, reçus et notes avec l’appareil photo dans un seul PDF.",
+  "usage": [
+   "Lancez le script et placez l’appareil photo au-dessus de la page.",
+   "Numérisez autant de pages que vous voulez, puis touchez Enregistrer.",
+   "Donnez un nom au fichier et partagez-le."
+  ]
+ },
+ "site-monitor": {
+  "about": "Fait deux tentatives avant d’indiquer qu’un site est inaccessible, et n’accuse pas vos sites lorsque votre téléphone est hors ligne (il interroge apple.com pour le vérifier). iOS décide du moment où la vérification a lieu, elle peut donc avoir du retard : utilisez-le en complément d’un véritable service de surveillance. En dehors d’apple.com, il ne se connecte qu’aux adresses que vous saisissez.",
+  "name": "Suivi de sites",
+  "summary": "Surveille jusqu’à cinq sites web et vous envoie un message si l’un d’eux tombe en panne."
+ },
+ "steps": {
+  "about": "Lit uniquement vos pas dans l’app Santé, et ils restent sur votre appareil. Choisissez un objectif entre 5 000 et 15 000. Lorsque l’iPhone est verrouillé, iOS garde Santé fermé, le chiffre se met donc à jour après déverrouillage.",
+  "name": "Pas",
+  "summary": "Vos pas du jour, l’écart avec votre objectif et les sept derniers jours."
+ },
+ "summarize": {
+  "about": "En une phrase, en trois points, avec une explication simple ou sous forme de réponse à un message. Utilise le modèle d’Apple sur votre appareil : gratuit, privé et hors ligne. C’est un petit modèle, vérifiez donc les faits importants. Nécessite iOS 26 sur un iPhone ou un iPad avec Apple Intelligence activé.",
+  "name": "Résumer",
+  "summary": "Raccourcit le long texte que vous avez copié, grâce à l’IA privée de votre iPhone.",
+  "usage": [
+   "Copiez un article ou un long message.",
+   "Exécutez ce script et choisissez ce que vous voulez.",
+   "Lisez le résultat et copiez-le."
+  ]
+ },
+ "sun-times": {
+  "about": "L’heure dorée est ce moment en fin de journée où le soleil est bas et la lumière chaude ; le widget indique quand elle commence. Tout est calculé sur votre appareil. Relancez le script après un voyage.",
+  "name": "Lever et coucher du soleil",
+  "summary": "Les heures de lever et de coucher du soleil là où vous êtes, et le moment de la lumière dorée pour vos photos."
+ },
+ "translate": {
+  "about": "Utilise la traduction intégrée à iOS 26 : elle reste privée et fonctionne même en avion une fois les langues téléchargées. Le texte dans votre langue peut être traduit en onze autres langues.",
+  "name": "Traduire",
+  "summary": "Traduit le texte que vous avez copié sur votre appareil et copie le résultat.",
+  "usage": [
+   "Copiez un texte.",
+   "Exécutez ce script.",
+   "Lisez la traduction ou collez-la ailleurs."
+  ]
+ },
+ "voice-note": {
+  "about": "Vous pouvez corriger le texte avant de le garder. Les notes sont en texte brut dans notes.md, et la dernière est copiée pour que vous puissiez la coller tout de suite. iOS peut envoyer l’audio à Apple pour le reconnaître ; le script ne conserve aucun enregistrement.",
+  "name": "Note vocale",
+  "summary": "Dites-le et c’est écrit, avec l’heure. Pratique pour les idées en déplacement.",
+  "usage": [
+   "Exécutez-le et parlez.",
+   "Faites une pause de deux secondes pour terminer.",
+   "Corrigez le texte si besoin, puis touchez Garder."
+  ]
+ },
+ "water": {
+  "about": "Choisissez un objectif de 4 à 12 verres. Les boutons plus et moins fonctionnent sur l’Écran d’accueil sans ouvrir Cove. Un anneau est aussi disponible pour l’Écran verrouillé.",
+  "name": "Eau",
+  "summary": "Comptez vos verres d’eau d’un simple toucher sur le widget. Repart à zéro chaque jour."
+ },
+ "weather": {
+  "about": "Votre position est demandée une seule fois, arrondie à environ un kilomètre et conservée sur cet appareil. Elle est envoyée uniquement à Apple pour obtenir la météo et le nom du lieu. Relancez le script quand vous êtes dans une autre ville.",
+  "name": "Météo",
+  "summary": "La météo où vous êtes et pour les six prochains jours, grâce à Météo Apple."
+ },
+ "what-to-eat": {
+  "about": "Commence avec 16 idées ; ajoutez vos endroits préférés à l’exécution ou modifiez menu.txt. Le dé fonctionne sur l’Écran d’accueil sans ouvrir Cove et ne donne jamais deux fois de suite la même réponse. Il aide aussi bien à décider d’autres choses.",
+  "name": "Quoi manger",
+  "summary": "Vous n’arrivez pas à décider ? Touchez le dé et il choisit pour vous."
+ },
+ "white-noise": {
+  "about": "Six sons, chacun avec son propre volume. La minuterie diminue le son progressivement au lieu de le couper brusquement. Les sons sont générés par le script pendant que vous écoutez : rien n’est téléchargé et ils ne se répètent jamais de façon évidente. Gardez la page ouverte pendant l’écoute.",
+  "name": "Bruit blanc",
+  "summary": "Pluie, vagues, vent et feu de camp pour travailler ou dormir. Mélangez-les et réglez une minuterie.",
+  "usage": [
+   "Exécutez-le et touchez un son. Touchez-en d’autres pour les mélanger.",
+   "Déplacez le curseur pour régler le volume de chaque son.",
+   "Choisissez une minuterie pour un fondu automatique."
+  ]
+ },
+ "world-clock": {
+  "about": "Pratique avant d’appeler quelqu’un au loin. 24 villes au choix, et vous pouvez en ajouter en haut de world-clock.mjs. L’heure d’été est gérée automatiquement.",
+  "name": "Horloge mondiale",
+  "summary": "L’heure dans jusqu’à quatre villes, et s’il y fait jour ou nuit."
+ },
+ "year-progress": {
+  "about": "Les points clairs sont les jours passés, le point orange est aujourd’hui. Il avance tout seul à minuit. Un anneau est aussi disponible pour l’Écran verrouillé.",
+  "name": "Avancée de l’année",
+  "summary": "Un point pour chaque jour de l’année, pour voir combien de temps il reste."
+ }
+}

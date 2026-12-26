@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Acara yang telah tamat akan hilang; peringatan yang lewat dipaparkan dahulu dalam warna merah. Mengetik bulatan turut menandakan peringatan selesai dalam app Peringatan, tanpa membuka Cove. Tiada apa yang keluar daripada peranti anda.",
+  "name": "Hari Ini",
+  "summary": "Baki hari ini: acara dan peringatan yang perlu diselesaikan dalam satu senarai. Selesaikan peringatan dengan satu ketikan."
+ },
+ "birthdays": {
+  "about": "Menggunakan tarikh lahir yang disimpan dalam kenalan anda; tiada apa yang dihantar ke mana-mana. Mesej merangkumi sepuluh hari lahir seterusnya, jadi jalankan skrip ini semula dari semasa ke semasa untuk menambah yang berikutnya.",
+  "name": "Hari Lahir",
+  "summary": "Siapa yang akan menyambut hari lahir seterusnya daripada kenalan anda, dengan mesej pada hari tersebut."
+ },
+ "breathe": {
+  "about": "Tiga rentak yang terkenal: perlahan untuk menenangkan diri, bahagian sekata untuk fokus, dan 4-7-8 untuk membantu tidur. Anda boleh menutup mata: ketikan akan memberitahu bila perlu bertukar. Berhenti jika anda berasa pening. Ini bertujuan untuk bersantai dan bukan nasihat perubatan.",
+  "name": "Nafas",
+  "summary": "Ikuti bulatan selama seminit untuk menenangkan diri. iPhone akan mengetik mengikut rentak.",
+  "usage": [
+   "Jalankannya dan pilih satu rentak.",
+   "Ketik Mula dan bernafas mengikut bulatan.",
+   "Tutup mata jika mahu; ketikan akan membimbing anda."
+  ]
+ },
+ "clean-link": {
+  "about": "Mengenali kod daripada iklan dan surat berita biasa, serta Amazon, X, YouTube, Bilibili, Taobao dan lain-lain. Apa sahaja yang tidak dikenalinya akan dikekalkan supaya pautan terus berfungsi. Berfungsi dengan keseluruhan mesej juga. Pautan pendek (seperti b23.tv) tidak dibuka, jadi ia kekal seperti sedia ada.",
+  "name": "Pautan Bersih",
+  "summary": "Membuang kod penjejakan daripada pautan yang anda salin, menjadikannya pendek dan peribadi.",
+  "usage": [
+   "Salin satu pautan, atau mesej yang mengandungi pautan.",
+   "Jalankan skrip ini.",
+   "Tampal. Pautan bersih telah menggantikannya."
+  ]
+ },
+ "countdown": {
+  "about": "Tambah seberapa banyak hari yang anda suka. Tarikh terdekat dipaparkan besar; widget sederhana dan besar menyenaraikan yang lain di sebelahnya. Hari lahir dan ulang tahun bermula semula setiap tahun, dan hari yang telah berlalu akan mengira ke atas.",
+  "name": "Kira Detik",
+  "summary": "Berapa hari lagi hingga tarikh penting bagi anda: percutian, peperiksaan, hari lahir."
+ },
+ "daily-poem": {
+  "about": "Baris oleh Shakespeare, Dickinson, Frost, Keats dan lain-lain; pada peranti dalam bahasa Cina, puisi Cina klasik disusun menegak. Semuanya ada dalam poems.js, di mana anda boleh menambah baris anda sendiri.",
+  "name": "Puisi Harian",
+  "summary": "Dua baris terkenal pada Skrin Utama anda, baharu setiap hari."
+ },
+ "daily-word": {
+  "about": "Lebih daripada enam puluh perkataan dan frasa yang benar-benar digunakan orang. Semuanya akan dipaparkan sebelum berulang. Tambah perkataan anda sendiri dalam words.js, untuk mana-mana bahasa yang sedang anda pelajari.",
+  "changes": "Lebih banyak perkataan: 64 perkataan Cina dan 235 perkataan Inggeris, jadi tiada yang berulang selama berbulan-bulan.",
+  "name": "Perkataan Harian",
+  "summary": "Satu perkataan Cina yang berguna setiap hari, dengan sebutan, makna dan contoh ayat."
+ },
+ "day-off": {
+  "about": "Pilih minggu anda: cuti Sabtu dan Ahad, Ahad sahaja, atau Sabtu berselang minggu. Pada waktu pagi ia memaparkan hari ini, mulai tengah hari pula esok. Cuti umum dan hari ganti bekerja datang daripada kalendar awam Apple untuk China.",
+  "name": "Cuti Esok?",
+  "summary": "Lihat sepintas lalu sama ada esok hari bekerja, termasuk cuti umum dan hari ganti bekerja di China."
+ },
+ "exchange-rate": {
+  "about": "25 mata wang. Kadar ini ialah kadar rujukan harian Bank Pusat Eropah yang dikeluarkan sekali setiap hari bekerja, jadi ia hanyalah panduan dan bukan kadar yang dikenakan oleh bank.",
+  "name": "Kadar Pertukaran",
+  "summary": "Kadar antara dua mata wang pilihan anda, dengan graf garis untuk 30 hari terakhir."
+ },
+ "expenses": {
+  "about": "Jalankannya, taip jumlah, pilih tujuannya: selesai. Ketik widget untuk menambah catatan seterusnya. Semuanya disimpan dalam jadual ringkas, expenses.csv, yang boleh dibuka dengan Numbers dan Excel, serta tidak pernah keluar daripada peranti anda.",
+  "name": "Perbelanjaan",
+  "summary": "Catat perbelanjaan anda dalam beberapa saat. Jumlah hari ini dan bulan ini kekal kelihatan pada Skrin Utama."
+ },
+ "focus-timer": {
+  "about": "Pilih 25, 45, 60, 15 atau 5 minit, kemudian letakkan iPhone anda: iOS terus mengira walaupun Cove ditutup. Jalankannya semula untuk berhenti awal. Kira detik Skrin Kunci adalah untuk iPhone; iPad menerima mesej.",
+  "name": "Pemasa Fokus",
+  "summary": "Kira detik pada Skrin Kunci dan dalam Dynamic Island, dengan mesej apabila tamat.",
+  "usage": [
+   "Jalankannya dan pilih tempoh masa.",
+   "Kunci iPhone atau gunakan app lain. Masa kekal kelihatan.",
+   "Jalankannya semula untuk berhenti awal."
+  ]
+ },
+ "format-json": {
+  "about": "Kemas, dengan nama mengikut susunan, atau dalam satu baris. Ia memberi amaran sebelum nombor panjang, seperti sesetengah ID, berubah. Tiada tapak web melihat data anda.",
+  "name": "Format JSON",
+  "summary": "Menyemak JSON yang anda salin, menyusunnya dengan kemas dan menunjukkan tempat kesilapan.",
+  "usage": [
+   "Salin sebahagian JSON.",
+   "Jalankan skrip ini dan pilih susun atur.",
+   "Tampal hasilnya."
+  ]
+ },
+ "game-2048": {
+  "about": "Skrin penuh, dengan ketikan yang boleh dirasai. Permainan anda disimpan apabila ditutup, dan anda boleh mengundur satu langkah. Ia satu fail yang mudah dibaca, jadi sesuai sebagai permulaan jika anda mahu membuat permainan sendiri. Diinspirasikan daripada idea Gabriele Cirulli; versi ini ditulis dari awal.",
+  "name": "2048",
+  "summary": "Permainan klasik: leret, tambahkan, capai 2048. Permainan anda menanti anda.",
+  "usage": [
+   "Jalankannya dan leret ke mana-mana arah.",
+   "Nombor yang sama akan bercantum apabila bertemu.",
+   "Gunakan Buat Asal jika langkah anda silap."
+  ]
+ },
+ "github-graph": {
+  "about": "Berfungsi untuk mana-mana profil awam GitHub, milik anda atau orang lain. Ia membaca graf yang sama seperti yang dipaparkan pada halaman profil, jadi sumbangan peribadi hanya dikira apabila profil memaparkannya.",
+  "name": "Graf GitHub",
+  "summary": "Petak hijau dan siri berturut-turut anda pada Skrin Utama. Tidak perlu log masuk."
+ },
+ "habits": {
+  "about": "Ketik bulatan untuk menanda, ketik semula untuk membatalkan; Cove tidak akan dibuka. Widget sederhana memaparkan tujuh hari terakhir dan siri setiap tabiat. Rekod anda kekal dalam habits.json pada peranti ini.",
+  "name": "Tabiat",
+  "summary": "Tanda sehingga empat tabiat pada Skrin Utama dan kekalkan siri berturut-turut."
+ },
+ "hacker-news": {
+  "about": "Berita disusun mengikut mata. Dalam widget sederhana dan besar, setiap baris membuka beritanya sendiri; widget kecil membuka berita teratas.",
+  "name": "Hacker News",
+  "summary": "Berita di halaman utama sekarang. Ketik satu untuk membacanya."
+ },
+ "lunar-calendar": {
+  "about": "Semuanya dikira pada peranti anda, jadi tidak memerlukan internet. Widget besar memaparkan sepanjang bulan dengan tarikh lunar setiap hari.",
+  "name": "Kalendar Lunar",
+  "summary": "Hari ini dalam kalendar Cina, lengkap dengan terma suria dan perayaan tradisional."
+ },
+ "make-sticker": {
+  "about": "Paling berkesan dengan satu subjek yang jelas. Lima jenis bingkai, dan latar belakang benar-benar lutsinar. Pemotongan dilakukan oleh iPhone anda, jadi foto tidak pernah keluar daripadanya. Semua pelekat disimpan dalam Cove SDK/Stickers.",
+  "name": "Pelekat Foto",
+  "summary": "Memotong haiwan peliharaan, rakan atau makanan tengah hari anda dan memberinya bingkai putih seperti pelekat.",
+  "usage": [
+   "Jalankannya dan pilih warna untuk bingkai.",
+   "Pilih foto atau ambil foto baharu.",
+   "Salin pelekat dan tampalnya ke dalam sembang."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fasa dikira pada peranti anda berdasarkan tarikh, jadi tidak memerlukan internet. Ia dilukis seperti yang dilihat dari hemisfera utara. Widget besar turut memaparkan tujuh malam berikutnya.",
+  "name": "Fasa Bulan",
+  "summary": "Bulan malam ini, dilukis seperti rupanya, dan tarikh bulan purnama seterusnya."
+ },
+ "morning-brief": {
+  "about": "Tolak mana-mana kebenaran dan bahagian itu akan dilangkau sahaja. Ia mengingatkan anda untuk membawa payung atau jaket apabila perlu. Minta Siri atau automasi Pintasan untuk menjalankannya semasa penggera anda. Cuaca daripada Cuaca Apple.",
+  "name": "Ringkasan Pagi",
+  "summary": "Membacakan cuaca, acara hari ini dan tugasan yang perlu diselesaikan sementara anda bersiap.",
+  "usage": [
+   "Jalankannya dan benarkan perkara yang ingin anda dengar.",
+   "Dengar sahaja. Teks turut dipaparkan dalam terminal.",
+   "Untuk mendengarnya setiap pagi, tambah automasi Pintasan yang menjalankan skrip ini."
+  ]
+ },
+ "network-status": {
+  "about": "Memaparkan alamat IP awam anda, wilayahnya, masa respons, dan sama ada ChatGPT, Claude, Google, YouTube dan GitHub memberi respons. Anda boleh menukar senarai di bahagian atas skrip. \"Boleh dicapai\" bermaksud pelayan memberi respons, bukan akaun anda dibenarkan menggunakannya.",
+  "name": "Status Rangkaian",
+  "summary": "IP awam anda, wilayahnya, masa respons, dan sama ada ChatGPT, YouTube, GitHub dan lain-lain boleh dicapai. Ketik untuk menyemak semula."
+ },
+ "off-work": {
+  "about": "Mengira Isnin hingga Jumaat; tukar WORKDAYS di bahagian atas widget.js jika hari anda berbeza. Jika anda memasukkan gaji bulanan, ia dibahagikan dengan 21.75 hari bekerja. Waktu dan gaji anda kekal dalam settings.json pada peranti ini.",
+  "name": "Tamat Kerja",
+  "summary": "Kira detik hingga tamat waktu kerja anda."
+ },
+ "password": {
+  "about": "Yang panjang dengan simbol, huruf dan digit biasa, enam perkataan yang mudah diingat, atau enam digit untuk kunci. Aksara yang kelihatan serupa dibuang. Ia menggunakan sumber rawak peranti untuk kerahsiaan, dan kata laluan tidak ditulis ke fail atau terminal.",
+  "name": "Kata Laluan",
+  "summary": "Menjana kata laluan yang kukuh, menyalinnya dan melupakannya.",
+  "usage": [
+   "Jalankannya dan pilih satu jenis.",
+   "Ketik Lain sehingga anda menyukainya, kemudian Salin.",
+   "Tampal dan simpannya dalam app Kata Laluan."
+  ]
+ },
+ "photo-text": {
+  "about": "Mengambil gambar yang baru anda salin, satu daripada Foto anda, atau foto baharu. Anda memilih foto sendiri, jadi ia tidak meminta akses ke seluruh pustaka anda. Baris bahasa Cina yang terputus oleh halaman boleh disambung sebelum menyalin.",
+  "name": "Teks daripada Foto",
+  "summary": "Membaca teks dalam foto atau tangkapan skrin dan menyalinnya. Gambar kekal pada peranti anda.",
+  "usage": [
+   "Jalankan skrip ini dan pilih satu gambar.",
+   "Semak teks yang ditemuinya.",
+   "Ketik Salin atau Kongsi."
+  ]
+ },
+ "qr-code": {
+  "about": "Kod dibuat pada peranti anda oleh qr.js yang boleh anda baca; tiada tapak web terlibat, jadi kata laluan Wi-Fi anda kekal bersama anda. Ia memuatkan kira-kira 660 huruf. Gambar berwarna hitam atas putih dan cukup tajam untuk dicetak.",
+  "name": "Kod QR",
+  "summary": "Menukar pautan, teks atau Wi-Fi anda kepada kod QR untuk disimpan atau dikongsi.",
+  "usage": [
+   "Jalankannya dan pilih pautan, teks atau Wi-Fi.",
+   "Semak kod pada skrin.",
+   "Simpannya ke Foto atau kongsikannya."
+  ]
+ },
+ "repo-stars": {
+  "about": "Mana-mana repositori awam, tanpa log masuk. Ketik widget untuk membuka repositori. Kiraan isu terbuka termasuk permintaan tarik (pull request), mengikut cara kiraan GitHub.",
+  "name": "Bintang Repo",
+  "summary": "Bintang, fork dan isu terbuka bagi repositori GitHub pada Skrin Utama anda."
+ },
+ "scan-pdf": {
+  "about": "Menggunakan pengimbas terbina dalam iOS: ia mengesan tepi dan meluruskan halaman secara automatik. Tiada tera air, tiada had halaman berbayar, dan tiada apa yang keluar daripada peranti anda. Fail disimpan dalam oh-my-cove/scan-pdf/scans.",
+  "name": "Imbas ke PDF",
+  "summary": "Imbas kontrak, resit dan nota dengan kamera menjadi satu PDF.",
+  "usage": [
+   "Jalankannya dan halakan kamera pada halaman.",
+   "Imbas sebanyak mana halaman yang anda mahu, kemudian ketik Simpan.",
+   "Namakan fail tersebut dan kongsikannya."
+  ]
+ },
+ "site-monitor": {
+  "about": "Mencuba dua kali sebelum menyatakan laman web tergendala, dan tidak menyalahkan laman web anda apabila telefon anda sendiri di luar talian (ia menyemak apple.com untuk memastikannya). iOS menentukan bila semakan dijalankan, jadi ia mungkin lewat: gunakannya bersama perkhidmatan pemantauan sebenar. Selain apple.com, ia hanya menyambung ke alamat yang anda masukkan.",
+  "name": "Pemantau Laman",
+  "summary": "Memantau sehingga lima laman web dan menghantar mesej jika salah satunya tergendala."
+ },
+ "steps": {
+  "about": "Membaca langkah anda sahaja daripada app Kesihatan, dan ia kekal pada peranti anda. Pilih sasaran antara 5,000 hingga 15,000. Semasa iPhone dikunci, iOS memastikan Kesihatan ditutup, jadi jumlahnya akan dikemas kini selepas anda membuka kunci.",
+  "name": "Langkah",
+  "summary": "Langkah hari ini, sejauh mana anda daripada sasaran, dan tujuh hari yang lalu."
+ },
+ "summarize": {
+  "about": "Satu ayat, tiga isi penting, penerangan ringkas, atau balasan kepada mesej. Ia menggunakan model Apple pada peranti anda: percuma, peribadi dan luar talian. Ini ialah model kecil, jadi semak semula fakta yang penting. Memerlukan iOS 26 pada iPhone atau iPad dengan Apple Intelligence diaktifkan.",
+  "name": "Ringkaskan",
+  "summary": "Memendekkan teks panjang yang anda salin, menggunakan AI peribadi dalam iPhone anda.",
+  "usage": [
+   "Salin artikel atau mesej yang panjang.",
+   "Jalankan ini dan pilih hasil yang anda mahu.",
+   "Baca hasilnya dan salin."
+  ]
+ },
+ "sun-times": {
+  "about": "Waktu keemasan ialah masa pada waktu petang apabila matahari berada rendah dan cahaya menjadi hangat; widget menunjukkan bila ia bermula. Semuanya dikira pada peranti anda. Jalankan skrip ini semula selepas anda mengembara.",
+  "name": "Matahari Terbit & Terbenam",
+  "summary": "Masa matahari terbit dan terbenam di lokasi anda, serta masa cahaya keemasan untuk foto."
+ },
+ "translate": {
+  "about": "Menggunakan terjemahan terbina dalam iOS 26, jadi ia peribadi dan berfungsi di dalam pesawat setelah bahasa dimuat turun. Teks dalam bahasa anda sendiri boleh diterjemahkan ke sebelas bahasa lain.",
+  "name": "Terjemah",
+  "summary": "Menterjemah teks yang anda salin pada peranti anda, dan menyalin hasilnya.",
+  "usage": [
+   "Salin beberapa teks.",
+   "Jalankan skrip ini.",
+   "Baca terjemahan, atau tampalnya di tempat lain."
+  ]
+ },
+ "voice-note": {
+  "about": "Anda boleh membetulkan teks sebelum ia disimpan. Nota disimpan sebagai teks biasa dalam notes.md, dan nota terakhir disalin supaya anda boleh menampalnya terus. iOS mungkin menghantar audio kepada Apple untuk mengecamnya; skrip tidak menyimpan sebarang rakaman.",
+  "name": "Nota Suara",
+  "summary": "Sebutkannya dan ia akan dicatat bersama masa. Sesuai untuk idea semasa bergerak.",
+  "usage": [
+   "Jalankan dan mula bercakap.",
+   "Berhenti seketika selama dua saat untuk tamat.",
+   "Betulkan teks jika perlu, kemudian ketik Simpan."
+  ]
+ },
+ "water": {
+  "about": "Pilih sasaran 4 hingga 12 gelas. Butang tambah dan tolak berfungsi pada Skrin Utama tanpa membuka Cove. Terdapat juga gelang untuk Skrin Kunci.",
+  "name": "Air",
+  "summary": "Kira gelas yang anda minum dengan sekali ketik pada widget. Bermula semula setiap hari."
+ },
+ "weather": {
+  "about": "Lokasi anda diminta sekali sahaja, dibundarkan kepada kira-kira satu kilometer dan disimpan pada peranti ini. Ia hanya dihantar kepada Apple untuk menyemak cuaca dan nama tempat. Jalankan skrip ini semula apabila anda berada di bandar lain.",
+  "name": "Cuaca",
+  "summary": "Cuaca di lokasi anda dan enam hari seterusnya, daripada Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Bermula dengan 16 idea; tambahkan tempat kegemaran anda apabila menjalankannya, atau edit menu.txt. Dadu ini berfungsi pada Skrin Utama tanpa membuka Cove, dan tidak pernah memberi jawapan yang sama dua kali berturut-turut. Ia juga sesuai untuk menentukan perkara lain.",
+  "name": "Makan Apa",
+  "summary": "Tidak dapat membuat keputusan? Ketik dadu dan ia akan memilih untuk anda."
+ },
+ "white-noise": {
+  "about": "Enam bunyi, setiap satunya dengan kelantangan tersendiri. Pemasa akan memperlahankan bunyi secara beransur-ansur daripada berhenti serta-merta. Bunyi dijana oleh skrip semasa anda mendengar, jadi tiada apa yang dimuat turun dan ia tidak pernah berulang dengan ketara. Biarkan halaman ini terbuka semasa mendengar.",
+  "name": "Hingar Putih",
+  "summary": "Hujan, ombak, angin dan unggun api untuk bekerja atau tidur. Campurkannya dan tetapkan pemasa.",
+  "usage": [
+   "Jalankan dan ketik satu bunyi. Ketik lagi untuk mencampurkannya.",
+   "Gerakkan gelangsar untuk melaraskan kelantangan setiap bunyi.",
+   "Pilih pemasa untuk membiarkannya perlahan sendiri."
+  ]
+ },
+ "world-clock": {
+  "about": "Berguna sebelum anda menghubungi seseorang yang jauh. Terdapat 24 bandar untuk dipilih, dan anda boleh menambah lagi di bahagian atas world-clock.mjs. Waktu jimat siang diambil kira secara automatik.",
+  "name": "Jam Dunia",
+  "summary": "Masa di sehingga empat bandar, dan sama ada waktu siang atau malam di sana."
+ },
+ "year-progress": {
+  "about": "Titik terang ialah hari yang telah berlalu, yang berwarna oren ialah hari ini. Ia bergerak sendiri pada tengah malam. Terdapat juga gelang untuk Skrin Kunci.",
+  "name": "Kemajuan Tahun",
+  "summary": "Satu titik untuk setiap hari dalam setahun, supaya anda dapat melihat berapa banyak yang tinggal."
+ }
+}

@@ -6,7 +6,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const BACKGROUND = 'linear:topLeading-bottomTrailing:#20242E,#12141A';
 const ACCENT = '#FFB23F';
 
@@ -35,7 +35,7 @@ function layout(now, family) {
   const total = new Date(year, 1, 29).getMonth() === 1 ? 366 : 365;
   const percent = Math.floor((day + 1) / total * 100);
   const left = total - day - 1;
-  const remaining = left ? say(`还剩 ${left} 天`, `${left} ${left === 1 ? 'day' : 'days'} left`) : say('最后一天', 'Last day');
+  const remaining = left ? say('还剩 {0} 天', '{0} {1} left', left, left === 1 ? 'day' : 'days') : say('最后一天', 'Last day');
 
   if (family === 'accessoryInline') return { node: text(`${year} · ${percent}% · ${remaining}`) };
   if (family === 'accessoryCircular') return { node: { type: 'gauge', value: percent, min: 0, max: 100, label: String(year), currentValueLabel: `${percent}%`, gaugeStyle: 'circularCapacity' } };

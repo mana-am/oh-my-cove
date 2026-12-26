@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Lõppenud sündmused kaovad; hilinenud meeldetuletused on eespool punasega. Ringi puudutamine märgib meeldetuletuse tehtuks ka rakenduses Meeldetuletused, ilma Cove’i avamata. Midagi ei lahku sinu seadmest.",
+  "name": "Täna",
+  "summary": "Mis on tänasest järel: sündmused ja tähtajalised meeldetuletused ühes loendis. Märgi meeldetuletus ühe puudutusega tehtuks."
+ },
+ "birthdays": {
+  "about": "Kasutab sinu kontaktidesse salvestatud sünnipäevi; midagi ei saadeta kuhugi. Teated katavad järgmised kümme sünnipäeva, nii et käivita skript aeg-ajalt uuesti, et hilisemaid lisada.",
+  "name": "Sünnipäevad",
+  "summary": "Kelle sünnipäev on järgmisena sinu kontaktide seas, koos teatega õigel päeval."
+ },
+ "breathe": {
+  "about": "Kolm tuntud rütmi: aeglane rahunemiseks, võrdsed osad keskendumiseks ja 4-7-8 uinumiseks. Võid silmad sulgeda: kerge puudutus annab märku, millal hingamist muuta. Lõpeta, kui tunned pearinglust. See on mõeldud lõõgastumiseks ega ole meditsiiniline nõuanne.",
+  "name": "Hinga",
+  "summary": "Järgi ühe minuti jooksul ringi ja rahune. iPhone annab õrnalt märku.",
+  "usage": [
+   "Käivita see ja vali rütm.",
+   "Puuduta nuppu Alusta ja hinga koos ringiga.",
+   "Soovi korral sulge silmad; vibratsioonid juhendavad sind."
+  ]
+ },
+ "clean-link": {
+  "about": "Tunneb ära levinud reklaamide ja uudiskirjade ning Amazoni, X-i, YouTube’i, Bilibili, Taobao ja teiste koodid. Kõik, mida see ei tunne, jääb alles, et lingid töötaksid edasi. Töötab ka terve sõnumiga. Lühilinke (näiteks b23.tv) ei avata, nii et need jäävad samaks.",
+  "name": "Puhas link",
+  "summary": "Eemaldab kopeeritud lingist jälgimiskoodid, et see oleks lühike ja privaatne.",
+  "usage": [
+   "Kopeeri link või linki sisaldav sõnum.",
+   "Käivita see skript.",
+   "Kleebi. Puhas link on selle asemele pandud."
+  ]
+ },
+ "countdown": {
+  "about": "Lisa nii palju päevi, kui soovid. Lähim on suurelt kuvatud; keskmised ja suured vidinad loetlevad teised selle kõrval. Sünnipäevad ja tähtpäevad algavad igal aastal uuesti ning möödunud päev loeb päevi edasi.",
+  "name": "Päevade loendur",
+  "summary": "Mitu päeva on oluliste kuupäevadeni: reisid, eksamid, sünnipäevad."
+ },
+ "daily-poem": {
+  "about": "Read Shakespeare’ilt, Dickinsonilt, Frostilt, Keatsilt ja teistelt; hiinakeelses seadmes klassikaline hiina luule püstistes veergudes. Kõik on failis poems.js, kuhu saad lisada ka enda omad.",
+  "name": "Päeva luuletus",
+  "summary": "Kaks kuulsat rida sinu Avakuval, iga päev uued."
+ },
+ "daily-word": {
+  "about": "Üle kuuekümne sõna ja fraasi, mida inimesed päriselt ütlevad. Kõik käivad läbi enne, kui mõni kordub. Lisa failis words.js enda omi mis tahes õpitava keele jaoks.",
+  "changes": "Palju rohkem sõnu: 64 hiina ja 235 inglise sõna, nii et ükski ei kordu kuude kaupa.",
+  "name": "Päeva sõna",
+  "summary": "Iga päev üks kasulik hiina sõna koos häälduse, tähenduse ja näitelausega."
+ },
+ "day-off": {
+  "about": "Vali oma nädal: laupäev ja pühapäev vaba, ainult pühapäev või üle laupäeva. Hommikul näitab see tänast, alates lõunast homset. Riigipühad ja tööpäevad pärinevad Apple’i avalikust Hiina kalendrist.",
+  "name": "Kas vaba päev?",
+  "summary": "Näe ühe pilguga, kas homme on tööpäev, arvestades Hiina riigipühi ja järeletegemise tööpäevi."
+ },
+ "exchange-rate": {
+  "about": "25 valuutat. Kursid on Euroopa Keskpanga igapäevased viitekursid, mis avaldatakse kord tööpäevas, seega on need suunavad ega pruugi ühtida panga tegeliku kursiga.",
+  "name": "Valuutakurss",
+  "summary": "Sinu valitud kahe valuuta kurss koos viimase 30 päeva graafikuga."
+ },
+ "expenses": {
+  "about": "Käivita, sisesta summa, vali otstarve: valmis. Järgmise lisamiseks puuduta vidinat. Kõik on lihtne tabel expenses.csv, mille avavad Numbers ja Excel, ning see ei lahku sinu seadmest.",
+  "name": "Kulud",
+  "summary": "Pane kulutused sekunditega kirja. Täna ja see kuu on Avakuval silme ees."
+ },
+ "focus-timer": {
+  "about": "Vali 25, 45, 60, 15 või 5 minutit ja pane iPhone käest: iOS loeb aega edasi ka siis, kui Cove on suletud. Varasemaks peatamiseks käivita see uuesti. Lukustuskuva taimer on iPhone’ile; iPad saab teate.",
+  "name": "Keskendumistaimer",
+  "summary": "Taimer Lukustuskuval ja Dynamic Islandis koos teatega aja lõppedes.",
+  "usage": [
+   "Käivita ja vali kestus.",
+   "Lukusta iPhone või kasuta teist rakendust. Aeg jääb nähtavale.",
+   "Varasemaks peatamiseks käivita see uuesti."
+  ]
+ },
+ "format-json": {
+  "about": "Korrastatult, nimed tähestiku järjekorras või ühel real. See hoiatab enne, kui pikad numbrid (näiteks mõned ID-d) võivad muutuda. Ükski veebisait ei näe sinu andmeid.",
+  "name": "Vorminda JSON",
+  "summary": "Kontrollib kopeeritud JSON-i, korrastab selle ja näitab, kus on viga.",
+  "usage": [
+   "Kopeeri mõni JSON.",
+   "Käivita see skript ja vali paigutus.",
+   "Kleebi tulemus."
+  ]
+ },
+ "game-2048": {
+  "about": "Täisekraanil koos tajutava vibratsiooniga. Mäng jääb sulgemisel alles ja saad ühe käigu tagasi võtta. See on üks loetav fail, mis on hea alguspunkt, kui tahad ise mängu teha. Gabriele Cirulli idee põhjal; see versioon on kirjutatud nullist.",
+  "name": "2048",
+  "summary": "Klassika: libista, liida ja jõua 2048-ni. Sinu mäng ootab sind.",
+  "usage": [
+   "Käivita ja libista mis tahes suunas.",
+   "Võrdsed numbrid liidetakse kokkupuutel.",
+   "Kui käik läheb valesti, kasuta tagasivõtmist."
+  ]
+ },
+ "github-graph": {
+  "about": "Töötab mis tahes avaliku GitHubi profiiliga, sinu või kellegi teise omaga. See loeb sama graafikut, mida näitab profiilileht, nii et privaatsed panused loevad ainult siis, kui profiil neid näitab.",
+  "name": "GitHubi graafik",
+  "summary": "Sinu rohelised ruudud ja järjestikused päevad Avakuval. Sisselogimine pole vajalik."
+ },
+ "habits": {
+  "about": "Puuduta ringi, et märkida, ja uuesti, et tagasi võtta; Cove ei avane. Keskmine vidin näitab viimast seitset päeva ja iga harjumuse seeriat. Sinu andmed jäävad selles seadmes faili habits.json.",
+  "name": "Harjumused",
+  "summary": "Märgi Avakuval kuni neli harjumust tehtuks ja hoia seeriat elus."
+ },
+ "hacker-news": {
+  "about": "Lood on järjestatud punktide järgi. Keskmises ja suures vidinas avab iga rida oma loo; väike avab esimese loo.",
+  "name": "Hacker News",
+  "summary": "Avalehe lood praegu. Puuduta lugemiseks."
+ },
+ "lunar-calendar": {
+  "about": "Kõik arvutatakse sinu seadmes, nii et internetti pole vaja. Suur vidin näitab kogu kuud koos iga päeva kuukuupäevaga.",
+  "name": "Kuukalender",
+  "summary": "Tänane päev Hiina kalendris koos päikeseperioodide ja traditsiooniliste pühadega."
+ },
+ "make-sticker": {
+  "about": "Töötab kõige paremini ühe selge subjektiga. Viis erinevat äärt ja taust on päriselt läbipaistev. Väljalõikamise teeb sinu iPhone, nii et foto ei lahku sellest kunagi. Kõik kleebised hoitakse kaustas Cove SDK/Stickers.",
+  "name": "Fotokleebis",
+  "summary": "Lõikab välja sinu lemmiklooma, sõbra või lõunasöögi ja lisab sellele valge kleebiseääre.",
+  "usage": [
+   "Käivita ja vali ääre värv.",
+   "Vali foto või tee uus.",
+   "Kopeeri kleebis ja kleebi see vestlusse."
+  ]
+ },
+ "moon-phase": {
+  "about": "Faas arvutatakse sinu seadmes kuupäeva põhjal, nii et internetti pole vaja. See on joonistatud põhjapoolkeralt vaadatuna. Suur vidin näitab ka järgmist seitset ööd.",
+  "name": "Kuufaas",
+  "summary": "Tänane kuu nii, nagu see paistab, ja järgmise täiskuu kuupäev."
+ },
+ "morning-brief": {
+  "about": "Keeldu mis tahes loast ja see osa jäetakse lihtsalt vahele. See tuletab meelde vihmavarju või jopet, kui seda vaja on. Palu Siril või rakenduse Otseteed automatiseeringul see äratuse ajal käivitada. Ilm pärineb Apple Weatherist.",
+  "name": "Hommikuülevaade",
+  "summary": "Loeb sulle valmis seades ette ilma, tänased sündmused ja tähtajalised asjad.",
+  "usage": [
+   "Käivita ja luba need asjad, millest soovid kuulda.",
+   "Kuula. Tekst on ka terminalis.",
+   "Et seda igal hommikul kuulda, lisa rakenduses Otseteed automatiseering, mis selle skripti käivitab."
+  ]
+ },
+ "network-status": {
+  "about": "Näitab sinu avalikku IP-aadressi, selle piirkonda, reageerimisaega ja kas ChatGPT, Claude, Google, YouTube ja GitHub vastavad. Loendit saad muuta skripti ülaosas. „Kättesaadav” tähendab, et server vastas, mitte et sinu konto saab seda kasutada.",
+  "name": "Võrgu olek",
+  "summary": "Sinu avalik IP, selle piirkond, reageerimisaeg ja kas ChatGPT, YouTube, GitHub ning teised on kättesaadavad. Uuesti kontrollimiseks puuduta."
+ },
+ "off-work": {
+  "about": "Loeb esmaspäevast reedeni; kui sinu tööpäevad on teised, muuda faili widget.js ülaosas WORKDAYS. Kui sisestad oma kuupalga, jagatakse see 21,75 tööpäevaga. Sinu tunnid ja palk jäävad selles seadmes faili settings.json.",
+  "name": "Tööpäeva lõpp",
+  "summary": "Pöördloendus sinu tööpäeva lõpuni."
+ },
+ "password": {
+  "about": "Pikad sümbolitega, ainult tähed ja numbrid, kuus meeldejäävat sõna või kuus numbrit luku jaoks. Sarnase välimusega tähed jäetakse välja. See kasutab saladuste jaoks seadme juhuarvude allikat ja parooli ei kirjutata faili ega terminali.",
+  "name": "Parool",
+  "summary": "Loob tugeva parooli, kopeerib selle ja unustab selle.",
+  "usage": [
+   "Käivita ja vali tüüp.",
+   "Puuduta nuppu Järgmine, kuni see sulle meeldib, seejärel Kopeeri.",
+   "Kleebi see ja salvesta rakendusse Paroolid."
+  ]
+ },
+ "photo-text": {
+  "about": "Võtab äsja kopeeritud pildi, ühe sinu fotode hulgast või uue. Valid foto ise, nii et see ei küsi ligipääsu kogu teegile. Lehe poolt poolitatud hiina keele read saab enne kopeerimist ühendada.",
+  "name": "Tekst fotolt",
+  "summary": "Loeb fotolt või kuvatõmmiselt teksti ja kopeerib selle. Pilt jääb sinu seadmesse.",
+  "usage": [
+   "Käivita see skript ja vali pilt.",
+   "Kontrolli leitud teksti.",
+   "Puuduta Kopeeri või Jaga."
+  ]
+ },
+ "qr-code": {
+  "about": "Koodi loob sinu seadmes loetav fail qr.js; ükski veebisait ei ole seotud, nii et sinu Wi-Fi parool jääb sulle. See mahutab umbes 660 tähemärki. Pilt on mustvalge ja printimiseks piisavalt terav.",
+  "name": "QR-kood",
+  "summary": "Muudab lingi, teksti või sinu Wi-Fi QR-koodiks, mida saad salvestada või jagada.",
+  "usage": [
+   "Käivita ja vali link, tekst või Wi-Fi.",
+   "Kontrolli koodi ekraanil.",
+   "Salvesta see rakendusse Fotod või jaga seda."
+  ]
+ },
+ "repo-stars": {
+  "about": "Mis tahes avalik repositoorium ilma sisselogimiseta. Repositooriumi avamiseks puuduta vidinat. Avatud teemade arv sisaldab tõmbetaotlusi, nii nagu GitHub neid loeb.",
+  "name": "Repo tähed",
+  "summary": "GitHubi repositooriumi tähed, hargnemised ja avatud teemad sinu Avakuval."
+ },
+ "scan-pdf": {
+  "about": "Kasutab iOS-i sisseehitatud skannerit: see leiab ise servad ja sirgendab lehe. Pole vesimärki, tasulist lehepiirangut ja midagi ei lahku sinu seadmest. Failid hoitakse kaustas oh-my-cove/scan-pdf/scans.",
+  "name": "Skanni PDF-iks",
+  "summary": "Skanni kaameraga lepinguid, kviitungeid ja märkmeid üheks PDF-iks.",
+  "usage": [
+   "Käivita see ja hoia kaamerat lehe kohal.",
+   "Skanni nii palju lehti kui soovid, seejärel puuduta Salvesta.",
+   "Anna failile nimi ja jaga seda."
+  ]
+ },
+ "site-monitor": {
+  "about": "Proovib kaks korda, enne kui ütleb, et veebisait ei tööta, ega süüdista sinu saite, kui sinu enda telefonil pole ühendust (selle kontrollimiseks küsib ta lehelt apple.com). iOS otsustab, millal kontroll käivitatakse, nii et see võib hilineda: kasuta seda päris jälgimisteenuse kõrval. Peale aadressi apple.com loob see ühenduse ainult sinu sisestatud aadressidega.",
+  "name": "Saidimonitor",
+  "summary": "Jälgib kuni viit veebisaiti ja saadab teate, kui mõni neist lakkab töötamast."
+ },
+ "steps": {
+  "about": "Loeb rakendusest Tervis ainult sinu samme ja need jäävad sinu seadmesse. Vali eesmärgiks 5000 kuni 15 000. Kui iPhone on lukus, hoiab iOS rakenduse Tervis suletuna, nii et number uueneb pärast lukust avamist.",
+  "name": "Sammud",
+  "summary": "Tänased sammud, kui kaugel oled oma eesmärgist ja viimased seitse päeva."
+ },
+ "summarize": {
+  "about": "Üks lause, kolm punkti, lihtne selgitus või vastus sõnumile. See kasutab Apple'i mudelit sinu seadmes: tasuta, privaatselt ja ilma internetita. See on väike mudel, nii et kontrolli olulisi fakte. Vajab iOS 26-te iPhone'is või iPadis, kus on Apple Intelligence sisse lülitatud.",
+  "name": "Kokkuvõte",
+  "summary": "Teeb kopeeritud pika teksti lühikeseks sinu iPhone'is oleva privaatse AI abil.",
+  "usage": [
+   "Kopeeri artikkel või pikk sõnum.",
+   "Käivita see ja vali, mida soovid.",
+   "Loe tulemust ja kopeeri see."
+  ]
+ },
+ "sun-times": {
+  "about": "Kuldne tund on aeg õhtul, kui päike on madalal ja valgus soe; vidin näitab, millal see algab. Kõik arvutatakse sinu seadmes. Pärast reisimist käivita skript uuesti.",
+  "name": "Päikesetõus ja -loojang",
+  "summary": "Millal päike sinu asukohas tõuseb ja loojub ning millal on pildistamiseks kuldne valgus."
+ },
+ "translate": {
+  "about": "Kasutab iOS 26 sisseehitatud tõlget, nii et see on privaatne ja töötab lennukis, kui keeled on alla laaditud. Sinu enda keeles teksti saab tõlkida üheteistkümnesse teise keelde.",
+  "name": "Tõlgi",
+  "summary": "Tõlgib kopeeritud teksti sinu seadmes ja kopeerib tulemuse.",
+  "usage": [
+   "Kopeeri mõni tekst.",
+   "Käivita see skript.",
+   "Loe tõlget või kleebi see kuhugi."
+  ]
+ },
+ "voice-note": {
+  "about": "Saad teksti enne salvestamist parandada. Märkmed on lihttekstina failis notes.md ja viimane neist kopeeritakse, et saaksid selle kohe kleepida. iOS võib heli tuvastamiseks Apple'ile saata; skript ei salvesta helisalvestist.",
+  "name": "Häälmärge",
+  "summary": "Ütle välja ja see pannakse koos kellaajaga kirja. Hea mõtete jaoks liikvel olles.",
+  "usage": [
+   "Käivita see ja räägi.",
+   "Lõpetamiseks tee kahesekundiline paus.",
+   "Vajadusel paranda teksti, seejärel puuduta Jäta alles."
+  ]
+ },
+ "water": {
+  "about": "Vali eesmärgiks 4 kuni 12 klaasi. Pluss- ja miinusnupud töötavad avaekraanil ilma Cove'i avamata. Lukustuskuva jaoks on ka rõngas.",
+  "name": "Vesi",
+  "summary": "Loenda joodud klaase ühe puudutusega vidinal. Alustab iga päev uuesti."
+ },
+ "weather": {
+  "about": "Sinu asukohta küsitakse üks kord, ümardatakse umbes kilomeetrini ja hoitakse selles seadmes. See saadetakse ainult Apple'ile ilma ja kohanime otsimiseks. Kui oled teises linnas, käivita skript uuesti.",
+  "name": "Ilm",
+  "summary": "Ilm sinu asukohas ja järgmisel kuuel päeval teenusest Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Alustab 16 ideega; lisa oma lemmikkohad, kui seda käivitad, või muuda faili menu.txt. Täring töötab avaekraanil ilma Cove'i avamata ega anna kunagi sama vastust kaks korda järjest. See otsustab sama hästi ka muid asju.",
+  "name": "Mida süüa",
+  "summary": "Ei suuda otsustada? Puuduta täringut ja see otsustab sinu eest."
+ },
+ "white-noise": {
+  "about": "Kuus heli, igaühel oma helitugevus. Taimer vaigistab heli aeglaselt, mitte ei peata seda järsult. Helid luuakse skripti poolt kuulamise ajal, nii et midagi ei laadita alla ja need ei kordu silmnähtavalt. Hoia leht kuulamise ajal avatuna.",
+  "name": "Valge müra",
+  "summary": "Vihm, lained, tuul ja tuli töö või une jaoks. Sega neid ja määra taimer.",
+  "usage": [
+   "Käivita see ja puuduta heli. Nende segamiseks puuduta veel.",
+   "Liiguta liugurit, et määrata iga heli valjus.",
+   "Vali taimer, et heli ise vaikselt kaoks."
+  ]
+ },
+ "world-clock": {
+  "about": "Mugav enne kellelegi kaugele helistamist. Valida on 24 linna vahel ja faili world-clock.mjs alguses saad neid juurde lisada. Suveaeg on arvesse võetud.",
+  "name": "Maailmakell",
+  "summary": "Aeg kuni neljas linnas ja kas seal on parajasti päev või öö."
+ },
+ "year-progress": {
+  "about": "Heledad täpid on möödunud päevad, oranž on täna. See liigub keskööl ise edasi. Lukustuskuva jaoks on ka rõngas.",
+  "name": "Aasta edenemine",
+  "summary": "Täpp aasta iga päeva kohta, nii et näed, kui palju sellest on jäänud."
+ }
+}

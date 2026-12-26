@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Els esdeveniments que ja han acabat desapareixen; els recordatoris endarrerits surten primers, en vermell. En tocar el cercle també completes el recordatori a l'app Recordatoris, sense obrir Cove. Res no surt del teu dispositiu.",
+  "name": "Avui",
+  "summary": "El que queda del dia: esdeveniments i recordatoris pendents en una sola llista. Completa un recordatori amb un toc."
+ },
+ "birthdays": {
+  "about": "Utilitza els aniversaris desats als teus contactes; no s'envia res enlloc. Els missatges cobreixen els deu pròxims aniversaris, així que torna a executar l'script de tant en tant per afegir els següents.",
+  "name": "Aniversaris",
+  "summary": "De qui és el pròxim aniversari, segons els teus contactes, amb un missatge aquell dia."
+ },
+ "breathe": {
+  "about": "Tres ritmes ben coneguts: un de lent per calmar-te, parts iguals per concentrar-te i el 4-7-8 per adormir-te. Pots tancar els ulls: una vibració t'indica quan canviar. Atura't si et mareges. Això és per relaxar-se i no és consell mèdic.",
+  "name": "Respira",
+  "summary": "Segueix el cercle durant un minut i relaxa't. L'iPhone vibra al ritme.",
+  "usage": [
+   "Executa'l i tria un ritme.",
+   "Toca Començar i respira amb el cercle.",
+   "Si vols, tanca els ulls; les vibracions et guien."
+  ]
+ },
+ "clean-link": {
+  "about": "Reconeix els codis dels anuncis i butlletins habituals, així com els d'Amazon, X, YouTube, Bilibili, Taobao i altres. Tot el que no reconeix es manté perquè els enllaços continuïn funcionant. També funciona amb un missatge sencer. Els enllaços curts (com ara b23.tv) no s'obren, així que queden igual.",
+  "name": "Netejar enllaç",
+  "summary": "Treu els codis de seguiment de l'enllaç que has copiat perquè sigui curt i privat.",
+  "usage": [
+   "Copia un enllaç o un missatge que en contingui un.",
+   "Executa aquest script.",
+   "Enganxa. L'enllaç net ha ocupat el seu lloc."
+  ]
+ },
+ "countdown": {
+  "about": "Afegeix tants dies com vulguis. El més proper es mostra en gran; els ginys mitjà i gran llisten els altres al costat. Els aniversaris i commemoracions recomencen cada any, i un dia que ja ha passat compta cap endavant.",
+  "name": "Compte enrere",
+  "summary": "Quants dies falten per a les dates importants: viatges, exàmens, aniversaris."
+ },
+ "daily-poem": {
+  "about": "Versos de Shakespeare, Dickinson, Frost, Keats i altres; en un dispositiu en xinès, poesia clàssica xinesa en columnes verticals. Tot és a poems.js, on hi pots afegir els teus.",
+  "name": "Poema del dia",
+  "summary": "Dos versos famosos a la pantalla d'inici, nous cada dia."
+ },
+ "daily-word": {
+  "about": "Més de seixanta paraules i expressions que la gent fa servir de debò. Surten totes abans que se'n repeteixi cap. Afegeix les teves a words.js, per a qualsevol idioma que estiguis aprenent.",
+  "changes": "Moltes més paraules: 64 en xinès i 235 en anglès, perquè no se'n repeteixi cap durant mesos.",
+  "name": "Paraula del dia",
+  "summary": "Una paraula xinesa útil cada dia, amb el so, el significat i una frase."
+ },
+ "day-off": {
+  "about": "Tria la teva setmana: dissabte i diumenge lliures, només diumenge o un dissabte sí i un no. Al matí mostra avui; a partir del migdia, demà. Els festius i dies de recuperació provenen del calendari públic d'Apple per a la Xina.",
+  "name": "És festiu?",
+  "summary": "Mira d'un cop d'ull si demà és dia feiner, amb els festius públics de la Xina i els dies de recuperació."
+ },
+ "exchange-rate": {
+  "about": "25 monedes. Els tipus de canvi són els de referència diaris del Banc Central Europeu, que es publiquen un cop cada dia feiner; són una guia i no el que et cobrarà un banc.",
+  "name": "Tipus de canvi",
+  "summary": "El canvi entre dues monedes que triïs, amb la gràfica dels últims 30 dies."
+ },
+ "expenses": {
+  "about": "Executa'l, escriu l'import i tria en què ho has gastat: fet. Toca el giny per afegir la següent despesa. Tot es guarda en una taula senzilla, expenses.csv, que s'obre amb Numbers i Excel, i mai surt del teu dispositiu.",
+  "name": "Despeses",
+  "summary": "Anota el que gastes en segons. El total d'avui i d'aquest mes es veu a la pantalla d'inici."
+ },
+ "focus-timer": {
+  "about": "Tria 25, 45, 60, 15 o 5 minuts i deixa l'iPhone: iOS continua comptant encara que Cove estigui tancat. Torna a executar-lo per aturar-lo abans d'hora. El compte enrere a la pantalla de bloqueig és per a l'iPhone; a l'iPad arriba el missatge.",
+  "name": "Temporitzador",
+  "summary": "Un compte enrere a la pantalla de bloqueig i a la Dynamic Island, amb un missatge al final.",
+  "usage": [
+   "Executa'l i tria la durada.",
+   "Bloqueja l'iPhone o fes servir una altra app. El temps es manté a la vista.",
+   "Torna a executar-lo per aturar-lo abans d'hora."
+  ]
+ },
+ "format-json": {
+  "about": "Ben formatat, amb els noms ordenats o en una sola línia. T'avisa abans que canviïn números llargs, com alguns identificadors. Cap lloc web veu les teves dades.",
+  "name": "Formatar JSON",
+  "summary": "Comprova el JSON que has copiat, l'ordena bé i t'indica on hi ha un error.",
+  "usage": [
+   "Copia un fragment de JSON.",
+   "Executa aquest script i tria un disseny.",
+   "Enganxa el resultat."
+  ]
+ },
+ "game-2048": {
+  "about": "Pantalla completa, amb una vibració que es nota. La partida es desa quan la tanques i pots desfer un moviment. És un sol fitxer llegible, ideal per començar si vols fer el teu propi joc. Basat en la idea de Gabriele Cirulli; aquesta versió està escrita des de zero.",
+  "name": "2048",
+  "summary": "El clàssic: llisca, suma i arriba a 2048. La partida t'espera.",
+  "usage": [
+   "Executa'l i llisca en qualsevol direcció.",
+   "Els números iguals se sumen quan s'ajunten.",
+   "Fes servir Desfer quan un moviment surti malament."
+  ]
+ },
+ "github-graph": {
+  "about": "Funciona amb qualsevol perfil públic de GitHub, el teu o el d'una altra persona. Llegeix el mateix gràfic que mostra la pàgina del perfil, així que les contribucions privades només compten si el perfil les mostra.",
+  "name": "Gràfic de GitHub",
+  "summary": "Els teus quadres verds i la teva ratxa a la pantalla d'inici. Sense iniciar sessió."
+ },
+ "habits": {
+  "about": "Toca un cercle per marcar i torna-hi a tocar per desmarcar; Cove no s'obre. El giny mitjà mostra els últims set dies i la ratxa de cada hàbit. Les teves dades es desen a habits.json en aquest dispositiu.",
+  "name": "Hàbits",
+  "summary": "Marca fins a quatre hàbits a la pantalla d'inici i mantén la ratxa."
+ },
+ "hacker-news": {
+  "about": "Les notícies s'ordenen per punts. Als ginys mitjà i gran, cada línia obre la seva notícia; el petit obre la més votada.",
+  "name": "Hacker News",
+  "summary": "Les notícies de portada d'ara mateix. Toca'n una per llegir-la."
+ },
+ "lunar-calendar": {
+  "about": "Tot es calcula al teu dispositiu, així que no necessita connexió a internet. El giny gran mostra tot el mes amb la data lunar de cada dia.",
+  "name": "Calendari lunar",
+  "summary": "La data d'avui segons el calendari xinès, amb termes solars i festivitats tradicionals."
+ },
+ "make-sticker": {
+  "about": "Funciona millor amb un sol subjecte clar. Cinc tipus de vora i el fons és realment transparent. El retall el fa el teu iPhone, així que la foto no en surt mai. Tots els adhesius es desen a Cove SDK/Stickers.",
+  "name": "Adhesiu de foto",
+  "summary": "Retalla la teva mascota, un amic o el dinar i afegeix-hi la vora blanca d'adhesiu.",
+  "usage": [
+   "Executa'l i tria un color per a la vora.",
+   "Tria una foto o fes-ne una.",
+   "Copia l'adhesiu i enganxa'l en un xat."
+  ]
+ },
+ "moon-phase": {
+  "about": "La fase es calcula al teu dispositiu a partir de la data, així que no necessita internet. Està dibuixada tal com es veu des de l'hemisferi nord. El giny gran també mostra les set nits següents.",
+  "name": "Fase lunar",
+  "summary": "La lluna d'aquesta nit, dibuixada tal com es veu, i la data de la pròxima lluna plena."
+ },
+ "morning-brief": {
+  "about": "Si denegues algun permís, aquella part simplement s'omet. Et recorda agafar paraigua o jaqueta quan calgui. Demana a Siri o a una automatització de Dreceres que l'executi quan soni l'alarma. Dades del temps d'El Temps d'Apple.",
+  "name": "Resum del matí",
+  "summary": "Et llegeix el temps, els esdeveniments d'avui i el que tens pendent mentre et prepares.",
+  "usage": [
+   "Executa'l i permet el que vulguis escoltar.",
+   "Escolta. El text també surt al terminal.",
+   "Per escoltar-lo cada matí, afegeix una automatització a Dreceres que executi aquest script."
+  ]
+ },
+ "network-status": {
+  "about": "Mostra la teva adreça IP pública, la regió, el temps de resposta i si ChatGPT, Claude, Google, YouTube i GitHub responen. Pots canviar la llista a la part superior de l'script. «Accessible» vol dir que el servidor ha respost, no que el teu compte hi pugui accedir.",
+  "name": "Estat de la xarxa",
+  "summary": "La teva IP pública, la regió, el temps de resposta i si es pot accedir a ChatGPT, YouTube, GitHub i altres. Toca per tornar a comprovar."
+ },
+ "off-work": {
+  "about": "Compta de dilluns a divendres; canvia WORKDAYS a la part superior de widget.js si els teus dies són uns altres. Si introdueixes el sou mensual, es divideix per 21,75 dies laborables. El teu horari i sou es queden a settings.json en aquest dispositiu.",
+  "name": "Final de jornada",
+  "summary": "Un compte enrere fins al final de la teva jornada laboral."
+ },
+ "password": {
+  "about": "De llargues amb símbols, només lletres i números, sis paraules fàcils de recordar o sis dígits per a un codi. S'ometen les lletres que s'assemblen. Fa servir la font aleatòria segura del dispositiu, i la contrasenya no s'escriu en cap fitxer ni al terminal.",
+  "name": "Contrasenya",
+  "summary": "Crea una contrasenya segura, la copia i l'oblida.",
+  "usage": [
+   "Executa'l i tria un tipus.",
+   "Toca Un altre fins que t'agradi i després Copiar.",
+   "Enganxa-la i desa-la a l'app Contrasenyes."
+  ]
+ },
+ "photo-text": {
+  "about": "Agafa la imatge que acabes de copiar, una de les teves fotos o una de nova. Tries la foto tu mateix, així que no demana accés a tota la fototeca. Les línies en xinès tallades per la pàgina es poden unir abans de copiar.",
+  "name": "Text d'una foto",
+  "summary": "Llegeix el text d'una foto o captura de pantalla i el copia. La imatge no surt del dispositiu.",
+  "usage": [
+   "Executa aquest script i tria una imatge.",
+   "Comprova el text que ha trobat.",
+   "Toca Copiar o Compartir."
+  ]
+ },
+ "qr-code": {
+  "about": "El codi es crea al teu dispositiu amb qr.js, que pots revisar; no hi intervé cap lloc web, així que la contrasenya de la Wi-Fi es queda amb tu. Admet fins a unes 660 lletres. La imatge és en blanc i negre i prou nítida per imprimir.",
+  "name": "Codi QR",
+  "summary": "Converteix un enllaç, un text o la teva Wi-Fi en un codi QR per desar o compartir.",
+  "usage": [
+   "Executa'l i tria un enllaç, text o Wi-Fi.",
+   "Comprova el codi a la pantalla.",
+   "Desa'l a Fotos o comparteix-lo."
+  ]
+ },
+ "repo-stars": {
+  "about": "Qualsevol repositori públic, sense iniciar sessió. Toca el giny per obrir el repositori. El recompte d'incidències obertes inclou les pull requests, tal com les compta GitHub.",
+  "name": "Estrelles del repo",
+  "summary": "Les estrelles, forks i incidències obertes d'un repositori de GitHub a la pantalla d'inici."
+ },
+ "scan-pdf": {
+  "about": "Utilitza l'escàner integrat d'iOS: detecta les vores i redreça la pàgina sol. Sense marca d'aigua, sense límit de pàgines de pagament i res no surt del dispositiu. Els fitxers es desen a oh-my-cove/scan-pdf/scans.",
+  "name": "Escanejar a PDF",
+  "summary": "Escaneja contractes, tiquets i notes amb la càmera en un sol PDF.",
+  "usage": [
+   "Executa'l i apunta amb la càmera sobre la pàgina.",
+   "Escaneja tantes pàgines com vulguis i després toca Desa.",
+   "Posa un nom al fitxer i comparteix-lo."
+  ]
+ },
+ "site-monitor": {
+  "about": "Ho prova dues vegades abans de dir que un lloc web ha caigut, i no culpa els teus llocs si és el telèfon qui no té connexió (consulta apple.com per comprovar-ho). L’iOS decideix quan s’executa la comprovació, així que pot arribar tard: fes-lo servir juntament amb un servei de monitoratge professional. A banda d’apple.com, només es connecta a les adreces que introdueixis.",
+  "name": "Monitor de llocs",
+  "summary": "Vigila fins a cinc llocs web i t’envia un missatge si algun cau."
+ },
+ "steps": {
+  "about": "Només llegeix els passos de l’app Salut i no surten del dispositiu. Tria un objectiu entre 5.000 i 15.000. Mentre l’iPhone és bloquejat, l’iOS manté Salut tancada, de manera que el número s’actualitza quan el desbloqueges.",
+  "name": "Passos",
+  "summary": "Els passos d’avui, quant et falta per a l’objectiu i els últims set dies."
+ },
+ "summarize": {
+  "about": "Una frase, tres punts, una explicació senzilla o una resposta a un missatge. Fa servir el model d’Apple al dispositiu: gratuït, privat i sense connexió. És un model petit, així que comprova les dades importants. Cal l’iOS 26 en un iPhone o iPad amb Apple Intelligence activat.",
+  "name": "Resumeix",
+  "summary": "Escurça el text llarg que has copiat amb la IA privada del teu iPhone.",
+  "usage": [
+   "Copia un article o un missatge llarg.",
+   "Executa’l i tria què vols.",
+   "Llegeix el resultat i copia’l."
+  ]
+ },
+ "sun-times": {
+  "about": "L’hora daurada és el moment del vespre en què el sol és baix i la llum és càlida; el giny mostra quan comença. Tot es calcula al dispositiu. Torna a executar l’script després de viatjar.",
+  "name": "Sortida i posta de sol",
+  "summary": "A quina hora surt i es pon el sol on ets, i quan la llum és daurada per fer fotos."
+ },
+ "translate": {
+  "about": "Fa servir la traducció integrada a l’iOS 26, així que és privada i funciona fins i tot a l’avió un cop descarregats els idiomes. El text en el teu idioma es pot traduir a onze idiomes més.",
+  "name": "Tradueix",
+  "summary": "Tradueix el text que has copiat al dispositiu i en copia el resultat.",
+  "usage": [
+   "Copia un text.",
+   "Executa aquest script.",
+   "Llegeix la traducció o enganxa-la en algun lloc."
+  ]
+ },
+ "voice-note": {
+  "about": "Pots corregir el text abans de desar-lo. Les notes són text pla a notes.md, i l’última es copia perquè la puguis enganxar de seguida. L’iOS pot enviar l’àudio a Apple per reconèixer-lo; l’script no desa cap gravació.",
+  "name": "Nota de veu",
+  "summary": "Digues-ho i queda escrit, amb l’hora. Ideal per a idees quan vas amunt i avall.",
+  "usage": [
+   "Executa’l i parla.",
+   "Fes una pausa de dos segons per acabar.",
+   "Corregeix el text si cal i toca Desa."
+  ]
+ },
+ "water": {
+  "about": "Tria un objectiu de 4 a 12 gots. Els botons més i menys funcionen a la pantalla d’inici sense obrir Cove. També hi ha un anell per a la pantalla de bloqueig.",
+  "name": "Aigua",
+  "summary": "Compta els gots que beus amb un toc al giny. Torna a començar cada dia."
+ },
+ "weather": {
+  "about": "Es demana la ubicació un sol cop, s’arrodoneix a aproximadament un quilòmetre i es desa al dispositiu. Només s’envia a Apple per consultar el temps i el nom del lloc. Torna a executar l’script quan siguis en una altra ciutat.",
+  "name": "Temps",
+  "summary": "El temps on ets i els pròxims sis dies, amb dades de Temps d’Apple."
+ },
+ "what-to-eat": {
+  "about": "Comença amb 16 idees; afegeix els teus llocs preferits quan l’executis o edita menu.txt. El dau funciona a la pantalla d’inici sense obrir Cove i no dona mai la mateixa resposta dues vegades seguides. També serveix per decidir altres coses.",
+  "name": "Què menjo",
+  "summary": "No et decideixes? Toca el dau i decideix per tu."
+ },
+ "white-noise": {
+  "about": "Sis sons, cadascun amb el seu volum. El temporitzador s’atenua lentament en lloc d’aturar-se de cop. Els sons els genera l’script mentre escoltes, així que no es descarrega res ni es repeteixen de manera evident. Mantén la pàgina oberta mentre escoltes.",
+  "name": "Soroll blanc",
+  "summary": "Pluja, ones, vent i foc per treballar o dormir. Barreja’ls i posa un temporitzador.",
+  "usage": [
+   "Executa’l i toca un son. Toca’n més per barrejar-los.",
+   "Mou el control lliscant per ajustar el volum de cada so.",
+   "Tria un temporitzador perquè s’atenuï sol."
+  ]
+ },
+ "world-clock": {
+  "about": "Pràctic abans de trucar algú de lluny. Hi ha 24 ciutats per triar i en pots afegir més a la part superior de world-clock.mjs. Té en compte l’horari d’estiu.",
+  "name": "Rellotge mundial",
+  "summary": "L’hora de fins a quatre ciutats, i si hi és de dia o de nit."
+ },
+ "year-progress": {
+  "about": "Els punts brillants són els dies que ja han passat, i el taronja és avui. Avança sol a mitjanit. També hi ha un anell per a la pantalla de bloqueig.",
+  "name": "Progrés de l’any",
+  "summary": "Un punt per cada dia de l’any, perquè vegis quant en queda."
+ }
+}

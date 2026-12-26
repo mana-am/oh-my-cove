@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Bitmiş tədbirlər itir; gecikmiş xatırlatmalar qırmızı rəngdə öndə gəlir. Dairəyə toxunduqda xatırlatma Cove-u açmadan Xatırlatmalar tətbiqində də tamamlanır. Heç nə cihazınızdan kənara çıxmır.",
+  "name": "Bu gün",
+  "summary": "Bu gündən qalanlar: tədbirlər və vaxtı çatan xatırlatmalar bir siyahıda. Bir toxunuşla xatırlatmanı tamamlayın."
+ },
+ "birthdays": {
+  "about": "Kontaktlarınızdakı ad günlərindən istifadə edir; heç yerə heç nə göndərilmir. Bildirişlər növbəti on ad gününü əhatə edir, ona görə də sonrakıları əlavə etmək üçün skripti arada bir yenidən işə salın.",
+  "name": "Ad günləri",
+  "summary": "Kontaktlarınıza əsasən növbəti ad günü kimindir, həmin gün bildirişlə."
+ },
+ "breathe": {
+  "about": "Üç məşhur ritm: sakitləşmək üçün yavaş, diqqəti toplamaq üçün bərabər hissəli və yuxuya getmək üçün 4-7-8. Gözlərinizi yuma bilərsiniz: nə vaxt dəyişməli olduğunuzu toxunuş bildirir. Başınız fırlansa, dayandırın. Bu, rahatlamaq üçündür və tibbi məsləhət deyil.",
+  "name": "Nəfəs al",
+  "summary": "Bir dəqiqə dairəni izləyin və sakitləşin. iPhone ahənglə titrəyir.",
+  "usage": [
+   "İşə salın və bir ritm seçin.",
+   "Başla düyməsinə toxunun və dairə ilə birlikdə nəfəs alın.",
+   "İstəsəniz gözlərinizi yumun; toxunuşlar sizə bələdçilik edəcək."
+  ]
+ },
+ "clean-link": {
+  "about": "Ümumi reklamların və bülletenlərin, eləcə də Amazon, X, YouTube, Bilibili, Taobao və başqalarının kodlarını tanıyır. Tanımadığı hər şey qalır ki, linklər işləməyə davam etsin. Bütöv mesajla da işləyir. Qısa linklər (məsələn, b23.tv) açılmır, ona görə də olduğu kimi qalır.",
+  "name": "Linki təmizlə",
+  "summary": "Köçürdüyünüz linkdən izləmə kodlarını çıxarır ki, qısa və məxfi olsun.",
+  "usage": [
+   "Bir link və ya içində link olan mesaj köçürün.",
+   "Bu skripti işə salın.",
+   "Yapışdırın. Təmiz link onun yerini alıb."
+  ]
+ },
+ "countdown": {
+  "about": "İstədiyiniz qədər gün əlavə edin. Ən yaxın olanı böyük göstərilir; orta və böyük vidcetlər digərlərini yanında sıralayır. Ad günləri və ildönümləri hər il yenidən başlayır, keçmiş gün isə irəli sayılır.",
+  "name": "Geri sayım",
+  "summary": "Sizin üçün vacib olan tarixlərə neçə gün qalıb: səyahətlər, imtahanlar, ad günləri."
+ },
+ "daily-poem": {
+  "about": "Şekspir, Dikinson, Frost, Kits və digərlərinin misraları; Çin dilində olan cihazda şaquli sütunlarda yazılmış klassik Çin şeiri. Hamısı poems.js faylındadır, özünüzünküləri əlavə edə bilərsiniz.",
+  "name": "Günün şeiri",
+  "summary": "Ana ekranınızda iki məşhur misra, hər gün yenisi."
+ },
+ "daily-word": {
+  "about": "İnsanların həqiqətən işlətdiyi altmışdan çox söz və ifadə. Biri təkrarlanmazdan əvvəl hamısı növbə ilə gəlir. Öyrəndiyiniz istənilən dil üçün words.js faylına öz sözlərinizi əlavə edin.",
+  "changes": "Daha çox söz: 64 Çin və 235 İngilis sözü, beləliklə aylarla heç biri təkrarlanmır.",
+  "name": "Günün sözü",
+  "summary": "Hər gün faydalı bir Çin sözü: tələffüzü, mənası və cümlə ilə."
+ },
+ "day-off": {
+  "about": "Həftənizi seçin: şənbə və bazar istirahət, yalnız bazar və ya günaşırı şənbə. Səhər bu günü, günortadan sonra sabahı göstərir. Bayramlar və əlavə iş günləri Apple-ın Çin üçün açıq təqvimindən götürülür.",
+  "name": "İstirahətdirmi?",
+  "summary": "Çinin rəsmi bayramları və əlavə iş günləri ilə sabahın iş günü olub-olmadığını bir baxışda görün."
+ },
+ "exchange-rate": {
+  "about": "25 valyuta. Məzənnələr Avropa Mərkəzi Bankının gündəlik istinad məzənnələridir, hər iş günü bir dəfə dərc olunur, ona görə də bunlar sadəcə bələdçidir, bankın sizdən alacağı məbləğ deyil.",
+  "name": "Məzənnə",
+  "summary": "Seçdiyiniz iki valyuta arasındakı məzənnə, son 30 günün qrafiki ilə."
+ },
+ "expenses": {
+  "about": "İşə salın, məbləği yazın, nə üçün olduğunu seçin: hazırdır. Növbətisini əlavə etmək üçün vidcetə toxunun. Hər şey Numbers və Excel-in açdığı sadə expenses.csv cədvəlidir və cihazınızdan kənara çıxmır.",
+  "name": "Xərclər",
+  "summary": "Xərclədiklərinizi saniyələr içində qeyd edin. Bu gün və bu ay Ana ekranda görünür."
+ },
+ "focus-timer": {
+  "about": "25, 45, 60, 15 və ya 5 dəqiqə seçin, sonra iPhone-u kənara qoyun: iOS hətta Cove bağlı olanda da saymağa davam edir. Vaxtından əvvəl dayandırmaq üçün yenidən işə salın. Kilid ekranında geri sayım iPhone üçündür; iPad bildiriş alır.",
+  "name": "Fokus taymeri",
+  "summary": "Kilid ekranında və Dynamic Island-da geri sayım, bitəndə bildirişlə.",
+  "usage": [
+   "İşə salın və nə qədər vaxt lazım olduğunu seçin.",
+   "iPhone-u kilidləyin və ya başqa tətbiqdən istifadə edin. Vaxt göz önündə qalır.",
+   "Vaxtından əvvəl dayandırmaq üçün yenidən işə salın."
+  ]
+ },
+ "format-json": {
+  "about": "Səliqəli, adlar sıra ilə və ya bir sətirdə. Bəzi ID-lər kimi uzun rəqəmlər dəyişməzdən əvvəl sizə xəbərdarlıq edir. Heç bir vebsayt məlumatlarınızı görmür.",
+  "name": "JSON formatla",
+  "summary": "Köçürdüyünüz JSON-u yoxlayır, səliqəli düzür və səhvin harada olduğunu göstərir.",
+  "usage": [
+   "Bir az JSON köçürün.",
+   "Bu skripti işə salın və düzülüş seçin.",
+   "Nəticəni yapışdırın."
+  ]
+ },
+ "game-2048": {
+  "about": "Tam ekran, hiss edə biləcəyiniz toxunuşla. Bağladığınızda oyununuz saxlanılır və bir gedişi geri qaytara bilərsiniz. Tək və oxunaqlı bir fayldır, ona görə də öz oyununuzu yaratmaq istəyirsinizsə başlamaq üçün yaxşı yerdir. Gabriele Cirulli-nin ideyası əsasında; bu versiya sıfırdan yazılıb.",
+  "name": "2048",
+  "summary": "Klassik oyun: sürüşdürün, toplayın, 2048-ə çatın. Oyununuz sizi gözləyir.",
+  "usage": [
+   "İşə salın və istənilən istiqamətə sürüşdürün.",
+   "Eyni rəqəmlər qarşılaşanda toplanır.",
+   "Gediş səhv gedəndə Geri al düyməsindən istifadə edin."
+  ]
+ },
+ "github-graph": {
+  "about": "İstənilən açıq GitHub profili ilə işləyir — özünüzünkü və ya başqasının. Profil səhifəsinin göstərdiyi eyni qrafiki oxuyur, ona görə də gizli töhfələr yalnız profil onları göstərəndə sayılır.",
+  "name": "GitHub qrafiki",
+  "summary": "Yaşıl xanalarınız və seriyanız Ana ekranda. Giriş etməyə ehtiyac yoxdur."
+ },
+ "habits": {
+  "about": "İşarələmək üçün dairəyə toxunun, geri almaq üçün yenidən toxunun; Cove açılmır. Orta vidcet son yeddi günü və hər vərdişin seriyasını göstərir. Qeydləriniz bu cihazdakı habits.json faylında qalır.",
+  "name": "Vərdişlər",
+  "summary": "Ana ekranda dördə qədər vərdişi işarələyin və seriyanı davam etdirin."
+ },
+ "hacker-news": {
+  "about": "Xəbərlər xallara görə sıralanır. Orta və böyük vidcetlərdə hər sətir öz xəbərini açır; kiçik olan ən yaxşı xəbəri açır.",
+  "name": "Hacker News",
+  "summary": "Hazırda əsas səhifədə olan xəbərlər. Oxumaq üçün birinə toxunun."
+ },
+ "lunar-calendar": {
+  "about": "Hər şey cihazınızda hesablanır, ona görə də internet lazım deyil. Böyük vidcet bütün ayı hər günün ay tarixi ilə göstərir.",
+  "name": "Ay təqvimi",
+  "summary": "Çin təqvimində bu gün, günəş dövrləri və ənənəvi bayramlarla."
+ },
+ "make-sticker": {
+  "about": "Ən yaxşı bir aydın obyektlə işləyir. Beş növ kənar var və fon həqiqətən şəffafdır. Kəsim iPhone tərəfindən edilir, ona görə də foto heç vaxt cihazı tərk etmir. Bütün stikerlər Cove SDK/Stickers qovluğunda saxlanılır.",
+  "name": "Foto stiker",
+  "summary": "Ev heyvanınızı, dostunuzu və ya naharınızı kəsir və ona stikerin ağ kənarını əlavə edir.",
+  "usage": [
+   "İşə salın və kənar üçün bir rəng seçin.",
+   "Bir foto seçin və ya çəkin.",
+   "Stikeri köçürün və söhbətə yapışdırın."
+  ]
+ },
+ "moon-phase": {
+  "about": "Faza cihazınızda tarixə görə hesablanır, ona görə də internet lazım deyil. Şimal yarımkürəsindən göründüyü kimi çəkilir. Böyük vidcet növbəti yeddi gecəni də göstərir.",
+  "name": "Ayın fazası",
+  "summary": "Bu gecənin ayı göründüyü kimi çəkilir və növbəti bədirlənmiş ayın tarixi göstərilir."
+ },
+ "morning-brief": {
+  "about": "İstənilən icazədən imtina etsəniz, həmin hissə sadəcə buraxılır. Lazım olanda çətir və ya gödəkçə haqqında xatırladır. Siri-dən və ya Qısa yollar avtomatlaşdırmasından zəngli saatda onu işə salmağı xahiş edin. Hava məlumatı Apple Weather-dəndir.",
+  "name": "Səhər xülasəsi",
+  "summary": "Hazırlaşarkən sizə hava haqqında məlumatı, bugünkü tədbirləri və vaxtı çatan işləri oxuyur.",
+  "usage": [
+   "İşə salın və nə haqqında eşitmək istədiyinizə icazə verin.",
+   "Dinləyin. Mətn terminalda da var.",
+   "Hər səhər eşitmək üçün bu skripti işə salan Qısa yollar avtomatlaşdırması əlavə edin."
+  ]
+ },
+ "network-status": {
+  "about": "Ümumi IP ünvanınızı, regionunu, cavab müddətini və ChatGPT, Claude, Google, YouTube və GitHub-ın cavab verib-vermədiyini göstərir. Siyahını skriptin yuxarısında dəyişə bilərsiniz. \"Əlçatan\" o deməkdir ki, server cavab verdi, hesabınızın ondan istifadə edə biləcəyi deyil.",
+  "name": "Şəbəkə statusu",
+  "summary": "Ümumi IP ünvanınız, regionu, cavab müddəti və ChatGPT, YouTube, GitHub və digərlərinə çatmağın mümkün olub-olmadığı. Yenidən yoxlamaq üçün toxunun."
+ },
+ "off-work": {
+  "about": "Bazar ertəsindən cümə gününə qədər sayır; sizinki fərqlidirsə widget.js faylının yuxarısında WORKDAYS dəyişin. Aylıq maaşınızı daxil etsəniz, 21.75 iş gününə bölünür. Saatlarınız və maaşınız bu cihazdakı settings.json faylında qalır.",
+  "name": "İşdən çıxış",
+  "summary": "İş gününüzün bitməsinə geri sayım."
+ },
+ "password": {
+  "about": "İşarəli uzun şifrələr, sadə hərflər və rəqəmlər, yadda saxlaya biləcəyiniz altı söz və ya kilid üçün altı rəqəm. Bir-birinə oxşayan hərflər çıxarılır. Məxfilik üçün cihazın təsadüfilik mənbəyindən istifadə edir və şifrə fayla və ya terminala yazılmır.",
+  "name": "Şifrə",
+  "summary": "Güclü şifrə yaradır, köçürür və unudur.",
+  "usage": [
+   "İşə salın və bir növ seçin.",
+   "Bəyənənə qədər Başqa düyməsinə, sonra Köçür düyməsinə toxunun.",
+   "Yapışdırın və Şifrələr tətbiqində saxlayın."
+  ]
+ },
+ "photo-text": {
+  "about": "Elə indicə köçürdüyünüz şəkli, fotolarınızdan birini və ya yenisini götürür. Fotonu özünüz seçirsiniz, ona görə də bütün kitabxananızı istəmir. Səhifə tərəfindən bölünmüş Çin sətirləri köçürməzdən əvvəl birləşdirilə bilər.",
+  "name": "Fotodan mətn",
+  "summary": "Fotodakı və ya ekran şəklindəki mətni oxuyur və köçürür. Şəkil cihazınızda qalır.",
+  "usage": [
+   "Bu skripti işə salın və bir şəkil seçin.",
+   "Tapdığı mətni yoxlayın.",
+   "Köçür və ya Paylaş düyməsinə toxunun."
+  ]
+ },
+ "qr-code": {
+  "about": "Kod cihazınızda oxuya biləcəyiniz qr.js tərəfindən yaradılır; heç bir vebsayt iştirak etmir, ona görə də Wi-Fi şifrəniz sizdə qalır. Təxminən 660 hərfə qədər tutur. Şəkil ağ fonda qara rəngdədir və çap etmək üçün kifayət qədər kəskindir.",
+  "name": "QR kod",
+  "summary": "Linki, mətni və ya Wi-Fi şəbəkənizi saxlamaq və ya paylaşmaq üçün QR koda çevirir.",
+  "usage": [
+   "İşə salın və link, mətn və ya Wi-Fi seçin.",
+   "Ekrandakı kodu yoxlayın.",
+   "Fotolarda saxlayın və ya paylaşın."
+  ]
+ },
+ "repo-stars": {
+  "about": "İstənilən açıq repo, giriş etmədən. Reponu açmaq üçün vidcetə toxunun. Açıq problemlərin sayı GitHub-ın hesabladığı kimi pull request-ləri də əhatə edir.",
+  "name": "Repo ulduzları",
+  "summary": "GitHub reposunun ulduzları, forkları və açıq problemləri Ana ekranınızda."
+ },
+ "scan-pdf": {
+  "about": "iOS-un daxili skanerindən istifadə edir: kənarları tapır və səhifəni özü düzəldir. Su nişanı yoxdur, ödənişli səhifə limiti yoxdur və heç nə cihazınızdan kənara çıxmır. Fayllar oh-my-cove/scan-pdf/scans qovluğunda saxlanılır.",
+  "name": "PDF-ə skan et",
+  "summary": "Müqavilələri, qəbzləri və qeydləri kamera ilə bir PDF-ə skan edin.",
+  "usage": [
+   "İşə salın və kameranı səhifənin üzərində saxlayın.",
+   "İstədiyiniz qədər səhifə skan edin, sonra “Saxla”ya toxunun.",
+   "Fayla ad verin və paylaşın."
+  ]
+ },
+ "site-monitor": {
+  "about": "Vebsaytın dayanıb-dayanmadığını deməzdən əvvəl iki dəfə yoxlayır və öz telefonunuz oflayn olduqda vebsaytlarınızı günahlandırmır (bunu müəyyən etmək üçün apple.com-a müraciət edir). Yoxlamanın nə vaxt işə düşəcəyinə iOS qərar verir, ona görə gecikə bilər: bunu real monitorinq xidməti ilə yanaşı istifadə edin. apple.com-dan başqa yalnız daxil etdiyiniz ünvanlara qoşulur.",
+  "name": "Sayt Monitoru",
+  "summary": "Beşə qədər vebsaytı izləyir və biri dayandıqda mesaj göndərir."
+ },
+ "steps": {
+  "about": "Yalnız Sağlamlıq tətbiqindən addımlarınızı oxuyur və onlar cihazınızda qalır. 5.000 ilə 15.000 arasında hədəf seçin. iPhone kilidli olduqda iOS Sağlamlıq tətbiqini bağlı saxlayır, ona görə rəqəm cihazı açdıqdan sonra yenilənir.",
+  "name": "Addımlar",
+  "summary": "Bu günün addımları, hədəfinizdən nə qədər uzaq olduğunuz və son yeddi gün."
+ },
+ "summarize": {
+  "about": "Bir cümlə, üç əsas məqam, sadə izahat və ya mesaja cavab. Cihazınızdakı Apple modelindən istifadə edir: pulsuz, məxfi və oflayn. Kiçik modeldir, ona görə vacib faktları yoxlayın. Apple Intelligence aktiv edilmiş iOS 26-lı iPhone və ya iPad tələb olunur.",
+  "name": "Xülasə",
+  "summary": "Kopyaladığınız uzun mətni iPhone-dakı şəxsi AI ilə qısaldır.",
+  "usage": [
+   "Bir məqalə və ya uzun mesaj kopyalayın.",
+   "Bunu işə salın və nə istədiyinizi seçin.",
+   "Nəticəni oxuyun və kopyalayın."
+  ]
+ },
+ "sun-times": {
+  "about": "Qızılı saat axşam günəşin aşağıda və işığın isti olduğu vaxtdır; vidcet onun nə vaxt başladığını göstərir. Hər şey cihazınızda hesablanır. Səyahət etdikdən sonra skripti yenidən işə salın.",
+  "name": "Günəşin doğuşu və batması",
+  "summary": "Olduğunuz yerdə günəşin nə vaxt doğub-batdığını və foto çəkmək üçün qızılı işığın nə vaxt olduğunu göstərir."
+ },
+ "translate": {
+  "about": "iOS 26-da quraşdırılmış tərcümədən istifadə edir, buna görə məxfidir və dillər endirildikdən sonra təyyarədə də işləyir. Öz dilinizdəki mətni on bir başqa dilə çevirmək olar.",
+  "name": "Tərcümə et",
+  "summary": "Kopyaladığınız mətni cihazınızda tərcümə edir və nəticəni kopyalayır.",
+  "usage": [
+   "Bir qədər mətn kopyalayın.",
+   "Bu skripti işə salın.",
+   "Tərcüməni oxuyun və ya başqa yerə yapışdırın."
+  ]
+ },
+ "voice-note": {
+  "about": "Mətni saxlamazdan əvvəl düzəldə bilərsiniz. Qeydlər notes.md faylında adi mətn kimi saxlanılır və sonuncu dərhal yapışdıra bilməyiniz üçün kopyalanır. Səsi tanımaq üçün iOS onu Apple-a göndərə bilər; skript heç bir səs yazısı saxlamır.",
+  "name": "Səsli qeyd",
+  "summary": "Deyin, vaxtı ilə birlikdə yazılsın. Yolda ikən fikirləri qeyd etmək üçün əlverişlidir.",
+  "usage": [
+   "İşə salın və danışın.",
+   "Bitirmək üçün iki saniyə fasilə verin.",
+   "Lazım gələrsə mətni düzəldin, sonra “Saxla”ya toxunun."
+  ]
+ },
+ "water": {
+  "about": "4-dən 12 stəkana qədər hədəf seçin. Üstəgəl və çıxma düymələri Cove-u açmadan Ana Ekranda işləyir. Kilid Ekranı üçün də halqa var.",
+  "name": "Su",
+  "summary": "Vidcetə toxunaraq içdiyiniz stəkanların sayını hesablayın. Hər gün yenidən başlayır."
+ },
+ "weather": {
+  "about": "Məkanınız bir dəfə soruşulur, təxminən bir kilometrə qədər yuvarlaqlaşdırılır və bu cihazda saxlanılır. Havanı və yerin adını yoxlamaq üçün yalnız Apple-a göndərilir. Başqa şəhərdə olduğunuzda skripti yenidən işə salın.",
+  "name": "Hava",
+  "summary": "Olduğunuz yerdəki hava və Apple Weather-dən növbəti altı günün proqnozu."
+ },
+ "what-to-eat": {
+  "about": "16 ideya ilə başlayır; skripti işə saldıqda sevdiyiniz yerləri əlavə edin və ya menu.txt faylını redaktə edin. Zər Cove-u açmadan Ana Ekranda işləyir və ardıcıl iki dəfə eyni cavabı vermir. Başqa şeylərə qərar vermək üçün də eyni dərəcədə yaxşıdır.",
+  "name": "Nə yeyim?",
+  "summary": "Qərar verə bilmirsiniz? Zərə toxunun və o, sizin yerinizə qərar versin."
+ },
+ "white-noise": {
+  "about": "Hər birinin öz səsi olan altı səs. Taymer birdən dayanmaq əvəzinə səsi yavaş-yavaş azaldır. Səslər siz dinləyərkən skript tərəfindən yaradılır, ona görə heç nə endirilmir və açıq şəkildə təkrarlanmır. Dinləyərkən səhifəni açıq saxlayın.",
+  "name": "Ağ səs",
+  "summary": "İşləmək və ya yatmaq üçün yağış, dalğa, külək və tonqal səsləri. Onları qarışdırın və taymer qurun.",
+  "usage": [
+   "İşə salın və bir səsə toxunun. Qarışdırmaq üçün daha çoxuna toxunun.",
+   "Hər birinin səs ucalığını tənzimləmək üçün sürgünü hərəkət etdirin.",
+   "Öz-özünə sönməsi üçün taymer seçin."
+  ]
+ },
+ "world-clock": {
+  "about": "Uzaqdakı birinə zəng etməzdən əvvəl əlverişlidir. Seçmək üçün 24 şəhər var və world-clock.mjs faylının yuxarısında daha çoxunu əlavə edə bilərsiniz. Yay vaxtı avtomatik nəzərə alınır.",
+  "name": "Dünya saatı",
+  "summary": "Dördə qədər şəhərdə vaxt və orada gündüz və ya gecə olduğu."
+ },
+ "year-progress": {
+  "about": "Parlaq nöqtələr keçən günlərdir, narıncı olan isə bu gündür. Gecə yarısı öz-özünə irəliləyir. Kilid Ekranı üçün də halqa var.",
+  "name": "İlin gedişatı",
+  "summary": "İlin hər günü üçün bir nöqtə, beləliklə nə qədər qaldığını görürsünüz."
+ }
+}

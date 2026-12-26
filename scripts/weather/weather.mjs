@@ -10,9 +10,12 @@ import { context, device, extension, pim } from 'cove';
 const HERE = fileURLToPath(import.meta.url);
 const SETTINGS_FILE = new URL('./settings.json', import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 let place;
 try { place = JSON.parse(readFileSync(SETTINGS_FILE, 'utf8')); } catch {}
@@ -50,8 +53,8 @@ const white = (value, size, props) => text(value, { size, color: 'white', lineLi
 const icon = (name, size) => symbol(filled(name), size, 'white', { symbolRenderingMode: 'multicolor' });
 // Apple asks that its name stands beside its data.
 const source = white('\uF8FF Weather', 9, { opacity: 0.6 });
-const range = say(`最高 ${degrees(today.highTemperature)} 最低 ${degrees(today.lowTemperature)}`, `H ${degrees(today.highTemperature)} L ${degrees(today.lowTemperature)}`);
-const rain = today.precipitationChance >= 0.2 && say(`降水 ${Math.round(today.precipitationChance * 100)}%`, `Rain ${Math.round(today.precipitationChance * 100)}%`);
+const range = say('最高 {0} 最低 {1}', 'H {0} L {1}', degrees(today.highTemperature), degrees(today.lowTemperature));
+const rain = today.precipitationChance >= 0.2 && say('降水 {0}%', 'Rain {0}%', Math.round(today.precipitationChance * 100));
 
 const main = stack('vstack', { alignment: 'leading', spacing: 1, ...fill }, [
   stack('hstack', { spacing: 4 }, [white(place.name || say('天气', 'Weather'), 14, { weight: 'semibold' }), spacer, icon(now.symbolName, 18)]),
@@ -61,7 +64,7 @@ const main = stack('vstack', { alignment: 'leading', spacing: 1, ...fill }, [
   white(range, 12, { opacity: 0.85 }),
   source,
 ]);
-const weekday = (date, i) => i === 0 ? say('今天', 'Today') : say('周' + '日一二三四五六'[new Date(date).getDay()], ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(date).getDay()]);
+const weekday = (date, i) => i === 0 ? say('今天', 'Today') : new Date(date).toLocaleDateString(tag, { weekday: 'short' });
 const low = Math.min(...days.map((d) => d.lowTemperature)), high = Math.max(...days.map((d) => d.highTemperature));
 const row = (BAR) => (day, i) => stack('hstack', { spacing: BAR > 100 ? 12 : 6 }, [
   white(weekday(day.date, i), 12, { weight: 'medium', width: 34, frameAlignment: 'leading' }),

@@ -2,14 +2,18 @@
 // Run it once (▶) and allow your calendars and reminders, then add the "Cove Script" widget and choose "agenda".
 // Tap a circle in the widget to finish a reminder. Cove draws it again about every 30 minutes (iOS decides when).
 // Nothing leaves your device.
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { context, device, extension, pim } from 'cove';
 
 const HERE = fileURLToPath(import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 // The circle of a reminder runs this script with "done" and the reminder's id.
 const [action, id] = process.argv.slice(2);
@@ -36,7 +40,7 @@ const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
 const BLUE = '#2563EB|#7AA7FF', ORANGE = '#EA7317|#FFA656';
-const time = (value) => new Date(value).toLocaleTimeString(chinese ? 'zh-CN' : 'en-US', { hour: 'numeric', minute: '2-digit', hour12: chinese ? false : undefined });
+const time = (value) => new Date(value).toLocaleTimeString(tag, { hour: 'numeric', minute: '2-digit', hour12: chinese ? false : undefined });
 const coming = events.filter((event) => event.allDay || new Date(event.endDate) > now);
 const items = [
   ...coming.map((event) => ({ title: event.title, when: event.allDay ? say('全天', 'All day') : time(event.startDate), order: event.allDay ? 0 : +new Date(event.startDate), event })),
@@ -50,18 +54,18 @@ const items = [
 // The small widget has room for the title or a word like "Today", not for both.
 const row = (narrow) => (item) => stack('hstack', { spacing: 8, maxWidth: 'infinity', frameAlignment: 'leading' }, [
   item.reminder
-    ? { type: 'button', script: HERE, args: ['done', item.reminder.id], accessibilityLabel: say(`完成 ${item.title}`, `Finish ${item.title}`), children: [symbol('circle', 15, item.late ? '#D64545|#F87171' : ORANGE)] }
+    ? { type: 'button', script: HERE, args: ['done', item.reminder.id], accessibilityLabel: say('完成 {0}', 'Finish {0}', item.title), children: [symbol('circle', 15, item.late ? '#D64545|#F87171' : ORANGE)] }
     : stack('hstack', { width: 15 }, [{ type: 'shape', kind: 'capsule', fill: BLUE, width: 3.5, height: 15 }]),
   text(item.title, { size: 13, weight: 'medium', lineLimit: 1, privacySensitive: true }),
   spacer,
   !(narrow && item.reminder && !item.reminder.hasDueTime) && text(narrow ? item.when.replace(/:00(?= )/, '') : item.when, { size: narrow ? 10 : 11, color: item.late ? '#D64545|#F87171' : 'secondary', lineLimit: 1, fixedSize: true }),
 ]);
-const weekday = say('周' + '日一二三四五六'[now.getDay()], ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][now.getDay()]);
-const count = items.length ? say(`${items.length} 件事`, items.length === 1 ? '1 thing' : `${items.length} things`) : say('没有安排', 'All clear');
+const weekday = now.toLocaleDateString(tag, { weekday: chinese ? 'short' : 'long' });
+const count = items.length ? items.length === 1 ? say('1 件事', '1 thing') : say('{0} 件事', '{0} things', items.length) : say('没有安排', 'All clear');
 const empty = stack('vstack', { spacing: 5, ...fill, frameAlignment: 'center' }, [symbol('checkmark.circle.fill', 26, '#1F9D57|#4ADE80'), text(say('今天没事了', 'Nothing left today'), { size: 13, color: 'secondary' })]);
 const list = (most, narrow) => !items.length ? empty : stack('vstack', { alignment: 'leading', spacing: 8, ...fill }, [
   ...items.slice(0, items.length > most ? most - 1 : most).map(row(narrow)),
-  items.length > most && text(say(`还有 ${items.length - most + 1} 件`, `${items.length - most + 1} more`), { size: 11, color: 'secondary', paddingLeading: 23 }),
+  items.length > most && text(say('还有 {0} 件', '{0} more', items.length - most + 1), { size: 11, color: 'secondary', paddingLeading: 23 }),
 ]);
 const date = stack('vstack', { alignment: 'leading', spacing: 0 }, [
   text(weekday, { size: 12, weight: 'semibold', color: '#D64545|#F87171' }),

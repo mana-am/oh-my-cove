@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// day-off.mjs puts two lines above this code: SETTINGS (your answers) and CALENDAR (the holidays, saved for when
+// day-off.mjs puts three lines above this code: SETTINGS (your answers), LANGUAGE and CALENDAR (the holidays, saved for when
 // the device is offline).
 
 const CALENDAR_URL = 'https://calendars.icloud.com/holidays/cn_zh.ics';
@@ -12,33 +12,22 @@ const LOOKS = {
   holiday: { symbol: 'sun.max.fill', background: 'linear:topLeading-bottomTrailing:#FFB454,#F0803C' },
 };
 
-const TEXT = {
-  zh: {
-    today: '今天', tomorrow: '明天',
-    work: '上班', makeup: '补班', off: '休息', holiday: '放假',
-    week: ['日', '一', '二', '三', '四', '五', '六'],
-    date: (d) => `${d.getMonth() + 1}月${d.getDate()}日 周${TEXT.zh.week[d.getDay()]}`,
-    until: (name, days) => days === 1 ? `明天开始放${name}假` : `再过 ${days} 天放${name}假`,
-    left: (name, days) => days === 1 ? `${name}假期最后一天` : `${name}假期还有 ${days} 天`,
-    makeupFor: (name) => `${name}调休`,
-    none: '暂无放假安排',
-  },
-  en: {
-    today: 'Today', tomorrow: 'Tomorrow',
-    work: 'Work', makeup: 'Make-up', off: 'Day off', holiday: 'Holiday',
-    week: ['S', 'M', 'T', 'W', 'T', 'F', 'S'],
-    date: (d) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()] + ', ' +
-      ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()] + ' ' + d.getDate(),
-    until: (name, days) => days === 1 ? `${name} starts tomorrow` : `${name} in ${days} days`,
-    left: (name, days) => days === 1 ? `Last day of ${name}` : `${name}: ${days} days left`,
-    makeupFor: (name) => `Make-up for ${name}`,
-    none: 'No holiday announced',
-  },
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
+const t = {
+  today: say('今天', 'Today'), tomorrow: say('明天', 'Tomorrow'),
+  work: say('上班', 'Work'), makeup: say('补班', 'Make-up'), off: say('休息', 'Day off'), holiday: say('放假', 'Holiday'),
+  week: Array.from({ length: 7 }, (_, i) => new Date(2023, 0, i + 1, 12).toLocaleDateString(LANGUAGE.tag, { weekday: 'narrow' })), // from Sunday
+  date: (d) => d.toLocaleDateString(LANGUAGE.tag, { month: 'short', day: 'numeric', weekday: 'short' }),
+  until: (name, days) => days === 1 ? say('明天开始放{0}假', '{0} starts tomorrow', name) : say('再过 {1} 天放{0}假', '{0} in {1} days', name, days),
+  left: (name, days) => days === 1 ? say('{0}假期最后一天', 'Last day of {0}', name) : say('{0}假期还有 {1} 天', '{0}: {1} days left', name, days),
+  makeupFor: (name) => say('{0}调休', 'Make-up for {0}', name),
+  none: say('暂无放假安排', 'No holiday announced'),
 };
 
-const ENGLISH_NAMES = {
-  元旦: 'New Year', 春节: 'Spring Festival', 清明: 'Qingming', 清明节: 'Qingming', 劳动节: 'Labor Day',
-  端午节: 'Dragon Boat', 中秋节: 'Mid-Autumn', 国庆节: 'National Day',
+// The calendar has the names in Chinese.
+const NAMES = {
+  元旦: say('元旦', 'New Year'), 春节: say('春节', 'Spring Festival'), 清明: say('清明', 'Qingming'), 清明节: say('清明节', 'Qingming'), 劳动节: say('劳动节', 'Labor Day'),
+  端午节: say('端午节', 'Dragon Boat'), 中秋节: say('中秋节', 'Mid-Autumn'), 国庆节: say('国庆节', 'National Day'),
 };
 
 // Days are written as 2026-12-31. Noon avoids trouble where clocks change at midnight.
@@ -86,8 +75,8 @@ function describe(key, calendar, settings) {
   return { kind: 'work' };
 }
 
-function outlook(key, today, day, calendar, settings, t) {
-  const nameOf = (name) => t === TEXT.en ? ENGLISH_NAMES[name] ?? name : name;
+function outlook(key, today, day, calendar, settings) {
+  const nameOf = (name) => NAMES[name] ?? name;
   if (settings.holidays === false) return '';
   const current = calendar.holidays.find((h) => key >= h.start && key < addDays(h.start, h.days));
   if (current) return t.left(nameOf(current.name), current.days - daysBetween(current.start, key));
@@ -98,7 +87,6 @@ function outlook(key, today, day, calendar, settings, t) {
 
 /** The layout for one moment and one widget size. */
 function layout(now, family, calendar, settings) {
-  const t = TEXT[settings.language] ?? TEXT.en;
   const today = keyOf(now);
   // In the morning the question is about today, from noon on about tomorrow.
   const showsToday = now.getHours() < NOON;
@@ -107,11 +95,11 @@ function layout(now, family, calendar, settings) {
   const look = LOOKS[day.kind];
   const when = showsToday ? t.today : t.tomorrow;
   const answer = t[day.kind];
-  const line = outlook(key, today, day, calendar, settings, t);
+  const line = outlook(key, today, day, calendar, settings);
   const text = (value, props) => ({ type: 'text', text: value, ...props });
   const stack = (type, props, children) => ({ type, ...props, children: children.filter(Boolean) });
 
-  if (family === 'accessoryInline') return { node: text(`${when}${settings.language === 'zh' ? '' : ': '}${answer}`) };
+  if (family === 'accessoryInline') return { node: text(`${when}${LANGUAGE.chinese ? '' : ': '}${answer}`) };
   if (family === 'accessoryCircular') {
     return { node: stack('zstack', {}, [
       { type: 'accessoryWidgetBackground' },

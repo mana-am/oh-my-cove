@@ -7,16 +7,19 @@ import { device, extension, ui } from 'cove';
 const STATE_FILE = new URL('./timer.json', import.meta.url);
 const NOTICE = 'focus-timer';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 let running;
 try { running = JSON.parse(readFileSync(STATE_FILE, 'utf8')); } catch {}
 if (running) {
   const left = Math.ceil((new Date(running.end) - Date.now()) / 60000);
   if (left > 0) {
-    const answer = await ui.alert({ title: say(`还有 ${left} 分钟`, `${left} min left`), message: running.what, actions: [say('继续专注', 'Keep Going'), say('提前结束', 'Stop Now')] });
+    const answer = await ui.alert({ title: say('还有 {0} 分钟', '{0} min left', left), message: running.what, actions: [say('继续专注', 'Keep Going'), say('提前结束', 'Stop Now')] });
     if (answer !== 1) process.exit(0);
     await extension.notification.remove({ id: NOTICE });
   }
@@ -28,7 +31,7 @@ if (running) {
 const lengths = [25, 45, 60, 15, 5];
 const picked = await ui.pickFromList({
   title: say('专注多久？', 'How long?'),
-  items: lengths.map((n) => ({ title: say(`${n} 分钟`, `${n} minutes`), subtitle: n === 25 ? say('番茄钟', 'Pomodoro') : n === 5 ? say('休息一下', 'A short break') : '', image: n === 5 ? 'cup.and.saucer' : 'timer' })),
+  items: lengths.map((n) => ({ title: say('{0} 分钟', '{0} minutes', n), subtitle: n === 25 ? say('番茄钟', 'Pomodoro') : n === 5 ? say('休息一下', 'A short break') : '', image: n === 5 ? 'cup.and.saucer' : 'timer' })),
 });
 if (picked === null) process.exit(0);
 const minutes = lengths[picked];
@@ -41,15 +44,16 @@ if (allowed) {
   await extension.notification.send({
     id: NOTICE, date: end,
     title: rest ? say('休息结束', 'Break is over') : say('时间到，歇一会儿', 'Time for a break'),
-    body: rest ? say('准备好就继续吧。', 'Carry on when you are ready.') : say(`专注了 ${minutes} 分钟。`, `You focused for ${minutes} minutes.`),
+    body: rest ? say('准备好就继续吧。', 'Carry on when you are ready.') : say('专注了 {0} 分钟。', 'You focused for {0} minutes.', minutes),
   });
 }
 let id;
 try {
-  id = await extension.liveActivity.start({ title: what, detail: say(`${minutes} 分钟`, `${minutes} minutes`), icon: rest ? 'cup.and.saucer.fill' : 'timer', color: rest ? '#35B37E' : '#F2603C', endDate: end });
+  id = await extension.liveActivity.start({ title: what, detail: say('{0} 分钟', '{0} minutes', minutes), icon: rest ? 'cup.and.saucer.fill' : 'timer', color: rest ? '#35B37E' : '#F2603C', endDate: end });
 } catch (error) {
   console.log(say('锁屏倒计时没能显示：', 'The Lock Screen countdown could not be shown:'), String(error.message ?? error));
 }
 if (id) writeFileSync(STATE_FILE, JSON.stringify({ id, end, what }) + '\n');
 await device.haptics.notification({ type: 'success' });
-console.log(say(`开始了，${minutes} 分钟后${allowed ? '提醒你' : '结束（没有允许通知，到点不会提醒）'}。锁上手机也行。`, `Started: ${minutes} minutes${allowed ? '' : ' (notifications are off, so there is no message at the end)'}. You can lock your iPhone.`));
+console.log(allowed ? say('开始了，{0} 分钟后提醒你。锁上手机也行。', 'Started: {0} minutes. You can lock your iPhone.', minutes)
+  : say('开始了，{0} 分钟后结束（没有允许通知，到点不会提醒）。锁上手机也行。', 'Started: {0} minutes (notifications are off, so there is no message at the end). You can lock your iPhone.', minutes));

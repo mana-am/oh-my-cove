@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// exchange-rate.mjs puts one line above this code: SETTINGS (the two currencies and the language).
+// exchange-rate.mjs puts two lines above this code: SETTINGS (the two currencies) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,7 +7,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => SETTINGS.chinese ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const UP = '#1F9D57|#4ADE80', DOWN = '#D64545|#F87171', INK = '#0F7B6C|#3CC9B2';
 
 /** About five digits, however large or small the rate is. */

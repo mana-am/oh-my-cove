@@ -1,0 +1,677 @@
+{
+ "af": {
+  "1 tracking code removed": "1 spoorkode verwyder",
+  "Copy a link first, then run this.": "Kopieer eers 'n skakel en loop dit dan.",
+  "Removed:": "Verwyder:",
+  "The clean link is copied": "Die skoon skakel is gekopieer",
+  "There is no link on the clipboard": "Daar is geen skakel op die knipbord nie",
+  "This link is clean already": "Hierdie skakel is reeds skoon",
+  "{0} tracking codes removed": "{0} spoorkodes verwyder"
+ },
+ "am": {
+  "1 tracking code removed": "1 የመከታተያ ኮድ ተወግዷል",
+  "Copy a link first, then run this.": "መጀመሪያ አገናኝ ይቅዱ፣ ከዚያ ይህን ያሂዱ።",
+  "Removed:": "ተወግዷል፦",
+  "The clean link is copied": "ንጹሁ አገናኝ ተቀድቷል",
+  "There is no link on the clipboard": "በቅንጥብ ሰሌዳው ላይ ምንም አገናኝ የለም",
+  "This link is clean already": "ይህ አገናኝ አስቀድሞ ንጹህ ነው",
+  "{0} tracking codes removed": "{0} የመከታተያ ኮዶች ተወግደዋል"
+ },
+ "ar": {
+  "1 tracking code removed": "تمت إزالة رمز تتبّع واحد",
+  "Copy a link first, then run this.": "انسخ رابطًا أولًا، ثم شغّل هذا.",
+  "Removed:": "تمت إزالتها:",
+  "The clean link is copied": "تم نسخ الرابط النظيف",
+  "There is no link on the clipboard": "لا يوجد رابط في الحافظة",
+  "This link is clean already": "هذا الرابط نظيف بالفعل",
+  "{0} tracking codes removed": "تمت إزالة {0} من رموز التتبّع"
+ },
+ "az": {
+  "1 tracking code removed": "1 izləmə kodu silindi",
+  "Copy a link first, then run this.": "Əvvəlcə keçidi kopyalayın, sonra bunu işə salın.",
+  "Removed:": "Silinənlər:",
+  "The clean link is copied": "Təmiz keçid kopyalandı",
+  "There is no link on the clipboard": "Buferdə keçid yoxdur",
+  "This link is clean already": "Bu keçid artıq təmizdir",
+  "{0} tracking codes removed": "{0} izləmə kodu silindi"
+ },
+ "be": {
+  "1 tracking code removed": "Выдалены 1 код адсочвання",
+  "Copy a link first, then run this.": "Спачатку скапіруйце спасылку, потым запусціце гэта.",
+  "Removed:": "Выдалена:",
+  "The clean link is copied": "Чыстая спасылка скапіравана",
+  "There is no link on the clipboard": "У буферы абмену няма спасылкі",
+  "This link is clean already": "Гэта спасылка ўжо чыстая",
+  "{0} tracking codes removed": "Выдалена кодаў адсочвання: {0}"
+ },
+ "bg": {
+  "1 tracking code removed": "Премахнат е 1 проследяващ код",
+  "Copy a link first, then run this.": "Първо копирайте връзка, след това стартирайте това.",
+  "Removed:": "Премахнато:",
+  "The clean link is copied": "Чистата връзка е копирана",
+  "There is no link on the clipboard": "Няма връзка в клипборда",
+  "This link is clean already": "Тази връзка вече е чиста",
+  "{0} tracking codes removed": "Премахнати са {0} проследяващи кода"
+ },
+ "bn": {
+  "1 tracking code removed": "১টি ট্র্যাকিং কোড সরানো হয়েছে",
+  "Copy a link first, then run this.": "আগে একটি লিংক কপি করুন, তারপর এটি চালান।",
+  "Removed:": "সরানো হয়েছে:",
+  "The clean link is copied": "পরিষ্কার লিংকটি কপি করা হয়েছে",
+  "There is no link on the clipboard": "ক্লিপবোর্ডে কোনো লিংক নেই",
+  "This link is clean already": "এই লিংকটি আগে থেকেই পরিষ্কার",
+  "{0} tracking codes removed": "{0}টি ট্র্যাকিং কোড সরানো হয়েছে"
+ },
+ "bs": {
+  "1 tracking code removed": "Uklonjen 1 kod za praćenje",
+  "Copy a link first, then run this.": "Prvo kopirajte link, pa pokrenite ovo.",
+  "Removed:": "Uklonjeno:",
+  "The clean link is copied": "Čisti link je kopiran",
+  "There is no link on the clipboard": "Nema linka u međuspremniku",
+  "This link is clean already": "Ovaj link je već čist",
+  "{0} tracking codes removed": "Uklonjeno {0} kodova za praćenje"
+ },
+ "ca": {
+  "1 tracking code removed": "S'ha eliminat 1 codi de seguiment",
+  "Copy a link first, then run this.": "Copia primer un enllaç i després executa això.",
+  "Removed:": "Eliminat:",
+  "The clean link is copied": "L'enllaç net s'ha copiat",
+  "There is no link on the clipboard": "No hi ha cap enllaç al porta-retalls",
+  "This link is clean already": "Aquest enllaç ja és net",
+  "{0} tracking codes removed": "S'han eliminat {0} codis de seguiment"
+ },
+ "cs": {
+  "1 tracking code removed": "Odebrán 1 sledovací kód",
+  "Copy a link first, then run this.": "Nejprve zkopírujte odkaz a spusťte skript znovu.",
+  "Removed:": "Odstraněno:",
+  "The clean link is copied": "Čistý odkaz je zkopírován",
+  "There is no link on the clipboard": "Ve schránce není žádný odkaz",
+  "This link is clean already": "Tento odkaz je už čistý",
+  "{0} tracking codes removed": "Odebráno sledovacích kódů: {0}"
+ },
+ "cy": {
+  "1 tracking code removed": "1 cod olrhain wedi'i dynnu",
+  "Copy a link first, then run this.": "Copïwch ddolen yn gyntaf, yna rhedwch hwn.",
+  "Removed:": "Tynnwyd:",
+  "The clean link is copied": "Mae'r ddolen lân wedi'i chopïo",
+  "There is no link on the clipboard": "Nid oes dolen ar y clipfwrdd",
+  "This link is clean already": "Mae'r ddolen hon yn lân yn barod",
+  "{0} tracking codes removed": "{0} cod olrhain wedi'u tynnu"
+ },
+ "da": {
+  "1 tracking code removed": "1 sporingskode fjernet",
+  "Copy a link first, then run this.": "Kopier et link først, og kør derefter dette.",
+  "Removed:": "Fjernet:",
+  "The clean link is copied": "Det rene link er kopieret",
+  "There is no link on the clipboard": "Der er intet link i udklipsholderen",
+  "This link is clean already": "Dette link er allerede rent",
+  "{0} tracking codes removed": "{0} sporingskoder fjernet"
+ },
+ "de": {
+  "1 tracking code removed": "1 Tracking-Code entfernt",
+  "Copy a link first, then run this.": "Kopiere zuerst einen Link und starte dies dann.",
+  "Removed:": "Entfernt:",
+  "The clean link is copied": "Der saubere Link ist kopiert",
+  "There is no link on the clipboard": "Kein Link in der Zwischenablage",
+  "This link is clean already": "Dieser Link ist schon sauber",
+  "{0} tracking codes removed": "{0} Tracking-Codes entfernt"
+ },
+ "el": {
+  "1 tracking code removed": "Αφαιρέθηκε 1 κωδικός παρακολούθησης",
+  "Copy a link first, then run this.": "Αντιγράψτε πρώτα έναν σύνδεσμο και εκτελέστε το ξανά.",
+  "Removed:": "Αφαιρέθηκαν:",
+  "The clean link is copied": "Ο καθαρός σύνδεσμος αντιγράφηκε",
+  "There is no link on the clipboard": "Δεν υπάρχει σύνδεσμος στο πρόχειρο",
+  "This link is clean already": "Αυτός ο σύνδεσμος είναι ήδη καθαρός",
+  "{0} tracking codes removed": "Αφαιρέθηκαν {0} κωδικοί παρακολούθησης"
+ },
+ "es": {
+  "1 tracking code removed": "1 código de seguimiento eliminado",
+  "Copy a link first, then run this.": "Copia primero un enlace y luego ejecuta esto.",
+  "Removed:": "Quitado:",
+  "The clean link is copied": "El enlace limpio se ha copiado",
+  "There is no link on the clipboard": "No hay ningún enlace en el portapapeles",
+  "This link is clean already": "Este enlace ya está limpio",
+  "{0} tracking codes removed": "{0} códigos de seguimiento eliminados"
+ },
+ "et": {
+  "1 tracking code removed": "1 jälgimiskood eemaldatud",
+  "Copy a link first, then run this.": "Kopeeri esmalt link ja käivita see uuesti.",
+  "Removed:": "Eemaldatud:",
+  "The clean link is copied": "Puhas link on kopeeritud",
+  "There is no link on the clipboard": "Lõikelaual pole linki",
+  "This link is clean already": "See link on juba puhas",
+  "{0} tracking codes removed": "{0} jälgimiskoodi eemaldatud"
+ },
+ "eu": {
+  "1 tracking code removed": "Jarraipen-kode 1 kendu da",
+  "Copy a link first, then run this.": "Kopiatu esteka bat lehenengo, eta gero exekutatu hau.",
+  "Removed:": "Kenduta:",
+  "The clean link is copied": "Esteka garbia kopiatu da",
+  "There is no link on the clipboard": "Ez dago estekarik arbelean",
+  "This link is clean already": "Esteka hau garbi dago jada",
+  "{0} tracking codes removed": "{0} jarraipen-kode kendu dira"
+ },
+ "fa": {
+  "1 tracking code removed": "۱ کد ردیابی حذف شد",
+  "Copy a link first, then run this.": "ابتدا یک لینک کپی کنید، سپس این را اجرا کنید.",
+  "Removed:": "حذف‌شده:",
+  "The clean link is copied": "لینک تمیز کپی شد",
+  "There is no link on the clipboard": "لینکی در کلیپ‌بورد نیست",
+  "This link is clean already": "این لینک همین حالا هم تمیز است",
+  "{0} tracking codes removed": "{0} کد ردیابی حذف شد"
+ },
+ "fi": {
+  "1 tracking code removed": "1 seurantakoodi poistettu",
+  "Copy a link first, then run this.": "Kopioi ensin linkki ja suorita tämä sitten.",
+  "Removed:": "Poistettu:",
+  "The clean link is copied": "Siistitty linkki on kopioitu",
+  "There is no link on the clipboard": "Leikepöydällä ei ole linkkiä",
+  "This link is clean already": "Tämä linkki on jo siisti",
+  "{0} tracking codes removed": "{0} seurantakoodia poistettu"
+ },
+ "fil": {
+  "1 tracking code removed": "1 tracking code ang tinanggal",
+  "Copy a link first, then run this.": "Kopyahin muna ang isang link, tapos patakbuhin ito.",
+  "Removed:": "Tinanggal:",
+  "The clean link is copied": "Nakopya na ang malinis na link",
+  "There is no link on the clipboard": "Walang link sa clipboard",
+  "This link is clean already": "Malinis na ang link na ito",
+  "{0} tracking codes removed": "{0} tracking code ang tinanggal"
+ },
+ "fr": {
+  "1 tracking code removed": "1 code de suivi supprimé",
+  "Copy a link first, then run this.": "Copiez d’abord un lien, puis relancez.",
+  "Removed:": "Supprimé :",
+  "The clean link is copied": "Le lien propre est copié",
+  "There is no link on the clipboard": "Aucun lien dans le presse-papiers",
+  "This link is clean already": "Ce lien est déjà propre",
+  "{0} tracking codes removed": "{0} codes de suivi supprimés"
+ },
+ "ga": {
+  "1 tracking code removed": "Baineadh 1 chód rianaithe",
+  "Copy a link first, then run this.": "Cóipeáil nasc ar dtús, ansin rith é seo.",
+  "Removed:": "Baineadh:",
+  "The clean link is copied": "Tá an nasc glan cóipeáilte",
+  "There is no link on the clipboard": "Níl aon nasc ar an ngearrthaisce",
+  "This link is clean already": "Tá an nasc seo glan cheana féin",
+  "{0} tracking codes removed": "Baineadh {0} cód rianaithe"
+ },
+ "gl": {
+  "1 tracking code removed": "Eliminouse 1 código de seguimento",
+  "Copy a link first, then run this.": "Copia primeiro unha ligazón e despois executa isto.",
+  "Removed:": "Eliminado:",
+  "The clean link is copied": "A ligazón limpa está copiada",
+  "There is no link on the clipboard": "Non hai ningunha ligazón no portapapeis",
+  "This link is clean already": "Esta ligazón xa está limpa",
+  "{0} tracking codes removed": "Elimináronse {0} códigos de seguimento"
+ },
+ "gu": {
+  "1 tracking code removed": "1 ટ્રેકિંગ કોડ દૂર કર્યો",
+  "Copy a link first, then run this.": "પહેલા લિંક કોપી કરો, પછી આ ચલાવો.",
+  "Removed:": "દૂર કરેલું:",
+  "The clean link is copied": "સ્વચ્છ લિંક કોપી થઈ ગઈ છે",
+  "There is no link on the clipboard": "ક્લિપબોર્ડ પર કોઈ લિંક નથી",
+  "This link is clean already": "આ લિંક પહેલેથી જ સ્વચ્છ છે",
+  "{0} tracking codes removed": "{0} ટ્રેકિંગ કોડ દૂર કર્યા"
+ },
+ "he": {
+  "1 tracking code removed": "הוסר קוד מעקב 1",
+  "Copy a link first, then run this.": "העתק/י קישור קודם ואז הרץ/י את זה.",
+  "Removed:": "הוסר:",
+  "The clean link is copied": "הקישור הנקי הועתק",
+  "There is no link on the clipboard": "אין קישור בלוח",
+  "This link is clean already": "הקישור הזה כבר נקי",
+  "{0} tracking codes removed": "הוסרו {0} קודי מעקב"
+ },
+ "hi": {
+  "1 tracking code removed": "1 ट्रैकिंग कोड हटाया गया",
+  "Copy a link first, then run this.": "पहले कोई लिंक कॉपी करें, फिर इसे चलाएँ।",
+  "Removed:": "हटाया गया:",
+  "The clean link is copied": "साफ़ लिंक कॉपी हो गया",
+  "There is no link on the clipboard": "क्लिपबोर्ड पर कोई लिंक नहीं है",
+  "This link is clean already": "यह लिंक पहले से ही साफ़ है",
+  "{0} tracking codes removed": "{0} ट्रैकिंग कोड हटाए गए"
+ },
+ "hr": {
+  "1 tracking code removed": "Uklonjen 1 kôd za praćenje",
+  "Copy a link first, then run this.": "Prvo kopirajte poveznicu pa pokrenite ovo.",
+  "Removed:": "Uklonjeno:",
+  "The clean link is copied": "Čista poveznica je kopirana",
+  "There is no link on the clipboard": "Nema poveznice u međuspremniku",
+  "This link is clean already": "Ova je poveznica već čista",
+  "{0} tracking codes removed": "Uklonjeno kôdova za praćenje: {0}"
+ },
+ "hu": {
+  "1 tracking code removed": "1 követőkód eltávolítva",
+  "Copy a link first, then run this.": "Előbb másolj egy hivatkozást, majd futtasd ezt.",
+  "Removed:": "Eltávolítva:",
+  "The clean link is copied": "A tiszta hivatkozás másolva",
+  "There is no link on the clipboard": "Nincs hivatkozás a vágólapon",
+  "This link is clean already": "Ez a hivatkozás már tiszta",
+  "{0} tracking codes removed": "{0} követőkód eltávolítva"
+ },
+ "hy": {
+  "1 tracking code removed": "1 հետևման կոդ հեռացվել է",
+  "Copy a link first, then run this.": "Նախ պատճենեք հղում, ապա գործարկեք սա։",
+  "Removed:": "Հեռացված է՝",
+  "The clean link is copied": "Մաքուր հղումը պատճենված է",
+  "There is no link on the clipboard": "Սեղմատախտակում հղում չկա",
+  "This link is clean already": "Այս հղումն արդեն մաքուր է",
+  "{0} tracking codes removed": "{0} հետևման կոդ հեռացվել է"
+ },
+ "id": {
+  "1 tracking code removed": "1 kode pelacakan dihapus",
+  "Copy a link first, then run this.": "Salin tautan dulu, lalu jalankan ini.",
+  "Removed:": "Dihapus:",
+  "The clean link is copied": "Tautan bersih sudah disalin",
+  "There is no link on the clipboard": "Tidak ada tautan di papan klip",
+  "This link is clean already": "Tautan ini sudah bersih",
+  "{0} tracking codes removed": "{0} kode pelacakan dihapus"
+ },
+ "is": {
+  "1 tracking code removed": "1 rakningarkóði fjarlægður",
+  "Copy a link first, then run this.": "Afritaðu tengil fyrst og keyrðu svo þetta.",
+  "Removed:": "Fjarlægt:",
+  "The clean link is copied": "Hreini tengillinn er afritaður",
+  "There is no link on the clipboard": "Enginn tengill er á klippiborðinu",
+  "This link is clean already": "Þessi tengill er þegar hreinn",
+  "{0} tracking codes removed": "{0} rakningarkóðar fjarlægðir"
+ },
+ "it": {
+  "1 tracking code removed": "1 codice di tracciamento rimosso",
+  "Copy a link first, then run this.": "Copia prima un link, poi esegui di nuovo.",
+  "Removed:": "Rimosso:",
+  "The clean link is copied": "Il link pulito è stato copiato",
+  "There is no link on the clipboard": "Non c'è nessun link negli appunti",
+  "This link is clean already": "Questo link è già pulito",
+  "{0} tracking codes removed": "{0} codici di tracciamento rimossi"
+ },
+ "ja": {
+  "1 tracking code removed": "トラッキングコードを1件削除",
+  "Copy a link first, then run this.": "先にリンクをコピーしてから実行してください。",
+  "Removed:": "削除した項目：",
+  "The clean link is copied": "クリーンなリンクをコピーしました",
+  "There is no link on the clipboard": "クリップボードにリンクがありません",
+  "This link is clean already": "このリンクはすでにクリーンです",
+  "{0} tracking codes removed": "トラッキングコードを{0}件削除"
+ },
+ "ka": {
+  "1 tracking code removed": "წაიშალა 1 სათვალთვალო კოდი",
+  "Copy a link first, then run this.": "ჯერ დააკოპირეთ ბმული, შემდეგ გაუშვით.",
+  "Removed:": "წაშლილია:",
+  "The clean link is copied": "სუფთა ბმული დაკოპირებულია",
+  "There is no link on the clipboard": "ბუფერში ბმული არ არის",
+  "This link is clean already": "ეს ბმული უკვე სუფთაა",
+  "{0} tracking codes removed": "წაიშალა {0} სათვალთვალო კოდი"
+ },
+ "kk": {
+  "1 tracking code removed": "1 бақылау коды жойылды",
+  "Copy a link first, then run this.": "Алдымен сілтемені көшіріп, содан кейін іске қосыңыз.",
+  "Removed:": "Жойылғандар:",
+  "The clean link is copied": "Таза сілтеме көшірілді",
+  "There is no link on the clipboard": "Аралық сақтағышта сілтеме жоқ",
+  "This link is clean already": "Бұл сілтеме онсыз да таза",
+  "{0} tracking codes removed": "{0} бақылау коды жойылды"
+ },
+ "km": {
+  "1 tracking code removed": "បានលុបកូដតាមដាន 1",
+  "Copy a link first, then run this.": "ចម្លងតំណសិន រួចដំណើរការវា។",
+  "Removed:": "បានលុប៖",
+  "The clean link is copied": "បានចម្លងតំណស្អាតរួចហើយ",
+  "There is no link on the clipboard": "គ្មានតំណនៅក្នុងក្ដារតម្បៀតខ្ទាស់ទេ",
+  "This link is clean already": "តំណនេះស្អាតរួចហើយ",
+  "{0} tracking codes removed": "បានលុបកូដតាមដាន {0}"
+ },
+ "kn": {
+  "1 tracking code removed": "1 ಟ್ರ್ಯಾಕಿಂಗ್ ಕೋಡ್ ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
+  "Copy a link first, then run this.": "ಮೊದಲು ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಿ, ನಂತರ ಇದನ್ನು ರನ್ ಮಾಡಿ.",
+  "Removed:": "ತೆಗೆದುಹಾಕಲಾಗಿದೆ:",
+  "The clean link is copied": "ಸ್ವಚ್ಛವಾದ ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ",
+  "There is no link on the clipboard": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ಯಾವುದೇ ಲಿಂಕ್ ಇಲ್ಲ",
+  "This link is clean already": "ಈ ಲಿಂಕ್ ಈಗಾಗಲೇ ಸ್ವಚ್ಛವಾಗಿದೆ",
+  "{0} tracking codes removed": "{0} ಟ್ರ್ಯಾಕಿಂಗ್ ಕೋಡ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+ },
+ "ko": {
+  "1 tracking code removed": "추적 코드 1개 제거됨",
+  "Copy a link first, then run this.": "먼저 링크를 복사한 뒤 다시 실행하세요.",
+  "Removed:": "제거됨:",
+  "The clean link is copied": "깨끗한 링크를 복사했습니다",
+  "There is no link on the clipboard": "클립보드에 링크가 없습니다",
+  "This link is clean already": "이미 깨끗한 링크입니다",
+  "{0} tracking codes removed": "추적 코드 {0}개 제거됨"
+ },
+ "ky": {
+  "1 tracking code removed": "1 көзөмөл коду өчүрүлдү",
+  "Copy a link first, then run this.": "Адегенде шилтемени көчүрүп, анан муну иштетиңиз.",
+  "Removed:": "Өчүрүлдү:",
+  "The clean link is copied": "Таза шилтеме көчүрүлдү",
+  "There is no link on the clipboard": "Алмашуу буферинде шилтеме жок",
+  "This link is clean already": "Бул шилтеме мурунтан эле таза",
+  "{0} tracking codes removed": "{0} көзөмөл коду өчүрүлдү"
+ },
+ "lo": {
+  "1 tracking code removed": "ລຶບລະຫັດຕິດຕາມອອກ 1 ອັນ",
+  "Copy a link first, then run this.": "ສຳເນົາລິ້ງກ່ອນ ແລ້ວຈຶ່ງແລ່ນອັນນີ້.",
+  "Removed:": "ລຶບອອກແລ້ວ:",
+  "The clean link is copied": "ສຳເນົາລິ້ງທີ່ສະອາດແລ້ວ",
+  "There is no link on the clipboard": "ບໍ່ມີລິ້ງໃນຄລິບບອດ",
+  "This link is clean already": "ລິ້ງນີ້ສະອາດຢູ່ແລ້ວ",
+  "{0} tracking codes removed": "ລຶບລະຫັດຕິດຕາມອອກ {0} ອັນ"
+ },
+ "lt": {
+  "1 tracking code removed": "Pašalintas 1 sekimo kodas",
+  "Copy a link first, then run this.": "Pirmiausia nukopijuokite nuorodą, tada paleiskite.",
+  "Removed:": "Pašalinta:",
+  "The clean link is copied": "Švari nuoroda nukopijuota",
+  "There is no link on the clipboard": "Iškarpinėje nėra nuorodos",
+  "This link is clean already": "Ši nuoroda jau švari",
+  "{0} tracking codes removed": "Pašalinta sekimo kodų: {0}"
+ },
+ "lv": {
+  "1 tracking code removed": "Noņemts 1 izsekošanas kods",
+  "Copy a link first, then run this.": "Vispirms nokopējiet saiti, tad palaidiet šo.",
+  "Removed:": "Noņemts:",
+  "The clean link is copied": "Tīrā saite ir nokopēta",
+  "There is no link on the clipboard": "Starpliktuvē nav saites",
+  "This link is clean already": "Šī saite jau ir tīra",
+  "{0} tracking codes removed": "Noņemti {0} izsekošanas kodi"
+ },
+ "mk": {
+  "1 tracking code removed": "Отстранет е 1 код за следење",
+  "Copy a link first, then run this.": "Прво копирајте линк, па извршете го ова.",
+  "Removed:": "Отстрането:",
+  "The clean link is copied": "Чистиот линк е копиран",
+  "There is no link on the clipboard": "Нема линк во клипбордот",
+  "This link is clean already": "Овој линк е веќе чист",
+  "{0} tracking codes removed": "Отстранети се {0} кода за следење"
+ },
+ "ml": {
+  "1 tracking code removed": "1 ട്രാക്കിംഗ് കോഡ് നീക്കം ചെയ്തു",
+  "Copy a link first, then run this.": "ആദ്യം ഒരു ലിങ്ക് പകർത്തുക, എന്നിട്ട് ഇത് പ്രവർത്തിപ്പിക്കുക.",
+  "Removed:": "നീക്കം ചെയ്തവ:",
+  "The clean link is copied": "ശുദ്ധമായ ലിങ്ക് പകർത്തി",
+  "There is no link on the clipboard": "ക്ലിപ്പ്ബോർഡിൽ ലിങ്ക് ഇല്ല",
+  "This link is clean already": "ഈ ലിങ്ക് ഇതിനകം ശുദ്ധമാണ്",
+  "{0} tracking codes removed": "{0} ട്രാക്കിംഗ് കോഡുകൾ നീക്കം ചെയ്തു"
+ },
+ "mn": {
+  "1 tracking code removed": "1 хянах код устгалаа",
+  "Copy a link first, then run this.": "Эхлээд холбоос хуулаад дахин ажиллуулна уу.",
+  "Removed:": "Устгасан:",
+  "The clean link is copied": "Цэвэр холбоос хуулагдлаа",
+  "There is no link on the clipboard": "Санах ойд холбоос алга байна",
+  "This link is clean already": "Энэ холбоос аль хэдийн цэвэр байна",
+  "{0} tracking codes removed": "{0} хянах код устгалаа"
+ },
+ "mr": {
+  "1 tracking code removed": "1 ट्रॅकिंग कोड काढला",
+  "Copy a link first, then run this.": "आधी लिंक कॉपी करा, मग हे चालवा.",
+  "Removed:": "काढलेले:",
+  "The clean link is copied": "स्वच्छ लिंक कॉपी झाली आहे",
+  "There is no link on the clipboard": "क्लिपबोर्डवर कोणतीही लिंक नाही",
+  "This link is clean already": "ही लिंक आधीच स्वच्छ आहे",
+  "{0} tracking codes removed": "{0} ट्रॅकिंग कोड काढले"
+ },
+ "ms": {
+  "1 tracking code removed": "1 kod penjejakan dibuang",
+  "Copy a link first, then run this.": "Salin pautan dahulu, kemudian jalankan ini.",
+  "Removed:": "Dibuang:",
+  "The clean link is copied": "Pautan bersih telah disalin",
+  "There is no link on the clipboard": "Tiada pautan pada papan keratan",
+  "This link is clean already": "Pautan ini sudah bersih",
+  "{0} tracking codes removed": "{0} kod penjejakan dibuang"
+ },
+ "my": {
+  "1 tracking code removed": "ခြေရာခံကုဒ် ၁ ခု ဖယ်ရှားလိုက်သည်",
+  "Copy a link first, then run this.": "လင့်ခ်တစ်ခုကို အရင်ကူးယူပြီးမှ ထပ်လုပ်ပါ။",
+  "Removed:": "ဖယ်ရှားလိုက်သည်များ-",
+  "The clean link is copied": "သန့်ရှင်းသောလင့်ခ်ကို ကူးယူပြီးပါပြီ",
+  "There is no link on the clipboard": "Clipboard တွင် လင့်ခ်မရှိပါ",
+  "This link is clean already": "ဤလင့်ခ်သည် သန့်ရှင်းပြီးသားဖြစ်သည်",
+  "{0} tracking codes removed": "ခြေရာခံကုဒ် {0} ခု ဖယ်ရှားလိုက်သည်"
+ },
+ "nb": {
+  "1 tracking code removed": "1 sporingskode fjernet",
+  "Copy a link first, then run this.": "Kopier en lenke først, og kjør denne deretter.",
+  "Removed:": "Fjernet:",
+  "The clean link is copied": "Den rene lenken er kopiert",
+  "There is no link on the clipboard": "Det er ingen lenke i utklippstavlen",
+  "This link is clean already": "Denne lenken er ren allerede",
+  "{0} tracking codes removed": "{0} sporingskoder fjernet"
+ },
+ "ne": {
+  "1 tracking code removed": "१ ट्र्याकिङ कोड हटाइयो",
+  "Copy a link first, then run this.": "पहिले लिङ्क कपी गर्नुहोस्, अनि यो चलाउनुहोस्।",
+  "Removed:": "हटाइएका:",
+  "The clean link is copied": "सफा लिङ्क कपी भयो",
+  "There is no link on the clipboard": "क्लिपबोर्डमा कुनै लिङ्क छैन",
+  "This link is clean already": "यो लिङ्क पहिले नै सफा छ",
+  "{0} tracking codes removed": "{0} ट्र्याकिङ कोडहरू हटाइए"
+ },
+ "nl": {
+  "1 tracking code removed": "1 trackingcode verwijderd",
+  "Copy a link first, then run this.": "Kopieer eerst een link en voer dit dan uit.",
+  "Removed:": "Verwijderd:",
+  "The clean link is copied": "De schone link is gekopieerd",
+  "There is no link on the clipboard": "Er staat geen link op het klembord",
+  "This link is clean already": "Deze link is al schoon",
+  "{0} tracking codes removed": "{0} trackingcodes verwijderd"
+ },
+ "or": {
+  "1 tracking code removed": "1ଟି ଟ୍ରାକିଂ କୋଡ୍ ହଟାଗଲା",
+  "Copy a link first, then run this.": "ପ୍ରଥମେ ଏକ ଲିଙ୍କ୍ କପି କରନ୍ତୁ, ତାପରେ ଏହାକୁ ଚଲାନ୍ତୁ।",
+  "Removed:": "ହଟାଗଲା:",
+  "The clean link is copied": "ସଫା ଲିଙ୍କ୍ କପି ହୋଇଗଲା",
+  "There is no link on the clipboard": "କ୍ଲିପବୋର୍ଡରେ କୌଣସି ଲିଙ୍କ୍ ନାହିଁ",
+  "This link is clean already": "ଏହି ଲିଙ୍କ୍ ପୂର୍ବରୁ ସଫା ଅଛି",
+  "{0} tracking codes removed": "{0}ଟି ଟ୍ରାକିଂ କୋଡ୍ ହଟାଗଲା"
+ },
+ "pa": {
+  "1 tracking code removed": "1 ਟ੍ਰੈਕਿੰਗ ਕੋਡ ਹਟਾਇਆ ਗਿਆ",
+  "Copy a link first, then run this.": "ਪਹਿਲਾਂ ਕੋਈ ਲਿੰਕ ਕਾਪੀ ਕਰੋ, ਫਿਰ ਇਸਨੂੰ ਚਲਾਓ।",
+  "Removed:": "ਹਟਾਇਆ ਗਿਆ:",
+  "The clean link is copied": "ਸਾਫ਼ ਲਿੰਕ ਕਾਪੀ ਹੋ ਗਿਆ ਹੈ",
+  "There is no link on the clipboard": "ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕੋਈ ਲਿੰਕ ਨਹੀਂ ਹੈ",
+  "This link is clean already": "ਇਹ ਲਿੰਕ ਪਹਿਲਾਂ ਹੀ ਸਾਫ਼ ਹੈ",
+  "{0} tracking codes removed": "{0} ਟ੍ਰੈਕਿੰਗ ਕੋਡ ਹਟਾਏ ਗਏ"
+ },
+ "pl": {
+  "1 tracking code removed": "Usunięto 1 kod śledzący",
+  "Copy a link first, then run this.": "Najpierw skopiuj link, potem uruchom skrypt.",
+  "Removed:": "Usunięto:",
+  "The clean link is copied": "Czysty link został skopiowany",
+  "There is no link on the clipboard": "W schowku nie ma linku",
+  "This link is clean already": "Ten link jest już czysty",
+  "{0} tracking codes removed": "Usunięto kody śledzące: {0}"
+ },
+ "pt-BR": {
+  "1 tracking code removed": "1 código de rastreamento removido",
+  "Copy a link first, then run this.": "Copie um link primeiro e execute novamente.",
+  "Removed:": "Removido:",
+  "The clean link is copied": "O link limpo foi copiado",
+  "There is no link on the clipboard": "Não há link na área de transferência",
+  "This link is clean already": "Este link já está limpo",
+  "{0} tracking codes removed": "{0} códigos de rastreamento removidos"
+ },
+ "pt-PT": {
+  "1 tracking code removed": "1 código de rastreio removido",
+  "Copy a link first, then run this.": "Copie uma ligação primeiro e volte a executar.",
+  "Removed:": "Removidos:",
+  "The clean link is copied": "A ligação limpa foi copiada",
+  "There is no link on the clipboard": "Não há nenhuma ligação na área de transferência",
+  "This link is clean already": "Esta ligação já está limpa",
+  "{0} tracking codes removed": "{0} códigos de rastreio removidos"
+ },
+ "ro": {
+  "1 tracking code removed": "1 cod de urmărire eliminat",
+  "Copy a link first, then run this.": "Copiază mai întâi un link, apoi rulează asta.",
+  "Removed:": "Eliminat:",
+  "The clean link is copied": "Linkul curat a fost copiat",
+  "There is no link on the clipboard": "Nu există niciun link în clipboard",
+  "This link is clean already": "Acest link este deja curat",
+  "{0} tracking codes removed": "{0} coduri de urmărire eliminate"
+ },
+ "ru": {
+  "1 tracking code removed": "Удален 1 код отслеживания",
+  "Copy a link first, then run this.": "Сначала скопируйте ссылку, потом запустите скрипт.",
+  "Removed:": "Удалено:",
+  "The clean link is copied": "Чистая ссылка скопирована",
+  "There is no link on the clipboard": "В буфере обмена нет ссылки",
+  "This link is clean already": "Эта ссылка уже чистая",
+  "{0} tracking codes removed": "Удалено кодов отслеживания: {0}"
+ },
+ "si": {
+  "1 tracking code removed": "ලුහුබැඳීමේ කේත 1 ක් ඉවත් කරන ලදී",
+  "Copy a link first, then run this.": "පළමුව සබැඳියක් පිටපත් කර, පසුව මෙය ක්‍රියාත්මක කරන්න.",
+  "Removed:": "ඉවත් කළ දේ:",
+  "The clean link is copied": "පිරිසිදු සබැඳිය පිටපත් කරන ලදී",
+  "There is no link on the clipboard": "පසුරු පුවරුවේ සබැඳියක් නැත",
+  "This link is clean already": "මෙම සබැඳිය දැනටමත් පිරිසිදුයි",
+  "{0} tracking codes removed": "ලුහුබැඳීමේ කේත {0} ක් ඉවත් කරන ලදී"
+ },
+ "sk": {
+  "1 tracking code removed": "Odstránený 1 sledovací kód",
+  "Copy a link first, then run this.": "Najprv skopírujte odkaz a potom spustite skript.",
+  "Removed:": "Odstránené:",
+  "The clean link is copied": "Čistý odkaz je skopírovaný",
+  "There is no link on the clipboard": "V schránke nie je žiadny odkaz",
+  "This link is clean already": "Tento odkaz je už čistý",
+  "{0} tracking codes removed": "Odstránené sledovacie kódy: {0}"
+ },
+ "sl": {
+  "1 tracking code removed": "Odstranjena 1 koda za sledenje",
+  "Copy a link first, then run this.": "Najprej kopirajte povezavo, nato zaženite to.",
+  "Removed:": "Odstranjeno:",
+  "The clean link is copied": "Čista povezava je kopirana",
+  "There is no link on the clipboard": "V odložišču ni povezave",
+  "This link is clean already": "Ta povezava je že čista",
+  "{0} tracking codes removed": "Odstranjenih kod za sledenje: {0}"
+ },
+ "sq": {
+  "1 tracking code removed": "U hoq 1 kod gjurmimi",
+  "Copy a link first, then run this.": "Kopjo fillimisht një lidhje, pastaj ekzekutoje këtë.",
+  "Removed:": "U hoqën:",
+  "The clean link is copied": "Lidhja e pastër u kopjua",
+  "There is no link on the clipboard": "Nuk ka lidhje në kujtesë",
+  "This link is clean already": "Kjo lidhje është tashmë e pastër",
+  "{0} tracking codes removed": "U hoqën {0} kode gjurmimi"
+ },
+ "sr": {
+  "1 tracking code removed": "Уклоњен 1 код за праћење",
+  "Copy a link first, then run this.": "Прво копирајте линк, па покрените ово.",
+  "Removed:": "Уклоњено:",
+  "The clean link is copied": "Чист линк је копиран",
+  "There is no link on the clipboard": "Нема линка у клипборду",
+  "This link is clean already": "Овај линк је већ чист",
+  "{0} tracking codes removed": "Уклоњено {0} кодова за праћење"
+ },
+ "sv": {
+  "1 tracking code removed": "1 spårningskod borttagen",
+  "Copy a link first, then run this.": "Kopiera en länk först och kör sedan detta.",
+  "Removed:": "Borttaget:",
+  "The clean link is copied": "Den rena länken är kopierad",
+  "There is no link on the clipboard": "Det finns ingen länk i urklipp",
+  "This link is clean already": "Den här länken är redan ren",
+  "{0} tracking codes removed": "{0} spårningskoder borttagna"
+ },
+ "sw": {
+  "1 tracking code removed": "Msimbo 1 wa ufuatiliaji umeondolewa",
+  "Copy a link first, then run this.": "Nakili kiungo kwanza, kisha endesha hii.",
+  "Removed:": "Imeondolewa:",
+  "The clean link is copied": "Kiungo safi kimenakiliwa",
+  "There is no link on the clipboard": "Hakuna kiungo kwenye ubao wa kunakili",
+  "This link is clean already": "Kiungo hiki tayari ni safi",
+  "{0} tracking codes removed": "Misimbo {0} ya ufuatiliaji imeondolewa"
+ },
+ "ta": {
+  "1 tracking code removed": "1 கண்காணிப்புக் குறியீடு நீக்கப்பட்டது",
+  "Copy a link first, then run this.": "முதலில் ஒரு இணைப்பை நகலெடுத்து, பிறகு இதை இயக்கவும்.",
+  "Removed:": "நீக்கப்பட்டவை:",
+  "The clean link is copied": "சுத்தமான இணைப்பு நகலெடுக்கப்பட்டது",
+  "There is no link on the clipboard": "கிளிப்போர்டில் இணைப்பு எதுவுமில்லை",
+  "This link is clean already": "இந்த இணைப்பு ஏற்கனவே சுத்தமாக உள்ளது",
+  "{0} tracking codes removed": "{0} கண்காணிப்புக் குறியீடுகள் நீக்கப்பட்டன"
+ },
+ "te": {
+  "1 tracking code removed": "1 ట్రాకింగ్ కోడ్ తొలగించబడింది",
+  "Copy a link first, then run this.": "ముందుగా లింక్‌ను కాపీ చేసి, ఆపై దీన్ని రన్ చేయండి.",
+  "Removed:": "తొలగించినవి:",
+  "The clean link is copied": "శుభ్రమైన లింక్ కాపీ చేయబడింది",
+  "There is no link on the clipboard": "క్లిప్‌బోర్డ్‌లో లింక్ లేదు",
+  "This link is clean already": "ఈ లింక్ ఇప్పటికే శుభ్రంగా ఉంది",
+  "{0} tracking codes removed": "{0} ట్రాకింగ్ కోడ్‌లు తొలగించబడ్డాయి"
+ },
+ "th": {
+  "1 tracking code removed": "ลบรหัสติดตาม 1 ตัว",
+  "Copy a link first, then run this.": "คัดลอกลิงก์ก่อน แล้วค่อยรันสคริปต์นี้",
+  "Removed:": "สิ่งที่ลบออก:",
+  "The clean link is copied": "คัดลอกลิงก์ที่ล้างแล้วเรียบร้อย",
+  "There is no link on the clipboard": "ไม่มีลิงก์ในคลิปบอร์ด",
+  "This link is clean already": "ลิงก์นี้สะอาดอยู่แล้ว",
+  "{0} tracking codes removed": "ลบรหัสติดตาม {0} ตัว"
+ },
+ "tr": {
+  "1 tracking code removed": "1 izleme kodu kaldırıldı",
+  "Copy a link first, then run this.": "Önce bir bağlantı kopyalayın, sonra bunu çalıştırın.",
+  "Removed:": "Kaldırılanlar:",
+  "The clean link is copied": "Temiz bağlantı kopyalandı",
+  "There is no link on the clipboard": "Panoda bağlantı yok",
+  "This link is clean already": "Bu bağlantı zaten temiz",
+  "{0} tracking codes removed": "{0} izleme kodu kaldırıldı"
+ },
+ "uk": {
+  "1 tracking code removed": "Видалено 1 код відстеження",
+  "Copy a link first, then run this.": "Спочатку скопіюйте посилання, а потім запустіть.",
+  "Removed:": "Видалено:",
+  "The clean link is copied": "Чисте посилання скопійовано",
+  "There is no link on the clipboard": "У буфері обміну немає посилання",
+  "This link is clean already": "Це посилання вже чисте",
+  "{0} tracking codes removed": "Видалено кодів відстеження: {0}"
+ },
+ "ur": {
+  "1 tracking code removed": "1 ٹریکنگ کوڈ ہٹا دیا گیا",
+  "Copy a link first, then run this.": "پہلے ایک لنک کاپی کریں، پھر اسے چلائیں۔",
+  "Removed:": "ہٹائے گئے:",
+  "The clean link is copied": "صاف لنک کاپی ہو گیا ہے",
+  "There is no link on the clipboard": "کلپ بورڈ پر کوئی لنک نہیں ہے",
+  "This link is clean already": "یہ لنک پہلے ہی صاف ہے",
+  "{0} tracking codes removed": "{0} ٹریکنگ کوڈ ہٹا دیے گئے"
+ },
+ "uz": {
+  "1 tracking code removed": "1 ta kuzatuv kodi olib tashlandi",
+  "Copy a link first, then run this.": "Avval havoladan nusxa oling, keyin buni ishga tushiring.",
+  "Removed:": "Olib tashlandi:",
+  "The clean link is copied": "Toza havoladan nusxa olindi",
+  "There is no link on the clipboard": "Vaqtinchalik xotirada havola yo‘q",
+  "This link is clean already": "Bu havola allaqachon toza",
+  "{0} tracking codes removed": "{0} ta kuzatuv kodi olib tashlandi"
+ },
+ "vi": {
+  "1 tracking code removed": "Đã xóa 1 mã theo dõi",
+  "Copy a link first, then run this.": "Hãy sao chép một liên kết trước rồi chạy lại.",
+  "Removed:": "Đã xóa:",
+  "The clean link is copied": "Đã sao chép liên kết sạch",
+  "There is no link on the clipboard": "Không có liên kết trong bảng nhớ tạm",
+  "This link is clean already": "Liên kết này đã sạch sẵn rồi",
+  "{0} tracking codes removed": "Đã xóa {0} mã theo dõi"
+ },
+ "zh-Hant": {
+  "1 tracking code removed": "已移除 1 個追蹤碼",
+  "Copy a link first, then run this.": "先拷貝一個連結，再執行這個腳本。",
+  "Removed:": "已移除：",
+  "The clean link is copied": "已拷貝乾淨的連結",
+  "There is no link on the clipboard": "剪貼板中沒有連結",
+  "This link is clean already": "這個連結本來就很乾淨",
+  "{0} tracking codes removed": "已移除 {0} 個追蹤碼"
+ },
+ "zu": {
+  "1 tracking code removed": "Ikhodi yokulandelela eyi-1 isusiwe",
+  "Copy a link first, then run this.": "Kopisha isixhumanisi kuqala, bese ugijima lokhu.",
+  "Removed:": "Kususiwe:",
+  "The clean link is copied": "Isixhumanisi esihlanzekile sikopishiwe",
+  "There is no link on the clipboard": "Asikho isixhumanisi ebhodini lokunameka",
+  "This link is clean already": "Lesi sixhumanisi sivele sihlanzekile",
+  "{0} tracking codes removed": "Amakhodi okulandelela angu-{0} asusiwe"
+ }
+}

@@ -8,9 +8,12 @@ import { context, device, extension, ui } from 'cove';
 const HERE = fileURLToPath(import.meta.url);
 const STATE_FILE = new URL('./water.json', import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD in local time
 let state = {};
@@ -24,7 +27,7 @@ if (step === 1 || step === -1) {
   glasses = Math.max(0, Math.min(99, glasses + step));
 } else if (context.source !== 'widget') {
   const goals = [4, 5, 6, 7, 8, 9, 10, 12];
-  const picked = await ui.pickFromList({ title: say('每天喝几杯？', 'How many glasses a day?'), items: goals.map((n) => say(`${n} 杯`, `${n} glasses`)), selected: [Math.max(0, goals.indexOf(goal))] });
+  const picked = await ui.pickFromList({ title: say('每天喝几杯？', 'How many glasses a day?'), items: goals.map((n) => say('{0} 杯', '{0} glasses', n)), selected: [Math.max(0, goals.indexOf(goal))] });
   if (picked !== null) goal = goals[picked];
 }
 writeFileSync(STATE_FILE, JSON.stringify({ goal, day: today, glasses }) + '\n');
@@ -38,7 +41,7 @@ const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'top
 const BLUE = '#1C7ED6|#5EB1FF';
 const full = glasses >= goal;
 const button = (name, change, size, label) => ({ type: 'button', script: HERE, args: [String(change)], accessibilityLabel: label, children: [symbol(name, size, change > 0 ? BLUE : '#1C7ED688|#5EB1FF88')] });
-const line = text(full ? say('今天喝够了', 'Goal reached') : say(`还差 ${goal - glasses} 杯`, `${goal - glasses} to go`), { size: 12, color: 'secondary', lineLimit: 1 });
+const line = text(full ? say('今天喝够了', 'Goal reached') : say('还差 {0} 杯', '{0} to go', goal - glasses), { size: 12, color: 'secondary', lineLimit: 1 });
 const number = stack('hstack', { alignment: 'firstTextBaseline', spacing: 3 }, [text(glasses, { size: 40, weight: 'bold', design: 'rounded', color: BLUE }), text(`/ ${goal}`, { size: 16, weight: 'semibold', design: 'rounded', color: 'secondary' })]);
 const plus = button('plus.circle.fill', 1, 34, say('加一杯', 'One more glass')), minus = button('minus.circle', -1, 20, say('减一杯', 'One glass less'));
 
@@ -62,9 +65,9 @@ await extension.widget.set({
     ]),
     medium: wide,
     large: wide,
-    accessoryInline: text(say(`喝水 ${glasses}/${goal} 杯`, `Water ${glasses}/${goal}`)),
+    accessoryInline: text(say('喝水 {0}/{1} 杯', 'Water {0}/{1}', glasses, goal)),
     accessoryCircular: { type: 'gauge', value: Math.min(glasses, goal), min: 0, max: goal, label: say('水', 'Water'), currentValueLabel: String(glasses), gaugeStyle: 'circularCapacity' },
-    accessoryRectangular: stack('vstack', { alignment: 'leading', spacing: 3, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(say(`喝水 ${glasses}/${goal}`, `Water ${glasses}/${goal}`), { size: 15, weight: 'bold' }), { type: 'progress', value: Math.min(glasses, goal), total: goal }, line]),
+    accessoryRectangular: stack('vstack', { alignment: 'leading', spacing: 3, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(say('喝水 {0}/{1}', 'Water {0}/{1}', glasses, goal), { size: 15, weight: 'bold' }), { type: 'progress', value: Math.min(glasses, goal), total: goal }, line]),
   },
   refresh: { script: HERE, minutes: 60 },
 });

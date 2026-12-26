@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Hendelser som er over forsvinner, og påminnelser som er på overtid kommer øverst i rødt. Når du trykker på sirkelen, fullføres påminnelsen i Påminnelser-appen også, uten å åpne Cove. Ingenting forlater enheten din.",
+  "name": "I dag",
+  "summary": "Det som gjenstår av dagen: hendelser og forfalte påminnelser i én liste. Fullfør en påminnelse med et trykk."
+ },
+ "birthdays": {
+  "about": "Bruker bursdagene som er lagret i kontaktene dine; ingenting sendes noe sted. Varslene dekker de ti neste bursdagene, så kjør skriptet igjen nå og da for å legge til flere.",
+  "name": "Bursdager",
+  "summary": "Hvem som har bursdag neste gang, fra kontaktene dine, med et varsel på selve dagen."
+ },
+ "breathe": {
+  "about": "Tre kjente rytmer: en rolig for å slappe av, like lange deler for fokus, og 4-7-8 for å sovne. Du kan lukke øynene – små trykk forteller deg når du skal bytte. Stopp hvis du blir svimmel. Dette er for avslapning og er ikke medisinsk rådgivning.",
+  "name": "Pust",
+  "summary": "Følg sirkelen i ett minutt og finn roen. iPhone-en gir små trykk i takt.",
+  "usage": [
+   "Kjør skriptet og velg en rytme.",
+   "Trykk på Start og pust i takt med sirkelen.",
+   "Lukk gjerne øynene; de små trykkene veileder deg."
+  ]
+ },
+ "clean-link": {
+  "about": "Kjenner igjen kodene til vanlige annonser og nyhetsbrev, samt Amazon, X, YouTube, Bilibili, Taobao og andre. Alt den ikke kjenner igjen beholdes, slik at lenkene fortsatt virker. Fungerer med en hel melding også. Korte lenker (som b23.tv) åpnes ikke, så de forblir som de er.",
+  "name": "Rydd lenke",
+  "summary": "Fjerner sporingskodene fra lenken du kopierte, slik at den blir kort og privat.",
+  "usage": [
+   "Kopier en lenke, eller en melding med en lenke i.",
+   "Kjør dette skriptet.",
+   "Lim inn. Den ryddige lenken har tatt plassen."
+  ]
+ },
+ "countdown": {
+  "about": "Legg til så mange dager du vil. Den nærmeste vises stort; mellomstore og store widgeter lister opp de andre ved siden av. Bursdager og jubileer starter på nytt hvert år, og en dag som har passert teller oppover.",
+  "name": "Nedtelling",
+  "summary": "Hvor mange dager det er til datoene som betyr noe for deg: reiser, eksamener, bursdager."
+ },
+ "daily-poem": {
+  "about": "Linjer av Shakespeare, Dickinson, Frost, Keats og andre; på en enhet med kinesisk vises klassiske kinesiske vers i loddrette kolonner. Alt ligger i poems.js, der du kan legge til dine egne.",
+  "name": "Dagens dikt",
+  "summary": "To kjente linjer på Hjem-skjermen, nye hver dag."
+ },
+ "daily-word": {
+  "about": "Over seksti ord og uttrykk folk faktisk bruker. Alle kommer innom før et ord gjentas. Legg til dine egne i words.js, for hvilket som helst språk du lærer.",
+  "changes": "Mange flere ord: 64 kinesiske og 235 engelske, så ingen kommer tilbake på flere måneder.",
+  "name": "Dagens ord",
+  "summary": "Et nyttig kinesisk ord hver dag, med uttale, betydning og en setning."
+ },
+ "day-off": {
+  "about": "Velg uken din: fri lørdag og søndag, bare søndag, eller annenhver lørdag. Om morgenen viser den i dag, fra midt på dagen viser den i morgen. Helligdagene og arbeidsdagene kommer fra Apples offentlige kalender for Kina.",
+  "name": "Fri i morgen?",
+  "summary": "Se raskt om i morgen er en arbeidsdag, med Kinas helligdager og inneklemte arbeidsdager."
+ },
+ "exchange-rate": {
+  "about": "25 valutaer. Kursene er Den europeiske sentralbankens daglige referansekurser, som kommer ut én gang hver virkedag, så de er en veiledning og ikke det banken din vil ta betalt.",
+  "name": "Valutakurs",
+  "summary": "Kursen mellom to valutaer du velger, med de siste 30 dagene som en linje."
+ },
+ "expenses": {
+  "about": "Kjør det, skriv inn beløpet, velg hva det gjaldt: ferdig. Trykk på widgeten for å legge til neste. Alt er en vanlig tabell, expenses.csv, som Numbers og Excel åpner, og den forlater aldri enheten din.",
+  "name": "Utgifter",
+  "summary": "Skriv ned hva du bruker på sekunder. I dag og denne måneden holder seg synlige på Hjem-skjermen."
+ },
+ "focus-timer": {
+  "about": "Velg 25, 45, 60, 15 eller 5 minutter, og legg fra deg iPhone-en: iOS fortsetter å telle selv når Cove er lukket. Kjør det igjen for å stoppe tidlig. Nedtelling på låst skjerm er for iPhone; iPad får varselet.",
+  "name": "Fokustimer",
+  "summary": "En nedtelling på låst skjerm og i Dynamic Island, med et varsel når tiden er ute.",
+  "usage": [
+   "Kjør det og velg hvor lenge.",
+   "Lås iPhone-en eller bruk en annen app. Tiden forblir synlig.",
+   "Kjør det igjen for å stoppe tidlig."
+  ]
+ },
+ "format-json": {
+  "about": "Pent, med navn i rekkefølge, eller på én linje. Den advarer deg før lange tall, som enkelte ID-er, ville blitt endret. Ingen nettside ser dataene dine.",
+  "name": "Formater JSON",
+  "summary": "Sjekker JSON-en du kopierte, setter den pent opp og viser hvor det er en feil.",
+  "usage": [
+   "Kopier litt JSON.",
+   "Kjør dette skriptet og velg en layout.",
+   "Lim inn resultatet."
+  ]
+ },
+ "game-2048": {
+  "about": "Fullskjerm, med et trykk du kan kjenne. Spillet lagres når du lukker det, og du kan angre ett trekk. Det er én lesbar fil, så det er et fint sted å starte hvis du vil lage ditt eget spill. Etter idé av Gabriele Cirulli; denne versjonen er skrevet fra bunnen av.",
+  "name": "2048",
+  "summary": "Klassikeren: skyv, legg sammen, nå 2048. Spillet ditt venter på deg.",
+  "usage": [
+   "Kjør det og skyv i valgfri retning.",
+   "Like tall legges sammen når de møtes.",
+   "Bruk Angre når et trekk går galt."
+  ]
+ },
+ "github-graph": {
+  "about": "Fungerer for alle offentlige GitHub-profiler, din egen eller andres. Den leser den samme grafen som profilsiden viser, så private bidrag teller bare når profilen viser dem.",
+  "name": "GitHub-graf",
+  "summary": "De grønne rutene og rekken din på Hjem-skjermen. Ingen innlogging kreves."
+ },
+ "habits": {
+  "about": "Trykk på en sirkel for å krysse av, trykk igjen for å angre; Cove åpnes ikke. Den mellomstore widgeten viser de siste sju dagene og rekken for hver vane. Registreringene dine blir i habits.json på denne enheten.",
+  "name": "Vaner",
+  "summary": "Kryss av opptil fire vaner på Hjem-skjermen og hold rekken gående."
+ },
+ "hacker-news": {
+  "about": "Sakene er sortert etter poeng. I den mellomstore og store widgeten åpner hver linje sin egen sak; den lille åpner toppsaken.",
+  "name": "Hacker News",
+  "summary": "Sakene på forsiden akkurat nå. Trykk på en for å lese den."
+ },
+ "lunar-calendar": {
+  "about": "Alt regnes ut på enheten din, så den trenger ikke internett. Den store widgeten viser hele måneden med månedatoen for hver dag.",
+  "name": "Månekalender",
+  "summary": "I dag i den kinesiske kalenderen, med solperioder og tradisjonelle høytider."
+ },
+ "make-sticker": {
+  "about": "Fungerer best med ett tydelig motiv. Fem typer kant, og bakgrunnen er virkelig gjennomsiktig. Utklippingen gjøres av iPhone-en din, så bildet forlater den aldri. Alle klistremerker lagres i Cove SDK/Stickers.",
+  "name": "Fotoklistremerke",
+  "summary": "Klipp ut kjæledyret, vennen eller lunsjen din og gi det en hvit klistremerkekant.",
+  "usage": [
+   "Kjør det og velg en farge på kanten.",
+   "Velg et bilde eller ta et nytt.",
+   "Kopier klistremerket og lim det inn i en samtale."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fasen regnes ut på enheten din ut fra datoen, så den trenger ikke internett. Den tegnes slik den ser ut fra den nordlige halvkule. Den store widgeten viser også de sju neste nettene.",
+  "name": "Månefase",
+  "summary": "Kveldens måne, tegnet slik den ser ut, og datoen for neste fullmåne."
+ },
+ "morning-brief": {
+  "about": "Sier du nei til en tillatelse, blir den delen rett og slett utelatt. Den minner deg på paraply eller jakke når du trenger det. Be Siri eller en Snarveier-automatisering om å kjøre den når vekkerklokken ringer. Vær fra Apple Vær.",
+  "name": "Morgenbrif",
+  "summary": "Leser opp været, dagens hendelser og det som forfaller, mens du gjør deg klar.",
+  "usage": [
+   "Kjør det og tillat det du vil høre om.",
+   "Lytt. Teksten står i terminalen også.",
+   "For å høre den hver morgen, legg til en Snarveier-automatisering som kjører dette skriptet."
+  ]
+ },
+ "network-status": {
+  "about": "Viser din offentlige IP-adresse, regionen, svartiden, og om ChatGPT, Claude, Google, YouTube og GitHub svarer. Du kan endre listen øverst i skriptet. «Tilgjengelig» betyr at serveren svarte, ikke at kontoen din kan bruke tjenesten.",
+  "name": "Nettverksstatus",
+  "summary": "Din offentlige IP, regionen, svartiden, og om ChatGPT, YouTube, GitHub og andre kan nås. Trykk for å sjekke igjen."
+ },
+ "off-work": {
+  "about": "Teller mandag til fredag; endre WORKDAYS øverst i widget.js hvis du har andre dager. Hvis du skriver inn månedslønnen din, deles den på 21,75 arbeidsdager. Tid og lønn blir i settings.json på denne enheten.",
+  "name": "Slutt for dagen",
+  "summary": "En nedtelling til slutten av arbeidsdagen din."
+ },
+ "password": {
+  "about": "Lange passord med tegn, bare bokstaver og tall, seks ord du kan huske, eller seks sifre til en lås. Bokstaver som ligner på hverandre er utelatt. Det bruker enhetens tilfeldighetskilde for hemmeligheter, og passordet skrives ikke til en fil eller til terminalen.",
+  "name": "Passord",
+  "summary": "Lager et sterkt passord, kopierer det og glemmer det.",
+  "usage": [
+   "Kjør det og velg en type.",
+   "Trykk på Nytt til du er fornøyd, og trykk deretter på Kopier.",
+   "Lim det inn og lagre det i Passord-appen."
+  ]
+ },
+ "photo-text": {
+  "about": "Bruker bildet du nettopp kopierte, et fra bildene dine, eller et nytt. Du velger bildet selv, så den ber ikke om hele biblioteket. Kinesiske linjer som ble brutt av siden kan slås sammen før kopiering.",
+  "name": "Tekst fra bilde",
+  "summary": "Leser teksten i et bilde eller skjermbilde og kopierer den. Bildet blir på enheten din.",
+  "usage": [
+   "Kjør dette skriptet og velg et bilde.",
+   "Sjekk teksten den fant.",
+   "Trykk på Kopier eller Del."
+  ]
+ },
+ "qr-code": {
+  "about": "Koden lages på enheten din av qr.js, som du kan lese; ingen nettside er involvert, så Wi-Fi-passordet blir hos deg. Den rommer opptil rundt 660 tegn. Bildet er svart på hvitt og skarpt nok til å skrives ut.",
+  "name": "QR-kode",
+  "summary": "Gjør en lenke, litt tekst eller Wi-Fi-nettverket ditt om til en QR-kode du kan lagre eller dele.",
+  "usage": [
+   "Kjør det og velg en lenke, tekst eller Wi-Fi.",
+   "Sjekk koden på skjermen.",
+   "Lagre den i Bilder eller del den."
+  ]
+ },
+ "repo-stars": {
+  "about": "Hvilket som helst offentlig repo, uten å logge inn. Trykk på widgeten for å åpne repoet. Antall åpne saker inkluderer pull requests, slik GitHub teller dem.",
+  "name": "Repo-stjerner",
+  "summary": "Stjerner, forgreninger og åpne saker for et GitHub-repo på Hjem-skjermen."
+ },
+ "scan-pdf": {
+  "about": "Bruker skanneren som er innebygd i iOS: den finner kantene og retter opp siden automatisk. Ingen vannmerke, ingen betalt sidegrense, og ingenting forlater enheten din. Filene lagres i oh-my-cove/scan-pdf/scans.",
+  "name": "Skann til PDF",
+  "summary": "Skann kontrakter, kvitteringer og notater med kameraet til én PDF.",
+  "usage": [
+   "Kjør det og hold kameraet over siden.",
+   "Skann så mange sider du vil, og trykk deretter på Arkiver.",
+   "Gi filen et navn og del den."
+  ]
+ },
+ "site-monitor": {
+  "about": "Prøver to ganger før den sier at et nettsted er nede, og gir ikke nettstedene dine skylden når din egen telefon er uten nett (den spør apple.com for å sjekke). iOS bestemmer når sjekken kjøres, så den kan være forsinket: bruk den ved siden av en ekte overvåkingstjeneste. I tillegg til apple.com kobler den bare til adressene du skriver inn.",
+  "name": "Nettstedsmonitor",
+  "summary": "Overvåker opptil fem nettsteder og sender en melding når et går ned."
+ },
+ "steps": {
+  "about": "Leser bare skrittene dine fra Helse-appen, og de blir på enheten din. Velg et mål fra 5 000 til 15 000. Når iPhone er låst, holder iOS Helse lukket, så tallet oppdateres etter at du låser den opp.",
+  "name": "Skritt",
+  "summary": "Dagens skritt, hvor langt du har igjen til målet, og de siste sju dagene."
+ },
+ "summarize": {
+  "about": "Én setning, tre punkter, en enkel forklaring eller et svar på en melding. Den bruker Apples modell på enheten din: gratis, privat og uten nett. Det er en liten modell, så sjekk fakta som betyr noe. Krever iOS 26 på en iPhone eller iPad med Apple Intelligence slått på.",
+  "name": "Oppsummer",
+  "summary": "Gjør lang tekst du har kopiert kort, med den private AI-en på iPhone.",
+  "usage": [
+   "Kopier en artikkel eller en lang melding.",
+   "Kjør dette og velg hva du vil ha.",
+   "Les resultatet og kopier det."
+  ]
+ },
+ "sun-times": {
+  "about": "Den gylne timen er tiden på kvelden når solen står lavt og lyset er varmt; widgeten viser når den begynner. Alt regnes ut på enheten din. Kjør skriptet på nytt etter at du har reist.",
+  "name": "Soloppgang og solnedgang",
+  "summary": "Når solen står opp og går ned der du er, og når lyset er gyllent for bilder."
+ },
+ "translate": {
+  "about": "Bruker oversettelsen som er innebygd i iOS 26, så den er privat og fungerer på fly så snart språkene er lastet ned. Tekst på ditt eget språk kan oversettes til elleve andre.",
+  "name": "Oversett",
+  "summary": "Oversetter teksten du har kopiert på enheten din, og kopierer resultatet.",
+  "usage": [
+   "Kopier litt tekst.",
+   "Kjør dette skriptet.",
+   "Les oversettelsen, eller lim den inn et sted."
+  ]
+ },
+ "voice-note": {
+  "about": "Du kan rette teksten før den lagres. Notatene er ren tekst i notes.md, og det siste kopieres slik at du kan lime det inn med en gang. iOS kan sende lyden til Apple for å gjenkjenne den; skriptet lagrer ikke noe opptak.",
+  "name": "Talemelding",
+  "summary": "Si det, så blir det skrevet ned med klokkeslett. Fint for ideer på farten.",
+  "usage": [
+   "Kjør det og snakk.",
+   "Ta en pause i to sekunder for å avslutte.",
+   "Rett teksten ved behov, og trykk deretter på Behold."
+  ]
+ },
+ "water": {
+  "about": "Velg et mål på 4 til 12 glass. Pluss- og minusknappene fungerer på Hjem-skjermen uten å åpne Cove. Det finnes også en ring for Låst skjerm.",
+  "name": "Vann",
+  "summary": "Tell glassene du drikker med et trykk på widgeten. Starter på nytt hver dag."
+ },
+ "weather": {
+  "about": "Posisjonen din bes om én gang, avrundes til omtrent én kilometer og lagres på denne enheten. Den sendes bare til Apple for å slå opp været og stedsnavnet. Kjør skriptet på nytt når du er i en annen by.",
+  "name": "Vær",
+  "summary": "Været der du er og de neste seks dagene, fra Apple Vær."
+ },
+ "what-to-eat": {
+  "about": "Starter med 16 forslag; legg til favorittstedene dine når du kjører det, eller rediger menu.txt. Terningen fungerer på Hjem-skjermen uten å åpne Cove, og gir aldri det samme svaret to ganger på rad. Den er like fin til å avgjøre andre ting.",
+  "name": "Hva skal vi spise",
+  "summary": "Klarer du ikke å bestemme deg? Trykk på terningen, så bestemmer den for deg."
+ },
+ "white-noise": {
+  "about": "Seks lyder, hver med sitt eget volum. Nedtellingen toner ut sakte i stedet for å stoppe brått. Lydene lages av skriptet mens du lytter, så ingenting lastes ned og de gjentar seg aldri på en tydelig måte. Hold siden åpen mens du lytter.",
+  "name": "Hvit støy",
+  "summary": "Regn, bølger, vind og bål å jobbe eller sove til. Bland dem og sett en nedtelling.",
+  "usage": [
+   "Kjør det og trykk på en lyd. Trykk på flere for å blande dem.",
+   "Dra skyveknappen for å justere hvor høy hver lyd skal være.",
+   "Velg en nedtelling for å få den til å tone ut av seg selv."
+  ]
+ },
+ "world-clock": {
+  "about": "Praktisk før du ringer noen langt borte. 24 byer å velge mellom, og du kan legge til flere øverst i world-clock.mjs. Sommertid håndteres automatisk.",
+  "name": "Verdensklokke",
+  "summary": "Klokken i opptil fire byer, og om det er dag eller natt der."
+ },
+ "year-progress": {
+  "about": "De lyse prikkene er dagene som har gått, den oransje er i dag. Den flytter seg videre ved midnatt av seg selv. Det finnes også en ring for Låst skjerm.",
+  "name": "Årsfremgang",
+  "summary": "En prikk for hver dag i året, så du ser hvor mye som er igjen."
+ }
+}

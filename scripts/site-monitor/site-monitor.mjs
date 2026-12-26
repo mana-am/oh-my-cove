@@ -9,9 +9,12 @@ import { context, device, extension, ui } from 'cove';
 const HERE = fileURLToPath(import.meta.url);
 const STATE_FILE = new URL('./sites.json', import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 let sites = []; // [{ url, up, ms, since }]
 try { sites = JSON.parse(readFileSync(STATE_FILE, 'utf8')); } catch {}
@@ -47,7 +50,7 @@ if (!offline) {
     if (result.up !== before) site.since = now;
     Object.assign(site, { up: result.up, ms: result.ms ?? null, status: result.status ?? null });
     if (quiet && before !== undefined && before !== result.up) {
-      await extension.notification.send({ id: `site-${name(site)}`, title: result.up ? say(`${name(site)} 恢复了`, `${name(site)} is back`) : say(`${name(site)} 打不开了`, `${name(site)} is down`), body: result.status ? `HTTP ${result.status}` : say('没有回应', 'No answer'), url: site.url }).catch(() => {});
+      await extension.notification.send({ id: `site-${name(site)}`, title: result.up ? say('{0} 恢复了', '{0} is back', name(site)) : say('{0} 打不开了', '{0} is down', name(site)), body: result.status ? `HTTP ${result.status}` : say('没有回应', 'No answer'), url: site.url }).catch(() => {});
     }
   }
   writeFileSync(STATE_FILE, JSON.stringify(sites, null, 2) + '\n');
@@ -62,7 +65,7 @@ const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'top
 const GREEN = '#1F9D57|#4ADE80', RED = '#D64545|#F87171';
 const down = sites.filter((site) => site.up === false).length;
 const good = !offline && !down;
-const title = offline ? say('手机没有网络', 'You are offline') : !sites.length ? say('还没有网站', 'No websites') : down ? say(`${down} 个打不开`, `${down} down`) : say('全部正常', 'All up');
+const title = offline ? say('手机没有网络', 'You are offline') : !sites.length ? say('还没有网站', 'No websites') : down ? say('{0} 个打不开', '{0} down', down) : say('全部正常', 'All up');
 const again = { type: 'button', script: HERE, args: ['check'], accessibilityLabel: say('重新检查', 'Check again'), children: [symbol('arrow.clockwise', 14, 'secondary')] };
 const time = stack('hstack', { spacing: 3 }, [text(say('检查于', 'Checked'), { size: 10, color: 'secondary' }), { type: 'date', date: now, style: 'time', font: 'caption2', color: 'secondary' }]);
 const row = (site) => stack('hstack', { spacing: 7 }, [

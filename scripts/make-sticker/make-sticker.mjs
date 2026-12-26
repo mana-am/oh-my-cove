@@ -1,10 +1,14 @@
 // Photo Sticker / 照片变贴纸: cuts out the person, pet or thing in a photo and gives it a white edge, like a sticker.
 // Run it (▶) and choose a photo or take one. It works on your device; the photo is not sent anywhere.
+import { readFileSync } from 'node:fs';
 import { data, device, media, ui } from 'cove';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 if (!await media.sticker.isAvailable()) {
   await ui.toast({ text: say('这台设备做不了贴纸', 'This device cannot make stickers'), style: 'warning' });

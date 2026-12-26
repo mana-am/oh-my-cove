@@ -1,0 +1,752 @@
+{
+ "af": {
+  "Allow it in Settings › Cove.": "Laat dit toe in Instellings › Cove.",
+  "Keep": "Hou",
+  "Keep this?": "Hou dit?",
+  "Kept, and copied": "Gehou en gekopieer",
+  "Nothing was heard": "Niks is gehoor nie",
+  "Pause for two seconds to finish": "Wag twee sekondes om te stop",
+  "Speak now…": "Praat nou…",
+  "Speech recognition is not allowed": "Spraakherkenning word nie toegelaat nie"
+ },
+ "am": {
+  "Allow it in Settings › Cove.": "በ ቅንብሮች › Cove ውስጥ ይፍቀዱት።",
+  "Keep": "አስቀምጥ",
+  "Keep this?": "ይህን ማስቀመጥ?",
+  "Kept, and copied": "ተቀምጧል፣ ተቀድቷልም",
+  "Nothing was heard": "ምንም አልተሰማም",
+  "Pause for two seconds to finish": "ለመጨረስ ለሁለት ሰከንድ ቆም ይበሉ",
+  "Speak now…": "አሁን ይናገሩ…",
+  "Speech recognition is not allowed": "የንግግር ማወቂያ አልተፈቀደም"
+ },
+ "ar": {
+  "Allow it in Settings › Cove.": "اسمح به من الإعدادات › Cove.",
+  "Keep": "حفظ",
+  "Keep this?": "هل تريد حفظ هذا؟",
+  "Kept, and copied": "تم الحفظ والنسخ",
+  "Nothing was heard": "لم يُسمع أي صوت",
+  "Pause for two seconds to finish": "توقف لثانيتين للإنهاء",
+  "Speak now…": "تحدث الآن…",
+  "Speech recognition is not allowed": "التعرف على الكلام غير مسموح به"
+ },
+ "az": {
+  "Allow it in Settings › Cove.": "Parametrlər › Cove bölməsindən icazə verin.",
+  "Keep": "Saxla",
+  "Keep this?": "Bunu yadda saxlayaq?",
+  "Kept, and copied": "Saxlanıldı və kopyalandı",
+  "Nothing was heard": "Heç nə eşidilmədi",
+  "Pause for two seconds to finish": "Bitirmək üçün iki saniyə fasilə verin",
+  "Speak now…": "İndi danışın…",
+  "Speech recognition is not allowed": "Nitq tanımaya icazə verilməyib"
+ },
+ "be": {
+  "Allow it in Settings › Cove.": "Дазвольце ў Налады › Cove.",
+  "Keep": "Захаваць",
+  "Keep this?": "Захаваць гэта?",
+  "Kept, and copied": "Захавана і скапіявана",
+  "Nothing was heard": "Нічога не пачута",
+  "Pause for two seconds to finish": "Зрабіце паўзу 2 секунды, каб скончыць",
+  "Speak now…": "Гаварыце…",
+  "Speech recognition is not allowed": "Распазнаванне маўлення не дазволена"
+ },
+ "bg": {
+  "Allow it in Settings › Cove.": "Разрешете го в Настройки › Cove.",
+  "Keep": "Запази",
+  "Keep this?": "Да запазя ли това?",
+  "Kept, and copied": "Запазено и копирано",
+  "Nothing was heard": "Не се чу нищо",
+  "Pause for two seconds to finish": "Направете пауза от две секунди за край",
+  "Speak now…": "Говорете сега…",
+  "Speech recognition is not allowed": "Разпознаването на реч не е разрешено"
+ },
+ "bn": {
+  "Allow it in Settings › Cove.": "সেটিংস › Cove-এ গিয়ে অনুমতি দিন।",
+  "Keep": "রাখুন",
+  "Keep this?": "এটি রাখবেন?",
+  "Kept, and copied": "রাখা হয়েছে এবং কপি করা হয়েছে",
+  "Nothing was heard": "কিছু শোনা যায়নি",
+  "Pause for two seconds to finish": "শেষ করতে দুই সেকেন্ড থামুন",
+  "Speak now…": "এখন বলুন…",
+  "Speech recognition is not allowed": "বক্তৃতা শনাক্তকরণের অনুমতি নেই"
+ },
+ "bs": {
+  "Allow it in Settings › Cove.": "Dozvolite ga u Postavke › Cove.",
+  "Keep": "Sačuvaj",
+  "Keep this?": "Sačuvati ovo?",
+  "Kept, and copied": "Sačuvano i kopirano",
+  "Nothing was heard": "Ništa se nije čulo",
+  "Pause for two seconds to finish": "Pauzirajte dvije sekunde za kraj",
+  "Speak now…": "Govorite…",
+  "Speech recognition is not allowed": "Prepoznavanje govora nije dozvoljeno"
+ },
+ "ca": {
+  "Allow it in Settings › Cove.": "Permet-ho a Configuració › Cove.",
+  "Keep": "Desa",
+  "Keep this?": "Ho vols desar?",
+  "Kept, and copied": "Desat i copiat",
+  "Nothing was heard": "No s'ha sentit res",
+  "Pause for two seconds to finish": "Fes una pausa de dos segons per acabar",
+  "Speak now…": "Parla ara…",
+  "Speech recognition is not allowed": "El reconeixement de veu no està permès"
+ },
+ "cs": {
+  "Allow it in Settings › Cove.": "Povolte ho v Nastavení › Cove.",
+  "Keep": "Uložit",
+  "Keep this?": "Uložit?",
+  "Kept, and copied": "Uloženo a zkopírováno",
+  "Nothing was heard": "Nic nebylo slyšet",
+  "Pause for two seconds to finish": "Pro dokončení se na dvě sekundy odmlčte",
+  "Speak now…": "Mluvte…",
+  "Speech recognition is not allowed": "Rozpoznávání řeči není povoleno"
+ },
+ "cy": {
+  "Allow it in Settings › Cove.": "Caniatâwch ef yn Gosodiadau › Cove.",
+  "Keep": "Cadw",
+  "Keep this?": "Cadw hwn?",
+  "Kept, and copied": "Wedi'i gadw, a'i gopïo",
+  "Nothing was heard": "Ni chlywyd dim",
+  "Pause for two seconds to finish": "Oedwch am ddwy eiliad i orffen",
+  "Speak now…": "Siaradwch nawr…",
+  "Speech recognition is not allowed": "Dydy adnabod lleferydd ddim yn cael ei ganiatáu"
+ },
+ "da": {
+  "Allow it in Settings › Cove.": "Tillad det i Indstillinger › Cove.",
+  "Keep": "Gem",
+  "Keep this?": "Gem dette?",
+  "Kept, and copied": "Gemt og kopieret",
+  "Nothing was heard": "Intet blev hørt",
+  "Pause for two seconds to finish": "Hold en pause i to sekunder for at afslutte",
+  "Speak now…": "Tal nu…",
+  "Speech recognition is not allowed": "Talegenkendelse er ikke tilladt"
+ },
+ "de": {
+  "Allow it in Settings › Cove.": "Erlaube sie unter Einstellungen › Cove.",
+  "Keep": "Speichern",
+  "Keep this?": "Speichern?",
+  "Kept, and copied": "Gespeichert und kopiert",
+  "Nothing was heard": "Nichts gehört",
+  "Pause for two seconds to finish": "Zum Beenden zwei Sekunden pausieren",
+  "Speak now…": "Jetzt sprechen …",
+  "Speech recognition is not allowed": "Spracherkennung ist nicht erlaubt"
+ },
+ "el": {
+  "Allow it in Settings › Cove.": "Επιτρέψτε την στις Ρυθμίσεις › Cove.",
+  "Keep": "Αποθήκευση",
+  "Keep this?": "Να αποθηκευτεί;",
+  "Kept, and copied": "Αποθηκεύτηκε και αντιγράφηκε",
+  "Nothing was heard": "Δεν ακούστηκε τίποτα",
+  "Pause for two seconds to finish": "Κάντε παύση για δύο δευτερόλεπτα για ολοκλήρωση",
+  "Speak now…": "Μιλήστε τώρα…",
+  "Speech recognition is not allowed": "Δεν επιτρέπεται η αναγνώριση ομιλίας"
+ },
+ "es": {
+  "Allow it in Settings › Cove.": "Permítelo en Ajustes › Cove.",
+  "Keep": "Guardar",
+  "Keep this?": "¿Guardar esto?",
+  "Kept, and copied": "Guardado y copiado",
+  "Nothing was heard": "No se ha oído nada",
+  "Pause for two seconds to finish": "Haz una pausa de dos segundos para terminar",
+  "Speak now…": "Habla ahora…",
+  "Speech recognition is not allowed": "El reconocimiento de voz no está permitido"
+ },
+ "et": {
+  "Allow it in Settings › Cove.": "Lubage see menüüs Seaded › Cove.",
+  "Keep": "Jäta alles",
+  "Keep this?": "Kas jätta see alles?",
+  "Kept, and copied": "Salvestatud ja kopeeritud",
+  "Nothing was heard": "Midagi ei kuuldud",
+  "Pause for two seconds to finish": "Lõpetamiseks tehke kahesekundiline paus",
+  "Speak now…": "Rääkige nüüd…",
+  "Speech recognition is not allowed": "Kõnetuvastus pole lubatud"
+ },
+ "eu": {
+  "Allow it in Settings › Cove.": "Baimendu Ezarpenak › Cove atalean.",
+  "Keep": "Gorde",
+  "Keep this?": "Hau gorde?",
+  "Kept, and copied": "Gordeta eta kopiatuta",
+  "Nothing was heard": "Ez da ezer entzun",
+  "Pause for two seconds to finish": "Egin bi segundoko etenaldia amaitzeko",
+  "Speak now…": "Hitz egin orain…",
+  "Speech recognition is not allowed": "Ahots-ezagutza ez dago baimenduta"
+ },
+ "fa": {
+  "Allow it in Settings › Cove.": "آن را در تنظیمات › Cove فعال کنید.",
+  "Keep": "نگه داشتن",
+  "Keep this?": "این را نگه دارید؟",
+  "Kept, and copied": "ذخیره و کپی شد",
+  "Nothing was heard": "صدایی شنیده نشد",
+  "Pause for two seconds to finish": "برای پایان دو ثانیه مکث کنید",
+  "Speak now…": "اکنون صحبت کنید…",
+  "Speech recognition is not allowed": "دسترسی به تشخیص گفتار مجاز نیست"
+ },
+ "fi": {
+  "Allow it in Settings › Cove.": "Salli se kohdassa Asetukset › Cove.",
+  "Keep": "Tallenna",
+  "Keep this?": "Tallennetaanko tämä?",
+  "Kept, and copied": "Tallennettu ja kopioitu",
+  "Nothing was heard": "Mitään ei kuulunut",
+  "Pause for two seconds to finish": "Pidä kahden sekunnin tauko lopettaaksesi",
+  "Speak now…": "Puhu nyt…",
+  "Speech recognition is not allowed": "Puheentunnistusta ei ole sallittu"
+ },
+ "fil": {
+  "Allow it in Settings › Cove.": "Payagan ito sa Settings › Cove.",
+  "Keep": "Itabi",
+  "Keep this?": "Itabi ito?",
+  "Kept, and copied": "Naitabi na, at nakopya",
+  "Nothing was heard": "Walang narinig",
+  "Pause for two seconds to finish": "Tumigil ng dalawang segundo para matapos",
+  "Speak now…": "Magsalita na…",
+  "Speech recognition is not allowed": "Hindi pinapayagan ang speech recognition"
+ },
+ "fr": {
+  "Allow it in Settings › Cove.": "Autorisez-la dans Réglages › Cove.",
+  "Keep": "Enregistrer",
+  "Keep this?": "Enregistrer ?",
+  "Kept, and copied": "Enregistré et copié",
+  "Nothing was heard": "Aucun son détecté",
+  "Pause for two seconds to finish": "Faites une pause de deux secondes pour terminer",
+  "Speak now…": "Parlez…",
+  "Speech recognition is not allowed": "Reconnaissance vocale non autorisée"
+ },
+ "ga": {
+  "Allow it in Settings › Cove.": "Ceadaigh é in Socruithe › Cove.",
+  "Keep": "Coinnigh",
+  "Keep this?": "Coinnigh é seo?",
+  "Kept, and copied": "Coinnithe, agus cóipeáilte",
+  "Nothing was heard": "Níor chualathas aon rud",
+  "Pause for two seconds to finish": "Fan dhá shoicind le críochnú",
+  "Speak now…": "Labhair anois…",
+  "Speech recognition is not allowed": "Níl aithint cainte ceadaithe"
+ },
+ "gl": {
+  "Allow it in Settings › Cove.": "Permíteo en Axustes › Cove.",
+  "Keep": "Gardar",
+  "Keep this?": "Queres gardar isto?",
+  "Kept, and copied": "Gardado e copiado",
+  "Nothing was heard": "Non se escoitou nada",
+  "Pause for two seconds to finish": "Fai unha pausa de dous segundos para rematar",
+  "Speak now…": "Fala agora…",
+  "Speech recognition is not allowed": "Non se permite o recoñecemento de voz"
+ },
+ "gu": {
+  "Allow it in Settings › Cove.": "સેટિંગ્સ › Cove માં તેને મંજૂરી આપો.",
+  "Keep": "સાચવો",
+  "Keep this?": "આ સાચવવું છે?",
+  "Kept, and copied": "સાચવ્યું અને કૉપિ કર્યું",
+  "Nothing was heard": "કંઈ સંભળાયું નહીં",
+  "Pause for two seconds to finish": "પૂર્ણ કરવા માટે બે સેકન્ડ થોભો",
+  "Speak now…": "હવે બોલો…",
+  "Speech recognition is not allowed": "વાણી ઓળખની મંજૂરી નથી"
+ },
+ "he": {
+  "Allow it in Settings › Cove.": "אפשר לאשר גישה דרך הגדרות › Cove.",
+  "Keep": "שמירה",
+  "Keep this?": "לשמור את זה?",
+  "Kept, and copied": "נשמר והועתק",
+  "Nothing was heard": "לא נשמע דבר",
+  "Pause for two seconds to finish": "המתן שתי שניות לסיום",
+  "Speak now…": "דבר עכשיו…",
+  "Speech recognition is not allowed": "זיהוי דיבור לא מורשה"
+ },
+ "hi": {
+  "Allow it in Settings › Cove.": "Settings › Cove में इसे चालू करें।",
+  "Keep": "रखें",
+  "Keep this?": "इसे सेव करें?",
+  "Kept, and copied": "सेव और कॉपी हो गया",
+  "Nothing was heard": "कुछ सुनाई नहीं दिया",
+  "Pause for two seconds to finish": "खत्म करने के लिए दो सेकंड रुकें",
+  "Speak now…": "अब बोलें…",
+  "Speech recognition is not allowed": "स्पीच रिकॉग्निशन की अनुमति नहीं है"
+ },
+ "hr": {
+  "Allow it in Settings › Cove.": "Dopustite ga u Postavke › Cove.",
+  "Keep": "Spremi",
+  "Keep this?": "Spremi ovo?",
+  "Kept, and copied": "Spremljeno i kopirano",
+  "Nothing was heard": "Ništa nije zabilježeno",
+  "Pause for two seconds to finish": "Zaustavite se na dvije sekunde za kraj",
+  "Speak now…": "Govorite…",
+  "Speech recognition is not allowed": "Prepoznavanje govora nije dopušteno"
+ },
+ "hu": {
+  "Allow it in Settings › Cove.": "Engedélyezze a Beállítások › Cove menüpontban.",
+  "Keep": "Mentés",
+  "Keep this?": "Elmenti ezt?",
+  "Kept, and copied": "Elmentve és másolva",
+  "Nothing was heard": "Nem hallatszott semmi",
+  "Pause for two seconds to finish": "Tartson két másodperc szünetet a befejezéshez",
+  "Speak now…": "Beszéljen most…",
+  "Speech recognition is not allowed": "A beszédfelismerés nincs engedélyezve"
+ },
+ "hy": {
+  "Allow it in Settings › Cove.": "Թույլատրեք այն Կարգավորումներ › Cove բաժնում։",
+  "Keep": "Պահպանել",
+  "Keep this?": "Պահպանե՞լ սա",
+  "Kept, and copied": "Պահպանվեց և պատճենվեց",
+  "Nothing was heard": "Ոչինչ չլսվեց",
+  "Pause for two seconds to finish": "Ավարտելու համար դադար տվեք երկու վայրկյան",
+  "Speak now…": "Խոսեք հիմա…",
+  "Speech recognition is not allowed": "Խոսքի ճանաչումը թույլատրված չէ"
+ },
+ "id": {
+  "Allow it in Settings › Cove.": "Izinkan di Pengaturan › Cove.",
+  "Keep": "Simpan",
+  "Keep this?": "Simpan ini?",
+  "Kept, and copied": "Tersimpan dan disalin",
+  "Nothing was heard": "Tidak ada suara terdengar",
+  "Pause for two seconds to finish": "Berhenti sejenak 2 detik untuk selesai",
+  "Speak now…": "Bicara sekarang…",
+  "Speech recognition is not allowed": "Pengenalan ucapan tidak diizinkan"
+ },
+ "is": {
+  "Allow it in Settings › Cove.": "Leyfðu hana í Stillingar › Cove.",
+  "Keep": "Vista",
+  "Keep this?": "Vista þetta?",
+  "Kept, and copied": "Vistað og afritað",
+  "Nothing was heard": "Ekkert heyrðist",
+  "Pause for two seconds to finish": "Hinkraðu í tvær sekúndur til að ljúka",
+  "Speak now…": "Talaðu núna…",
+  "Speech recognition is not allowed": "Talgreining er ekki leyfð"
+ },
+ "it": {
+  "Allow it in Settings › Cove.": "Consentilo in Impostazioni › Cove.",
+  "Keep": "Salva",
+  "Keep this?": "Salvare questo?",
+  "Kept, and copied": "Salvato e copiato",
+  "Nothing was heard": "Nessun suono rilevato",
+  "Pause for two seconds to finish": "Fai una pausa di due secondi per finire",
+  "Speak now…": "Parla ora…",
+  "Speech recognition is not allowed": "Riconoscimento vocale non consentito"
+ },
+ "ja": {
+  "Allow it in Settings › Cove.": "設定 › Cove で許可できます。",
+  "Keep": "メモする",
+  "Keep this?": "メモしますか？",
+  "Kept, and copied": "保存してコピーしました",
+  "Nothing was heard": "音声が聞き取れませんでした",
+  "Pause for two seconds to finish": "2秒間話さないと終了します",
+  "Speak now…": "話してください…",
+  "Speech recognition is not allowed": "音声認識が許可されていません"
+ },
+ "ka": {
+  "Allow it in Settings › Cove.": "დაუშვით პარამეტრები › Cove.",
+  "Keep": "შენახვა",
+  "Keep this?": "შევინახოთ?",
+  "Kept, and copied": "შენახული და კოპირებულია",
+  "Nothing was heard": "არაფერი გაისმა",
+  "Pause for two seconds to finish": "დასასრულებლად შეყოვნდით 2 წამი",
+  "Speak now…": "ისაუბრეთ…",
+  "Speech recognition is not allowed": "მეტყველების ამოცნობა არ არის დაშვებული"
+ },
+ "kk": {
+  "Allow it in Settings › Cove.": "Оған Реттеулер › Cove бөлімінде рұқсат беріңіз.",
+  "Keep": "Сақтау",
+  "Keep this?": "Мұны сақтау керек пе?",
+  "Kept, and copied": "Сақталды және көшірілді",
+  "Nothing was heard": "Ештеңе естілмеді",
+  "Pause for two seconds to finish": "Аяқтау үшін екі секунд кідіріңіз",
+  "Speak now…": "Қазір сөйлеңіз…",
+  "Speech recognition is not allowed": "Дауысты тануға рұқсат берілмеген"
+ },
+ "km": {
+  "Allow it in Settings › Cove.": "អនុញ្ញាតវានៅក្នុង ការកំណត់ › Cove។",
+  "Keep": "រក្សាទុក",
+  "Keep this?": "រក្សាទុកនេះទេ?",
+  "Kept, and copied": "បានរក្សាទុក និងចម្លង",
+  "Nothing was heard": "មិនឮអ្វីទេ",
+  "Pause for two seconds to finish": "ផ្អាកពីរវិនាទីដើម្បីបញ្ចប់",
+  "Speak now…": "និយាយឥឡូវនេះ…",
+  "Speech recognition is not allowed": "មិនអនុញ្ញាតឱ្យសម្គាល់សំឡេងទេ"
+ },
+ "kn": {
+  "Allow it in Settings › Cove.": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು › Cove ನಲ್ಲಿ ಇದನ್ನು ಅನುಮತಿಸಿ.",
+  "Keep": "ಉಳಿಸಿ",
+  "Keep this?": "ಇದನ್ನು ಉಳಿಸಬೇಕೇ?",
+  "Kept, and copied": "ಉಳಿಸಲಾಗಿದೆ ಮತ್ತು ನಕಲಿಸಲಾಗಿದೆ",
+  "Nothing was heard": "ಏನೂ ಕೇಳಿಸಲಿಲ್ಲ",
+  "Pause for two seconds to finish": "ಮುಗಿಸಲು ಎರಡು ಸೆಕೆಂಡ್ ವಿರಾಮ ನೀಡಿ",
+  "Speak now…": "ಈಗ ಮಾತನಾಡಿ…",
+  "Speech recognition is not allowed": "ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆಗೆ ಅನುಮತಿ ಇಲ್ಲ"
+ },
+ "ko": {
+  "Allow it in Settings › Cove.": "설정 › Cove에서 허용해 주세요.",
+  "Keep": "저장",
+  "Keep this?": "저장할까요?",
+  "Kept, and copied": "저장하고 복사했습니다",
+  "Nothing was heard": "음성이 들리지 않았습니다",
+  "Pause for two seconds to finish": "2초간 멈추면 완료됩니다",
+  "Speak now…": "말씀해 주세요…",
+  "Speech recognition is not allowed": "음성 인식이 허용되지 않았습니다"
+ },
+ "ky": {
+  "Allow it in Settings › Cove.": "Ага Тууралоолор › Cove бөлүмүнөн уруксат бериңиз.",
+  "Keep": "Сактоо",
+  "Keep this?": "Муну сактайлыбы?",
+  "Kept, and copied": "Сакталды жана көчүрүлдү",
+  "Nothing was heard": "Эч нерсе угулган жок",
+  "Pause for two seconds to finish": "Бүтүрүү үчүн эки секунд тыным жасаңыз",
+  "Speak now…": "Азыр сүйлөңүз…",
+  "Speech recognition is not allowed": "Үндү таанууга уруксат берилген эмес"
+ },
+ "lo": {
+  "Allow it in Settings › Cove.": "ອະນຸຍາດໄດ້ໃນ ການຕັ້ງຄ່າ › Cove.",
+  "Keep": "ບັນທຶກ",
+  "Keep this?": "ບັນທຶກໄວ້ບໍ?",
+  "Kept, and copied": "ບັນທຶກ ແລະສຳເນົາແລ້ວ",
+  "Nothing was heard": "ບໍ່ໄດ້ຍິນສຽງ",
+  "Pause for two seconds to finish": "ຢຸດ 2 ວິນາທີເພື່ອຈົບ",
+  "Speak now…": "ເວົ້າໄດ້ເລີຍ…",
+  "Speech recognition is not allowed": "ບໍ່ໄດ້ອະນຸຍາດໃຫ້ຮູ້ຈັກສຽງເວົ້າ"
+ },
+ "lt": {
+  "Allow it in Settings › Cove.": "Leiskite tai skiltyje Nustatymai › Cove.",
+  "Keep": "Išsaugoti",
+  "Keep this?": "Išsaugoti tai?",
+  "Kept, and copied": "Išsaugota ir nukopijuota",
+  "Nothing was heard": "Nieko neišgirsta",
+  "Pause for two seconds to finish": "Patylėkite dvi sekundes, kad baigtumėte",
+  "Speak now…": "Kalbėkite…",
+  "Speech recognition is not allowed": "Kalbos atpažinimas neleidžiamas"
+ },
+ "lv": {
+  "Allow it in Settings › Cove.": "Atļaujiet to sadaļā Iestatījumi › Cove.",
+  "Keep": "Saglabāt",
+  "Keep this?": "Saglabāt šo?",
+  "Kept, and copied": "Saglabāts un nokopēts",
+  "Nothing was heard": "Nekas netika sadzirdēts",
+  "Pause for two seconds to finish": "Ievelciet divu sekunžu pauzi, lai pabeigtu",
+  "Speak now…": "Runājiet tagad…",
+  "Speech recognition is not allowed": "Runas atpazīšana nav atļauta"
+ },
+ "mk": {
+  "Allow it in Settings › Cove.": "Дозволете го во Поставки › Cove.",
+  "Keep": "Зачувај",
+  "Keep this?": "Да се зачува?",
+  "Kept, and copied": "Зачувано и копирано",
+  "Nothing was heard": "Не се слушна ништо",
+  "Pause for two seconds to finish": "Направете пауза од две секунди за да завршите",
+  "Speak now…": "Зборувајте сега…",
+  "Speech recognition is not allowed": "Препознавањето говор не е дозволено"
+ },
+ "ml": {
+  "Allow it in Settings › Cove.": "Settings › Cove എന്നതിൽ ഇത് അനുവദിക്കുക.",
+  "Keep": "സൂക്ഷിക്കുക",
+  "Keep this?": "ഇത് സൂക്ഷിക്കണോ?",
+  "Kept, and copied": "സൂക്ഷിച്ചു, കോപ്പിയും ചെയ്തു",
+  "Nothing was heard": "ഒന്നും കേട്ടില്ല",
+  "Pause for two seconds to finish": "പൂർത്തിയാക്കാൻ രണ്ട് സെക്കൻഡ് നിർത്തുക",
+  "Speak now…": "ഇപ്പോൾ സംസാരിക്കുക…",
+  "Speech recognition is not allowed": "സംഭാഷണ തിരിച്ചറിയൽ അനുവദിച്ചിട്ടില്ല"
+ },
+ "mn": {
+  "Allow it in Settings › Cove.": "Тохиргоо › Cove хэсгээс зөвшөөрнө үү.",
+  "Keep": "Хадгалах",
+  "Keep this?": "Үүнийг хадгалах уу?",
+  "Kept, and copied": "Хадгалаад, хууллаа",
+  "Nothing was heard": "Юу ч сонсогдсонгүй",
+  "Pause for two seconds to finish": "Дуусгахын тулд хоёр секунд түр зогсоорой",
+  "Speak now…": "Одоо ярина уу…",
+  "Speech recognition is not allowed": "Яриа таних зөвшөөрөлгүй байна"
+ },
+ "mr": {
+  "Allow it in Settings › Cove.": "Settings › Cove मध्ये परवानगी द्या.",
+  "Keep": "जतन करा",
+  "Keep this?": "हे जतन करायचे?",
+  "Kept, and copied": "जतन केले आणि कॉपी केले",
+  "Nothing was heard": "काहीही ऐकू आले नाही",
+  "Pause for two seconds to finish": "पूर्ण झाल्यावर दोन सेकंद थांबा",
+  "Speak now…": "आता बोला…",
+  "Speech recognition is not allowed": "आवाज ओळखण्यास परवानगी नाही"
+ },
+ "ms": {
+  "Allow it in Settings › Cove.": "Benarkannya dalam Seting › Cove.",
+  "Keep": "Simpan",
+  "Keep this?": "Simpan ini?",
+  "Kept, and copied": "Disimpan dan disalin",
+  "Nothing was heard": "Tiada suara didengari",
+  "Pause for two seconds to finish": "Berhenti seketika dua saat untuk tamat",
+  "Speak now…": "Bercakap sekarang…",
+  "Speech recognition is not allowed": "Pengecaman pertuturan tidak dibenarkan"
+ },
+ "my": {
+  "Allow it in Settings › Cove.": "ဆက်တင် › Cove တွင် ခွင့်ပြုပါ။",
+  "Keep": "သိမ်း",
+  "Keep this?": "ဤအရာကို သိမ်းမလား?",
+  "Kept, and copied": "သိမ်းပြီး ကူးယူပြီးပါပြီ",
+  "Nothing was heard": "အသံမကြားရပါ",
+  "Pause for two seconds to finish": "ပြီးဆုံးရန် နှစ်စက္ကန့် ရပ်ပါ",
+  "Speak now…": "ယခု ပြောပါ…",
+  "Speech recognition is not allowed": "အသံမှတ်မိခြင်းကို ခွင့်မပြုထားပါ"
+ },
+ "nb": {
+  "Allow it in Settings › Cove.": "Tillat det i Innstillinger › Cove.",
+  "Keep": "Lagre",
+  "Keep this?": "Lagre dette?",
+  "Kept, and copied": "Lagret og kopiert",
+  "Nothing was heard": "Hørte ingenting",
+  "Pause for two seconds to finish": "Ta en pause på to sekunder for å avslutte",
+  "Speak now…": "Snakk nå…",
+  "Speech recognition is not allowed": "Talegjenkjenning er ikke tillatt"
+ },
+ "ne": {
+  "Allow it in Settings › Cove.": "सेटिङहरू › Cove मा गएर अनुमति दिनुहोस्।",
+  "Keep": "राख्नुहोस्",
+  "Keep this?": "यो राख्ने?",
+  "Kept, and copied": "राखियो, र कपी गरियो",
+  "Nothing was heard": "केही सुनिएन",
+  "Pause for two seconds to finish": "सक्नका लागि दुई सेकेन्ड रोकिनुहोस्",
+  "Speak now…": "अहिले बोल्नुहोस्…",
+  "Speech recognition is not allowed": "आवाज पहिचान गर्न अनुमति छैन"
+ },
+ "nl": {
+  "Allow it in Settings › Cove.": "Sta dit toe in Instellingen › Cove.",
+  "Keep": "Bewaar",
+  "Keep this?": "Dit bewaren?",
+  "Kept, and copied": "Bewaard en gekopieerd",
+  "Nothing was heard": "Niets gehoord",
+  "Pause for two seconds to finish": "Pauzeer twee seconden om te stoppen",
+  "Speak now…": "Spreek nu…",
+  "Speech recognition is not allowed": "Spraakherkenning is niet toegestaan"
+ },
+ "or": {
+  "Allow it in Settings › Cove.": "ସେଟିଂସ୍ › Cove ରେ ଏହାକୁ ଅନୁମତି ଦିଅନ୍ତୁ।",
+  "Keep": "ରଖନ୍ତୁ",
+  "Keep this?": "ଏହାକୁ ରଖିବେ?",
+  "Kept, and copied": "ରଖାଗଲା ଏବଂ କପି ହେଲା",
+  "Nothing was heard": "କିଛି ଶୁଣାଗଲା ନାହିଁ",
+  "Pause for two seconds to finish": "ଶେଷ କରିବାକୁ ଦୁଇ ସେକେଣ୍ଡ ଅଟକନ୍ତୁ",
+  "Speak now…": "ଏବେ କୁହନ୍ତୁ…",
+  "Speech recognition is not allowed": "କଥା ଚିହ୍ନଟ ଅନୁମତି ନାହିଁ"
+ },
+ "pa": {
+  "Allow it in Settings › Cove.": "ਸੈਟਿੰਗਾਂ › Cove ਵਿੱਚ ਇਸਨੂੰ ਆਗਿਆ ਦਿਓ।",
+  "Keep": "ਰੱਖੋ",
+  "Keep this?": "ਇਸਨੂੰ ਰੱਖਣਾ ਹੈ?",
+  "Kept, and copied": "ਰੱਖ ਲਿਆ, ਅਤੇ ਕਾਪੀ ਹੋ ਗਿਆ",
+  "Nothing was heard": "ਕੁਝ ਸੁਣਾਈ ਨਹੀਂ ਦਿੱਤਾ",
+  "Pause for two seconds to finish": "ਪੂਰਾ ਕਰਨ ਲਈ ਦੋ ਸਕਿੰਟ ਰੁਕੋ",
+  "Speak now…": "ਹੁਣ ਬੋਲੋ…",
+  "Speech recognition is not allowed": "ਬੋਲੀ ਪਛਾਣ ਦੀ ਆਗਿਆ ਨਹੀਂ ਹੈ"
+ },
+ "pl": {
+  "Allow it in Settings › Cove.": "Włącz je w Ustawieniach › Cove.",
+  "Keep": "Zapisz",
+  "Keep this?": "Zapisać to?",
+  "Kept, and copied": "Zapisano i skopiowano",
+  "Nothing was heard": "Nic nie usłyszano",
+  "Pause for two seconds to finish": "Zatrzymaj się na 2 sekundy, aby zakończyć",
+  "Speak now…": "Mów teraz…",
+  "Speech recognition is not allowed": "Rozpoznawanie mowy jest wyłączone"
+ },
+ "pt-BR": {
+  "Allow it in Settings › Cove.": "Permita em Ajustes › Cove.",
+  "Keep": "Salvar",
+  "Keep this?": "Salvar isto?",
+  "Kept, and copied": "Salvo e copiado",
+  "Nothing was heard": "Nada foi ouvido",
+  "Pause for two seconds to finish": "Faça uma pausa de dois segundos para concluir",
+  "Speak now…": "Fale agora…",
+  "Speech recognition is not allowed": "Reconhecimento de fala não permitido"
+ },
+ "pt-PT": {
+  "Allow it in Settings › Cove.": "Permita-o em Definições › Cove.",
+  "Keep": "Guardar",
+  "Keep this?": "Guardar isto?",
+  "Kept, and copied": "Guardado e copiado",
+  "Nothing was heard": "Não se ouviu nada",
+  "Pause for two seconds to finish": "Faça uma pausa de dois segundos para terminar",
+  "Speak now…": "Fale agora…",
+  "Speech recognition is not allowed": "O reconhecimento de voz não é permitido"
+ },
+ "ro": {
+  "Allow it in Settings › Cove.": "Permiteți accesul în Configurări › Cove.",
+  "Keep": "Păstrează",
+  "Keep this?": "Păstrați asta?",
+  "Kept, and copied": "Păstrat și copiat",
+  "Nothing was heard": "Nu s-a auzit nimic",
+  "Pause for two seconds to finish": "Faceți o pauză de două secunde la final",
+  "Speak now…": "Vorbiți acum…",
+  "Speech recognition is not allowed": "Recunoașterea vocală nu este permisă"
+ },
+ "ru": {
+  "Allow it in Settings › Cove.": "Разрешите в меню Настройки › Cove.",
+  "Keep": "Сохранить",
+  "Keep this?": "Сохранить?",
+  "Kept, and copied": "Сохранено и скопировано",
+  "Nothing was heard": "Ничего не слышно",
+  "Pause for two seconds to finish": "Сделайте паузу на 2 секунды, чтобы закончить",
+  "Speak now…": "Говорите…",
+  "Speech recognition is not allowed": "Распознавание речи не разрешено"
+ },
+ "si": {
+  "Allow it in Settings › Cove.": "සැකසීම් › Cove තුළ එයට ඉඩ දෙන්න.",
+  "Keep": "සුරකින්න",
+  "Keep this?": "මෙය සුරකින්නද?",
+  "Kept, and copied": "සුරකින ලදී, පිටපත් කරන ලදී",
+  "Nothing was heard": "කිසිවක් ඇසුණේ නැත",
+  "Pause for two seconds to finish": "අවසන් කිරීමට තත්පර දෙකක් නවත්වන්න",
+  "Speak now…": "දැන් කතා කරන්න…",
+  "Speech recognition is not allowed": "කථන හඳුනාගැනීමට අවසර නැත"
+ },
+ "sk": {
+  "Allow it in Settings › Cove.": "Povoľte ho v Nastavenia › Cove.",
+  "Keep": "Uložiť",
+  "Keep this?": "Uložiť toto?",
+  "Kept, and copied": "Uložené a skopírované",
+  "Nothing was heard": "Nič nebolo počuť",
+  "Pause for two seconds to finish": "Na ukončenie urobte dvojsekundovú pauzu",
+  "Speak now…": "Hovorte…",
+  "Speech recognition is not allowed": "Rozpoznávanie reči nie je povolené"
+ },
+ "sl": {
+  "Allow it in Settings › Cove.": "Dovolite ga v Nastavitve › Cove.",
+  "Keep": "Shrani",
+  "Keep this?": "Shranim to?",
+  "Kept, and copied": "Shranjeno in kopirano",
+  "Nothing was heard": "Nič ni bilo slišati",
+  "Pause for two seconds to finish": "Za konec počakajte dve sekundi",
+  "Speak now…": "Govorite…",
+  "Speech recognition is not allowed": "Prepoznavanje govora ni dovoljeno"
+ },
+ "sq": {
+  "Allow it in Settings › Cove.": "Lejojeni te Cilësimet › Cove.",
+  "Keep": "Ruaj",
+  "Keep this?": "Ta ruaj këtë?",
+  "Kept, and copied": "U ruajt dhe u kopjua",
+  "Nothing was heard": "Nuk u dëgjua asgjë",
+  "Pause for two seconds to finish": "Bëni dy sekonda pauzë për të përfunduar",
+  "Speak now…": "Flisni tani…",
+  "Speech recognition is not allowed": "Njohja e zërit nuk është e lejuar"
+ },
+ "sr": {
+  "Allow it in Settings › Cove.": "Дозволите га у Подешавања › Cove.",
+  "Keep": "Сачувај",
+  "Keep this?": "Сачувати ово?",
+  "Kept, and copied": "Сачувано и копирано",
+  "Nothing was heard": "Ништа се није чуло",
+  "Pause for two seconds to finish": "Направите паузу од две секунде за крај",
+  "Speak now…": "Говорите…",
+  "Speech recognition is not allowed": "Препознавање говора није дозвољено"
+ },
+ "sv": {
+  "Allow it in Settings › Cove.": "Tillåt det i Inställningar › Cove.",
+  "Keep": "Spara",
+  "Keep this?": "Spara detta?",
+  "Kept, and copied": "Sparat och kopierat",
+  "Nothing was heard": "Inget hördes",
+  "Pause for two seconds to finish": "Pausa i två sekunder för att avsluta",
+  "Speak now…": "Prata nu…",
+  "Speech recognition is not allowed": "Röstigenkänning är inte tillåten"
+ },
+ "sw": {
+  "Allow it in Settings › Cove.": "Iruhusu katika Mipangilio › Cove.",
+  "Keep": "Hifadhi",
+  "Keep this?": "Uhifadhi hii?",
+  "Kept, and copied": "Imehifadhiwa, na kunakiliwa",
+  "Nothing was heard": "Hakuna kilichosikika",
+  "Pause for two seconds to finish": "Tulia sekunde mbili kumaliza",
+  "Speak now…": "Zungumza sasa…",
+  "Speech recognition is not allowed": "Utambuzi wa sauti hauruhusiwi"
+ },
+ "ta": {
+  "Allow it in Settings › Cove.": "அமைப்புகள் › Cove என்பதில் அனுமதிக்கவும்.",
+  "Keep": "சேமி",
+  "Keep this?": "இதைச் சேமிக்கவா?",
+  "Kept, and copied": "சேமிக்கப்பட்டு நகலெடுக்கப்பட்டது",
+  "Nothing was heard": "எதுவும் கேட்கவில்லை",
+  "Pause for two seconds to finish": "முடிக்க இரண்டு வினாடிகள் நிறுத்தவும்",
+  "Speak now…": "இப்போது பேசுங்கள்…",
+  "Speech recognition is not allowed": "பேச்சு அறிதலுக்கு அனுமதியில்லை"
+ },
+ "te": {
+  "Allow it in Settings › Cove.": "సెట్టింగ్‌లు › Cove‌లో దీన్ని అనుమతించండి.",
+  "Keep": "సేవ్ చేయి",
+  "Keep this?": "దీన్ని సేవ్ చేయాలా?",
+  "Kept, and copied": "సేవ్ చేసి, కాపీ చేయబడింది",
+  "Nothing was heard": "ఏమీ వినిపించలేదు",
+  "Pause for two seconds to finish": "పూర్తి చేయడానికి రెండు సెకన్లు ఆగండి",
+  "Speak now…": "ఇప్పుడు మాట్లాడండి…",
+  "Speech recognition is not allowed": "స్పీచ్ రికగ్నిషన్ అనుమతించబడలేదు"
+ },
+ "th": {
+  "Allow it in Settings › Cove.": "โปรดอนุญาตในการตั้งค่า › Cove",
+  "Keep": "เก็บ",
+  "Keep this?": "เก็บอันนี้ไหม?",
+  "Kept, and copied": "เก็บแล้ว และคัดลอกไว้แล้ว",
+  "Nothing was heard": "ไม่ได้ยินเสียง",
+  "Pause for two seconds to finish": "หยุดพูดสองวินาทีเมื่อเสร็จ",
+  "Speak now…": "พูดได้เลย…",
+  "Speech recognition is not allowed": "ไม่ได้รับอนุญาตให้ใช้การรู้จำเสียงพูด"
+ },
+ "tr": {
+  "Allow it in Settings › Cove.": "Ayarlar › Cove bölümünden izin verin.",
+  "Keep": "Kaydet",
+  "Keep this?": "Bunu kaydet?",
+  "Kept, and copied": "Kaydedildi ve kopyalandı",
+  "Nothing was heard": "Hiçbir şey duyulmadı",
+  "Pause for two seconds to finish": "Bitirmek için iki saniye duraklayın",
+  "Speak now…": "Şimdi konuşun…",
+  "Speech recognition is not allowed": "Konuşma tanımaya izin verilmedi"
+ },
+ "uk": {
+  "Allow it in Settings › Cove.": "Дозвольте це в Параметри › Cove.",
+  "Keep": "Зберегти",
+  "Keep this?": "Зберегти це?",
+  "Kept, and copied": "Збережено та скопійовано",
+  "Nothing was heard": "Нічого не почуто",
+  "Pause for two seconds to finish": "Зробіть паузу на дві секунди, щоб завершити",
+  "Speak now…": "Говоріть…",
+  "Speech recognition is not allowed": "Розпізнавання мовлення не дозволено"
+ },
+ "ur": {
+  "Allow it in Settings › Cove.": "اسے Settings › Cove میں اجازت دیں۔",
+  "Keep": "محفوظ کریں",
+  "Keep this?": "اسے محفوظ کریں؟",
+  "Kept, and copied": "محفوظ ہو گیا، اور کاپی بھی",
+  "Nothing was heard": "کچھ سنائی نہیں دیا",
+  "Pause for two seconds to finish": "ختم کرنے کے لیے دو سیکنڈ رکیں",
+  "Speak now…": "اب بولیں…",
+  "Speech recognition is not allowed": "تقریر کی شناخت کی اجازت نہیں ہے"
+ },
+ "uz": {
+  "Allow it in Settings › Cove.": "Sozlamalar › Cove boʻlimida ruxsat bering.",
+  "Keep": "Saqlash",
+  "Keep this?": "Saqlaysizmi?",
+  "Kept, and copied": "Saqlandi va nusxalandi",
+  "Nothing was heard": "Hech narsa eshitilmadi",
+  "Pause for two seconds to finish": "Tugatish uchun ikki soniya toʻxtang",
+  "Speak now…": "Gapiring…",
+  "Speech recognition is not allowed": "Nutqni aniqlashga ruxsat berilmagan"
+ },
+ "vi": {
+  "Allow it in Settings › Cove.": "Hãy cho phép trong Cài đặt › Cove.",
+  "Keep": "Lưu",
+  "Keep this?": "Lưu lại chứ?",
+  "Kept, and copied": "Đã lưu và sao chép",
+  "Nothing was heard": "Không nghe thấy gì",
+  "Pause for two seconds to finish": "Ngừng hai giây để kết thúc",
+  "Speak now…": "Hãy nói ngay…",
+  "Speech recognition is not allowed": "Chưa cho phép nhận dạng giọng nói"
+ },
+ "zh-Hant": {
+  "Allow it in Settings › Cove.": "可在「設定」› Cove 中開啟。",
+  "Keep": "記下",
+  "Keep this?": "要記下來嗎？",
+  "Kept, and copied": "已記下並拷貝",
+  "Nothing was heard": "沒有聽到聲音",
+  "Pause for two seconds to finish": "停頓兩秒即完成",
+  "Speak now…": "請說話…",
+  "Speech recognition is not allowed": "未允許語音辨識"
+ },
+ "zu": {
+  "Allow it in Settings › Cove.": "Kuvumele kokuthi Izilungiselelo › Cove.",
+  "Keep": "Gcina",
+  "Keep this?": "Ukugcine lokhu?",
+  "Kept, and copied": "Kugciniwe, futhi kwakopishwa",
+  "Nothing was heard": "Akuzwakalanga lutho",
+  "Pause for two seconds to finish": "Misa imizuzwana emibili ukuze uqede",
+  "Speak now…": "Khuluma manje…",
+  "Speech recognition is not allowed": "Ukuqashelwa kwenkulumo akuvunyelwe"
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Ngjarjet që kanë mbaruar zhduken; kujtuesit e vonuar shfaqen të parët, me të kuqe. Duke prekur rrethin, kujtuesi përfundohet edhe në aplikacionin Reminders, pa hapur Cove. Asgjë nuk del nga pajisja juaj.",
+  "name": "Sot",
+  "summary": "Çfarë mbetet nga dita e sotme: ngjarjet dhe kujtuesit me afat në një listë. Përfundoni një kujtues me një prekje."
+ },
+ "birthdays": {
+  "about": "Përdor ditëlindjet e ruajtura në kontaktet tuaja; asgjë nuk dërgohet askund. Njoftimet mbulojnë dhjetë ditëlindjet e ardhshme, prandaj ekzekutojeni skriptin herë pas here për të shtuar të tjerat.",
+  "name": "Ditëlindjet",
+  "summary": "Kush e ka ditëlindjen së shpejti, nga kontaktet tuaja, me një njoftim në atë ditë."
+ },
+ "breathe": {
+  "about": "Tre ritme të njohura: një i ngadaltë për t'u qetësuar, pjesë të barabarta për përqendrim dhe 4-7-8 për të fjetur. Mund t'i mbyllni sytë: një dridhje e lehtë ju tregon kur të ndryshoni. Ndaloni nëse ndjeni marramendje. Kjo është për relaksim dhe nuk përbën këshillë mjekësore.",
+  "name": "Frymëmarrje",
+  "summary": "Ndiqni rrethin për një minutë dhe qetësohuni. iPhone vibrojnë lehtë sipas ritmit.",
+  "usage": [
+   "Ekzekutojeni dhe zgjidhni një ritëm.",
+   "Prekni Fillo dhe merrni frymë bashkë me rrethin.",
+   "Mbyllini sytë nëse dëshironi; dridhjet ju udhëzojnë."
+  ]
+ },
+ "clean-link": {
+  "about": "Njeh kodet e reklamave dhe buletineve të zakonshme, si dhe ato të Amazon, X, YouTube, Bilibili, Taobao e të tjerë. Gjithçka që nuk e njeh mbetet, në mënyrë që lidhjet të vazhdojnë të funksionojnë. Funksionon edhe me një mesazh të plotë. Lidhjet e shkurtra (si b23.tv) nuk hapen, kështu që mbeten siç janë.",
+  "name": "Pastro lidhjen",
+  "summary": "Heq kodet e gjurmimit nga lidhja që kopjuat, që të jetë e shkurtër dhe private.",
+  "usage": [
+   "Kopjoni një lidhje, ose një mesazh me një lidhje brenda.",
+   "Ekzekutoni këtë skript.",
+   "Ngjitni. Lidhja e pastër ka zënë vendin e saj."
+  ]
+ },
+ "countdown": {
+  "about": "Shtoni sa ditë të dëshironi. Më e afërta shfaqet e madhe; miniaplikacionet e mesme dhe të mëdha i listojnë të tjerat pranë saj. Ditëlindjet dhe përvjetorët rifillojnë çdo vit, ndërsa një ditë që ka kaluar numëron përpara.",
+  "name": "Numërimi mbrapsht",
+  "summary": "Sa ditë mbeten deri në datat e rëndësishme për ju: udhëtime, provime, ditëlindje."
+ },
+ "daily-poem": {
+  "about": "Vargje nga Shakespeare, Dickinson, Frost, Keats e të tjerë; në pajisjet në kinezisht, poezi klasike kineze e vendosur në kolona vertikale. Gjithçka ndodhet te poems.js, ku mund të shtoni tuajat.",
+  "name": "Poezia e ditës",
+  "summary": "Dy vargje të famshme në ekranin tuaj kryesor, të reja çdo ditë."
+ },
+ "daily-word": {
+  "about": "Më shumë se gjashtëdhjetë fjalë dhe shprehje që njerëzit i përdorin vërtet. Të gjitha kalojnë me radhë para se ndonjë të përsëritet. Shtoni fjalët tuaja te words.js, për çdo gjuhë që po mësoni.",
+  "changes": "Shumë më tepër fjalë: 64 në kinezisht dhe 235 në anglisht, kështu që asnjë nuk përsëritet për muaj të tërë.",
+  "name": "Fjala e ditës",
+  "summary": "Një fjalë e dobishme kineze çdo ditë, me shqiptimin, kuptimin dhe një fjali."
+ },
+ "day-off": {
+  "about": "Zgjidhni javën tuaj: e shtuna dhe e diela pushim, vetëm e diela, ose çdo të shtunë të dytë. Në mëngjes tregon sot, nga mesdita e tutje nesër. Festat dhe ditët e kompensimit vijnë nga kalendari publik i Apple për Kinën.",
+  "name": "Ditë pushimi?",
+  "summary": "Shikoni me një sy nëse nesër është ditë pune, me festat zyrtare të Kinës dhe ditët e kompensimit."
+ },
+ "exchange-rate": {
+  "about": "25 valuta. Kurset janë kurset ditore të referencës të Bankës Qendrore Evropiane, të cilat dalin një herë në çdo ditë pune, kështu që shërbejnë si udhërrëfyes dhe jo si çmimi që do t'ju mbajë një bankë.",
+  "name": "Kursi i këmbimit",
+  "summary": "Kursi midis dy valutave që zgjidhni, me 30 ditët e fundit si grafik."
+ },
+ "expenses": {
+  "about": "Ekzekutojeni, shkruani shumën, zgjidhni për çfarë ishte: gati. Prekni miniaplikacionin për të shtuar tjetrin. Gjithçka është një tabelë e thjeshtë, expenses.csv, që hapet me Numbers dhe Excel, dhe nuk del kurrë nga pajisja juaj.",
+  "name": "Shpenzimet",
+  "summary": "Shënoni sa shpenzoni brenda sekondave. Sot dhe ky muaj qëndrojnë në ekranin kryesor."
+ },
+ "focus-timer": {
+  "about": "Zgjidhni 25, 45, 60, 15 ose 5 minuta, pastaj lëreni iPhone: iOS vazhdon numërimin edhe kur Cove është i mbyllur. Ekzekutojeni përsëri për ta ndalur më herët. Numërimi mbrapsht në ekranin e kyçur është për iPhone; iPad merr njoftimin.",
+  "name": "Kohëmatësi i fokusit",
+  "summary": "Një numërim mbrapsht në ekranin e kyçur dhe në Dynamic Island, me një njoftim në fund.",
+  "usage": [
+   "Ekzekutojeni dhe zgjidhni sa kohë.",
+   "Kyçeni iPhone ose përdorni një aplikacion tjetër. Koha mbetet e dukshme.",
+   "Ekzekutojeni përsëri për ta ndalur më herët."
+  ]
+ },
+ "format-json": {
+  "about": "I rregullt, me emrat sipas radhës, ose në një rresht. Ju paralajmëron para se numrat e gjatë, si disa ID, të ndryshojnë. Asnjë faqe interneti nuk i sheh të dhënat tuaja.",
+  "name": "Formato JSON",
+  "summary": "Kontrollon JSON që kopjuat, e rregullon bukur dhe tregon ku ka gabim.",
+  "usage": [
+   "Kopjoni pak JSON.",
+   "Ekzekutoni këtë skript dhe zgjidhni një format.",
+   "Ngjitni rezultatin."
+  ]
+ },
+ "game-2048": {
+  "about": "Në ekran të plotë, me një dridhje që e ndjeni. Loja juaj ruhet kur e mbyllni dhe mund të ktheni një lëvizje mbrapsht. Është një skedar i vetëm i lexueshëm, ndaj është pikënisje e mirë nëse doni të bëni një lojë tuajën. Sipas idesë së Gabriele Cirulli; ky version është shkruar nga e para.",
+  "name": "2048",
+  "summary": "Klasikja: rrëshqitni, mblidhni dhe arrini 2048. Loja ju pret.",
+  "usage": [
+   "Ekzekutojeni dhe rrëshqitni në çdo drejtim.",
+   "Numrat e barabartë mblidhen kur takohen.",
+   "Përdorni Undo kur një lëvizje shkon keq."
+  ]
+ },
+ "github-graph": {
+  "about": "Funksionon për çdo profil publik GitHub, tuajin ose të dikujt tjetër. Lexon të njëjtin grafik që shfaq faqja e profilit, prandaj kontributet private numërohen vetëm kur i shfaq profili.",
+  "name": "Grafiku GitHub",
+  "summary": "Katrorët tuaj të gjelbër dhe seria juaj në ekranin kryesor. Pa nevojë për hyrje."
+ },
+ "habits": {
+  "about": "Prekni një rreth për ta shënuar, prekeni përsëri për ta hequr; Cove nuk hapet. Miniaplikacioni i mesëm shfaq shtatë ditët e fundit dhe serinë e secilit zakon. Të dhënat tuaja mbeten te habits.json në këtë pajisje.",
+  "name": "Zakonet",
+  "summary": "Shënoni deri në katër zakone në ekranin kryesor dhe vazhdoni serinë."
+ },
+ "hacker-news": {
+  "about": "Lajmet renditen sipas pikëve. Në miniaplikacionet e mesme dhe të mëdha çdo rresht hap lajmin e vet; i vogli hap lajmin kryesor.",
+  "name": "Hacker News",
+  "summary": "Lajmet në faqen kryesore tani. Prekni njërin për ta lexuar."
+ },
+ "lunar-calendar": {
+  "about": "Gjithçka llogaritet në pajisjen tuaj, kështu që nuk ka nevojë për internet. Miniaplikacioni i madh shfaq të gjithë muajin me datën hënore të çdo dite.",
+  "name": "Kalendari hënor",
+  "summary": "Sot sipas kalendarit kinez, me termat diellorë dhe festat tradicionale."
+ },
+ "make-sticker": {
+  "about": "Funksionon më mirë me një subjekt të qartë. Pesë lloje skajesh dhe sfondi është vërtet transparent. Prerja bëhet nga iPhone juaj, kështu që fotoja nuk del kurrë prej tij. Të gjitha afishet ruhen te Cove SDK/Stickers.",
+  "name": "Afishe nga foto",
+  "summary": "Pret kafshën shtëpiake, mikun ose drekën tuaj dhe i jep një skaj të bardhë afisheje.",
+  "usage": [
+   "Ekzekutojeni dhe zgjidhni një ngjyrë për skajin.",
+   "Zgjidhni një foto ose bëni një.",
+   "Kopjoni afishen dhe ngjiteni në një bisedë."
+  ]
+ },
+ "moon-phase": {
+  "about": "Faza llogaritet në pajisjen tuaj nga data, ndaj nuk ka nevojë për internet. Është vizatuar siç shihet nga hemisfera veriore. Miniaplikacioni i madh shfaq gjithashtu shtatë netët e ardhshme.",
+  "name": "Faza e hënës",
+  "summary": "Hëna e sontme, e vizatuar siç duket, dhe data e hënës së plotë të ardhshme."
+ },
+ "morning-brief": {
+  "about": "Refuzoni çdo leje dhe ajo pjesë thjesht lihet jashtë. Ju kujton për një ombrellë ose xhaketë kur ju nevojitet. Kërkojini Siri ose një automatizimi Shortcuts ta ekzekutojë kur bie alarmi. Moti vjen nga Apple Weather.",
+  "name": "Përmbledhja e mëngjesit",
+  "summary": "Ju lexon motin, ngjarjet e sotme dhe çfarë ka afat, ndërsa bëheni gati.",
+  "usage": [
+   "Ekzekutojeni dhe lejoni atë që doni të dëgjoni.",
+   "Dëgjoni. Teksti shfaqet edhe në terminal.",
+   "Për ta dëgjuar çdo mëngjes, shtoni një automatizim Shortcuts që ekzekuton këtë skript."
+  ]
+ },
+ "network-status": {
+  "about": "Shfaq adresën tuaj publike IP, rajonin e saj, kohën e përgjigjes dhe nëse ChatGPT, Claude, Google, YouTube dhe GitHub përgjigjen. Mund ta ndryshoni listën në krye të skriptit. “I arritshëm” do të thotë që serveri u përgjigj, jo që llogaria juaj mund ta përdorë.",
+  "name": "Statusi i rrjetit",
+  "summary": "IP-ja juaj publike, rajoni i saj, koha e përgjigjes dhe nëse ChatGPT, YouTube, GitHub e të tjerë mund të arrihen. Prekni për ta kontrolluar përsëri."
+ },
+ "off-work": {
+  "about": "Numëron nga e hëna në të premte; ndryshoni WORKDAYS në krye të widget.js nëse tuajat janë të ndryshme. Nëse shkruani pagën mujore, ajo pjesëtohet me 21.75 ditë pune. Orari dhe paga juaj mbeten te settings.json në këtë pajisje.",
+  "name": "Fundi i punës",
+  "summary": "Një numërim mbrapsht deri në fundin e ditës suaj të punës."
+ },
+ "password": {
+  "about": "Të gjatë me simbole, shkronja dhe shifra të thjeshta, gjashtë fjalë që mund t'i mbani mend, ose gjashtë shifra për kyçje. Shkronjat që duken të ngjashme lihen jashtë. Përdor burimin e rastësisë të pajisjes për sekrete, dhe fjalëkalimi nuk shkruhet në skedar ose në terminal.",
+  "name": "Fjalëkalim",
+  "summary": "Krijon një fjalëkalim të fortë, e kopjon dhe e harron.",
+  "usage": [
+   "Ekzekutojeni dhe zgjidhni një lloj.",
+   "Prekni Tjetër derisa t'ju pëlqejë, pastaj Kopjo.",
+   "Ngjiteni dhe ruajeni në aplikacionin Passwords."
+  ]
+ },
+ "photo-text": {
+  "about": "Merr foton që sapo kopjuat, një nga fotografitë tuaja, ose një të re. E zgjidhni foton vetë, kështu që nuk kërkon qasje në të gjithë bibliotekën. Rreshtat në kinezisht që janë thyer nga faqja mund të bashkohen para kopjimit.",
+  "name": "Tekst nga foto",
+  "summary": "Lexon tekstin në një foto ose pamje ekrani dhe e kopjon. Fotoja mbetet në pajisjen tuaj.",
+  "usage": [
+   "Ekzekutoni këtë skript dhe zgjidhni një foto.",
+   "Kontrolloni tekstin që gjeti.",
+   "Prekni Kopjo ose Ndaj."
+  ]
+ },
+ "qr-code": {
+  "about": "Kodi bëhet në pajisjen tuaj nga qr.js, të cilin mund ta lexoni; asnjë faqe interneti nuk përfshihet, prandaj fjalëkalimi juaj Wi-Fi mbetet me ju. Mban deri në rreth 660 shkronja. Figura është e zezë mbi të bardhë dhe mjaft e mprehtë për t'u printuar.",
+  "name": "Kod QR",
+  "summary": "Kthen një lidhje, pak tekst ose Wi-Fi tuaj në një kod QR për ta ruajtur ose ndarë.",
+  "usage": [
+   "Ekzekutojeni dhe zgjidhni një lidhje, tekst ose Wi-Fi.",
+   "Kontrolloni kodin në ekran.",
+   "Ruajeni në Photos ose ndajeni."
+  ]
+ },
+ "repo-stars": {
+  "about": "Çdo depo publike, pa nevojë për hyrje. Prekni miniaplikacionin për të hapur depon. Numri i çështjeve të hapura përfshin pull requests, ashtu siç i numëron GitHub.",
+  "name": "Yjet e depove",
+  "summary": "Yjet, fork dhe çështjet e hapura të një depoje GitHub në ekranin tuaj kryesor."
+ },
+ "scan-pdf": {
+  "about": "Përdor skanerin e integruar në iOS: i gjen skajet dhe e drejton faqen vetë. Pa shenjë uji, pa kufi faqesh me pagesë, dhe asgjë nuk del nga pajisja juaj. Skedarët ruhen te oh-my-cove/scan-pdf/scans.",
+  "name": "Skano në PDF",
+  "summary": "Skanoni kontrata, fatura dhe shënime me kamerën në një PDF të vetëm.",
+  "usage": [
+   "Ekzekutojeni dhe mbajeni kamerën mbi faqe.",
+   "Skano sa faqe të duash, pastaj prek Ruaj.",
+   "Emërto skedarin dhe ndaje."
+  ]
+ },
+ "site-monitor": {
+  "about": "Provon dy herë para se të thotë që një faqe nuk punon dhe nuk ua vë fajin faqeve të tua kur telefoni yt është jashtë linje (pyet apple.com për ta verifikuar). iOS vendos kur bëhet kontrolli, ndaj mund të vonohet: përdore krahas një shërbimi të mirëfilltë monitorimi. Përveç apple.com, lidhet vetëm me adresat që fut ti.",
+  "name": "Monitorimi i faqeve",
+  "summary": "Mbikëqyr deri në pesë faqe interneti dhe dërgon një mesazh kur ndonjëra bie."
+ },
+ "steps": {
+  "about": "Lexon vetëm hapat e tu nga aplikacioni Shëndeti dhe ata mbeten në pajisjen tënde. Zgjidh një objektiv nga 5,000 deri në 15,000. Kur iPhone është i kyçur, iOS e mban Shëndetin të mbyllur, kështu që numri përditësohet pasi ta shkyçësh.",
+  "name": "Hapat",
+  "summary": "Hapat e sotëm, sa larg je nga objektivi dhe shtatë ditët e fundit."
+ },
+ "summarize": {
+  "about": "Një fjali, tri pika, një shpjegim i thjeshtë ose një përgjigje për një mesazh. Përdor modelin e Apple në pajisjen tënde: falas, privat dhe jashtë linje. Është një model i vogël, ndaj kontrollo faktet që kanë rëndësi. Kërkon iOS 26 në një iPhone ose iPad me Apple Intelligence të aktivizuar.",
+  "name": "Përmblidh",
+  "summary": "E shkurton tekstin e gjatë që ke kopjuar, me AI-në private në iPhone-in tënd.",
+  "usage": [
+   "Kopjo një artikull ose një mesazh të gjatë.",
+   "Ekzekutoje dhe zgjidh çfarë dëshiron.",
+   "Lexo rezultatin dhe kopjoje."
+  ]
+ },
+ "sun-times": {
+  "about": "Ora e artë është koha në mbrëmje kur dielli është ulët dhe drita e ngrohtë; miniaplikacioni tregon kur fillon. Gjithçka llogaritet në pajisjen tënde. Ekzekutoje skriptin përsëri pasi të udhëtosh.",
+  "name": "Lindja & Perëndimi",
+  "summary": "Kur lind dhe kur perëndon dielli aty ku je, dhe kur drita është e artë për foto."
+ },
+ "translate": {
+  "about": "Përdor përkthimin e integruar në iOS 26, kështu që është privat dhe funksionon në aeroplan sapo të shkarkohen gjuhët. Teksti në gjuhën tënde mund të kthehet në njëmbëdhjetë gjuhë të tjera.",
+  "name": "Përkthe",
+  "summary": "Përkthen tekstin që ke kopjuar, në pajisjen tënde, dhe kopjon rezultatin.",
+  "usage": [
+   "Kopjo një tekst.",
+   "Ekzekuto këtë skript.",
+   "Lexo përkthimin ose ngjite diku."
+  ]
+ },
+ "voice-note": {
+  "about": "Mund ta korrigjosh tekstin para se të ruhet. Shënimet janë tekst i thjeshtë në notes.md dhe i fundit kopjohet që ta ngjitësh menjëherë. iOS mund t'ia dërgojë zërin Apple për ta njohur; skripti nuk ruan asnjë regjistrim.",
+  "name": "Shënim zanor",
+  "summary": "Thuaje dhe shkruhet me orën bashkë. I mirë për ide në lëvizje.",
+  "usage": [
+   "Ekzekutoje dhe fol.",
+   "Bëj një pauzë dysekondëshe për të mbaruar.",
+   "Korrigjo tekstin nëse duhet, pastaj prek Ruaj."
+  ]
+ },
+ "water": {
+  "about": "Zgjidh një objektiv prej 4 deri në 12 gota. Butonat plus dhe minus funksionojnë në Ekranin Bazë pa hapur Cove. Ka edhe një unazë për Ekranin e Kyçjes.",
+  "name": "Uji",
+  "summary": "Numëro gotat që pi me një prekje në miniaplikacion. Rifillon çdo ditë."
+ },
+ "weather": {
+  "about": "Vendndodhja jote kërkohet një herë, rrumbullakoset në rreth një kilometër dhe ruhet në këtë pajisje. I shkon vetëm Apple, për të kontrolluar motin dhe emrin e vendit. Ekzekutoje skriptin përsëri kur të jesh në një qytet tjetër.",
+  "name": "Moti",
+  "summary": "Moti aty ku je dhe gjashtë ditët e ardhshme, nga Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Fillon me 16 ide; shto vendet e tua të preferuara kur e ekzekuton, ose ndrysho menu.txt. Zari funksionon në Ekranin Bazë pa hapur Cove dhe nuk jep kurrë të njëjtën përgjigje dy herë radhazi. Vendos po aq mirë edhe për gjëra të tjera.",
+  "name": "Çfarë të hamë",
+  "summary": "Nuk vendos dot? Prek zarin dhe ai vendos për ty."
+ },
+ "white-noise": {
+  "about": "Gjashtë tinguj, secili me volumin e vet. Kohëmatësi e ul zërin ngadalë në vend që të ndalojë menjëherë. Tingujt krijohen nga skripti ndërsa dëgjon, kështu që nuk shkarkohet asgjë dhe nuk përsëriten në mënyrë të dukshme. Mbaje faqen hapur ndërsa dëgjon.",
+  "name": "Zhurmë e bardhë",
+  "summary": "Shi, dallgë, erë dhe zjarr për të punuar ose fjetur. Përzieji dhe vendos një kohëmatës.",
+  "usage": [
+   "Ekzekutoje dhe prek një tingull. Prek më shumë për t'i përzier.",
+   "Lëviz rrëshqitësin për sa i lartë është secili.",
+   "Zgjidh një kohëmatës që të fiket vetë ngadalë."
+  ]
+ },
+ "world-clock": {
+  "about": "Praktike para se të telefonosh dikë larg. 24 qytete për të zgjedhur dhe mund të shtosh më shumë në krye të world-clock.mjs. Ora verore llogaritet vetë.",
+  "name": "Ora botërore",
+  "summary": "Ora në deri në katër qytete dhe nëse është ditë apo natë atje."
+ },
+ "year-progress": {
+  "about": "Pikat e ndritshme janë ditët që kanë kaluar, ajo portokalli është sot. Ecën vetë përpara në mesnatë. Ka edhe një unazë për Ekranin e Kyçjes.",
+  "name": "Ecuria e vitit",
+  "summary": "Një pikë për çdo ditë të vitit, që të shohësh sa ka mbetur."
+ }
+}

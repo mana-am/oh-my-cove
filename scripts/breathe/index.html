@@ -23,7 +23,13 @@
 <div id="stage"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div id="word" aria-live="polite"></div></div>
 <div id="below"><div id="kinds"></div><button id="go"></button></div>
 <script>
-const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
+const tag = navigator.language, code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+let texts = {};
+try { const file = new XMLHttpRequest(); file.open('GET', 'languages.json', false); file.send(); texts = JSON.parse(file.responseText)[language] ?? {}; } catch {}
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
+if (/^(ar|fa|he|ur)$/.test(code)) document.documentElement.dir = 'rtl';
 const $ = (id) => document.getElementById(id), rings = [...document.querySelectorAll('.ring')];
 // Seconds to breathe in, hold, breathe out, hold; and how many rounds.
 const KINDS = [[say('平静', 'Calm'), '4-0-6', [4, 0, 6, 0], 6], [say('专注', 'Focus'), '4-4-4-4', [4, 4, 4, 4], 4], [say('入睡', 'Sleep'), '4-7-8', [4, 7, 8, 0], 4]];
@@ -44,7 +50,7 @@ function tick() {
   if (now !== step) { step = now; window.cove?.device?.haptics?.impact?.({ style: now === 0 ? 'medium' : 'light' })?.catch?.(() => {}); }
   size(now === 0 ? smooth(t / parts[0]) : now === 1 ? 1 : now === 2 ? 1 - smooth(t / parts[2]) : 0);
   const word = `${WORDS[now]}<b>${Math.ceil(parts[now] - t)}</b>`; if ($('word').innerHTML !== word) $('word').innerHTML = word;
-  $('line').textContent = say(`第 ${Math.floor(passed / round) + 1} 轮，共 ${rounds} 轮`, `Round ${Math.floor(passed / round) + 1} of ${rounds}`);
+  $('line').textContent = say('第 {0} 轮，共 {1} 轮', 'Round {0} of {1}', Math.floor(passed / round) + 1, rounds);
   frame = requestAnimationFrame(tick);
 }
 $('go').onclick = () => { if (started) { stop(); return; } started = performance.now(); $('go').textContent = say('停下', 'Stop'); window.cove?.device?.screen?.keepAwake?.({ enabled: true })?.catch?.(() => {}); tick(); };

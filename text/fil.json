@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Nawawala ang mga tapos nang event; nauuna ang mga huling reminder na nakapula. Kapag tinap ang bilog, matatapos din ang reminder sa Reminders app nang hindi binubuksan ang Cove. Walang umaalis sa device mo.",
+  "name": "Ngayong Araw",
+  "summary": "Ang natitira sa araw mo: mga event at nakatakdang reminder sa iisang listahan. Tapusin ang reminder sa isang tap."
+ },
+ "birthdays": {
+  "about": "Ginagamit nito ang mga kaarawang naka-save sa mga contact mo; walang ipinapadala kahit saan. Sakop ng mga mensahe ang susunod na sampung kaarawan, kaya patakbuhin ulit ang script paminsan-minsan para maidagdag ang mga susunod.",
+  "name": "Mga Kaarawan",
+  "summary": "Alamin kung kanino ang susunod na kaarawan mula sa mga contact mo, na may mensahe sa mismong araw."
+ },
+ "breathe": {
+  "about": "Tatlong kilalang ritmo: mabagal para kumalma, pantay-pantay para mag-focus, at 4-7-8 para makatulog. Puwede mong ipikit ang mga mata mo: may tap na magsasabi kung kailan magpapalit. Tumigil kung nahihilo ka. Para ito sa pag-relax at hindi medikal na payo.",
+  "name": "Huminga",
+  "summary": "Sundan ang bilog nang isang minuto para kumalma. Sumasabay sa pag-tap ang iPhone.",
+  "usage": [
+   "Patakbuhin ito at pumili ng ritmo.",
+   "I-tap ang Start at huminga kasabay ng bilog.",
+   "Ipikit ang mga mata mo kung gusto mo; gagabayan ka ng mga tap."
+  ]
+ },
+ "clean-link": {
+  "about": "Kilala nito ang mga code ng mga karaniwang ad at newsletter, pati na ng Amazon, X, YouTube, Bilibili, Taobao at iba pa. Pinananatili ang anumang hindi nito kilala para gumana pa rin ang mga link. Gumagana rin ito sa buong mensahe. Hindi binubuksan ang maiikling link (tulad ng b23.tv), kaya nananatili ito kung ano ito.",
+  "name": "Linisin ang Link",
+  "summary": "Tinatanggal ang mga tracking code sa kinopya mong link para maging maikli at pribado.",
+  "usage": [
+   "Kopyahin ang isang link, o mensaheng may link.",
+   "Patakbuhin ang script na ito.",
+   "I-paste. Napalitan na ito ng malinis na link."
+  ]
+ },
+ "countdown": {
+  "about": "Magdagdag ng kahit ilang araw na gusto mo. Malaki ang pagpapakita sa pinakamalapit; nakalista naman ang iba sa tabi nito sa medium at large na widget. Umuulit taon-taon ang mga kaarawan at anibersaryo, at pataas ang bilang para sa lumipas nang araw.",
+  "name": "Countdown",
+  "summary": "Ilang araw pa bago ang mga araw na mahalaga sa iyo: mga biyahe, exam, kaarawan."
+ },
+ "daily-poem": {
+  "about": "Mga taludtod mula kina Shakespeare, Dickinson, Frost, Keats at iba pa; sa device na nasa Chinese, klasikong tulang Chinese na nakahanay nang patayo. Nasa poems.js ang lahat ng ito, kung saan puwede kang magdagdag ng sarili mo.",
+  "name": "Tula sa Araw-araw",
+  "summary": "Dalawang sikat na taludtod sa Home Screen mo, bago araw-araw."
+ },
+ "daily-word": {
+  "about": "Mahigit animnapung salita at pariralang talagang sinasabi ng mga tao. Dadaanan lahat ng ito bago maulit ang isa. Magdagdag ng sarili mo sa words.js, para sa anumang wikang pinag-aaralan mo.",
+  "changes": "Mas marami pang salita: 64 na Chinese at 235 na English, kaya walang mauulit sa loob ng ilang buwan.",
+  "name": "Salita sa Araw-araw",
+  "summary": "Isang kapaki-pakinabang na salitang Chinese araw-araw, na may bigkas, kahulugan at pangungusap."
+ },
+ "day-off": {
+  "about": "Piliin ang linggo mo: walang pasok ng Sabado at Linggo, Linggo lang, o tuwing ikalawang Sabado. Sa umaga ay ngayong araw ang ipinapakita, at mula tanghali ay bukas naman. Ang mga holiday at make-up workday ay galing sa pampublikong kalendaryo ng Apple para sa China.",
+  "name": "Walang Pasok?",
+  "summary": "Tingnan sa isang sulyap kung may pasok bukas, kasama ang mga public holiday at make-up workday sa China."
+ },
+ "exchange-rate": {
+  "about": "25 currency. Ang mga rate ay mula sa araw-araw na reference rate ng European Central Bank na inilalabas tuwing araw ng trabaho, kaya gabay lang ito at hindi ang eksaktong sisingilin sa iyo ng bangko.",
+  "name": "Palitan ng Pera",
+  "summary": "Ang palitan sa pagitan ng dalawang currency na pipiliin mo, na may linya ng huling 30 araw."
+ },
+ "expenses": {
+  "about": "Patakbuhin ito, i-type ang halaga, piliin kung para saan ito: tapos na. I-tap ang widget para idagdag ang susunod. Isa lang itong simpleng table, expenses.csv, na nabubuksan sa Numbers at Excel, at hindi umaalis sa device mo.",
+  "name": "Mga Gastos",
+  "summary": "Itala ang gastos mo sa loob ng ilang segundo. Kita sa Home Screen ang gastos mo ngayon at ngayong buwan."
+ },
+ "focus-timer": {
+  "about": "Pumili ng 25, 45, 60, 15 o 5 minuto, tapos ibaba ang iPhone: tuloy-tuloy ang pagbilang ng iOS kahit sarado ang Cove. Patakbuhin ulit ito para ihinto nang maaga. Para sa iPhone ang Lock Screen countdown; mensahe naman ang natatanggap ng iPad.",
+  "name": "Focus Timer",
+  "summary": "Isang countdown sa Lock Screen at sa Dynamic Island, na may mensahe sa dulo.",
+  "usage": [
+   "Patakbuhin ito at pumili kung gaano katagal.",
+   "I-lock ang iPhone o gumamit ng ibang app. Mananatiling kita ang oras.",
+   "Patakbuhin ulit ito para ihinto nang maaga."
+  ]
+ },
+ "format-json": {
+  "about": "Maayos, sunod-sunod ang mga pangalan, o nasa iisang linya. Binabalaan ka nito bago magbago ang mahahabang numero, tulad ng ilang ID. Walang website na makakakita ng data mo.",
+  "name": "Ayusin ang JSON",
+  "summary": "Sinusuri ang kinopya mong JSON, inaayos nang maayos at ipinapakita kung nasaan ang mali.",
+  "usage": [
+   "Kopyahin ang ilang JSON.",
+   "Patakbuhin ang script na ito at pumili ng layout.",
+   "I-paste ang resulta."
+  ]
+ },
+ "game-2048": {
+  "about": "Full screen, na may tap na mararamdaman mo. Nananatili ang laro mo kapag isinara mo ito, at puwede kang mag-undo ng isang galaw. Isa lang itong nababasang file, kaya maganda itong simulan kung gusto mong gumawa ng sarili mong laro. Hango sa ideya ni Gabriele Cirulli; isinulat mula sa simula ang bersyong ito.",
+  "name": "2048",
+  "summary": "Ang klasiko: i-slide, pagdugtungin, abutin ang 2048. Naghihintay sa iyo ang laro mo.",
+  "usage": [
+   "Patakbuhin ito at i-slide sa kahit anong direksyon.",
+   "Nagdadagdag ang magkaparehong numero kapag nagtagpo.",
+   "Gamitin ang Undo kapag mali ang galaw."
+  ]
+ },
+ "github-graph": {
+  "about": "Gumagana sa kahit anong pampublikong profile sa GitHub, sa iyo man o sa iba. Binabasa nito ang parehong graph na ipinapakita sa profile page, kaya kasama lang ang mga pribadong kontribusyon kung ipinapakita ito sa profile.",
+  "name": "GitHub Graph",
+  "summary": "Ang mga berdeng parisukat at streak mo sa Home Screen. Hindi kailangang mag-sign in."
+ },
+ "habits": {
+  "about": "I-tap ang bilog para i-check, i-tap ulit para bawiin; hindi magbubukas ang Cove. Ipinapakita ng medium widget ang huling pitong araw at ang streak ng bawat gawi. Nananatili ang mga record mo sa habits.json sa device na ito.",
+  "name": "Mga Gawi",
+  "summary": "I-check ang hanggang apat na gawi sa Home Screen at panatilihin ang streak."
+ },
+ "hacker-news": {
+  "about": "Nakaayos ang mga kuwento ayon sa puntos. Sa medium at large na widget, binubuksan ng bawat linya ang sarili nitong kuwento; binubuksan naman ng maliit ang pinakamataas na kuwento.",
+  "name": "Hacker News",
+  "summary": "Ang mga kuwento sa front page ngayon. I-tap ang isa para basahin."
+ },
+ "lunar-calendar": {
+  "about": "Ginagawa ang lahat sa device mo, kaya hindi kailangan ng internet. Ipinapakita ng large widget ang buong buwan na may petsang lunar ng bawat araw.",
+  "name": "Kalendaryong Lunar",
+  "summary": "Ngayon sa kalendaryong Chinese, kasama ang mga solar term at tradisyonal na kapistahan."
+ },
+ "make-sticker": {
+  "about": "Pinakamahusay itong gumagana sa isang malinaw na subject. Limang klase ng gilid, at totoong transparent ang background. Ang iPhone mo mismo ang naggugupit, kaya hindi ito umaalis dito. Nakatago ang lahat ng sticker sa Cove SDK/Stickers.",
+  "name": "Photo Sticker",
+  "summary": "Ginugupit ang alaga mo, kaibigan o tanghalian at nilalagyan ng puting gilid ng sticker.",
+  "usage": [
+   "Patakbuhin ito at pumili ng kulay para sa gilid.",
+   "Pumili ng larawan o kumuha ng isa.",
+   "Kopyahin ang sticker at i-paste ito sa isang chat."
+  ]
+ },
+ "moon-phase": {
+  "about": "Kinakalkula ang yugto sa device mo mula sa petsa, kaya hindi kailangan ng internet. Iginuhit ito ayon sa tanaw mula sa hilagang hemisphere. Ipinapakita rin ng large widget ang susunod na pitong gabi.",
+  "name": "Yugto ng Buwan",
+  "summary": "Ang buwan ngayong gabi, iginuhit kung ano ang hitsura nito, at ang petsa ng susunod na kabilugan."
+ },
+ "morning-brief": {
+  "about": "Tanggihan ang kahit anong pahintulot at lalaktawan lang ang bahaging iyon. Pinapaalalahanan ka nito tungkol sa payong o jacket kung kailangan. Hilingin kay Siri o sa isang Shortcuts automation na patakbuhin ito pagtunog ng alarm mo. Ang panahon ay mula sa Apple Weather.",
+  "name": "Morning Brief",
+  "summary": "Binabasa sa iyo ang panahon, mga event ngayon at mga dapat gawin habang naghahanda ka.",
+  "usage": [
+   "Patakbuhin ito at payagan ang mga gusto mong marinig.",
+   "Makinig. Nasa terminal din ang teksto.",
+   "Para marinig ito tuwing umaga, magdagdag ng Shortcuts automation na magpapatakbo sa script na ito."
+  ]
+ },
+ "network-status": {
+  "about": "Ipinapakita ang public IP address mo, rehiyon nito, oras ng pagtugon, at kung sumasagot ang ChatGPT, Claude, Google, YouTube at GitHub. Puwede mong palitan ang listahan sa itaas ng script. Ang ibig sabihin ng “Reachable” ay sumagot ang server, hindi na pinapayagan itong gamitin ng account mo.",
+  "name": "Status ng Network",
+  "summary": "Ang public IP mo, rehiyon nito, oras ng pagtugon, at kung naaabot ang ChatGPT, YouTube, GitHub at iba pa. I-tap para suriin ulit."
+ },
+ "off-work": {
+  "about": "Nagbibilang mula Lunes hanggang Biyernes; palitan ang WORKDAYS sa itaas ng widget.js kung iba ang sa iyo. Kung ilalagay mo ang buwanang sahod mo, hahatiin ito sa 21.75 na araw ng trabaho. Nananatili ang oras at sahod mo sa settings.json sa device na ito.",
+  "name": "Uwian Na",
+  "summary": "Isang countdown sa pagtatapos ng araw ng trabaho mo."
+ },
+ "password": {
+  "about": "Mahaba na may mga simbolo, simpleng letra at numero, anim na salitang madaling tandaan, o anim na numero para sa lock. Tinatanggal ang mga letrang magkamukha. Ginagamit nito ang source of randomness ng device para sa mga sikreto, at hindi isinusulat ang password sa file o sa terminal.",
+  "name": "Password",
+  "summary": "Gumagawa ng malakas na password, kinokopya ito at kinakalimutan.",
+  "usage": [
+   "Patakbuhin ito at pumili ng klase.",
+   "I-tap ang Another hanggang magustuhan mo, tapos Copy.",
+   "I-paste ito at i-save sa Passwords app."
+  ]
+ },
+ "photo-text": {
+  "about": "Kinukuha ang larawang kakopya mo lang, isa mula sa mga larawan mo, o bago. Ikaw mismo ang pumipili ng larawan, kaya hindi nito hinihingi ang buong library mo. Puwedeng pagdugtungin bago kopyahin ang mga linyang Chinese na naputol ng pahina.",
+  "name": "Teksto mula sa Larawan",
+  "summary": "Binabasa ang teksto sa isang larawan o screenshot at kinokopya ito. Nananatili sa device mo ang larawan.",
+  "usage": [
+   "Patakbuhin ang script na ito at pumili ng larawan.",
+   "Suriin ang tekstong nakita nito.",
+   "I-tap ang Copy o Share."
+  ]
+ },
+ "qr-code": {
+  "about": "Ginagawa ang code sa device mo ng qr.js, na puwede mong basahin; walang website na sangkot, kaya mananatili sa iyo ang password ng Wi-Fi mo. Kasya ang hanggang mga 660 letra. Itim sa puti ang larawan at malinaw para i-print.",
+  "name": "QR Code",
+  "summary": "Ginagawang QR code ang isang link, teksto o Wi-Fi mo para i-save o i-share.",
+  "usage": [
+   "Patakbuhin ito at pumili ng link, teksto o Wi-Fi.",
+   "Suriin ang code sa screen.",
+   "I-save ito sa Photos o i-share."
+  ]
+ },
+ "repo-stars": {
+  "about": "Kahit anong pampublikong repository, nang hindi nag-sa-sign in. I-tap ang widget para buksan ang repository. Kasama sa bilang ng open issues ang mga pull request, gaya ng pagbibilang ng GitHub.",
+  "name": "Mga Star ng Repo",
+  "summary": "Ang mga star, fork at open issue ng isang GitHub repository sa Home Screen mo."
+ },
+ "scan-pdf": {
+  "about": "Ginagamit nito ang built-in na scanner sa iOS: kusa nitong hinahanap ang mga gilid at itinutuwid ang pahina. Walang watermark, walang limitasyon sa pahina na babayaran, at walang umaalis sa device mo. Nakatago ang mga file sa oh-my-cove/scan-pdf/scans.",
+  "name": "I-scan sa PDF",
+  "summary": "I-scan ang mga kontrata, resibo at tala gamit ang camera para maging isang PDF.",
+  "usage": [
+   "Patakbuhin ito at itapat ang camera sa pahina.",
+   "I-scan ang kahit ilang pahina na gusto mo, tapos i-tap ang I-save.",
+   "Pangalanan ang file at i-share ito."
+  ]
+ },
+ "site-monitor": {
+  "about": "Sumusubok nang dalawang beses bago sabihing down ang isang website, at hindi sinisisi ang mga website mo kapag offline ang phone mo (nagtatanong ito sa apple.com para malaman). Ang iOS ang nagpapasya kung kailan tatakbo ang pag-check, kaya puwede itong mahuli: gamitin ito kasabay ng tunay na monitoring service. Bukod sa apple.com, kumokonekta lang ito sa mga address na ilalagay mo.",
+  "name": "Site Monitor",
+  "summary": "Nagbabantay sa hanggang limang website at nagpapadala ng mensahe kapag may bumagsak."
+ },
+ "steps": {
+  "about": "Binabasa lang ang mga hakbang mo mula sa Health app, at nananatili ito sa device mo. Pumili ng goal mula 5,000 hanggang 15,000. Habang naka-lock ang iPhone, nakasara ang Health sa iOS, kaya hahabol ang bilang kapag na-unlock mo na ito.",
+  "name": "Mga Hakbang",
+  "summary": "Mga hakbang mo ngayon, kung gaano ka na kalapit sa goal mo, at ang nakaraang pitong araw."
+ },
+ "summarize": {
+  "about": "Isang pangungusap, tatlong punto, simpleng paliwanag, o sagot sa isang mensahe. Gumagamit ito ng model ng Apple sa device mo: libre, pribado, at offline. Maliit lang na model ito, kaya i-check ang mga mahalagang detalye. Kailangan ng iOS 26 sa iPhone o iPad na naka-on ang Apple Intelligence.",
+  "name": "Ibuod",
+  "summary": "Pinapaikli ang mahabang text na kinopya mo gamit ang pribadong AI sa iyong iPhone.",
+  "usage": [
+   "Kopyahin ang isang artikulo o mahabang mensahe.",
+   "Patakbuhin ito at piliin ang gusto mo.",
+   "Basahin ang resulta at kopyahin ito."
+  ]
+ },
+ "sun-times": {
+  "about": "Ang golden hour ay ang oras sa dapit-hapon kapag mababa na ang araw at mainit ang kulay ng liwanag; ipinapakita ng widget kung kailan ito magsisimula. Lahat ay kinakalkula sa device mo. Patakbuhin ulit ang script kapag nagbiyahe ka.",
+  "name": "Pagsikat at Paglubog ng Araw",
+  "summary": "Kung kailan sisikat at lulubog ang araw sa kinaroroonan mo, at kung kailan pinakamaganda ang ilaw para sa mga larawan."
+ },
+ "translate": {
+  "about": "Ginagamit nito ang translation na built-in sa iOS 26, kaya pribado ito at gumagana kahit sa eroplano kapag na-download na ang mga wika. Ang text sa sarili mong wika ay puwedeng isalin sa labing-isang iba pa.",
+  "name": "Isalin",
+  "summary": "Isinasalin ang text na kinopya mo sa iyong device, at kinokopya ang resulta.",
+  "usage": [
+   "Kopyahin ang ilang text.",
+   "Patakbuhin ang script na ito.",
+   "Basahin ang salin, o i-paste ito sa ibang lugar."
+  ]
+ },
+ "voice-note": {
+  "about": "Puwede mong itama ang text bago ito itabi. Ang mga tala ay plain text sa notes.md, at ang huli ay kinokopya para ma-paste mo agad. Puwedeng ipadala ng iOS ang tunog sa Apple para makilala ito; walang itinatagong recording ang script.",
+  "name": "Voice Note",
+  "summary": "Sabihin ito at isusulat ito kasama ang oras. Maganda para sa mga ideya habang nasa biyahe.",
+  "usage": [
+   "Patakbuhin ito at magsalita.",
+   "Huminto nang dalawang segundo para tapusin.",
+   "Itama ang text kung kailangan, tapos i-tap ang Itabi."
+  ]
+ },
+ "water": {
+  "about": "Pumili ng goal na 4 hanggang 12 baso. Gumagana ang mga button na plus at minus sa Home Screen nang hindi binubuksan ang Cove. May ring din para sa Lock Screen.",
+  "name": "Tubig",
+  "summary": "Bilangin ang mga basong nainom mo sa isang tap sa widget. Nagsisimula ulit araw-araw."
+ },
+ "weather": {
+  "about": "Isang beses lang hihingin ang lokasyon mo, ni-round sa mga isang kilometro, at itinatabi sa device na ito. Sa Apple lang ito ipinapadala para tingnan ang panahon at pangalan ng lugar. Patakbuhin ulit ang script kapag nasa ibang lungsod ka na.",
+  "name": "Panahon",
+  "summary": "Ang panahon sa kinaroroonan mo at sa susunod na anim na araw, mula sa Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Nagsisimula sa 16 na ideya; idagdag ang mga paborito mong kainan kapag pinatakbo mo ito, o i-edit ang menu.txt. Gumagana ang dice sa Home Screen nang hindi binubuksan ang Cove, at hindi kailanman nagbibigay ng parehong sagot nang dalawang beses nang sunod. Maganda rin itong pampagpasya sa iba pang bagay.",
+  "name": "Ano ang Kakainin",
+  "summary": "Hindi makapagpasya? I-tap ang dice at ito ang pipili para sa iyo."
+ },
+ "white-noise": {
+  "about": "Anim na tunog, bawat isa ay may sariling volume. Dahan-dahang humihina ang timer sa halip na huminto nang bigla. Ginagawa ng script ang mga tunog habang nakikinig ka, kaya walang dina-download at hindi ito halatang nauulit. Panatilihing nakabukas ang page habang nakikinig.",
+  "name": "White Noise",
+  "summary": "Ulan, alon, hangin, at apoy para sa pagtatrabaho o pagtulog. Paghaluin ang mga ito at magtakda ng timer.",
+  "usage": [
+   "Patakbuhin ito at i-tap ang isang tunog. Mag-tap pa ng iba para paghaluin.",
+   "Igalaw ang slider para sa lakas ng bawat isa.",
+   "Pumili ng timer para kusa itong humina at tumigil."
+  ]
+ },
+ "world-clock": {
+  "about": "Maginhawa bago ka tumawag sa taong malayo. May 24 na lungsod na mapagpipilian, at puwede ka pang magdagdag sa itaas ng world-clock.mjs. Awtomatiko nang inaasikaso ang summer time.",
+  "name": "Orasan sa Mundo",
+  "summary": "Ang oras sa hanggang apat na lungsod, at kung araw o gabi na roon."
+ },
+ "year-progress": {
+  "about": "Ang maliliwanag na tuldok ay ang mga araw na lumipas na, at ang orange ay ngayon. Kusa itong umuusad sa hatinggabi. May ring din para sa Lock Screen.",
+  "name": "Progreso ng Taon",
+  "summary": "Isang tuldok para sa bawat araw ng taon, para makita mo kung gaano pa ang natitira."
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Avslutade händelser försvinner och försenade påminnelser visas först i rött. Tryck på cirkeln för att slutföra påminnelsen även i appen Påminnelser, utan att öppna Cove. Inget lämnar din enhet.",
+  "name": "I dag",
+  "summary": "Det som återstår av dagen: händelser och påminnelser i en och samma lista. Bocka av en påminnelse med ett tryck."
+ },
+ "birthdays": {
+  "about": "Använder födelsedagarna som finns sparade i dina kontakter; inget skickas någonstans. Notiserna täcker de tio nästa födelsedagarna, så kör skriptet igen då och då för att lägga till senare datum.",
+  "name": "Födelsedagar",
+  "summary": "Vems födelsedag som kommer härnäst, hämtat från dina kontakter, med en notis på själva dagen."
+ },
+ "breathe": {
+  "about": "Tre välkända rytmer: en långsam för att lugna ner, jämna intervaller för fokus och 4-7-8 för att somna. Du kan blunda – en lätt knackning visar när det är dags att växla. Avbryt om du blir yr. Det här är för avslappning och inte medicinsk rådgivning.",
+  "name": "Andas",
+  "summary": "Följ cirkeln i en minut och varva ner. Din iPhone ger en lätt knackning i takt.",
+  "usage": [
+   "Kör skriptet och välj en rytm.",
+   "Tryck på Starta och andas i takt med cirkeln.",
+   "Blunda om du vill; knackningarna guidar dig."
+  ]
+ },
+ "clean-link": {
+  "about": "Känner igen koder från vanliga annonser och nyhetsbrev samt från Amazon, X, YouTube, Bilibili, Taobao med flera. Okända parametrar behålls så att länkarna fortsätter fungera. Fungerar även med hela meddelanden. Korta länkar (som b23.tv) öppnas inte och förblir oförändrade.",
+  "name": "Rensa länk",
+  "summary": "Tar bort spårningskoder från länken du kopierade, så att den blir kort och privat.",
+  "usage": [
+   "Kopiera en länk eller ett meddelande med en länk i.",
+   "Kör det här skriptet.",
+   "Klistra in. Den rensade länken har ersatt den gamla."
+  ]
+ },
+ "countdown": {
+  "about": "Lägg till hur många datum du vill. Det närmaste visas stort; den medelstora och stora widgeten listar de övriga bredvid. Födelsedagar och årsdagar börjar om varje år, och datum som har passerat räknar uppåt.",
+  "name": "Nedräkning",
+  "summary": "Hur många dagar det är kvar till viktiga datum: resor, prov och födelsedagar."
+ },
+ "daily-poem": {
+  "about": "Rader av Shakespeare, Dickinson, Frost, Keats med flera; på en enhet med kinesiska visas klassisk kinesisk poesi i vertikala spalter. Allt ligger i poems.js där du kan lägga till egna.",
+  "name": "Dagens dikt",
+  "summary": "Två kända rader på Hemskärmen, nya varje dag."
+ },
+ "daily-word": {
+  "about": "Över sextio ord och uttryck som folk faktiskt använder. Alla går laget runt innan något upprepas. Lägg till egna i words.js, för vilket språk du än lär dig.",
+  "changes": "Många fler ord: 64 kinesiska och 235 engelska, så inget återkommer på flera månader.",
+  "name": "Dagens ord",
+  "summary": "Ett användbart kinesiskt ord varje dag, med uttal, betydelse och exempelmening."
+ },
+ "day-off": {
+  "about": "Välj din arbetsvecka: ledig lördag och söndag, bara söndag eller varannan lördag. På förmiddagen visas i dag, från lunchtid i morgon. Helgdagar och kompensationsarbetsdagar kommer från Apples offentliga kalender för Kina.",
+  "name": "Ledig i dag?",
+  "summary": "Se direkt om morgondagen är en arbetsdag, inklusive Kinas helgdagar och kompensationsarbetsdagar."
+ },
+ "exchange-rate": {
+  "about": "25 valutor. Kurserna är Europeiska centralbankens dagliga referenskurser, som publiceras en gång per vardag, så de är en vägledning och inte exakt vad banken tar.",
+  "name": "Växelkurs",
+  "summary": "Kursen mellan två valutor du väljer, med de senaste 30 dagarna som en linje."
+ },
+ "expenses": {
+  "about": "Kör det, skriv beloppet, välj kategori: klart. Tryck på widgeten för att lägga till nästa. Allt sparas i en vanlig tabell, expenses.csv, som går att öppna i Numbers och Excel och som aldrig lämnar din enhet.",
+  "name": "Utgifter",
+  "summary": "Skriv upp vad du spenderar på några sekunder. Dagens och månadens summa syns direkt på Hemskärmen."
+ },
+ "focus-timer": {
+  "about": "Välj 25, 45, 60, 15 eller 5 minuter och lägg ifrån dig din iPhone: iOS fortsätter räkna även när Cove är stängd. Kör skriptet igen för att avbryta i förtid. Nedräkningen på Låsskärmen finns på iPhone; iPad får notisen.",
+  "name": "Fokustimer",
+  "summary": "En nedräkning på Låsskärmen och i Dynamic Island, med en notis när tiden är ute.",
+  "usage": [
+   "Kör skriptet och välj hur länge.",
+   "Lås din iPhone eller använd en annan app. Tiden syns hela tiden.",
+   "Kör det igen för att avbryta i förtid."
+  ]
+ },
+ "format-json": {
+  "about": "Prydlig indragning, sorterade nycklar eller allt på en rad. Den varnar innan långa tal, som vissa ID:n, skulle ändras. Ingen webbplats får se din data.",
+  "name": "Formatera JSON",
+  "summary": "Kontrollerar din kopierade JSON, formaterar den prydligt och visar var eventuella fel finns.",
+  "usage": [
+   "Kopiera lite JSON.",
+   "Kör det här skriptet och välj layout.",
+   "Klistra in resultatet."
+  ]
+ },
+ "game-2048": {
+  "about": "Helskärm med kännbar återkoppling. Ditt parti sparas när du stänger och du kan ångra ett drag. Hela spelet är en enda lättläst fil, så det är en bra startpunkt om du vill göra ett eget spel. Baserat på Gabriele Cirullis idé, skrivet från grunden.",
+  "name": "2048",
+  "summary": "Klassikern: svep, slå ihop och nå 2048. Ditt parti väntar på dig.",
+  "usage": [
+   "Kör det och svep i valfri riktning.",
+   "Lika tal slås ihop när de möts.",
+   "Använd Ångra när ett drag blir fel."
+  ]
+ },
+ "github-graph": {
+  "about": "Fungerar för alla offentliga GitHub-profiler, din egen eller någon annans. Den läser samma graf som profilsidan visar, så privata bidrag räknas bara om profilen visar dem.",
+  "name": "GitHub-graf",
+  "summary": "Dina gröna rutor och din svit på Hemskärmen. Ingen inloggning krävs."
+ },
+ "habits": {
+  "about": "Tryck på en cirkel för att bocka av, tryck igen för att ångra – Cove öppnas inte. Den medelstora widgeten visar de senaste sju dagarna och sviten för varje vana. Dina uppgifter sparas i habits.json på enheten.",
+  "name": "Vanor",
+  "summary": "Bocka av upp till fyra vanor på Hemskärmen och håll sviten vid liv."
+ },
+ "hacker-news": {
+  "about": "Artiklarna sorteras efter poäng. I den medelstora och stora widgeten öppnar varje rad sin egen artikel; den lilla öppnar toppartikeln.",
+  "name": "Hacker News",
+  "summary": "Nyheterna på förstasidan just nu. Tryck på en för att läsa den."
+ },
+ "lunar-calendar": {
+  "about": "Allt beräknas på din enhet, så ingen internetanslutning behövs. Den stora widgeten visar hela månaden med varje dags måndatum.",
+  "name": "Månkalender",
+  "summary": "Dagens datum i den kinesiska kalendern, med soltermer och traditionella högtider."
+ },
+ "make-sticker": {
+  "about": "Fungerar bäst med ett tydligt motiv. Fem olika kanter och bakgrunden är verkligen genomskinlig. Urklippet görs av din iPhone, så bilden lämnar aldrig enheten. Alla klistermärken sparas i Cove SDK/Stickers.",
+  "name": "Fotoklistermärke",
+  "summary": "Klipper ut ditt husdjur, din vän eller din lunch och ger bilden en vit klistermärkeskant.",
+  "usage": [
+   "Kör skriptet och välj färg på kanten.",
+   "Välj ett foto eller ta ett nytt.",
+   "Kopiera klistermärket och klistra in det i en chatt."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fasen räknas ut på din enhet utifrån datumet, så inget internet behövs. Den ritas som den syns från norra halvklotet. Den stora widgeten visar även de kommande sju nätterna.",
+  "name": "Månfas",
+  "summary": "Kvällens måne, ritad som den ser ut, samt datumet för nästa fullmåne."
+ },
+ "morning-brief": {
+  "about": "Säger du nej till en behörighet utelämnas just den delen. Den påminner om paraply eller jacka när det behövs. Be Siri eller en automatisering i Genvägar att köra den vid ditt alarm. Väder från Apple Väder.",
+  "name": "Morgonrapport",
+  "summary": "Läser upp vädret, dagens händelser och det som förfaller medan du gör dig i ordning.",
+  "usage": [
+   "Kör skriptet och tillåt det du vill höra om.",
+   "Lyssna. Texten visas också i terminalen.",
+   "För att höra den varje morgon, lägg till en automatisering i Genvägar som kör det här skriptet."
+  ]
+ },
+ "network-status": {
+  "about": "Visar din publika IP-adress, region, svarstid och om ChatGPT, Claude, Google, YouTube och GitHub svarar. Du kan ändra listan längst upp i skriptet. ”Nåbar” betyder att servern svarade, inte att ditt konto får använda den.",
+  "name": "Nätverksstatus",
+  "summary": "Din publika IP-adress, dess region, svarstiden och om ChatGPT, YouTube, GitHub med flera går att nå. Tryck för att kontrollera igen."
+ },
+ "off-work": {
+  "about": "Räknar måndag till fredag; ändra WORKDAYS längst upp i widget.js om du jobbar andra dagar. Om du anger din månadslön delas den på 21,75 arbetsdagar. Dina tider och din lön sparas i settings.json på enheten.",
+  "name": "Sluta jobba",
+  "summary": "En nedräkning till arbetsdagens slut."
+ },
+ "password": {
+  "about": "Långa med tecken, bara bokstäver och siffror, sex ord som är lätta att minnas eller sex siffror till ett lås. Tecken som ser likadana ut hoppas över. Enhetens säkra slumpkälla används och lösenordet skrivs varken till fil eller terminal.",
+  "name": "Lösenord",
+  "summary": "Skapar ett starkt lösenord, kopierar det och glömmer det direkt.",
+  "usage": [
+   "Kör skriptet och välj typ.",
+   "Tryck på Nytt tills du är nöjd, och sedan på Kopiera.",
+   "Klistra in det och spara det i appen Lösenord."
+  ]
+ },
+ "photo-text": {
+  "about": "Använder bilden du nyss kopierade, en från Bilder eller en ny. Du väljer själv bilden, så appen ber inte om åtkomst till hela biblioteket. Kinesiska rader som brutits av sidan kan slås ihop före kopiering.",
+  "name": "Text från foto",
+  "summary": "Läser av texten i ett foto eller en skärmdump och kopierar den. Bilden stannar på din enhet.",
+  "usage": [
+   "Kör det här skriptet och välj en bild.",
+   "Kontrollera texten som hittades.",
+   "Tryck på Kopiera eller Dela."
+  ]
+ },
+ "qr-code": {
+  "about": "Koden skapas på din enhet av qr.js, som du kan läsa igenom; ingen webbplats är inblandad, så ditt Wi-Fi-lösenord stannar hos dig. Den rymmer upp till cirka 660 tecken. Bilden är svart på vitt och tillräckligt skarp för att skriva ut.",
+  "name": "QR-kod",
+  "summary": "Gör om en länk, lite text eller ditt Wi-Fi till en QR-kod att spara eller dela.",
+  "usage": [
+   "Kör skriptet och välj länk, text eller Wi-Fi.",
+   "Kontrollera koden på skärmen.",
+   "Spara den i Bilder eller dela den."
+  ]
+ },
+ "repo-stars": {
+  "about": "Valfritt offentligt repository, utan inloggning. Tryck på widgeten för att öppna det. Antalet öppna ärenden inkluderar pull requests, precis som GitHub räknar.",
+  "name": "Repo-stjärnor",
+  "summary": "Stjärnor, förgreningar och öppna ärenden för ett GitHub-repository på Hemskärmen."
+ },
+ "scan-pdf": {
+  "about": "Använder den inbyggda skannern i iOS: den hittar kanterna och rätar upp sidan automatiskt. Ingen vattenstämpel, ingen sidgräns att betala för och inget lämnar din enhet. Filerna sparas i oh-my-cove/scan-pdf/scans.",
+  "name": "Skanna till PDF",
+  "summary": "Skanna avtal, kvitton och anteckningar med kameran till en enda PDF.",
+  "usage": [
+   "Kör skriptet och håll kameran över sidan.",
+   "Skanna så många sidor du vill och tryck sedan på Spara.",
+   "Namnge filen och dela den."
+  ]
+ },
+ "site-monitor": {
+  "about": "Försöker två gånger innan en webbplats markeras som nere och skyller inte på dina webbplatser om din egen telefon är offline (den frågar apple.com för att avgöra). iOS bestämmer när kontrollen körs, så den kan bli sen: använd den tillsammans med en riktig övervakningstjänst. Förutom apple.com ansluter den bara till de adresser du anger.",
+  "name": "Webbplatsövervakare",
+  "summary": "Håller koll på upp till fem webbplatser och skickar ett meddelande om en ligger nere."
+ },
+ "steps": {
+  "about": "Läser bara dina steg från appen Hälsa, och de stannar på din enhet. Välj ett mål mellan 5 000 och 15 000. När iPhone är låst håller iOS Hälsa stängt, så siffran uppdateras när du låser upp den.",
+  "name": "Steg",
+  "summary": "Dagens steg, hur långt du har kvar till ditt mål och de senaste sju dagarna."
+ },
+ "summarize": {
+  "about": "En mening, tre punkter, en enkel förklaring eller ett svar på ett meddelande. Den använder Apples modell på din enhet: gratis, privat och offline. Det är en liten modell, så dubbelkolla fakta som är viktiga. Kräver iOS 26 på en iPhone eller iPad med Apple Intelligence påslaget.",
+  "name": "Sammanfatta",
+  "summary": "Gör den långa text du kopierat kortare med den privata AI:n i din iPhone.",
+  "usage": [
+   "Kopiera en artikel eller ett långt meddelande.",
+   "Kör det här och välj vad du vill ha.",
+   "Läs resultatet och kopiera det."
+  ]
+ },
+ "sun-times": {
+  "about": "Den gyllene timmen är tiden på kvällen när solen står lågt och ljuset är varmt; widgeten visar när den börjar. Allt räknas ut på din enhet. Kör skriptet igen när du har rest.",
+  "name": "Soluppgång & solnedgång",
+  "summary": "När solen går upp och ner där du är, och när ljuset är gyllene för foton."
+ },
+ "translate": {
+  "about": "Använder översättningen som är inbyggd i iOS 26, så den är privat och fungerar på flyget när språken väl är hämtade. Text på ditt eget språk kan översättas till elva andra.",
+  "name": "Översätt",
+  "summary": "Översätter texten du kopierat, direkt på din enhet, och kopierar resultatet.",
+  "usage": [
+   "Kopiera lite text.",
+   "Kör det här skriptet.",
+   "Läs översättningen eller klistra in den någonstans."
+  ]
+ },
+ "voice-note": {
+  "about": "Du kan rätta texten innan den sparas. Anteckningarna är vanlig text i notes.md, och den senaste kopieras så att du kan klistra in den direkt. iOS kan skicka ljudet till Apple för att känna igen det; skriptet sparar ingen inspelning.",
+  "name": "Röstanteckning",
+  "summary": "Säg det så skrivs det ner, med tidpunkt. Bra för idéer när du är på språng.",
+  "usage": [
+   "Kör det och prata.",
+   "Pausa i två sekunder för att avsluta.",
+   "Rätta texten vid behov och tryck sedan på Behåll."
+  ]
+ },
+ "water": {
+  "about": "Välj ett mål på 4 till 12 glas. Plus- och minusknapparna fungerar på hemskärmen utan att öppna Cove. Det finns en ring för låsskärmen också.",
+  "name": "Vatten",
+  "summary": "Räkna glasen du dricker med ett tryck på widgeten. Börjar om varje dag."
+ },
+ "weather": {
+  "about": "Din plats efterfrågas en gång, avrundas till ungefär en kilometer och sparas på enheten. Den skickas bara till Apple för att slå upp vädret och platsens namn. Kör skriptet igen när du är i en annan stad.",
+  "name": "Väder",
+  "summary": "Vädret där du är och de kommande sex dagarna, från Apple Väder."
+ },
+ "what-to-eat": {
+  "about": "Börjar med 16 förslag; lägg till dina favoritställen när du kör det, eller redigera menu.txt. Tärningen fungerar på hemskärmen utan att öppna Cove och ger aldrig samma svar två gånger i rad. Den fungerar lika bra för att avgöra andra saker.",
+  "name": "Vad ska jag äta?",
+  "summary": "Kan du inte bestämma dig? Tryck på tärningen så bestämmer den åt dig."
+ },
+ "white-noise": {
+  "about": "Sex ljud, vart och ett med sin egen volym. Timern tonar ut långsamt istället för att stoppa tvärt. Ljuden skapas av skriptet medan du lyssnar, så ingenting hämtas och de upprepas aldrig på ett märkbart sätt. Håll sidan öppen medan du lyssnar.",
+  "name": "Vitt brus",
+  "summary": "Regn, vågor, vind och en brasa att jobba eller sova till. Mixa dem och ställ in en timer.",
+  "usage": [
+   "Kör det och tryck på ett ljud. Tryck på fler för att mixa dem.",
+   "Dra i reglaget för att ändra volymen på varje ljud.",
+   "Välj en timer så att det tonar ut av sig självt."
+  ]
+ },
+ "world-clock": {
+  "about": "Praktiskt innan du ringer någon långt borta. 24 städer att välja mellan, och du kan lägga till fler högst upp i world-clock.mjs. Sommartid sköts automatiskt.",
+  "name": "Världsklocka",
+  "summary": "Tiden i upp till fyra städer och om det är dag eller natt där."
+ },
+ "year-progress": {
+  "about": "De ljusa prickarna är dagarna som har gått, den orangea är idag. Den flyttar framåt vid midnatt av sig självt. Det finns en ring för låsskärmen också.",
+  "name": "Årsförlopp",
+  "summary": "En prick för varje dag på året, så att du ser hur mycket som är kvar."
+ }
+}

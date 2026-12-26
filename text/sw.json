@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Matukio yaliyomalizika hupotea; vikumbusho vilivyochelewa huja kwanza, kwa rangi nyekundu. Kugusa duara hukamilisha kikumbusho pia katika programu ya Vikumbusho, bila kufungua Cove. Hakuna chochote kinachotoka kwenye kifaa chako.",
+  "name": "Leo",
+  "summary": "Kilichosalia leo: matukio na vikumbusho vinavyopaswa kufanywa katika orodha moja. Kamilisha kikumbusho kwa kugusa mara moja."
+ },
+ "birthdays": {
+  "about": "Hutumia siku za kuzaliwa zilizohifadhiwa kwenye anwani zako; hakuna kinachotumwa popote. Ujumbe unashughulikia siku kumi zijazo za kuzaliwa, kwa hivyo endesha hati hii tena mara kwa mara ili kuongeza zinazofuata.",
+  "name": "Siku za Kuzaliwa",
+  "summary": "Ni nani ana siku ya kuzaliwa inayofuata, kutoka kwa anwani zako, na ujumbe siku hiyo."
+ },
+ "breathe": {
+  "about": "Midundo mitatu maarufu: wa polepole wa kutulia, wa sehemu sawa wa kuzingatia, na 4-7-8 wa kupata usingizi. Unaweza kufunga macho: mguso mdogo utakueleza wakati wa kubadilisha. Acha ukihisi kizunguzungu. Hii ni kwa ajili ya kupumzika na si ushauri wa matibabu.",
+  "name": "Pumua",
+  "summary": "Fuata duara kwa dakika moja na utulie. iPhone hupiga mguso mdogo kuongozana nawe.",
+  "usage": [
+   "Iendeshe na uchague mdundo.",
+   "Gusa Anza na upumue pamoja na duara.",
+   "Funga macho ukipenda; miguso midogo itakuongoza."
+  ]
+ },
+ "clean-link": {
+  "about": "Inatambua misimbo ya matangazo na majarida ya kawaida, pamoja na ile ya Amazon, X, YouTube, Bilibili, Taobao na mengineyo. Chochote kisichojulikana hubaki, ili viungo viendelee kufanya kazi. Hufanya kazi na ujumbe mzima pia. Viungo vifupi (kama b23.tv) havifunguliwi, hivyo hubaki vilivyo.",
+  "name": "Safisha Kiungo",
+  "summary": "Huondoa misimbo ya ufuatiliaji kutoka kwenye kiungo ulichonakili, ili kiwe kifupi na cha faragha.",
+  "usage": [
+   "Nakili kiungo, au ujumbe wenye kiungo ndani yake.",
+   "Endesha hati hii.",
+   "Bandika. Kiungo safi kimechukua nafasi yake."
+  ]
+ },
+ "countdown": {
+  "about": "Ongeza siku nyingi upendavyo. Iliyo karibu zaidi huonyeshwa kwa ukubwa; wijeti za kati na kubwa huorodhesha nyingine pembeni yake. Siku za kuzaliwa na kumbukumbu za miaka huanza upya kila mwaka, na siku iliyopita huhesabu kwenda mbele.",
+  "name": "Siku Zilizobaki",
+  "summary": "Ni siku ngapi zimebaki hadi tarehe muhimu kwako: safari, mitihani, siku za kuzaliwa."
+ },
+ "daily-poem": {
+  "about": "Mistari ya Shakespeare, Dickinson, Frost, Keats na wengineo; kwenye kifaa cha Kichina, mashairi ya zamani ya Kichina yaliyopangwa kwa safu wima. Yote yapo katika poems.js, ambapo unaweza kuongeza yako mwenyewe.",
+  "name": "Shairi la Kila Siku",
+  "summary": "Mistari miwili maarufu kwenye Skrini yako ya Mwanzo, mipya kila siku."
+ },
+ "daily-word": {
+  "about": "Zaidi ya maneno na misemo sitini ambayo watu husema kweli. Yote hupita kabla ya moja kurudiwa. Ongeza yako mwenyewe katika words.js, kwa lugha yoyote unayojifunza.",
+  "changes": "Maneno mengi zaidi: 64 ya Kichina na 235 ya Kiingereza, hivyo hakuna linalorudi kwa miezi mingi.",
+  "name": "Neno la Kila Siku",
+  "summary": "Neno muhimu la Kichina kila siku, na sauti yake, maana na sentensi."
+ },
+ "day-off": {
+  "about": "Chagua wiki yako: Jumamosi na Jumapili mapumziko, Jumapili pekee, au kila Jumamosi ya pili. Asubuhi inaonyesha leo, kuanzia adhuhuri kesho. Sikukuu na siku za kufidia kazi zinatoka kwenye kalenda ya umma ya Apple ya China.",
+  "name": "Siku ya Mapumziko?",
+  "summary": "Ona kwa mtazamo mmoja kama kesho ni siku ya kazi, ikiwa na sikukuu za umma za China na siku za kufidia kazi."
+ },
+ "exchange-rate": {
+  "about": "Sarafu 25. Viwango hivi ni viwango vya marejeleo vya kila siku vya Benki Kuu ya Ulaya, vinavyotolewa mara moja kila siku ya kazi, hivyo ni mwongozo tu na si kile ambacho benki itakutoza.",
+  "name": "Kiwango cha Ubadilishaji",
+  "summary": "Kiwango kati ya sarafu mbili unazochagua, na siku 30 zilizopita kama mstari."
+ },
+ "expenses": {
+  "about": "Iendeshe, andika kiasi, chagua ilikuwa kwa ajili ya nini: imekamilika. Gusa wijeti kuongeza nyingine. Kila kitu ni jedwali la kawaida, expenses.csv, ambalo Numbers na Excel hufungua, na halitoki kwenye kifaa chako.",
+  "name": "Matumizi",
+  "summary": "Andika unachotumia kwa sekunde chache. Leo na mwezi huu hubaki kuonekana kwenye Skrini ya Mwanzo."
+ },
+ "focus-timer": {
+  "about": "Chagua dakika 25, 45, 60, 15 au 5, kisha weka iPhone chini: iOS inaendelea kuhesabu hata Cove ikiwa imefungwa. Iendeshe tena kusimamisha mapema. Kipima muda cha Skrini Iliyofungwa ni cha iPhone; iPad hupata ujumbe.",
+  "name": "Kipima Muda cha Umakini",
+  "summary": "Kipima muda kwenye Skrini Iliyofungwa na katika Dynamic Island, na ujumbe mwishoni.",
+  "usage": [
+   "Iendeshe na uchague muda gani.",
+   "Funga iPhone au tumia programu nyingine. Muda unabaki kuonekana.",
+   "Iendeshe tena kusimamisha mapema."
+  ]
+ },
+ "format-json": {
+  "about": "Nadhifu, yenye majina kwa mpangilio, au kwenye mstari mmoja. Inakuonya kabla namba ndefu, kama vile vitambulisho fulani, hazijabadilika. Hakuna tovuti inayoona data yako.",
+  "name": "Panga JSON",
+  "summary": "Hukagua JSON uliyonakili, huiweka nadhifu na kuonyesha mahali palipo na kosa.",
+  "usage": [
+   "Nakili sehemu ya JSON.",
+   "Endesha hati hii na uchague mpangilio.",
+   "Bandika matokeo."
+  ]
+ },
+ "game-2048": {
+  "about": "Skrini nzima, na mguso unaoweza kuuhisi. Mchezo wako huhifadhiwa ukiufunga, na unaweza kurudisha hatua moja nyuma. Ni faili moja inayosomeka, hivyo ni mahali pazuri pa kuanzia kama unataka kutengeneza mchezo wako mwenyewe. Kutokana na wazo la Gabriele Cirulli; toleo hili limeandikwa upya kabisa.",
+  "name": "2048",
+  "summary": "Mchezo wa kale: telezesha, jumlisha, fikia 2048. Mchezo wako unakusubiri.",
+  "usage": [
+   "Iendeshe na utelezeshe upande wowote.",
+   "Namba zinazolingana hujumlishwa zinapokutana.",
+   "Tumia Tendua hatua ikienda kombo."
+  ]
+ },
+ "github-graph": {
+  "about": "Inafanya kazi kwa wasifu wowote wa umma wa GitHub, wako au wa mtu mwingine. Inasoma grafu ileile ambayo ukurasa wa wasifu unaonyesha, hivyo michango ya faragha inahesabiwa tu pale wasifu unapoiweka wazi.",
+  "name": "Grafu ya GitHub",
+  "summary": "Miraba yako ya kijani na mfululizo wako kwenye Skrini ya Mwanzo. Hakuna kuingia kunakohitajika."
+ },
+ "habits": {
+  "about": "Gusa duara kuweka alama, gusa tena kuondoa; Cove haifunguki. Wijeti ya kati inaonyesha siku saba zilizopita na mfululizo wa kila tabia. Rekodi zako zinabaki katika habits.json kwenye kifaa hiki.",
+  "name": "Tabia",
+  "summary": "Weka alama kwenye hadi tabia nne kwenye Skrini ya Mwanzo na uendeleze mfululizo."
+ },
+ "hacker-news": {
+  "about": "Hadithi zimepangwa kulingana na pointi. Katika wijeti za kati na kubwa kila mstari hufungua hadithi yake; ile ndogo hufungua hadithi ya juu.",
+  "name": "Hacker News",
+  "summary": "Hadithi zilizo kwenye ukurasa wa mbele sasa. Gusa moja ili kuisoma."
+ },
+ "lunar-calendar": {
+  "about": "Kila kitu kinakokotolewa kwenye kifaa chako, hivyo haihitaji intaneti. Wijeti kubwa inaonyesha mwezi mzima na tarehe ya mwezi ya kila siku.",
+  "name": "Kalenda ya Mwezi",
+  "summary": "Leo katika kalenda ya Kichina, ikiwa na vipindi vya jua na sherehe za kitamaduni."
+ },
+ "make-sticker": {
+  "about": "Inafanya kazi vizuri zaidi na kitu kimoja kilicho wazi. Aina tano za ukingo, na mandharinyuma ni ya uwazi kweli. Ukataji unafanywa na iPhone yako, hivyo picha haitoki. Stika zote zinahifadhiwa katika Cove SDK/Stickers.",
+  "name": "Stika ya Picha",
+  "summary": "Hukata mnyama wako, rafiki au chakula cha mchana na kukipa ukingo mweupe wa stika.",
+  "usage": [
+   "Iendeshe na uchague rangi ya ukingo.",
+   "Chagua picha au piga moja.",
+   "Nakili stika na uibandike kwenye mazungumzo."
+  ]
+ },
+ "moon-phase": {
+  "about": "Awamu inakokotolewa kwenye kifaa chako kutoka kwenye tarehe, hivyo haihitaji intaneti. Imechorwa jinsi inavyoonekana kutoka kizio cha kaskazini. Wijeti kubwa pia inaonyesha usiku saba ujao.",
+  "name": "Awamu ya Mwezi",
+  "summary": "Mwezi wa usiku huu, ukichorwa jinsi unavyoonekana, na tarehe ya mwezi mpevu ujao."
+ },
+ "morning-brief": {
+  "about": "Kataa ruhusa yoyote na sehemu hiyo inaachwa tu. Inakukumbusha mwavuli au koti unapohitaji. Mwambie Siri au otomatiki ya Njia za Mkato kuiendesha wakati kengele yako inalia. Hali ya hewa kutoka Apple Weather.",
+  "name": "Muhtasari wa Asubuhi",
+  "summary": "Hukusomea hali ya hewa, matukio ya leo na yanayopaswa kufanywa, unapojiandaa.",
+  "usage": [
+   "Iendeshe na uruhusu unachotaka kusikia.",
+   "Sikiliza. Maandishi yapo kwenye terminal pia.",
+   "Ili kuisikia kila asubuhi, ongeza otomatiki ya Njia za Mkato inayoendesha hati hii."
+  ]
+ },
+ "network-status": {
+  "about": "Inaonyesha anwani yako ya IP ya umma, eneo lake, muda wa kujibu, na kama ChatGPT, Claude, Google, YouTube na GitHub zinajibu. Unaweza kubadilisha orodha juu ya hati. “Inapatikana” inamaanisha seva ilijibu, si kwamba akaunti yako inaweza kuitumia.",
+  "name": "Hali ya Mtandao",
+  "summary": "IP yako ya umma, eneo lake, muda wa kujibu, na kama ChatGPT, YouTube, GitHub na nyinginezo zinapatikana. Gusa kukagua tena."
+ },
+ "off-work": {
+  "about": "Inahesabu Jumatatu hadi Ijumaa; badilisha WORKDAYS juu ya widget.js kama siku zako ni nyingine. Ukiingiza mshahara wako wa mwezi, unagawanywa kwa siku 21.75 za kazi. Saa na mshahara wako vinabaki katika settings.json kwenye kifaa hiki.",
+  "name": "Baada ya Kazi",
+  "summary": "Kipima muda hadi mwisho wa siku yako ya kazi."
+ },
+ "password": {
+  "about": "Marefu yenye alama, herufi na tarakimu za kawaida, maneno sita unayoweza kukumbuka, au tarakimu sita za kufungia. Herufi zinazofanana zinaachwa. Hutumia chanzo cha bahati cha kifaa kwa siri, na nenosiri haliandikwi kwenye faili wala kwenye terminal.",
+  "name": "Nenosiri",
+  "summary": "Hutengeneza nenosiri imara, hulinakili na kulisahau.",
+  "usage": [
+   "Iendeshe na uchague aina.",
+   "Gusa Nyingine hadi uipende, kisha Nakili.",
+   "Bandika na uihifadhi kwenye programu ya Nenosiri."
+  ]
+ },
+ "photo-text": {
+  "about": "Huchukua picha uliyonakili hivi punde, moja kutoka kwenye picha zako, au mpya. Unachagua picha mwenyewe, hivyo haiombi maktaba yako yote. Mistari ya Kichina iliyokatwa na ukurasa inaweza kuunganishwa kabla ya kunakili.",
+  "name": "Maandishi kutoka Picha",
+  "summary": "Husoma maandishi kwenye picha au picha ya skrini na kuyanakili. Picha inabaki kwenye kifaa chako.",
+  "usage": [
+   "Endesha hati hii na uchague picha.",
+   "Kagua maandishi iliyopata.",
+   "Gusa Nakili au Shiriki."
+  ]
+ },
+ "qr-code": {
+  "about": "Msimbo unatengenezwa kwenye kifaa chako na qr.js, ambayo unaweza kuisoma; hakuna tovuti inayohusika, hivyo nenosiri lako la Wi-Fi linabaki nawe. Unabeba hadi herufi takriban 660. Picha ni nyeusi kwenye nyeupe na ni kali ya kutosha kuchapisha.",
+  "name": "Msimbo wa QR",
+  "summary": "Hubadilisha kiungo, maandishi au Wi-Fi yako kuwa msimbo wa QR wa kuhifadhi au kushiriki.",
+  "usage": [
+   "Iendeshe na uchague kiungo, maandishi au Wi-Fi.",
+   "Kagua msimbo kwenye skrini.",
+   "Ihifadhi kwenye Picha au ishiriki."
+  ]
+ },
+ "repo-stars": {
+  "about": "Hazina yoyote ya umma, bila kuingia. Gusa wijeti kufungua hazina. Idadi ya masuala yaliyo wazi inajumuisha maombi ya kuvuta, kama GitHub inavyoyahesabu.",
+  "name": "Nyota za Hazina",
+  "summary": "Nyota, matawi na masuala yaliyo wazi ya hazina ya GitHub kwenye Skrini yako ya Mwanzo."
+ },
+ "scan-pdf": {
+  "about": "Hutumia kichanganuzi kilichojengwa ndani ya iOS: hupata kingo na kunyoosha ukurasa yenyewe. Hakuna alama ya maji, hakuna kikomo cha kurasa cha kulipia, na hakuna kinachotoka kwenye kifaa chako. Faili zinahifadhiwa katika oh-my-cove/scan-pdf/scans.",
+  "name": "Changanua hadi PDF",
+  "summary": "Changanua mikataba, risiti na madokezo kwa kamera kuwa PDF moja.",
+  "usage": [
+   "Iendeshe na ushikilie kamera juu ya ukurasa.",
+   "Changanua kurasa nyingi unavyotaka, kisha gusa Hifadhi.",
+   "Ipe faili jina na uishiriki."
+  ]
+ },
+ "site-monitor": {
+  "about": "Hujaribu mara mbili kabla ya kusema tovuti imezima, na haizilaumu tovuti zako simu yako yenyewe ikikosa mtandao (huuliza apple.com kuthibitisha). iOS huamua ni lini ukaguzi utafanyika, kwa hivyo unaweza kuchelewa: itumie pamoja na huduma halisi ya ufuatiliaji. Mbali na apple.com, inaunganisha tu kwenye anwani unazoingiza.",
+  "name": "Kichunguzi cha Tovuti",
+  "summary": "Hufuatilia hadi tovuti tano na kutuma ujumbe moja ikizima."
+ },
+ "steps": {
+  "about": "Husoma hatua zako pekee kutoka kwenye programu ya Afya, na zinabaki kwenye kifaa chako. Chagua lengo kati ya 5,000 hadi 15,000. Wakati iPhone imefungwa, iOS huzuia programu ya Afya, kwa hivyo idadi husasishwa baada ya kuifungua.",
+  "name": "Hatua",
+  "summary": "Hatua za leo, umebakiza ngapi kufikia lengo lako, na siku saba zilizopita."
+ },
+ "summarize": {
+  "about": "Sentensi moja, hoja tatu, maelezo rahisi, au jibu la ujumbe. Inatumia modeli ya Apple kwenye kifaa chako: bure, ya faragha na bila mtandao. Ni modeli ndogo, kwa hivyo hakiki taarifa muhimu. Inahitaji iOS 26 kwenye iPhone au iPad iliyo na Apple Intelligence ikiwa imewashwa.",
+  "name": "Fupisha",
+  "summary": "Hufupisha maandishi marefu uliyonakili, kwa kutumia AI ya faragha ndani ya iPhone yako.",
+  "usage": [
+   "Nakili makala au ujumbe mrefu.",
+   "Endesha hii na uchague unachotaka.",
+   "Soma matokeo na uyenakili."
+  ]
+ },
+ "sun-times": {
+  "about": "Saa ya dhahabu ni muda wa jioni jua linapokuwa chini na mwanga kuwa wa joto; wijeti inaonyesha unapoanza. Kila kitu kinakokotolewa kwenye kifaa chako. Endesha hati hii tena baada ya kusafiri.",
+  "name": "Kuchomoza & Kuzama Jua",
+  "summary": "Muda jua linapochomoza na kuzama mahali ulipo, na wakati mwanga ni mzuri kwa picha."
+ },
+ "translate": {
+  "about": "Inatumia tafsiri iliyojengwa ndani ya iOS 26, kwa hivyo ni ya faragha na inafanya kazi hata ndani ya ndege lugha zikishapakuliwa. Maandishi katika lugha yako yanaweza kugeuzwa kuwa lugha nyingine kumi na moja.",
+  "name": "Tafsiri",
+  "summary": "Hutafsiri maandishi uliyonakili, kwenye kifaa chako, na kunakili matokeo.",
+  "usage": [
+   "Nakili maandishi yoyote.",
+   "Endesha hati hii.",
+   "Soma tafsiri, au ibandike mahali pengine."
+  ]
+ },
+ "voice-note": {
+  "about": "Unaweza kurekebisha maandishi kabla hayajahifadhiwa. Madokezo ni maandishi ya kawaida kwenye notes.md, na la mwisho linanakiliwa ili uweze kulibandika mara moja. iOS inaweza kutuma sauti kwa Apple ili kuitambua; hati haihifadhi rekodi yoyote.",
+  "name": "Dokezo la Sauti",
+  "summary": "Sema na itaandikwa, pamoja na muda. Nzuri kwa mawazo ukiwa safarini.",
+  "usage": [
+   "Iendeshe na uzungumze.",
+   "Tulia kwa sekunde mbili ili kumaliza.",
+   "Rekebisha maandishi ikihitajika, kisha gusa Hifadhi."
+  ]
+ },
+ "water": {
+  "about": "Chagua lengo la glasi 4 hadi 12. Vitufe vya kujumlisha na kutoa hufanya kazi kwenye Skrini ya Mwanzo bila kufungua Cove. Kuna mviringo kwa ajili ya Skrini Iliyofungwa pia.",
+  "name": "Maji",
+  "summary": "Hesabu glasi unazokunywa kwa kugusa wijeti. Huanza upya kila siku."
+ },
+ "weather": {
+  "about": "Eneo lako linaulizwa mara moja tu, linakadiriwa kwa takriban kilomita moja na kuhifadhiwa kwenye kifaa hiki. Linatumwa kwa Apple pekee, ili kutafuta hali ya hewa na jina la mahali. Endesha hati tena ukiwa katika mji mwingine.",
+  "name": "Hali ya Hewa",
+  "summary": "Hali ya hewa mahali ulipo na siku sita zijazo, kutoka Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Huanza na mapendekezo 16; ongeza maeneo unayopenda unapoiendesha, au hariri menu.txt. Dadu inafanya kazi kwenye Skrini ya Mwanzo bila kufungua Cove, na haitoi jibu lilelile mara mbili mfululizo. Inaamua mambo mengine vizuri pia.",
+  "name": "Nile Nini",
+  "summary": "Huwezi kuamua? Gusa dadu na itakuamulia."
+ },
+ "white-noise": {
+  "about": "Sauti sita, kila moja ikiwa na sauti yake. Kipima muda hupunguza sauti polepole badala ya kuzima ghafla. Sauti zinatengenezwa na hati wakati unasikiliza, kwa hivyo hakuna kinachopakuliwa na hazijirudii kwa njia ya kuchosha. Weka ukurasa wazi unaposikiliza.",
+  "name": "Kelele Nyeupe",
+  "summary": "Mvua, mawimbi, upepo na moto kwa ajili ya kufanya kazi au kulala. Vichanganye na uweke kipima muda.",
+  "usage": [
+   "Iendeshe na uguse sauti. Gusa zaidi ili kuzichanganya.",
+   "Sogeza kitelezi kuchagua ukubwa wa kila sauti.",
+   "Chagua kipima muda ili sauti izime yenyewe polepole."
+  ]
+ },
+ "world-clock": {
+  "about": "Ni muhimu kabla hujampigia mtu aliye mbali. Miji 24 ya kuchagua, na unaweza kuongeza zaidi juu ya world-clock.mjs. Muda wa majira ya joto unashughulikiwa kiotomatiki.",
+  "name": "Saa ya Dunia",
+  "summary": "Muda katika hadi miji minne, na kama ni mchana au usiku huko."
+ },
+ "year-progress": {
+  "about": "Nukta zinazong'aa ni siku zilizopita, ya rangi ya chungwa ni leo. Inasonga mbele yenyewe usiku wa manane. Kuna mviringo kwa ajili ya Skrini Iliyofungwa pia.",
+  "name": "Maendeleo ya Mwaka",
+  "summary": "Nukta moja kwa kila siku ya mwaka, ili uone muda uliosalia."
+ }
+}

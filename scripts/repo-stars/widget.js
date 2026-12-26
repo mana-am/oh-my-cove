@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// repo-stars.mjs puts one line above this code: SETTINGS (the repository and the language).
+// repo-stars.mjs puts two lines above this code: SETTINGS (the repository) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,14 +7,14 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => SETTINGS.chinese ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const GOLD = '#D99A00|#FFCB47';
-const short = (n) => n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e5 ? `${Math.round(n / 1e3)}k` : n >= 1e4 ? `${(n / 1e3).toFixed(1)}k` : n.toLocaleString('en-US');
+const short = (n) => n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e5 ? `${Math.round(n / 1e3)}k` : n >= 1e4 ? `${(n / 1e3).toFixed(1)}k` : n.toLocaleString(LANGUAGE.tag);
 function ago(date) {
   const hours = (Date.now() - new Date(date)) / 3600000;
   if (hours < 1) return say('刚刚', 'just now');
-  if (hours < 24) return say(`${Math.floor(hours)} 小时前`, `${Math.floor(hours)}h ago`);
-  return say(`${Math.floor(hours / 24)} 天前`, `${Math.floor(hours / 24)}d ago`);
+  if (hours < 24) return say('{0} 小时前', '{0}h ago', Math.floor(hours));
+  return say('{0} 天前', '{0}d ago', Math.floor(hours / 24));
 }
 
 async function renderWidget(family) {

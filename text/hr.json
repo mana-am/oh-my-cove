@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Završeni događaji nestaju, a zakašnjeli podsjetnici dolaze prvi, označeni crvenom bojom. Dodirom kružića podsjetnik se dovršava i u aplikaciji Podsjetnici, bez otvaranja Covea. Ništa ne napušta vaš uređaj.",
+  "name": "Danas",
+  "summary": "Što je ostalo od dana: događaji i današnji podsjetnici na jednom popisu. Dovršite podsjetnik jednim dodirom."
+ },
+ "birthdays": {
+  "about": "Koristi rođendane spremljene u vašim kontaktima; ništa se nikamo ne šalje. Poruke pokrivaju sljedećih deset rođendana, pa povremeno ponovno pokrenite skriptu da dodate kasnije.",
+  "name": "Rođendani",
+  "summary": "Tko je sljedeći na redu za rođendan iz vaših kontakata, uz poruku na taj dan."
+ },
+ "breathe": {
+  "about": "Tri poznata ritma: spori za smirivanje, jednaki dijelovi za fokus i 4-7-8 za lakše uspavljivanje. Možete zatvoriti oči: vibracija vam javlja kada treba promijeniti. Prekinite ako osjetite vrtoglavicu. Ovo služi opuštanju i nije medicinski savjet.",
+  "name": "Disanje",
+  "summary": "Pratite krug jednu minutu i smirite se. iPhone nježno vibrira u ritmu.",
+  "usage": [
+   "Pokrenite i odaberite ritam.",
+   "Dodirnite Start i dišite u ritmu kruga.",
+   "Ako želite, zatvorite oči; vibracije će vas voditi."
+  ]
+ },
+ "clean-link": {
+  "about": "Prepoznaje kodove uobičajenih oglasa i newslettera te onih s Amazona, X-a, YouTubea, Bilibilija, Taobaoa i drugih. Sve što ne prepozna ostavlja na miru kako bi poveznice i dalje radile. Radi i s cijelom porukom. Kratke poveznice (poput b23.tv) ne otvara, pa ostaju nepromijenjene.",
+  "name": "Čista poveznica",
+  "summary": "Uklanja kodove za praćenje iz kopirane poveznice kako bi bila kratka i privatna.",
+  "usage": [
+   "Kopirajte poveznicu ili poruku koja sadrži poveznicu.",
+   "Pokrenite ovu skriptu.",
+   "Zalijepite. Na njezinu je mjestu čista poveznica."
+  ]
+ },
+ "countdown": {
+  "about": "Dodajte koliko god datuma želite. Najbliži je prikazan velikim slovima, a srednji i veliki widget pokraj njega navode ostale. Rođendani i godišnjice svake godine počinju ispočetka, a datum koji je prošao počinje brojiti prema gore.",
+  "name": "Odbrojavanje",
+  "summary": "Koliko je dana ostalo do važnih datuma: putovanja, ispita, rođendana."
+ },
+ "daily-poem": {
+  "about": "Stihovi Shakespearea, Dickinson, Frosta, Keatsa i drugih; na uređaju postavljenom na kineski prikazuje klasičnu kinesku poeziju u uspravnim stupcima. Sve se nalazi u poems.js, gdje možete dodati i vlastite.",
+  "name": "Dnevna pjesma",
+  "summary": "Dva poznata stiha na vašem Početnom zaslonu, svaki dan nova."
+ },
+ "daily-word": {
+  "about": "Više od šezdeset riječi i izraza koje ljudi doista koriste. Sve se izredaju prije nego što se ijedna ponovi. Dodajte vlastite u words.js za bilo koji jezik koji učite.",
+  "changes": "Mnogo više riječi: 64 kineske i 235 engleskih, tako da se nijedna ne ponavlja mjesecima.",
+  "name": "Riječ dana",
+  "summary": "Svaki dan korisna kineska riječ s izgovorom, značenjem i rečenicom."
+ },
+ "day-off": {
+  "about": "Odaberite svoj tjedan: slobodna subota i nedjelja, samo nedjelja ili svaka druga subota. Ujutro prikazuje današnji dan, a od podneva sutrašnji. Praznici i zamjenski radni dani dolaze iz Appleova javnog kalendara za Kinu.",
+  "name": "Slobodan dan?",
+  "summary": "Na prvi pogled vidite je li sutra radni dan, uz kineske državne praznike i zamjenske radne dane."
+ },
+ "exchange-rate": {
+  "about": "25 valuta. Tečajevi su dnevni referentni tečajevi Europske središnje banke koji se objavljuju jednom svakog radnog dana, pa služe kao orijentir, a ne kao cijena koju će vam banka naplatiti.",
+  "name": "Tečaj",
+  "summary": "Tečaj između dviju valuta po vašem izboru, uz graf posljednjih 30 dana."
+ },
+ "expenses": {
+  "about": "Pokrenite, upišite iznos, odaberite za što je bio: gotovo. Dodirnite widget da dodate sljedeći. Sve je spremljeno kao obična tablica, expenses.csv, koju otvaraju Numbers i Excel, i nikada ne napušta vaš uređaj.",
+  "name": "Troškovi",
+  "summary": "Zabilježite potrošnju u nekoliko sekundi. Današnji i mjesečni iznos ostaju vidljivi na Početnom zaslonu."
+ },
+ "focus-timer": {
+  "about": "Odaberite 25, 45, 60, 15 ili 5 minuta, zatim odložite iPhone: iOS nastavlja odbrojavati čak i kad je Cove zatvoren. Pokrenite ponovno da ga zaustavite ranije. Odbrojavanje na Zaključanom zaslonu dostupno je za iPhone; iPad dobiva poruku.",
+  "name": "Tajmer fokusa",
+  "summary": "Odbrojavanje na Zaključanom zaslonu i u Dynamic Islandu, s porukom na kraju.",
+  "usage": [
+   "Pokrenite i odaberite trajanje.",
+   "Zaključajte iPhone ili koristite drugu aplikaciju. Vrijeme ostaje vidljivo.",
+   "Pokrenite ponovno da ga zaustavite ranije."
+  ]
+ },
+ "format-json": {
+  "about": "Uredno, s nazivima poredanim abecedno ili u jednom retku. Upozorava vas prije nego što bi se dugi brojevi, poput nekih ID-jeva, promijenili. Nijedna web-stranica ne vidi vaše podatke.",
+  "name": "Formatiraj JSON",
+  "summary": "Provjerava kopirani JSON, uredno ga slaže i pokazuje gdje je pogreška.",
+  "usage": [
+   "Kopirajte neki JSON.",
+   "Pokrenite ovu skriptu i odaberite raspored.",
+   "Zalijepite rezultat."
+  ]
+ },
+ "game-2048": {
+  "about": "Puni zaslon, uz vibraciju koju osjetite. Igra se sprema kad je zatvorite, a jedan potez možete poništiti. Riječ je o jednoj čitljivoj datoteci, pa je odlično polazište ako želite napraviti vlastitu igru. Prema ideji Gabrielea Cirullija; ova je verzija napisana ispočetka.",
+  "name": "2048",
+  "summary": "Klasik: klizite, zbrajajte i dođite do 2048. Vaša igra vas čeka.",
+  "usage": [
+   "Pokrenite i kliznite u bilo kojem smjeru.",
+   "Jednaki brojevi se zbrajaju kad se spoje.",
+   "Koristite Poništi kad potez pođe po zlu."
+  ]
+ },
+ "github-graph": {
+  "about": "Radi za bilo koji javni GitHub profil, vaš ili tuđi. Čita isti graf koji prikazuje stranica profila, pa se privatni doprinosi broje samo ako ih profil prikazuje.",
+  "name": "GitHub graf",
+  "summary": "Vaši zeleni kvadratići i niz na Početnom zaslonu. Prijava nije potrebna."
+ },
+ "habits": {
+  "about": "Dodirnite kružić da označite, dodirnite ponovno da poništite; Cove se ne otvara. Srednji widget prikazuje posljednjih sedam dana i niz svake navike. Zapisi ostaju u habits.json na ovom uređaju.",
+  "name": "Navike",
+  "summary": "Označite do četiri navike na Početnom zaslonu i održite niz."
+ },
+ "hacker-news": {
+  "about": "Priče su poredane po bodovima. U srednjem i velikom widgetu svaki redak otvara svoju priču; mali otvara priču s najviše bodova.",
+  "name": "Hacker News",
+  "summary": "Priče koje su trenutačno na naslovnici. Dodirnite neku da je pročitate."
+ },
+ "lunar-calendar": {
+  "about": "Sve se izračunava na vašem uređaju, pa ne treba internet. Veliki widget prikazuje cijeli mjesec s lunarnim datumom za svaki dan.",
+  "name": "Lunarni kalendar",
+  "summary": "Današnji datum u kineskom kalendaru, uz solarne termine i tradicionalne blagdane."
+ },
+ "make-sticker": {
+  "about": "Najbolje radi s jednim jasnim motivom. Pet vrsta ruba, a pozadina je stvarno prozirna. Izrezivanje obavlja vaš iPhone, pa ga fotografija nikada ne napušta. Sve naljepnice čuvaju se u Cove SDK/Stickers.",
+  "name": "Foto naljepnica",
+  "summary": "Izrezuje vašeg ljubimca, prijatelja ili ručak i dodaje mu bijeli rub naljepnice.",
+  "usage": [
+   "Pokrenite i odaberite boju ruba.",
+   "Odaberite fotografiju ili snimite novu.",
+   "Kopirajte naljepnicu i zalijepite je u razgovor."
+  ]
+ },
+ "moon-phase": {
+  "about": "Mijena se izračunava na vašem uređaju prema datumu, pa ne treba internet. Nacrtan je kako se vidi sa sjeverne polutke. Veliki widget prikazuje i sljedećih sedam noći.",
+  "name": "Mjesečeve mijene",
+  "summary": "Večerašnji Mjesec, nacrtan kako izgleda, i datum sljedećeg punog Mjeseca."
+ },
+ "morning-brief": {
+  "about": "Odbijete li bilo koje dopuštenje, taj se dio jednostavno preskače. Podsjetit će vas na kišobran ili jaknu kad zatreba. Zamolite Siri ili automatizaciju u Prečacima da je pokrene uz alarm. Prognoza dolazi iz aplikacije Vrijeme.",
+  "name": "Jutarnji sažetak",
+  "summary": "Čita vam vremensku prognozu, današnje događaje i rokove dok se spremate.",
+  "usage": [
+   "Pokrenite i dopustite ono o čemu želite slušati.",
+   "Slušajte. Tekst se nalazi i u terminalu.",
+   "Da je čujete svako jutro, dodajte automatizaciju u Prečacima koja pokreće ovu skriptu."
+  ]
+ },
+ "network-status": {
+  "about": "Prikazuje vašu javnu IP adresu, regiju, vrijeme odziva te odgovaraju li ChatGPT, Claude, Google, YouTube i GitHub. Popis možete promijeniti na vrhu skripte. „Dostupno” znači da je poslužitelj odgovorio, a ne nužno da vaš račun smije koristiti uslugu.",
+  "name": "Stanje mreže",
+  "summary": "Vaša javna IP adresa, regija, vrijeme odziva te jesu li ChatGPT, YouTube, GitHub i drugi dostupni. Dodirnite za ponovnu provjeru."
+ },
+ "off-work": {
+  "about": "Broji od ponedjeljka do petka; promijenite WORKDAYS na vrhu widget.js ako su vaši dani drukčiji. Ako unesete mjesečnu plaću, dijeli se s 21,75 radnih dana. Vaše radno vrijeme i plaća ostaju u settings.json na ovom uređaju.",
+  "name": "Kraj posla",
+  "summary": "Odbrojavanje do kraja vašeg radnog dana."
+ },
+ "password": {
+  "about": "Duge sa znakovima, obična slova i znamenke, šest riječi koje možete zapamtiti ili šest znamenki za bravu. Slična slova su izostavljena. Koristi izvor slučajnosti uređaja za tajne, a lozinka se ne zapisuje u datoteku ni u terminal.",
+  "name": "Lozinka",
+  "summary": "Stvara jaku lozinku, kopira je i zaboravlja.",
+  "usage": [
+   "Pokrenite i odaberite vrstu.",
+   "Dodirujte Druga dok vam se ne svidi, zatim Kopiraj.",
+   "Zalijepite je i spremite u aplikaciju Lozinke."
+  ]
+ },
+ "photo-text": {
+  "about": "Uzima sliku koju ste upravo kopirali, jednu iz aplikacije Foto ili novu. Fotografiju birate sami, pa ne traži pristup cijeloj medijateci. Retke kineskog teksta koje je stranica prelomila može spojiti prije kopiranja.",
+  "name": "Tekst s fotografije",
+  "summary": "Čita tekst s fotografije ili snimke zaslona i kopira ga. Slika ostaje na vašem uređaju.",
+  "usage": [
+   "Pokrenite ovu skriptu i odaberite sliku.",
+   "Provjerite pronađeni tekst.",
+   "Dodirnite Kopiraj ili Dijeli."
+  ]
+ },
+ "qr-code": {
+  "about": "Kod se stvara na vašem uređaju pomoću qr.js, koji možete pregledati; nijedna web-stranica nije uključena, pa lozinka za Wi-Fi ostaje kod vas. Stane do otprilike 660 znakova. Slika je crna na bijelom i dovoljno oštra za ispis.",
+  "name": "QR kod",
+  "summary": "Pretvara poveznicu, tekst ili vaš Wi-Fi u QR kod za spremanje ili dijeljenje.",
+  "usage": [
+   "Pokrenite i odaberite poveznicu, tekst ili Wi-Fi.",
+   "Provjerite kod na zaslonu.",
+   "Spremite ga u Foto ili ga podijelite."
+  ]
+ },
+ "repo-stars": {
+  "about": "Bilo koji javni repozitorij, bez prijave. Dodirnite widget da otvorite repozitorij. Broj otvorenih problema uključuje i pull requestove, kako ih broji sam GitHub.",
+  "name": "Zvjezdice repozitorija",
+  "summary": "Zvjezdice, forkovi i otvoreni problemi GitHub repozitorija na vašem Početnom zaslonu."
+ },
+ "scan-pdf": {
+  "about": "Koristi skener ugrađen u iOS: sam pronalazi rubove i poravnava stranicu. Bez vodenog žiga, bez plaćenog ograničenja stranica i ništa ne napušta vaš uređaj. Datoteke se čuvaju u oh-my-cove/scan-pdf/scans.",
+  "name": "Skeniraj u PDF",
+  "summary": "Skenirajte ugovore, račune i bilješke kamerom u jedan PDF.",
+  "usage": [
+   "Pokrenite i usmjerite kameru prema stranici.",
+   "Skenirajte koliko god stranica želite, zatim dodirnite Spremi.",
+   "Dajte naziv datoteci i podijelite je."
+  ]
+ },
+ "site-monitor": {
+  "about": "Pokušava dvaput prije nego što javi da je web-stranica nedostupna i ne krivi vaše stranice kada je vaš telefon izvan mreže (provjerava putem apple.com). iOS odlučuje kada se provjera izvodi pa može kasniti: koristite je uz pravu uslugu za nadzor. Osim s apple.com, povezuje se samo s adresama koje unesete.",
+  "name": "Nadzor web-stranica",
+  "summary": "Prati do pet web-stranica i šalje poruku kada neka od njih padne."
+ },
+ "steps": {
+  "about": "Čita samo vaše korake iz aplikacije Zdravlje i oni ostaju na vašem uređaju. Odaberite cilj od 5.000 do 15.000. Dok je iPhone zaključan, iOS drži Zdravlje zatvorenim, pa se broj ažurira nakon što ga otključate.",
+  "name": "Koraci",
+  "summary": "Današnji koraci, koliko ste udaljeni od cilja i zadnjih sedam dana."
+ },
+ "summarize": {
+  "about": "Jedna rečenica, tri točke, jednostavno objašnjenje ili odgovor na poruku. Koristi Appleov model na vašem uređaju: besplatno, privatno i izvan mreže. Model je malen pa provjerite važne činjenice. Zahtijeva iOS 26 na iPhoneu ili iPadu s uključenom značajkom Apple Intelligence.",
+  "name": "Sažmi",
+  "summary": "Skraćuje dugačak tekst koji ste kopirali pomoću privatne AI na vašem iPhoneu.",
+  "usage": [
+   "Kopirajte članak ili dugačku poruku.",
+   "Pokrenite ovo i odaberite što želite.",
+   "Pročitajte rezultat i kopirajte ga."
+  ]
+ },
+ "sun-times": {
+  "about": "Zlatni sat je vrijeme navečer kada je sunce nisko, a svjetlo toplo; widget prikazuje kada počinje. Sve se izračunava na vašem uređaju. Ponovno pokrenite skriptu nakon putovanja.",
+  "name": "Izlazak i zalazak sunca",
+  "summary": "Kada sunce izlazi i zalazi na vašoj lokaciji i kada je zlatni sat za fotografije."
+ },
+ "translate": {
+  "about": "Koristi prevođenje ugrađeno u iOS 26, pa je privatno i radi u avionu nakon preuzimanja jezika. Tekst na vašem jeziku može se prevesti na jedanaest drugih.",
+  "name": "Prevedi",
+  "summary": "Prevodi tekst koji ste kopirali, na vašem uređaju, i kopira rezultat.",
+  "usage": [
+   "Kopirajte neki tekst.",
+   "Pokrenite ovu skriptu.",
+   "Pročitajte prijevod ili ga zalijepite negdje."
+  ]
+ },
+ "voice-note": {
+  "about": "Tekst možete ispraviti prije nego što se spremi. Bilješke su običan tekst u datoteci notes.md, a zadnja se kopira kako biste je mogli odmah zalijepiti. iOS može poslati zvuk Appleu radi prepoznavanja; skripta ne sprema snimku.",
+  "name": "Glasovna bilješka",
+  "summary": "Izgovorite i bit će zapisano, s vremenom. Odlično za ideje u pokretu.",
+  "usage": [
+   "Pokrenite i govorite.",
+   "Napravite stanku od dvije sekunde za završetak.",
+   "Ispravite tekst ako je potrebno, zatim dodirnite Zadrži."
+  ]
+ },
+ "water": {
+  "about": "Odaberite cilj od 4 do 12 čaša. Tipke plus i minus rade na početnom zaslonu bez otvaranja aplikacije Cove. Tu je i prsten za zaključani zaslon.",
+  "name": "Voda",
+  "summary": "Brojite čaše vode koje popijete dodirom na widget. Svaki dan kreće ispočetka."
+ },
+ "weather": {
+  "about": "Vaša lokacija traži se jednom, zaokružuje na otprilike kilometar i čuva na ovom uređaju. Šalje se samo Appleu radi provjere vremena i naziva mjesta. Ponovno pokrenite skriptu kada ste u drugom gradu.",
+  "name": "Vrijeme",
+  "summary": "Vrijeme na vašoj lokaciji i za sljedećih šest dana, iz Appleova Vremena."
+ },
+ "what-to-eat": {
+  "about": "Počinje sa 16 ideja; dodajte svoja omiljena mjesta kada je pokrenete ili uredite menu.txt. Kocka radi na početnom zaslonu bez otvaranja aplikacije Cove i nikada ne daje isti odgovor dvaput zaredom. Jednako dobro odlučuje i o drugim stvarima.",
+  "name": "Što jesti",
+  "summary": "Ne možete se odlučiti? Dodirnite kocku i ona će odlučiti umjesto vas."
+ },
+ "white-noise": {
+  "about": "Šest zvukova, svaki sa svojom glasnoćom. Tajmer se polako stišava umjesto da odmah stane. Zvukove stvara skripta dok slušate, pa se ništa ne preuzima i nikada se ne ponavljaju na očit način. Ostavite stranicu otvorenom dok slušate.",
+  "name": "Bijeli šum",
+  "summary": "Kiša, valovi, vjetar i vatra za rad ili spavanje. Miješajte ih i postavite tajmer.",
+  "usage": [
+   "Pokrenite i dodirnite zvuk. Dodirnite još njih da ih pomiješate.",
+   "Pomaknite klizač za glasnoću svakog zvuka.",
+   "Odaberite tajmer da se zvuk sam postupno stiša."
+  ]
+ },
+ "world-clock": {
+  "about": "Praktično prije nego što nazovete nekoga u daljini. 24 grada na izbor, a možete ih dodati još na vrhu datoteke world-clock.mjs. Ljetno računanje vremena automatski je uračunato.",
+  "name": "Svjetski sat",
+  "summary": "Vrijeme u do četiri grada i je li ondje dan ili noć."
+ },
+ "year-progress": {
+  "about": "Svijetle točke su dani koji su prošli, a narančasta je današnji dan. Sama se pomiče u ponoć. Tu je i prsten za zaključani zaslon.",
+  "name": "Napredak godine",
+  "summary": "Točka za svaki dan u godini kako biste vidjeli koliko je još ostalo."
+ }
+}

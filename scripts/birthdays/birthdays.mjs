@@ -1,14 +1,18 @@
 // Birthdays / 生日提醒: a widget with the next birthdays from your contacts, and a message on the day.
 // Run it once (▶) and allow your contacts, then add the "Cove Script" widget and choose "birthdays".
 // Cove draws it again about every six hours (iOS decides when). Your contacts stay on your device.
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { context, device, extension, pim, ui } from 'cove';
 
 const HERE = fileURLToPath(import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 const quiet = context.source === 'widget';
 if (!quiet && !await pim.contacts.requestAccess()) {
@@ -33,7 +37,7 @@ if (!quiet && people.length) {
   if (answer === 0 && await extension.notification.requestPermission()) {
     for (const person of people.slice(0, 10)) {
       const at = new Date(person.next.getFullYear(), person.next.getMonth(), person.next.getDate(), 9);
-      if (at > now) await extension.notification.send({ id: `birthday-${person.id}`, date: at.toISOString(), title: say(`今天是${person.name}的生日`, `It is ${person.name}’s birthday`), body: say('记得说声生日快乐。', 'Say happy birthday.') });
+      if (at > now) await extension.notification.send({ id: `birthday-${person.id}`, date: at.toISOString(), title: say('今天是{0}的生日', 'It is {0}’s birthday', person.name), body: say('记得说声生日快乐。', 'Say happy birthday.') });
     }
   }
 }
@@ -45,10 +49,10 @@ const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
 const PINK = '#D9467A|#FF8FB3';
-const date = (d) => say(`${d.getMonth() + 1}月${d.getDate()}日`, `${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()]} ${d.getDate()}`);
-const when = (left) => left === 0 ? say('今天', 'Today') : left === 1 ? say('明天', 'Tomorrow') : say(`${left} 天后`, `in ${left} days`);
+const date = (d) => d.toLocaleDateString(tag, { month: 'short', day: 'numeric' });
+const when = (left) => left === 0 ? say('今天', 'Today') : left === 1 ? say('明天', 'Tomorrow') : say('{0} 天后', 'in {0} days', left);
 const first = people[0];
-const ageText = (person) => person.age ? say(`${person.age} 岁`, `turns ${person.age}`) : '';
+const ageText = (person) => person.age ? say('{0} 岁', 'turns {0}', person.age) : '';
 const row = (person) => stack('hstack', { spacing: 8, maxWidth: 'infinity' }, [
   stack('zstack', { width: 26, height: 26 }, [{ type: 'shape', kind: 'circle', fill: '#D9467A22|#FF8FB333' }, text([...person.name][0] ?? '?', { size: 13, weight: 'semibold', color: PINK })]),
   stack('vstack', { alignment: 'leading', spacing: 0 }, [text(person.name, { size: 13, weight: 'medium', lineLimit: 1, privacySensitive: true }), text([date(person.next), ageText(person)].filter(Boolean).join(' · '), { size: 10, color: 'secondary', lineLimit: 1 })]),

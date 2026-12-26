@@ -1,12 +1,15 @@
 // Text from a Photo / 图片取字: reads the text in a photo and copies it.
 // Run it (▶). It takes the picture on the clipboard when there is one, or lets you choose a photo or use the camera.
 // The text is read on your device; the picture is not sent anywhere.
-import { rmSync } from 'node:fs';
+import { readFileSync, rmSync } from 'node:fs';
 import { data, device, media, ui } from 'cove';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 const sources = [];
 if (await data.clipboard.hasImage()) sources.push({ title: say('刚拷贝的图片', 'The picture I copied'), image: 'doc.on.clipboard', get: () => data.clipboard.readImage() });
@@ -34,7 +37,7 @@ if (!text) {
 console.log(text);
 const joined = text.replace(/([\u3400-\u9fff，、])\n(?=[\u3400-\u9fff])/g, '$1');
 const actions = [say('拷贝', 'Copy'), ...(joined !== text ? [say('去掉换行再拷贝', 'Copy without Line Breaks')] : []), say('分享', 'Share')];
-const choice = await ui.alert({ title: say(`读到 ${[...text.replace(/\s/g, '')].length} 个字`, `${text.split(/\s+/).length} words`), message: text.length > 300 ? text.slice(0, 300) + '…' : text, actions: [...actions, say('关闭', 'Close')] });
+const choice = await ui.alert({ title: chinese ? say('读到 {0} 个字', '{0} characters', [...text.replace(/\s/g, '')].length) : say('读到 {0} 个词', '{0} words', text.split(/\s+/).length), message: text.length > 300 ? text.slice(0, 300) + '…' : text, actions: [...actions, say('关闭', 'Close')] });
 const chosen = actions[choice];
 if (chosen === actions.at(-1)) {
   await device.shareSheet.share({ text });

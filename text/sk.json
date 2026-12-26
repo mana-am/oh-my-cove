@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Udalosti, ktoré už skončili, zmiznú; omeškané pripomienky sú na prvom mieste červenou farbou. Klepnutím na krúžok pripomienku označíte ako hotovú aj v apke Pripomienky bez otvorenia Cove. Nič neopúšťa vaše zariadenie.",
+  "name": "Dnes",
+  "summary": "Čo vás dnes ešte čaká: udalosti a pripomienky na jednom mieste. Pripomienku odškrtnete jedným klepnutím."
+ },
+ "birthdays": {
+  "about": "Používa narodeniny uložené vo vašich kontaktoch; nič sa nikam neposiela. Upozornenia pokrývajú najbližších desať narodenín, takže skript občas spustite znova, aby sa pridali ďalšie.",
+  "name": "Narodeniny",
+  "summary": "Kto má najbližšie narodeniny podľa vašich kontaktov, s upozornením v ten deň."
+ },
+ "breathe": {
+  "about": "Tri známe rytmy: pomalý na upokojenie, rovnomerný na sústredenie a 4-7-8 na zaspávanie. Môžete zavrieť oči: klepnutie vám povie, kedy zmeniť dych. Ak sa vám zatočí hlava, prestaňte. Slúži na relaxáciu a nejde o lekársku radu.",
+  "name": "Dýchanie",
+  "summary": "Minútu sledujte kruh a upokojte sa. iPhone vám jemne klepne do rytmu.",
+  "usage": [
+   "Spustite skript a vyberte rytmus.",
+   "Klepnite na Začať a dýchajte podľa kruhu.",
+   "Ak chcete, zavrite oči; povedú vás klepnutia."
+  ]
+ },
+ "clean-link": {
+  "about": "Pozná kódy bežných reklám a newsletterov, ako aj Amazon, X, YouTube, Bilibili, Taobao a ďalších. Všetko, čo nepozná, ponechá, aby odkazy naďalej fungovali. Funguje aj s celou správou. Krátke odkazy (napríklad b23.tv) sa neotvárajú, takže zostávajú bez zmeny.",
+  "name": "Vyčistiť odkaz",
+  "summary": "Odstráni sledovacie kódy zo skopírovaného odkazu, aby bol krátky a chránil vaše súkromie.",
+  "usage": [
+   "Skopírujte odkaz alebo správu s odkazom.",
+   "Spustite tento skript.",
+   "Prilepte. Na jeho mieste je už čistý odkaz."
+  ]
+ },
+ "countdown": {
+  "about": "Pridajte si toľko dní, koľko chcete. Najbližší sa zobrazuje veľkým písmom; stredný a veľký widget vedľa neho vypisujú ostatné. Narodeniny a výročia sa každý rok začínajú znova a dátumy, ktoré už prešli, počítajú dni odvtedy.",
+  "name": "Odpočítavanie",
+  "summary": "Koľko dní zostáva do dôležitých termínov: ciest, skúšok či narodenín."
+ },
+ "daily-poem": {
+  "about": "Verše od Shakespeara, Dickinsonovej, Frosta, Keatsa a ďalších; na zariadení v čínštine klasická čínska poézia v zvislých stĺpcoch. Všetko je v poems.js, kam môžete pridať vlastné.",
+  "name": "Báseň dňa",
+  "summary": "Dva známe verše na Ploche, každý deň nové."
+ },
+ "daily-word": {
+  "about": "Viac ako šesťdesiat slov a fráz, ktoré ľudia naozaj hovoria. Všetky sa vystriedajú skôr, ako sa niektoré zopakuje. Vlastné pridajte do words.js pre akýkoľvek jazyk, ktorý sa učíte.",
+  "changes": "Oveľa viac slov: 64 čínskych a 235 anglických, takže sa žiadne celé mesiace nezopakuje.",
+  "name": "Slovo dňa",
+  "summary": "Užitočné čínske slovo každý deň, s výslovnosťou, významom a vetou."
+ },
+ "day-off": {
+  "about": "Vyberte si svoj týždeň: voľná sobota a nedeľa, len nedeľa alebo každá druhá sobota. Ráno zobrazuje dnešok, od poludnia zajtrajšok. Sviatky a náhradné pracovné dni pochádzajú z verejného kalendára Apple pre Čínu.",
+  "name": "Je voľno?",
+  "summary": "Na prvý pohľad zistite, či je zajtra pracovný deň, vrátane čínskych sviatkov a náhradných pracovných dní."
+ },
+ "exchange-rate": {
+  "about": "25 mien. Ide o denné referenčné kurzy Európskej centrálnej banky, ktoré sa zverejňujú každý pracovný deň, takže sú len orientačné a nemusia zodpovedať kurzu vašej banky.",
+  "name": "Výmenný kurz",
+  "summary": "Kurz medzi dvoma vybranými menami a vývoj za posledných 30 dní v grafe."
+ },
+ "expenses": {
+  "about": "Spustite skript, zadajte sumu a vyberte, na čo bola: hotovo. Klepnutím na widget pridáte ďalší výdavok. Všetko je v jednoduchej tabuľke expenses.csv, ktorú otvorí Numbers aj Excel, a nič neopúšťa vaše zariadenie.",
+  "name": "Výdavky",
+  "summary": "Zapíšte si, koľko ste minuli, za pár sekúnd. Dnešok a tento mesiac máte stále na očiach na Ploche."
+ },
+ "focus-timer": {
+  "about": "Vyberte si 25, 45, 60, 15 alebo 5 minút a odložte iPhone: iOS odpočítava ďalej, aj keď je Cove zatvorené. Ak ho chcete zastaviť skôr, spustite skript znova. Odpočítavanie na Zamknutej obrazovke je pre iPhone; iPad zobrazí upozornenie.",
+  "name": "Časovač sústredenia",
+  "summary": "Odpočítavanie na Zamknutej obrazovke a v Dynamic Island s upozornením na konci.",
+  "usage": [
+   "Spustite skript a vyberte dĺžku.",
+   "Zamknite iPhone alebo použite inú apku. Čas zostáva na očiach.",
+   "Ak ho chcete zastaviť skôr, spustite ho znova."
+  ]
+ },
+ "format-json": {
+  "about": "Prehľadný zápis, zoradené názvy alebo všetko na jednom riadku. Upozorní vás skôr, ako by sa dlhé čísla, napríklad niektoré ID, mohli zmeniť. Vaše dáta neuvidí žiadna webstránka.",
+  "name": "Formátovať JSON",
+  "summary": "Skontroluje skopírovaný JSON, prehľadne ho upraví a ukáže, kde je chyba.",
+  "usage": [
+   "Skopírujte nejaký JSON.",
+   "Spustite tento skript a vyberte rozloženie.",
+   "Prilepte výsledok."
+  ]
+ },
+ "game-2048": {
+  "about": "Na celú obrazovku, s hmatovou odozvou. Hra sa po zatvorení uloží a jeden ťah môžete vrátiť späť. Je to jediný čitateľný súbor, takže je to dobrý začiatok, ak si chcete vytvoriť vlastnú hru. Podľa nápadu Gabrieleho Cirulliho; táto verzia je napísaná od základov.",
+  "name": "2048",
+  "summary": "Klasika: posúvajte, sčítajte a dosiahnite 2048. Vaša hra na vás počká.",
+  "usage": [
+   "Spustite hru a posúvajte v ľubovoľnom smere.",
+   "Rovnaké čísla sa pri strete sčítajú.",
+   "Keď sa ťah nevydarí, použite Odvolať."
+  ]
+ },
+ "github-graph": {
+  "about": "Funguje pre akýkoľvek verejný profil na GitHub, váš alebo cudzí. Číta rovnaký graf ako profilová stránka, takže súkromné príspevky sa počítajú len vtedy, ak ich profil zobrazuje.",
+  "name": "GitHub graf",
+  "summary": "Vaše zelené štvorčeky a séria dní na Ploche. Bez prihlasovania."
+ },
+ "habits": {
+  "about": "Klepnutím na krúžok ho odškrtnete, ďalším klepnutím to zrušíte; Cove sa neotvorí. Stredný widget zobrazuje posledných sedem dní a sériu každého návyku. Vaše záznamy zostávajú v habits.json v tomto zariadení.",
+  "name": "Návyky",
+  "summary": "Odškrtnite si až štyri návyky priamo na Ploche a udržte si sériu."
+ },
+ "hacker-news": {
+  "about": "Príbehy sú zoradené podľa bodov. V strednom a veľkom widgete otvára každý riadok svoj vlastný príbeh; malý otvára ten najlepší.",
+  "name": "Hacker News",
+  "summary": "Aktuálne príbehy na titulnej strane. Klepnutím na ktorýkoľvek si ho prečítate."
+ },
+ "lunar-calendar": {
+  "about": "Všetko sa počíta priamo v zariadení, takže nepotrebuje internet. Veľký widget zobrazuje celý mesiac s lunárnym dátumom každého dňa.",
+  "name": "Lunárny kalendár",
+  "summary": "Dnešok v čínskom kalendári so slnečnými obdobiami a tradičnými sviatkami."
+ },
+ "make-sticker": {
+  "about": "Najlepšie funguje s jedným jasným objektom. Päť druhov okrajov a skutočne priehľadné pozadie. Vystrihnutie robí váš iPhone, takže fotka ho nikdy neopustí. Všetky nálepky sa ukladajú do Cove SDK/Stickers.",
+  "name": "Nálepka z fotky",
+  "summary": "Vystrihne vášho miláčika, priateľa alebo obed a pridá im biely okraj ako nálepke.",
+  "usage": [
+   "Spustite skript a vyberte farbu okraja.",
+   "Vyberte fotku alebo nejakú odfoťte.",
+   "Skopírujte nálepku a prilepte ju do četu."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fáza sa počíta v zariadení podľa dátumu, takže nepotrebuje internet. Je nakreslená tak, ako ju vidno zo severnej pologule. Veľký widget zobrazuje aj ďalších sedem nocí.",
+  "name": "Fáza Mesiaca",
+  "summary": "Dnešný Mesiac tak, ako vyzerá, a dátum najbližšieho splnu."
+ },
+ "morning-brief": {
+  "about": "Ak odmietnete niektoré povolenie, daná časť sa jednoducho vynechá. Keď treba, pripomenie vám dáždnik alebo bundu. Požiadajte Siri alebo automatizáciu v Skratkách, aby ho spustila pri budíku. Počasie poskytuje Apple Weather.",
+  "name": "Ranný prehľad",
+  "summary": "Prečíta vám počasie, dnešné udalosti a čo treba urobiť, kým sa chystáte.",
+  "usage": [
+   "Spustite skript a povoľte, čo chcete počuť.",
+   "Počúvajte. Text je aj v termináli.",
+   "Ak ho chcete počuť každé ráno, pridajte do Skratiek automatizáciu, ktorá spustí tento skript."
+  ]
+ },
+ "network-status": {
+  "about": "Zobrazuje vašu verejnú IP adresu, jej región, odozvu a či odpovedajú ChatGPT, Claude, Google, YouTube a GitHub. Zoznam môžete zmeniť na začiatku skriptu. „Dostupné“ znamená, že server odpovedal, nie že ho môže použiť váš účet.",
+  "name": "Stav siete",
+  "summary": "Vaša verejná IP adresa, jej región, odozva a či sú dostupné ChatGPT, YouTube, GitHub a ďalšie. Klepnutím skontrolujete znova."
+ },
+ "off-work": {
+  "about": "Počíta pondelok až piatok; ak pracujete inak, zmeňte WORKDAYS na začiatku widget.js. Ak zadáte mesačnú mzdu, vydelí sa 21,75 pracovnými dňami. Vaše hodiny a mzda zostávajú v settings.json v tomto zariadení.",
+  "name": "Koniec práce",
+  "summary": "Odpočítavanie do konca vášho pracovného dňa."
+ },
+ "password": {
+  "about": "Dlhé so znakmi, obyčajné písmená a číslice, šesť slov, ktoré si zapamätáte, alebo šesť číslic pre zámok. Podobné znaky sú vynechané. Používa zdroj náhody zariadenia a heslo sa nezapisuje do súboru ani do terminálu.",
+  "name": "Heslo",
+  "summary": "Vytvorí silné heslo, skopíruje ho a zabudne.",
+  "usage": [
+   "Spustite skript a vyberte typ.",
+   "Klepajte na Ďalšie, kým sa vám nebude páčiť, potom klepnite na Kopírovať.",
+   "Prilepte ho a uložte do apky Heslá."
+  ]
+ },
+ "photo-text": {
+  "about": "Zoberie obrázok, ktorý ste práve skopírovali, jeden z vašich fotiek alebo nový. Fotku si vyberáte sami, takže nežiada prístup k celej knižnici. Zlomené riadky čínskeho textu zo stránky sa dajú pred kopírovaním spojiť.",
+  "name": "Text z fotky",
+  "summary": "Prečíta text z fotky alebo snímky obrazovky a skopíruje ho. Obrázok zostáva vo vašom zariadení.",
+  "usage": [
+   "Spustite tento skript a vyberte obrázok.",
+   "Skontrolujte nájdený text.",
+   "Klepnite na Kopírovať alebo Zdieľať."
+  ]
+ },
+ "qr-code": {
+  "about": "Kód vytvára priamo vo vašom zariadení súbor qr.js, ktorý si môžete prečítať; nie je zapojená žiadna webstránka, takže vaše heslo k Wi-Fi zostáva u vás. Pojme približne 660 písmen. Obrázok je čierny na bielom a dosť ostrý na tlač.",
+  "name": "QR kód",
+  "summary": "Premení odkaz, text alebo vašu Wi-Fi na QR kód, ktorý môžete uložiť alebo zdieľať.",
+  "usage": [
+   "Spustite skript a vyberte odkaz, text alebo Wi-Fi.",
+   "Skontrolujte kód na obrazovke.",
+   "Uložte ho do Fotiek alebo ho zdieľajte."
+  ]
+ },
+ "repo-stars": {
+  "about": "Akýkoľvek verejný repozitár bez prihlasovania. Klepnutím na widget otvoríte repozitár. Počet otvorených problémov zahŕňa pull requesty tak, ako ich počíta GitHub.",
+  "name": "Hviezdičky repozitára",
+  "summary": "Hviezdičky, forky a otvorené problémy repozitára na GitHub priamo na Ploche."
+ },
+ "scan-pdf": {
+  "about": "Používa skener zabudovaný v iOS: sám nájde okraje a vyrovná stranu. Bez vodoznaku, bez plateného limitu strán a nič neopúšťa vaše zariadenie. Súbory sa ukladajú do oh-my-cove/scan-pdf/scans.",
+  "name": "Skenovať do PDF",
+  "summary": "Naskenujte zmluvy, účtenky a poznámky kamerou do jedného PDF.",
+  "usage": [
+   "Spustite skript a podržte kameru nad stranou.",
+   "Naskenujte toľko strán, koľko chcete, a potom klepnite na Uložiť.",
+   "Pomenujte súbor a zdieľajte ho."
+  ]
+ },
+ "site-monitor": {
+  "about": "Skôr než oznámi výpadok stránky, skúsi to dvakrát. Keď je offline samotný telefón, neobviňuje vaše weby (overí to cez apple.com). Čas kontroly určuje iOS, takže môže meškať: používajte to popri skutočnej monitorovacej službe. Okrem apple.com sa pripája len k adresám, ktoré zadáte.",
+  "name": "Monitor stránok",
+  "summary": "Sleduje až päť webových stránok a upozorní vás, keď niektorá vypadne."
+ },
+ "steps": {
+  "about": "Číta len vaše kroky z apky Zdravie a údaje zostávajú vo vašom zariadení. Vyberte si cieľ od 5 000 do 15 000 krokov. Kým je iPhone zamknutý, iOS drží Zdravie zatvorené, takže číslo sa aktualizuje po odomknutí.",
+  "name": "Kroky",
+  "summary": "Dnešné kroky, koľko vám chýba do cieľa a prehľad posledných siedmich dní."
+ },
+ "summarize": {
+  "about": "Jedna veta, tri body, jednoduché vysvetlenie alebo odpoveď na správu. Využíva model od Apple priamo vo vašom zariadení: zadarmo, v súkromí a offline. Ide o malý model, preto si dôležité fakty overte. Vyžaduje iOS 26 na iPhone alebo iPade so zapnutou funkciou Apple Intelligence.",
+  "name": "Zhrnutie",
+  "summary": "Skráti dlhý skopírovaný text pomocou súkromnej AI vo vašom iPhone.",
+  "usage": [
+   "Skopírujte článok alebo dlhú správu.",
+   "Spustite skript a vyberte, čo potrebujete.",
+   "Prečítajte si výsledok a skopírujte ho."
+  ]
+ },
+ "sun-times": {
+  "about": "Zlatá hodinka je čas podvečer, keď je slnko nízko a svetlo je teplé; widget zobrazuje, kedy začína. Všetko sa počíta priamo v zariadení. Keď niekam odcestujete, spustite skript znova.",
+  "name": "Východ a západ slnka",
+  "summary": "Kedy u vás vychádza a zapadá slnko a kedy je zlatá hodinka na fotenie."
+ },
+ "translate": {
+  "about": "Využíva preklad vstavaný v iOS 26, takže je súkromný a po stiahnutí jazykov funguje aj v lietadle. Text vo vašom jazyku dokáže preložiť do jedenástich ďalších.",
+  "name": "Prekladač",
+  "summary": "Preloží skopírovaný text priamo v zariadení a výsledok skopíruje.",
+  "usage": [
+   "Skopírujte nejaký text.",
+   "Spustite tento skript.",
+   "Prečítajte si preklad alebo ho niekam vložte."
+  ]
+ },
+ "voice-note": {
+  "about": "Pred uložením môžete text upraviť. Poznámky sú uložené ako obyčajný text v notes.md a posledná sa automaticky skopíruje, aby ste ju mohli hneď vložiť. iOS môže poslať zvuk spoločnosti Apple na rozpoznanie; skript neukladá žiadnu nahrávku.",
+  "name": "Hlasová poznámka",
+  "summary": "Stačí povedať a zapíše sa to aj s časom. Skvelé na nápady za pochodu.",
+  "usage": [
+   "Spustite ho a hovorte.",
+   "Na ukončenie sa na dve sekundy odmlčte.",
+   "V prípade potreby text opravte a potom klepnite na Ponechať."
+  ]
+ },
+ "water": {
+  "about": "Vyberte si cieľ od 4 do 12 pohárov. Tlačidlá plus a mínus fungujú priamo na Ploche bez otvárania Cove. K dispozícii je aj kruh pre Zamknutú obrazovku.",
+  "name": "Voda",
+  "summary": "Počítajte vypité poháre jedným klepnutím na widget. Každý deň začína odznova."
+ },
+ "weather": {
+  "about": "Vašu polohu si vyžiada len raz, zaokrúhli ju približne na kilometer a uloží v zariadení. Odosiela sa iba spoločnosti Apple na zistenie počasia a názvu miesta. Keď ste v inom meste, spustite skript znova.",
+  "name": "Počasie",
+  "summary": "Aktuálne počasie u vás a predpoveď na ďalších šesť dní z Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Začína so 16 nápadmi; pri spustení môžete pridať svoje obľúbené miesta alebo upraviť menu.txt. Kocka funguje priamo na Ploche bez otvárania Cove a nikdy nedá rovnakú odpoveď dvakrát za sebou. Rovnako dobre rozhodne aj o iných veciach.",
+  "name": "Čo zjesť",
+  "summary": "Neviete sa rozhodnúť? Klepnite na kocku a rozhodne za vás."
+ },
+ "white-noise": {
+  "about": "Šesť zvukov, každý s vlastnou hlasitosťou. Časovač ich na konci pomaly stlmí namiesto náhleho zastavenia. Zvuky skript vytvára počas počúvania, takže sa nič nesťahuje a viditeľne sa neopakujú. Počas počúvania nechajte stránku otvorenú.",
+  "name": "Biely šum",
+  "summary": "Dážď, vlny, vietor a oheň na prácu alebo spánok. Miešajte ich a nastavte časovač.",
+  "usage": [
+   "Spustite ho a klepnite na zvuk. Klepnutím na ďalšie ich zmiešate.",
+   "Posúvaním jazdcov upravíte hlasitosť jednotlivých zvukov.",
+   "Vyberte časovač, aby sa zvuk sám pomaly stlmil."
+  ]
+ },
+ "world-clock": {
+  "about": "Užitočné skôr, než niekomu zavoláte na druhý koniec sveta. Na výber je 24 miest a ďalšie môžete pridať na začiatku world-clock.mjs. Letný čas sa zohľadňuje automaticky.",
+  "name": "Svetový čas",
+  "summary": "Čas až v štyroch mestách a to, či je tam práve deň alebo noc."
+ },
+ "year-progress": {
+  "about": "Svetlé bodky sú dni, ktoré už ubehli, oranžová je dnešný deň. O polnoci sa sama posunie. K dispozícii je aj kruh pre Zamknutú obrazovku.",
+  "name": "Priebeh roka",
+  "summary": "Bodka za každý deň roka, aby ste videli, koľko z neho ešte zostáva."
+ }
+}

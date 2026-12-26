@@ -9,9 +9,12 @@ import { context, device, extension, ui } from 'cove';
 const HERE = fileURLToPath(import.meta.url);
 const STATE_FILE = new URL('./habits.json', import.meta.url);
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 const keyOf = (date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
 const daysAgo = (n) => { const now = new Date(); return keyOf(new Date(now.getFullYear(), now.getMonth(), now.getDate() - n, 12)); };
@@ -79,7 +82,7 @@ await extension.widget.set({
     small: habits.length ? small : empty,
     medium: habits.length ? wide(spacer) : empty,
     large: habits.length ? wide(spacer) : empty,
-    accessoryInline: text(say(`打卡 ${finished}/${habits.length}`, `Habits ${finished}/${habits.length}`)),
+    accessoryInline: text(say('打卡 {0}/{1}', 'Habits {0}/{1}', finished, habits.length)),
     accessoryCircular: { type: 'gauge', value: finished, min: 0, max: Math.max(1, habits.length), label: say('打卡', 'Habits'), currentValueLabel: `${finished}/${habits.length}`, gaugeStyle: 'circularCapacity' },
     accessoryRectangular: stack('vstack', { alignment: 'leading', spacing: 2, maxWidth: 'infinity', frameAlignment: 'leading' }, habits.slice(0, 3).map((habit) => stack('hstack', { spacing: 5 }, [symbol(habit.days.includes(today) ? 'checkmark.circle.fill' : 'circle', 13), text(habit.name, { size: 13, lineLimit: 1 })]))),
   },

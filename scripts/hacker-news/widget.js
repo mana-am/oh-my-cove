@@ -6,7 +6,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const ORANGE = '#E8590C|#FF8A3D';
 
 async function load() {

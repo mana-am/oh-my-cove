@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Imíonn imeachtaí atá thart; tagann meabhrúcháin atá déanach ar dtús, i ndearg. Nuair a thapálann tú an ciorcal, críochnaítear an meabhrúchán san aip Meabhrúcháin chomh maith, gan Cove a oscailt. Ní fhágann aon rud do ghléas.",
+  "name": "Inniu",
+  "summary": "A bhfuil fágtha d’inniu: imeachtaí agus meabhrúcháin atá dlite i liosta amháin. Críochnaigh meabhrúchán le tapáil."
+ },
+ "birthdays": {
+  "about": "Úsáideann sé na breithlaethanta atá sábháilte i do theagmhálaithe; ní sheoltar aon rud áit ar bith. Clúdaíonn na teachtaireachtaí na chéad deich mbreithlá eile, mar sin rith an script arís anois is arís eile chun cinn eile a chur leis.",
+  "name": "Breithlaethanta",
+  "summary": "Cé aige nó aici a bheidh an chéad bhreithlá eile, ó do theagmhálaithe, le teachtaireacht ar an lá."
+ },
+ "breathe": {
+  "about": "Trí rithim aitheanta: ceann mall chun tú a shuaimhniú, codanna cothroma chun díriú, agus 4-7-8 chun titim i do chodladh. Is féidir leat do shúile a dhúnadh: insíonn tapáil duit cathain le hathrú. Stop má bhraitheann tú meadhrán. Is chun scíth a ligean é seo agus ní comhairle leighis é.",
+  "name": "Anáil",
+  "summary": "Lean an ciorcal ar feadh nóiméid agus lig do scíth. Tapálann an iPhone ar an rithim.",
+  "usage": [
+   "Rith é agus roghnaigh rithim.",
+   "Tapáil Tosaigh agus tarraing anáil leis an gciorcal.",
+   "Dún do shúile más maith leat; treoraíonn na tapálacha tú."
+  ]
+ },
+ "clean-link": {
+  "about": "Tá aithne aige ar chóid fógraí agus nuachtlitreacha coitianta, agus ar chinn Amazon, X, YouTube, Bilibili, Taobao agus eile. Fanann cibé rud nach bhfuil aithne aige air, ionas go leanann na naisc ag obair. Oibríonn sé le teachtaireacht iomlán freisin. Ní osclaítear naisc ghearra (mar b23.tv), mar sin fanann siad mar atá.",
+  "name": "Nasc Glan",
+  "summary": "Baineann sé na cóid rianaithe as an nasc a chóipeáil tú, ionas go mbeidh sé gearr agus príobháideach.",
+  "usage": [
+   "Cóipeáil nasc, nó teachtaireacht ina bhfuil nasc.",
+   "Rith an script seo.",
+   "Greamaigh. Tá an nasc glan curtha ina áit."
+  ]
+ },
+ "countdown": {
+  "about": "Cuir chomh mhéad lá agus is mian leat leis. Taispeántar an ceann is gaire go mór; liostaíonn na giuirléidí meánacha agus móra na cinn eile in aice leis. Tosaíonn breithlaethanta agus comórtha arís gach bliain, agus comhaireann lá atá thart suas.",
+  "name": "Comhaireamh Síos",
+  "summary": "Cé mhéad lá go dtí na dátaí atá tábhachtach duit: turais, scrúduithe, breithlaethanta."
+ },
+ "daily-poem": {
+  "about": "Línte le Shakespeare, Dickinson, Frost, Keats agus eile; ar ghléas i Sínis, véarsaíocht clasaiceach Síneach i gcolúin ingearacha. Tá sé go léir i poems.js, áit ar féidir leat do chinn féin a chur leis.",
+  "name": "Dán an Lae",
+  "summary": "Dhá líne cháiliúla ar do Scáileán Baile, cinn nua gach lá."
+ },
+ "daily-word": {
+  "about": "Níos mó ná seasca focal agus frása a deir daoine i ndáiríre. Tagann siad go léir timpeall sula ndéantar ceann a athrá. Cuir do chinn féin i words.js, d’aon teanga atá á foghlaim agat.",
+  "changes": "I bhfad níos mó focal: 64 Sínis agus 235 Béarla, ionas nach dtagann aon cheann ar ais ar feadh míonna.",
+  "name": "Focal an Lae",
+  "summary": "Focal úsáideach Síneach gach lá, lena fhuaim, lena bhrí agus le habairt."
+ },
+ "day-off": {
+  "about": "Roghnaigh do sheachtain: Dé Sathairn agus Dé Domhnaigh saor, Dé Domhnaigh amháin, nó gach dara Dé Sathairn. Ar maidin taispeánann sé inniu, ó mheán lae ar aghaidh amárach. Tagann na laethanta saoire agus na laethanta cúitimh ó fhéilire poiblí Apple don tSín.",
+  "name": "Lá Saoire?",
+  "summary": "Feic ar shúil ghairid an lá oibre é amárach, le laethanta saoire poiblí na Síne agus laethanta oibre cúitimh."
+ },
+ "exchange-rate": {
+  "about": "25 airgeadra. Is iad na rátaí ná rátaí tagartha laethúla an Bhainc Cheannais Eorpaigh, a eisítear uair amháin gach lá oibre, mar sin is treoir iad agus ní an méid a ghearrfaidh banc ort.",
+  "name": "Ráta Malairte",
+  "summary": "An ráta idir dhá airgeadra a roghnaíonn tú, leis na 30 lá deireanacha mar líne."
+ },
+ "expenses": {
+  "about": "Rith é, clóscríobh an méid, roghnaigh cad chuige a raibh sé: déanta. Tapáil an giuirléid chun an chéad cheann eile a chur leis. Is tábla simplí é gach rud, expenses.csv, a osclaíonn Numbers agus Excel, agus ní fhágann sé do ghléas riamh.",
+  "name": "Costais",
+  "summary": "Scríobh síos a chaitheann tú i soicindí. Fanann inniu agus an mhí seo le feiceáil ar an Scáileán Baile."
+ },
+ "focus-timer": {
+  "about": "Roghnaigh 25, 45, 60, 15 nó 5 nóiméad, ansin cuir an iPhone síos: leanann iOS ag comhaireamh fiú nuair atá Cove dúnta. Rith é arís chun stopadh go luath. Tá comhaireamh síos an Scáileáin Ghlaisála le haghaidh iPhone; faigheann iPad an teachtaireacht.",
+  "name": "Uaineadóir Fócais",
+  "summary": "Comhaireamh síos ar an Scáileán Glasála agus san Oileán Dinimiciúil, le teachtaireacht ag an deireadh.",
+  "usage": [
+   "Rith é agus roghnaigh cé chomh fada.",
+   "Cuir an iPhone faoi ghlas nó úsáid aip eile. Fanann an t-am le feiceáil.",
+   "Rith é arís chun stopadh go luath."
+  ]
+ },
+ "format-json": {
+  "about": "Néata, le hainmneacha in ord, nó ar líne amháin. Tugann sé rabhadh duit sula n-athrófar uimhreacha fada, cosúil le roinnt aitheantas. Ní fheiceann aon suíomh gréasáin do chuid sonraí.",
+  "name": "Formáidigh JSON",
+  "summary": "Seiceálann sé an JSON a chóipeáil tú, leagann amach go néata é agus taispeánann cá bhfuil botún.",
+  "usage": [
+   "Cóipeáil roinnt JSON.",
+   "Rith an script seo agus roghnaigh leagan amach.",
+   "Greamaigh an toradh."
+  ]
+ },
+ "game-2048": {
+  "about": "Lánscáileán, le tapáil is féidir leat a mhothú. Coinnítear do chluiche nuair a dhúnann tú é, agus is féidir leat bogadh amháin a thógáil siar. Is comhad inléite amháin é, mar sin is áit mhaith é le tosú más mian leat do chluiche féin a dhéanamh. Tar éis an smaoinimh le Gabriele Cirulli; tá an leagan seo scríofa ón tús.",
+  "name": "2048",
+  "summary": "An cluiche clasaiceach: sleamhnaigh, suimigh, sroich 2048. Fanann do chluiche leat.",
+  "usage": [
+   "Rith é agus sleamhnaigh in aon treo.",
+   "Suimítear uimhreacha comhionanna nuair a bhuaileann siad le chéile.",
+   "Úsáid Cealaigh nuair a théann bogadh amú."
+  ]
+ },
+ "github-graph": {
+  "about": "Oibríonn sé d’aon phróifíl phoiblí GitHub, do cheann féin nó ceann duine eile. Léann sé an graf céanna a thaispeánann an leathanach próifíle, mar sin ní áirítear ranníocaíochtaí príobháideacha ach nuair a thaispeánann an próifíl iad.",
+  "name": "Graf GitHub",
+  "summary": "Do chearnóga glasa agus do shraith ar an Scáileán Baile. Ní gá síniú isteach."
+ },
+ "habits": {
+  "about": "Tapáil ciorcal chun tic a chur leis, tapáil arís chun é a bhaint; ní osclaíonn Cove. Taispeánann an giuirléid meánach na seacht lá deireanacha agus sraith gach nóis. Fanann do thaifid in habits.json ar an ngléas seo.",
+  "name": "Nósanna",
+  "summary": "Cuir tic le suas le ceithre nós ar an Scáileán Baile agus coinnigh an tsraith ag dul."
+ },
+ "hacker-news": {
+  "about": "Tá na scéalta in ord de réir pointí. Sna giuirléidí meánacha agus móra osclaíonn gach líne a scéal féin; osclaíonn an ceann beag an príomhscéal.",
+  "name": "Hacker News",
+  "summary": "Na scéalta ar an leathanach tosaigh anois. Tapáil ceann amháin chun é a léamh."
+ },
+ "lunar-calendar": {
+  "about": "Oibrítear amach gach rud ar do ghléas, mar sin ní gá idirlíon. Taispeánann an giuirléid mór an mhí iomlán le dáta gealaí gach lae.",
+  "name": "Féilire Gealaí",
+  "summary": "Inniu san fhéilire Síneach, le téarmaí gréine agus féilte traidisiúnta."
+ },
+ "make-sticker": {
+  "about": "Oibríonn sé is fearr le hábhar soiléir amháin. Cúig chineál imill, agus tá an cúlra trédhearcach i ndáiríre. Déanann do iPhone an gearradh amach, mar sin ní fhágann an grianghraf é riamh. Coinnítear gach greamán in Cove SDK/Stickers.",
+  "name": "Greamán Grianghraif",
+  "summary": "Gearrann sé amach do pheata, do chara nó do lón agus tugann sé imeall bán greamáin dó.",
+  "usage": [
+   "Rith é agus roghnaigh dath don imeall.",
+   "Roghnaigh grianghraf nó glac ceann.",
+   "Cóipeáil an greamán agus greamaigh i gcomhrá é."
+  ]
+ },
+ "moon-phase": {
+  "about": "Oibrítear an chéim amach ar do ghléas ón dáta, mar sin ní gá idirlíon. Tá sí tarraingthe mar a fheictear ón leathsféar thuaidh í. Taispeánann an giuirléid mór na seacht n-oíche eile freisin.",
+  "name": "Céim na Gealaí",
+  "summary": "Gealach na hoíche anocht, tarraingthe mar a fhéachann sí, agus dáta na chéad ghealaí láine eile."
+ },
+ "morning-brief": {
+  "about": "Abair níl le haon chead agus fágfar an chuid sin amach go simplí. Cuireann sé i gcuimhne duit scáth báistí nó seaicéad a thabhairt leat nuair is gá. Iarr ar Siri nó uathoibriú Aicearraí é a rith ag d’aláram. Aimsir ó Apple Weather.",
+  "name": "Achoimre Maidine",
+  "summary": "Léann sé an aimsir, imeachtaí an lae inniu agus a bhfuil dlite duit, fad atá tú ag réiteach.",
+  "usage": [
+   "Rith é agus ceadaigh a bhfuil tú ag iarraidh a chloisteáil faoi.",
+   "Éist. Tá an téacs sa teirminéal freisin.",
+   "Chun é a chloisteáil gach maidin, cuir uathoibriú Aicearraí leis a ritheann an script seo."
+  ]
+ },
+ "network-status": {
+  "about": "Taispeánann sé do sheoladh IP poiblí, a réigiún, an t-am freagartha, agus an bhfreagraíonn ChatGPT, Claude, Google, YouTube agus GitHub. Is féidir leat an liosta ag barr na scripte a athrú. Ciallaíonn “Insroichte” gur fhreagair an freastalaí, ní go bhfuil cead ag do chuntas é a úsáid.",
+  "name": "Stádas Líonra",
+  "summary": "Do IP poiblí, a réigiún, an t-am freagartha, agus an féidir ChatGPT, YouTube, GitHub agus eile a shroicheadh. Tapáil chun seiceáil arís."
+ },
+ "off-work": {
+  "about": "Comhaireann sé ó Luan go hAoine; athraigh WORKDAYS ag barr widget.js má tá cinn eile agat. Má iontrálann tú do phá míosúil, roinntear é faoi 21.75 lá oibre. Fanann d’uaireanta agus do phá i settings.json ar an ngléas seo.",
+  "name": "Críoch Oibre",
+  "summary": "Comhaireamh síos go dtí deireadh do lae oibre."
+ },
+ "password": {
+  "about": "Cinn fhada le comharthaí, litreacha agus digití simplí, sé fhocal is féidir leat a mheabhrú, nó sé dhigit do ghlas. Fágtar amach litreacha atá cosúil lena chéile. Úsáideann sé foinse seans an ghléis do rúin, agus ní scríobhtar an pasfhocal chuig comhad ná chuig an teirminéal.",
+  "name": "Pasfhocal",
+  "summary": "Déanann sé pasfhocal láidir, cóipeálann é agus déanann dearmad air.",
+  "usage": [
+   "Rith é agus roghnaigh cineál.",
+   "Tapáil Ceann Eile go dtí go dtaitníonn sé leat, ansin Cóipeáil.",
+   "Greamaigh é agus sábháil san aip Pasfhocail é."
+  ]
+ },
+ "photo-text": {
+  "about": "Tógann sé an pictiúr a chóipeáil tú díreach anois, ceann ó do ghrianghraif, nó ceann nua. Roghnaíonn tú an grianghraf féin, mar sin ní iarrann sé do leabharlann iomlán. Is féidir línte Sínise a briseadh ag an leathanach a cheangal sula gcóipeáiltear iad.",
+  "name": "Téacs ó Ghrianghraf",
+  "summary": "Léann sé an téacs i ngrianghraf nó i ngabháil scáileáin agus cóipeálann é. Fanann an pictiúr ar do ghléas.",
+  "usage": [
+   "Rith an script seo agus roghnaigh pictiúr.",
+   "Seiceáil an téacs a fuair sé.",
+   "Tapáil Cóipeáil nó Comhroinn."
+  ]
+ },
+ "qr-code": {
+  "about": "Déanann qr.js an cód ar do ghléas, is féidir leat é a léamh; níl aon suíomh gréasáin i gceist, mar sin fanann do phasfhocal Wi-Fi leat. Coinníonn sé suas le thart ar 660 litir. Tá an pictiúr dubh ar bhán agus géar go leor le priontáil.",
+  "name": "Cód QR",
+  "summary": "Déanann sé cód QR de nasc, de roinnt téacs nó de do Wi-Fi le sábháil nó le comhroinnt.",
+  "usage": [
+   "Rith é agus roghnaigh nasc, téacs nó Wi-Fi.",
+   "Seiceáil an cód ar an scáileán.",
+   "Sábháil chuig Grianghraif é nó comhroinn é."
+  ]
+ },
+ "repo-stars": {
+  "about": "Aon stór poiblí, gan síniú isteach. Tapáil an giuirléid chun an stór a oscailt. Áirítear iarratais tarraingthe i líon na gceisteanna oscailte, mar a áiríonn GitHub iad.",
+  "name": "Réaltaí Stórais",
+  "summary": "Réaltaí, forcanna agus ceisteanna oscailte stórais GitHub ar do Scáileán Baile."
+ },
+ "scan-pdf": {
+  "about": "Úsáideann sé an scanóir atá ionsuite in iOS: aimsíonn sé na himill agus díríonn an leathanach leis féin. Gan uisceshomarc, gan teorainn leathanach le híoc as, agus ní fhágann aon rud do ghléas. Coinnítear na comhaid in oh-my-cove/scan-pdf/scans.",
+  "name": "Scan go PDF",
+  "summary": "Scan conarthaí, admhálacha agus nótaí leis an gceamara i PDF amháin.",
+  "usage": [
+   "Rith é agus coinnigh an ceamara os cionn an leathanaigh.",
+   "Scan an oiread leathanach agus is mian leat, ansin tapáil Sábháil.",
+   "Cuir ainm ar an gcomhad agus comhroinn é."
+  ]
+ },
+ "site-monitor": {
+  "about": "Baineann sé triail as faoi dhó sula ndeir sé go bhfuil suíomh gréasáin as líne, agus ní chuireann sé an milleán ar do shuíomhanna nuair atá d’fhón féin as líne (fiafraíonn sé de apple.com le fáil amach). Socraíonn iOS cathain a ritheann an tseiceáil, mar sin d’fhéadfadh sé a bheith mall: úsáid é taobh le seirbhís mhonatóireachta cheart. Taobh amuigh de apple.com, ní cheanglaíonn sé ach leis na seoltaí a chuireann tú isteach.",
+  "name": "Monatóir Suíomhanna",
+  "summary": "Faireann sé suas le cúig shuíomh gréasáin agus seolann sé teachtaireacht nuair a bhíonn ceann acu as líne."
+ },
+ "steps": {
+  "about": "Ní léann sé ach do choiscéimeanna ón aip Sláinte, agus fanann siad ar do ghléas. Roghnaigh sprioc idir 5,000 agus 15,000. Nuair a bhíonn an iPhone faoi ghlas, coinníonn iOS an aip Sláinte dúnta, mar sin déanann an uimhir suas an t-am nuair a dhíghlasálann tú é.",
+  "name": "Coiscéimeanna",
+  "summary": "Coiscéimeanna an lae inniu, cá fhad atá tú ó do sprioc, agus na seacht lá seo caite."
+ },
+ "summarize": {
+  "about": "Abairt amháin, trí phointe, míniú simplí, nó freagra ar theachtaireacht. Úsáideann sé samhail Apple ar do ghléas: saor in aisce, príobháideach agus as líne. Is samhail bheag í, mar sin seiceáil fíricí tábhachtacha. Teastaíonn iOS 26 ar iPhone nó iPad le Apple Intelligence casta air.",
+  "name": "Achoimrigh",
+  "summary": "Déanann sé an téacs fada a chóipeáil tú a ghiorrú, leis an AI príobháideach ar d’iPhone.",
+  "usage": [
+   "Cóipeáil alt nó teachtaireacht fhada.",
+   "Rith é seo agus roghnaigh an rud atá uait.",
+   "Léigh an toradh agus cóipeáil é."
+  ]
+ },
+ "sun-times": {
+  "about": "Is í an uair órga an t-am tráthnóna nuair a bhíonn an ghrian íseal agus an solas te; taispeánann an ghiuirléid cathain a thosaíonn sí. Oibrítear gach rud amach ar do ghléas. Rith an script arís tar éis duit taisteal.",
+  "name": "Éirí is Luí na Gréine",
+  "summary": "Cathain a éiríonn agus a luíonn an ghrian san áit ina bhfuil tú, agus cathain atá an solas órga do ghrianghraif."
+ },
+ "translate": {
+  "about": "Úsáideann sé an t-aistriúchán atá ionsuite in iOS 26, mar sin tá sé príobháideach agus oibríonn sé ar eitleán nuair a bhíonn na teangacha íoslódáilte. Is féidir téacs i do theanga féin a athrú go haon cheann déag eile.",
+  "name": "Aistrigh",
+  "summary": "Aistríonn sé an téacs a chóipeáil tú, ar do ghléas, agus cóipeálann sé an toradh.",
+  "usage": [
+   "Cóipeáil roinnt téacs.",
+   "Rith an script seo.",
+   "Léigh an t-aistriúchán, nó greamaigh é in áit éigin."
+  ]
+ },
+ "voice-note": {
+  "about": "Is féidir leat an téacs a cheartú sula gcoimeádtar é. Is gnáth-théacs i notes.md na nótaí, agus cóipeáiltear an ceann deireanach ionas gur féidir leat é a ghreamú láithreach. D’fhéadfadh iOS an fhuaim a sheoladh chuig Apple chun í a aithint; ní choinníonn an script aon taifeadadh.",
+  "name": "Nóta Gutha",
+  "summary": "Abair é agus scríobhtar síos é, leis an am. Maith do smaointe agus tú ar siúl.",
+  "usage": [
+   "Rith é agus labhair.",
+   "Stop ar feadh dhá shoicind chun críochnú.",
+   "Ceartaigh an téacs más gá, ansin tapáil Coinnigh."
+  ]
+ },
+ "water": {
+  "about": "Roghnaigh sprioc idir 4 agus 12 ghloine. Oibríonn na cnaipí móide agus lúide ar an Scáileán Baile gan Cove a oscailt. Tá fáinne ann don Scáileán Glasála freisin.",
+  "name": "Uisce",
+  "summary": "Comhair na gloiní a ólann tú le tapáil ar an ngiuirléid. Tosaíonn sé arís gach lá."
+ },
+ "weather": {
+  "about": "Iarrtar do shuíomh uair amháin, slánaítear é go dtí timpeall ciliméadar amháin agus coinnítear ar an ngléas seo é. Ní théann sé ach chuig Apple, chun an aimsir agus ainm na háite a chuardach. Rith an script arís nuair a bhíonn tú i gcathair eile.",
+  "name": "Aimsir",
+  "summary": "An aimsir san áit ina bhfuil tú agus na sé lá atá romhainn, ó Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Tosaíonn sé le 16 smaoineamh; cuir na háiteanna is fearr leat leis nuair a ritheann tú é, nó cuir menu.txt in eagar. Oibríonn an dísle ar an Scáileán Baile gan Cove a oscailt, agus ní thugann sí an freagra céanna faoi dhó as a chéile riamh. Déanann sí cinntí ar rudaí eile chomh maith céanna.",
+  "name": "Cad a Íosfaidh Mé",
+  "summary": "Ní féidir leat cinneadh a dhéanamh? Tapáil an dísle agus déanann sí an cinneadh duit."
+ },
+ "white-noise": {
+  "about": "Sé fhuaim, gach ceann acu lena airde fuaime féin. Maolaíonn an t-uaineadóir go mall in ionad stopadh láithreach. Cruthaíonn an script na fuaimeanna agus tú ag éisteacht, mar sin ní íoslódáiltear aon rud agus ní dhéanann siad athrá ar bhealach soiléir riamh. Coinnigh an leathanach ar oscailt agus tú ag éisteacht.",
+  "name": "Torann Bán",
+  "summary": "Báisteach, tonnta, gaoth agus tine le bheith ag obair nó ag codladh leo. Measc iad agus socraigh uaineadóir.",
+  "usage": [
+   "Rith é agus tapáil fuaim. Tapáil níos mó chun iad a mheascadh.",
+   "Bog an sleamhnán le haghaidh cé chomh hard is atá gach ceann.",
+   "Roghnaigh uaineadóir ionas go maolóidh sé amach leis féin."
+  ]
+ },
+ "world-clock": {
+  "about": "Áisiúil sula nglaonn tú ar dhuine i bhfad i gcéin. 24 chathair le roghnú astu, agus is féidir leat tuilleadh a chur leis ag barr world-clock.mjs. Tugtar aire d’am an tsamhraidh.",
+  "name": "Clog an Domhain",
+  "summary": "An t-am i suas le ceithre chathair, agus an lá nó oíche atá ann."
+ },
+ "year-progress": {
+  "about": "Is iad na poncanna geala na laethanta atá caite, is é an ceann oráiste an lá inniu. Bogann sé ar aghaidh ag meán oíche leis féin. Tá fáinne ann don Scáileán Glasála freisin.",
+  "name": "Dul Chun Cinn na Bliana",
+  "summary": "Ponc do gach lá den bhliain, ionas go bhfeiceann tú cá mhéad di atá fágtha."
+ }
+}

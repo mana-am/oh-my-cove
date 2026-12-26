@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// world-clock.mjs puts two lines above this code: CITIES and CHINESE (the language).
+// world-clock.mjs puts two lines above this code: CITIES and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,7 +7,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const HOUR = 3600000;
 
 /** The clock on the wall in a city, as if it were UTC. */

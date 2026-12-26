@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// github-graph.mjs puts one line above this code: SETTINGS (the GitHub name and the language).
+// github-graph.mjs puts two lines above this code: SETTINGS (the GitHub name) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,7 +7,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => SETTINGS.chinese ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const COLORS = ['#EBEDF0|#FFFFFF14', '#9BE9A8|#0E4429', '#40C463|#006D32', '#30A14E|#26A641', '#216E39|#39D353'];
 
 async function load() {
@@ -49,11 +49,11 @@ async function renderWidget(family) {
   let data;
   try { data = await load(); } catch {}
   if (!data?.days?.length) {
-    const message = data?.missing ? say(`没有叫 ${SETTINGS.user} 的用户`, `There is no user ${SETTINGS.user}`) : say('现在读不到 GitHub，稍后会再试。', 'GitHub could not be read. It will try again.');
+    const message = data?.missing ? say('没有叫 {0} 的用户', 'There is no user {0}', SETTINGS.user) : say('现在读不到 GitHub，稍后会再试。', 'GitHub could not be read. It will try again.');
     return { node: family.startsWith('accessory') ? text(message, { size: 12 }) : stack('vstack', { alignment: 'leading', spacing: 4, ...fill }, [text(SETTINGS.user, { size: 13, weight: 'semibold' }), spacer, text(message, { size: 12, color: 'secondary' })]), containerBackground, refreshInterval: 30 };
   }
   const row = streak(data.days);
-  const rowText = row ? say(`连续 ${row} 天`, `${row}-day streak`) : say('今天开始吧', 'Start today');
+  const rowText = row ? say('连续 {0} 天', '{0}-day streak', row) : say('今天开始吧', 'Start today');
   const name = text(SETTINGS.user, { size: 13, weight: 'semibold', lineLimit: 1, minimumScaleFactor: 0.7 });
   const flame = stack('hstack', { spacing: 3 }, [symbol('flame.fill', 11, row ? '#F97316' : 'secondary'), text(rowText, { size: 11, weight: 'medium', color: 'secondary', lineLimit: 1 })]);
 
@@ -63,7 +63,7 @@ async function renderWidget(family) {
   else if (family === 'accessoryRectangular') node = stack('vstack', { alignment: 'leading', spacing: 2, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(rowText, { size: 13, weight: 'bold' }), stack('hstack', { spacing: 3 }, data.days.slice(-14).map((day) => ({ type: 'shape', kind: 'roundedRect', cornerRadius: 2, fill: '#FFFFFF', width: 8, height: 14, opacity: 0.2 + day.level * 0.2 })))]);
   else if (family === 'small') node = stack('vstack', { alignment: 'leading', spacing: 4, ...fill }, [name, flame, spacer, graph(data.days, 10, 14)]);
   else {
-    const total = data.total && text(say(`一年 ${data.total} 次`, `${data.total} in a year`), { size: 11, color: 'secondary', lineLimit: 1 });
+    const total = data.total && text(say('一年 {0} 次', '{0} in a year', data.total), { size: 11, color: 'secondary', lineLimit: 1 });
     const heading = stack('hstack', { spacing: 8 }, [name, flame, spacer, total]);
     node = family === 'medium'
       ? stack('vstack', { alignment: 'leading', spacing: 8, ...fill }, [heading, spacer, graph(data.days, 21, 15.9)])

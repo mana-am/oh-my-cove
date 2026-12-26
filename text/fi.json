@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Päättyneet tapahtumat katoavat; myöhässä olevat muistutukset näytetään ensin punaisella. Ympyrän napauttaminen merkitsee muistutuksen valmiiksi myös Muistutukset-apissa avaamatta Covea. Mikään tieto ei poistu laitteestasi.",
+  "name": "Tänään",
+  "summary": "Mitä tästä päivästä on jäljellä: tapahtumat ja erääntyvät muistutukset samassa listassa. Merkitse muistutus tehdyksi yhdellä napautuksella."
+ },
+ "birthdays": {
+  "about": "Käyttää yhteystietoihisi tallennettuja syntymäpäiviä; mitään ei lähetetä minnekään. Ilmoitukset kattavat seuraavat kymmenen syntymäpäivää, joten suorita skripti silloin tällöin uudelleen lisätäksesi myöhemmät.",
+  "name": "Syntymäpäivät",
+  "summary": "Kenellä on seuraavaksi syntymäpäivä yhteystiedoissasi – saat ilmoituksen päivänä."
+ },
+ "breathe": {
+  "about": "Kolme tunnettua rytmiä: hidas rauhoittumiseen, tasajako keskittymiseen ja 4-7-8 nukahtamiseen. Voit sulkea silmät: napautus kertoo, milloin vaihtaa. Lopeta, jos tunnet huimausta. Tämä on rentoutumiseen eikä ole lääketieteellinen neuvo.",
+  "name": "Hengitä",
+  "summary": "Seuraa ympyrää minuutin ajan ja rauhoitu. iPhone naputtaa tahdissa.",
+  "usage": [
+   "Suorita skripti ja valitse rytmi.",
+   "Napauta Aloita ja hengitä ympyrän tahdissa.",
+   "Voit sulkea silmäsi, jos haluat; napautukset ohjaavat sinua."
+  ]
+ },
+ "clean-link": {
+  "about": "Tunnistaa yleisten mainosten ja uutiskirjeiden sekä Amazonin, X:n, YouTuben, Bilibilin, Taobaon ja muiden koodit. Tuntemattomat osat säilytetään, jotta linkit toimivat edelleen. Toimii myös koko viestin kanssa. Lyhytlinkkejä (kuten b23.tv) ei avata, joten ne pysyvät ennallaan.",
+  "name": "Siisti linkki",
+  "summary": "Poistaa seurantakoodit kopioimastasi linkistä, jotta se on lyhyt ja yksityinen.",
+  "usage": [
+   "Kopioi linkki tai viesti, jossa on linkki.",
+   "Suorita tämä skripti.",
+   "Liitä. Siistitty linkki on korvannut alkuperäisen."
+  ]
+ },
+ "countdown": {
+  "about": "Lisää niin monta päivää kuin haluat. Lähin näkyy suurena; keskikokoinen ja suuri widgetti listaavat muut sen viereen. Syntymäpäivät ja vuosipäivät alkavat joka vuosi alusta, ja mennyt päivä laskee kuluneita päiviä.",
+  "name": "Lähtölaskenta",
+  "summary": "Montako päivää sinulle tärkeisiin päiviin: matkoihin, kokeisiin, syntymäpäiviin."
+ },
+ "daily-poem": {
+  "about": "Säkeitä Shakespearesta, Dickinsonista, Frostista, Keatsista ja muista; kiinankielisellä laitteella perinteistä kiinalaista runoutta pystysarakkeissa. Kaikki löytyy tiedostosta poems.js, johon voit lisätä omia.",
+  "name": "Päivän runo",
+  "summary": "Kaksi kuuluisaa säettä Koti-valikossasi, uudet joka päivä."
+ },
+ "daily-word": {
+  "about": "Yli kuusikymmentä arkikielen sanaa ja fraasia. Kaikki käydään läpi ennen kuin yksikään toistuu. Lisää omia tiedostoon words.js millekä tahansa oppimallesi kielelle.",
+  "changes": "Paljon lisää sanoja: 64 kiinan ja 235 englannin sanaa, joten mikään ei toistu kuukausiin.",
+  "name": "Päivän sana",
+  "summary": "Hyödyllinen kiinan sana joka päivä ääntämyksen, merkityksen ja esimerkkilauseen kera."
+ },
+ "day-off": {
+  "about": "Valitse työviikkosi: lauantai ja sunnuntai vapaana, vain sunnuntai tai joka toinen lauantai. Aamulla se näyttää tämän päivän, keskipäivästä alkaen huomisen. Pyhäpäivät ja korvaavat työpäivät tulevat Applen julkisesta Kiinan kalenterista.",
+  "name": "Vapaapäivä?",
+  "summary": "Näe yhdellä silmäyksellä, onko huomenna työpäivä, mukaan lukien Kiinan pyhäpäivät ja korvaavat työpäivät."
+ },
+ "exchange-rate": {
+  "about": "25 valuuttaa. Kurssit ovat Euroopan keskuspankin päivittäisiä viitekursseja, jotka julkaistaan jokaisena arkipäivänä, joten ne ovat suuntaa antavia eivätkä vastaa pankin veloittamaa kurssia.",
+  "name": "Valuuttakurssi",
+  "summary": "Valitsemasi kahden valuutan kurssi sekä viimeisten 30 päivän käyrä."
+ },
+ "expenses": {
+  "about": "Suorita skripti, kirjoita summa ja valitse tarkoitus: valmis. Napauta widgettiä lisätäksesi seuraavan. Kaikki on tavallisessa expenses.csv-taulukossa, jonka Numbers ja Excel avaavat, eikä se poistu laitteestasi.",
+  "name": "Menot",
+  "summary": "Kirjaa menosi sekunneissa. Tämä päivä ja kuukausi pysyvät näkyvissä Koti-valikossa."
+ },
+ "focus-timer": {
+  "about": "Valitse 25, 45, 60, 15 tai 5 minuuttia ja laske iPhone pois: iOS jatkaa laskentaa, vaikka Cove olisi suljettu. Suorita skripti uudelleen lopettaaksesi ajoissa. Lukitun näytön lähtölaskenta toimii iPhonessa; iPad saa ilmoituksen.",
+  "name": "Keskittymisajastin",
+  "summary": "Lähtölaskenta Lukitulla näytöllä ja Dynamic Islandissa, sekä ilmoitus sen päättyessä.",
+  "usage": [
+   "Suorita skripti ja valitse kesto.",
+   "Lukitse iPhone tai käytä toista appia. Aika pysyy näkyvissä.",
+   "Suorita skripti uudelleen lopettaaksesi ajoissa."
+  ]
+ },
+ "format-json": {
+  "about": "Siisti, avaimet järjestyksessä tai yhdellä rivillä. Varoittaa ennen kuin pitkät numerot, kuten jotkin tunnisteet, muuttuisivat. Mikään verkkosivusto ei näe tietojasi.",
+  "name": "Muotoile JSON",
+  "summary": "Tarkistaa kopioimasi JSONin, asettelee sen siististi ja näyttää mahdollisen virheen kohdan.",
+  "usage": [
+   "Kopioi hieman JSON-dataa.",
+   "Suorita tämä skripti ja valitse asettelu.",
+   "Liitä tulos."
+  ]
+ },
+ "game-2048": {
+  "about": "Koko näyttö ja tuntoaistin palaute. Pelisi säilyy sulkemisen jälkeen, ja voit perua yhden siirron. Se on yksi helppolukuinen tiedosto, joten se on hyvä lähtökohta oman pelin tekemiseen. Perustuu Gabriele Cirullin ideaan; tämä versio on kirjoitettu alusta alkaen.",
+  "name": "2048",
+  "summary": "Klassikko: liu'uta, laske yhteen ja pääse lukuun 2048. Pelisi odottaa sinua.",
+  "usage": [
+   "Suorita skripti ja liu'uta mihin tahansa suuntaan.",
+   "Samat numerot lasketaan yhteen niiden kohdatessa.",
+   "Käytä Kumoa-toimintoa, jos siirto menee pieleen."
+  ]
+ },
+ "github-graph": {
+  "about": "Toimii millä tahansa julkisella GitHub-profiililla, omallasi tai jonkun muun. Lukee saman graafin kuin profiilisivu, joten yksityiset panokset lasketaan vain, kun profiili näyttää ne.",
+  "name": "GitHub-graafi",
+  "summary": "Vihreät neliösi ja putkesi Koti-valikossa. Ei vaadi kirjautumista."
+ },
+ "habits": {
+  "about": "Napauta ympyrää rastittaaksesi ja napauta uudelleen peruaksesi; Cove ei avaudu. Keskikokoinen widgetti näyttää viimeiset seitsemän päivää ja kunkin tavan putken. Tietosi pysyvät habits.json-tiedostossa tässä laitteessa.",
+  "name": "Tavat",
+  "summary": "Rastita jopa neljä tapaa Koti-valikossa ja pidä putki käynnissä."
+ },
+ "hacker-news": {
+  "about": "Jutut on järjestetty pisteiden mukaan. Keskikokoisessa ja suuressa widgetissä jokainen rivi avaa oman juttunsa; pieni avaa suosituimman jutun.",
+  "name": "Hacker News",
+  "summary": "Etusivun jutut juuri nyt. Napauta yhtä lukeaksesi sen."
+ },
+ "lunar-calendar": {
+  "about": "Kaikki lasketaan laitteessasi, joten se ei tarvitse internetiä. Suuri widgetti näyttää koko kuukauden ja jokaisen päivän kuukalenteripäivän.",
+  "name": "Kuukalenteri",
+  "summary": "Tämä päivä kiinalaisessa kalenterissa, mukaan lukien aurinkokaudet ja perinteiset juhlat."
+ },
+ "make-sticker": {
+  "about": "Toimii parhaiten yhden selkeän kohteen kanssa. Viisi erilaista reunaa, ja tausta on aidosti läpinäkyvä. Irrotuksen tekee iPhonesi, joten kuva ei poistu laitteesta. Kaikki tarrat tallennetaan kansioon Cove SDK/Stickers.",
+  "name": "Valokuvatarra",
+  "summary": "Leikkaa lemmikkisi, ystäväsi tai lounaasi irti kuvasta ja lisää siihen tarran valkoinen reuna.",
+  "usage": [
+   "Suorita skripti ja valitse reunan väri.",
+   "Valitse kuva tai ota uusi.",
+   "Kopioi tarra ja liitä se keskusteluun."
+  ]
+ },
+ "moon-phase": {
+  "about": "Vaihe lasketaan laitteessasi päivämäärän perusteella, joten se ei tarvitse internetiä. Se on piirretty pohjoiselta pallonpuoliskolta katsottuna. Suuri widgetti näyttää myös seuraavat seitsemän yötä.",
+  "name": "Kuun vaihe",
+  "summary": "Tämän yön kuu piirrettynä sellaisena kuin se näkyy, sekä seuraavan täydenkuun päivämäärä."
+ },
+ "morning-brief": {
+  "about": "Kieltäydy mistä tahansa luvasta, niin kyseinen osa jätetään yksinkertaisesti pois. Se muistuttaa sateenvarjosta tai takista tarvittaessa. Pyydä Siriä tai Pikakomennot-automaatiota suorittamaan se herätyksen yhteydessä. Säätiedot Apple Säästä.",
+  "name": "Aamukatsaus",
+  "summary": "Lukee sinulle sään, päivän tapahtumat ja erääntyvät tehtävät samalla kun valmistaudut.",
+  "usage": [
+   "Suorita skripti ja salli ne asiat, joista haluat kuulla.",
+   "Kuuntele. Teksti näkyy myös päätteessä.",
+   "Kuullaksesi sen joka aamu lisää Pikakomennot-automaatio, joka suorittaa tämän skriptin."
+  ]
+ },
+ "network-status": {
+  "about": "Näyttää julkisen IP-osoitteesi, sen alueen, vasteajan sekä vastaavatko ChatGPT, Claude, Google, YouTube ja GitHub. Voit muuttaa listaa skriptin alussa. \"Saavutettavissa\" tarkoittaa, että palvelin vastasi, ei sitä, että tilisi voi käyttää sitä.",
+  "name": "Verkon tila",
+  "summary": "Julkinen IP-osoitteesi, sen alue, vasteaika sekä tieto, ovatko ChatGPT, YouTube, GitHub ja muut saavutettavissa. Napauta tarkistaaksesi uudelleen."
+ },
+ "off-work": {
+  "about": "Laskee maanantaista perjantaihin; muuta WORKDAYS-asetusta tiedoston widget.js alussa, jos työpäiväsi ovat toiset. Jos syötät kuukausipalkkasi, se jaetaan 21,75 työpäivällä. Tuntisi ja palkkasi pysyvät tiedostossa settings.json tässä laitteessa.",
+  "name": "Töistä kotiin",
+  "summary": "Lähtölaskenta työpäiväsi päättymiseen."
+ },
+ "password": {
+  "about": "Pitkiä merkeillä, pelkkiä kirjaimia ja numeroita, kuusi muistettavaa sanaa tai kuusi numeroa lukkoon. Toisiaan muistuttavat merkit on jätetty pois. Käyttää laitteen satunnaislukugeneraattoria, eikä salasanaa kirjoiteta tiedostoon tai päätteeseen.",
+  "name": "Salasana",
+  "summary": "Luo vahvan salasanan, kopioi sen ja unohtaa sen.",
+  "usage": [
+   "Suorita skripti ja valitse tyyppi.",
+   "Napauta Toinen, kunnes olet tyytyväinen, ja sitten Kopioi.",
+   "Liitä se ja tallenna Salasanat-appiin."
+  ]
+ },
+ "photo-text": {
+  "about": "Ottaa juuri kopioimasi kuvan, kuvan valokuvistasi tai uuden kuvan. Valitset kuvan itse, joten se ei pyydä pääsyä koko kirjastoosi. Sivun katkaisemat kiinan kielen rivit voidaan yhdistää ennen kopiointia.",
+  "name": "Tekstiä kuvasta",
+  "summary": "Lukee tekstin kuvasta tai kuvakaappauksesta ja kopioi sen. Kuva pysyy laitteessasi.",
+  "usage": [
+   "Suorita tämä skripti ja valitse kuva.",
+   "Tarkista löydetty teksti.",
+   "Napauta Kopioi tai Jaa."
+  ]
+ },
+ "qr-code": {
+  "about": "Koodin luo laitteessasi qr.js, jota voit lukea; mikään verkkosivusto ei ole mukana, joten Wi-Fi-salasanasi pysyy sinulla. Se mahtuu noin 660 merkkiä. Kuva on mustaa valkoisella ja riittävän terävä tulostettavaksi.",
+  "name": "QR-koodi",
+  "summary": "Muuttaa linkin, tekstin tai Wi-Fi-verkkosi QR-koodiksi tallennettavaksi tai jaettavaksi.",
+  "usage": [
+   "Suorita skripti ja valitse linkki, teksti tai Wi-Fi.",
+   "Tarkista koodi näytöltä.",
+   "Tallenna se Kuviin tai jaa se."
+  ]
+ },
+ "repo-stars": {
+  "about": "Mikä tahansa julkinen arkisto ilman kirjautumista. Napauta widgettiä avataksesi arkiston. Avoimien issueiden määrä sisältää pull requestit, kuten GitHub ne laskee.",
+  "name": "Arkiston tähdet",
+  "summary": "GitHub-arkiston tähdet, haarautumat ja avoimet issuet Koti-valikossasi."
+ },
+ "scan-pdf": {
+  "about": "Käyttää iOS:n sisäänrakennettua skanneria: se etsii reunat ja suoristaa sivun itsestään. Ei vesileimaa, ei maksullista sivurajaa, eikä mikään poistu laitteestasi. Tiedostot tallennetaan kansioon oh-my-cove/scan-pdf/scans.",
+  "name": "Skannaa PDF:ksi",
+  "summary": "Skannaa sopimukset, kuitit ja muistiinpanot kameralla yhdeksi PDF-tiedostoksi.",
+  "usage": [
+   "Suorita skripti ja pidä kameraa sivun yläpuolella.",
+   "Skannaa niin monta sivua kuin haluat ja napauta sitten Tallenna.",
+   "Nimeä tiedosto ja jaa se."
+  ]
+ },
+ "site-monitor": {
+  "about": "Yrittää kahdesti ennen kuin ilmoittaa sivuston olevan alhaalla, eikä syytä sivustojasi, jos oma puhelimesi on offline-tilassa (se tarkistaa asian osoitteesta apple.com). iOS päättää tarkistuksen ajankohdan, joten se voi viivästyä: käytä tätä oikean valvontapalvelun rinnalla. Osoitteen apple.com lisäksi se ottaa yhteyttä vain antamiisi osoitteisiin.",
+  "name": "Sivustovalvonta",
+  "summary": "Seuraa jopa viittä verkkosivustoa ja lähettää ilmoituksen, jos jokin niistä ei vastaa."
+ },
+ "steps": {
+  "about": "Lukee Terveys-apista vain askelmääräsi, ja tiedot pysyvät laitteellasi. Valitse tavoitteeksi 5 000–15 000 askelta. Kun iPhone on lukittu, iOS pitää Terveys-apin suljettuna, joten luku päivittyy vasta, kun avaat lukituksen.",
+  "name": "Askeleet",
+  "summary": "Tämän päivän askeleet, kuinka kaukana olet tavoitteesta ja viimeiset seitsemän päivää."
+ },
+ "summarize": {
+  "about": "Yksi lause, kolme pääkohtaa, yksinkertainen selitys tai vastaus viestiin. Käyttää Applen laitteella toimivaa mallia: ilmainen, yksityinen ja toimii ilman verkkoyhteyttä. Malli on pieni, joten tarkista tärkeät faktat. Vaatii iOS 26:n iPhonessa tai iPadissa, jossa Apple Intelligence on päällä.",
+  "name": "Tiivistelmä",
+  "summary": "Tiivistää kopioimasi pitkän tekstin iPhonesi yksityisen tekoälyn avulla.",
+  "usage": [
+   "Kopioi artikkeli tai pitkä viesti.",
+   "Suorita tämä ja valitse, mitä haluat.",
+   "Lue tulos ja kopioi se."
+  ]
+ },
+ "sun-times": {
+  "about": "Kultainen hetki on se aika illasta, kun aurinko on matalalla ja valo on lämmintä; widgetti näyttää, milloin se alkaa. Kaikki lasketaan laitteellasi. Suorita skripti uudelleen matkustettuasi.",
+  "name": "Auringonnousu ja -lasku",
+  "summary": "Milloin aurinko nousee ja laskee sijainnissasi ja milloin valo on kultaisimmillaan valokuvia varten."
+ },
+ "translate": {
+  "about": "Käyttää iOS 26:n sisäänrakennettua kääntäjää, joten se on yksityinen ja toimii myös lentokoneessa, kun kielet on ladattu. Omalla kielelläsi oleva teksti voidaan kääntää yhdentoista muun kielen välillä.",
+  "name": "Käännä",
+  "summary": "Kääntää kopioimasi tekstin laitteellasi ja kopioi tuloksen.",
+  "usage": [
+   "Kopioi tekstiä.",
+   "Suorita tämä skripti.",
+   "Lue käännös tai sijoita se jonnekin."
+  ]
+ },
+ "voice-note": {
+  "about": "Voit korjata tekstiä ennen sen tallentamista. Muistiinpanot ovat pelkkää tekstiä tiedostossa notes.md, ja uusin kopioidaan leikepöydälle, jotta voit sijoittaa sen heti. iOS saattaa lähettää äänen Applelle tunnistettavaksi; skripti ei tallenna äänitettä.",
+  "name": "Äänimuistiinpano",
+  "summary": "Puhu ääneen, niin se kirjoitetaan ylös kellonajan kanssa. Kätevä ideoille liikkeellä ollessa.",
+  "usage": [
+   "Suorita se ja puhu.",
+   "Pidä kahden sekunnin tauko lopettaaksesi.",
+   "Korjaa tekstiä tarvittaessa ja napauta sitten Säilytä."
+  ]
+ },
+ "water": {
+  "about": "Valitse tavoitteeksi 4–12 lasillista. Plus- ja miinuspainikkeet toimivat Koti-valikossa avaamatta Covea. Lukitusnäytölle on myös oma rengas.",
+  "name": "Vesi",
+  "summary": "Laske juomasi lasilliset napauttamalla widgettiä. Alkaa alusta joka päivä."
+ },
+ "weather": {
+  "about": "Sijaintiasi kysytään kerran, pyöristetään noin kilometrin tarkkuudelle ja säilytetään tällä laitteella. Se lähetetään vain Applelle sään ja paikannimen hakemiseksi. Suorita skripti uudelleen, kun olet toisessa kaupungissa.",
+  "name": "Sää",
+  "summary": "Sijaintisi tämänhetkinen sää ja seuraavat kuusi päivää Applen Säästä."
+ },
+ "what-to-eat": {
+  "about": "Aloittaa 16 idealla; lisää suosikkipaikkasi skriptiä suorittaessasi tai muokkaa tiedostoa menu.txt. Noppa toimii Koti-valikossa avaamatta Covea, eikä anna samaa vastausta kahdesti peräkkäin. Se päättää yhtä hyvin myös muista asioista.",
+  "name": "Mitä syötäisiin",
+  "summary": "Etkö osaa päättää? Napauta noppaa, niin se päättää puolestasi."
+ },
+ "white-noise": {
+  "about": "Kuusi ääntä, jokaisella oma äänenvoimakkuus. Ajastin häivyttää äänen hitaasti pois äkillisen pysähdyksen sijaan. Skripti luo äänet kuunnellessasi, joten mitään ei ladata eivätkä ne toistu häiritsevästi. Pidä sivu auki kuunnellessasi.",
+  "name": "Valkoinen kohina",
+  "summary": "Sadetta, aaltoja, tuulta ja nuotio työskentelyyn tai uneen. Sekoita niitä ja aseta ajastin.",
+  "usage": [
+   "Suorita se ja napauta ääntä. Napauta useampaa sekoittaaksesi niitä.",
+   "Säädä kunkin äänen voimakkuutta liukusäätimellä.",
+   "Valitse ajastin, niin ääni häipyy pois itsestään."
+  ]
+ },
+ "world-clock": {
+  "about": "Kätevä ennen kuin soitat jollekin kaukana olevalle. Valittavana on 24 kaupunkia, ja voit lisätä niitä tiedoston world-clock.mjs alkuun. Kesäaika huomioidaan automaattisesti.",
+  "name": "Maailmankello",
+  "summary": "Kellonaika jopa neljässä kaupungissa ja tieto siitä, onko siellä päivä vai yö."
+ },
+ "year-progress": {
+  "about": "Kirkkaat pisteet ovat menneitä päiviä ja oranssi on tämä päivä. Se siirtyy eteenpäin itsestään keskiyöllä. Lukitusnäytölle on myös oma rengas.",
+  "name": "Vuoden edistyminen",
+  "summary": "Piste jokaiselle vuoden päivälle, jotta näet, kuinka paljon vuotta on jäljellä."
+ }
+}

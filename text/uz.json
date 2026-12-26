@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Tugagan tadbirlar yo‘qoladi; kechikkan eslatmalar tepada qizil rangda chiqadi. Doirani bossangiz, eslatma Cove’ni ochmasdan Eslatmalar ilovasida ham yakunlanadi. Hech narsa qurilmangizdan tashqariga chiqmaydi.",
+  "name": "Bugun",
+  "summary": "Bugundan qolgan ishlar: tadbirlar va muddati kelgan eslatmalar bitta ro‘yxatda. Bir bosishda eslatmani yakunlang."
+ },
+ "birthdays": {
+  "about": "Kontaktlaringizda saqlangan tug‘ilgan kunlardan foydalanadi; hech narsa hech qayerga yuborilmaydi. Xabarlar keyingi o‘nta tug‘ilgan kunni qamrab oladi, shuning uchun keyinrog‘ini qo‘shish uchun skriptni vaqti-vaqti bilan qayta ishga tushiring.",
+  "name": "Tug‘ilgan kunlar",
+  "summary": "Kontaktlaringizdan keyingi tug‘ilgan kun kimniki ekanini ko‘rsatadi va o‘sha kuni xabar beradi."
+ },
+ "breathe": {
+  "about": "Uchta mashhur ritm: tinchlanish uchun sekin, diqqatni jamlash uchun teng va uxlab qolish uchun 4-7-8. Ko‘zlaringizni yumishingiz mumkin: tebranish qachon almashishni bildiradi. Boshingiz aylansa, to‘xtang. Bu dam olish uchun va tibbiy maslahat emas.",
+  "name": "Nafas olish",
+  "summary": "Bir daqiqa doiraga qarab nafas oling va tinchlaning. iPhone yengil tebranib yo‘l ko‘rsatadi.",
+  "usage": [
+   "Uni ishga tushiring va ritmni tanlang.",
+   "Boshlash tugmasini bosing va doira bilan birga nafas oling.",
+   "Xohlasangiz ko‘zingizni yuming; tebranishlar sizni boshqaradi."
+  ]
+ },
+ "clean-link": {
+  "about": "Oddiy reklamalar va axborotnomalar, shuningdek Amazon, X, YouTube, Bilibili, Taobao va boshqalarning kodlarini biladi. Tanimagan qismlarini qoldiradi, shuning uchun havolalar ishlashda davom etadi. Butun xabar bilan ham ishlaydi. Qisqa havolalar (masalan, b23.tv) ochilmaydi va o‘zgarishsiz qoladi.",
+  "name": "Havolani tozalash",
+  "summary": "Nusxalangan havoladan kuzatuv kodlarini olib tashlaydi — u qisqa va maxfiy bo‘ladi.",
+  "usage": [
+   "Havolani yoki ichida havola bor xabarni nusxalang.",
+   "Bu skriptni ishga tushiring.",
+   "Joylash tugmasini bosing. Tozalangan havola uning o‘rnini egallaydi."
+  ]
+ },
+ "countdown": {
+  "about": "Xohlagancha kun qo‘shing. Eng yaqini katta qilib ko‘rsatiladi; o‘rta va katta vidjetlarda qolganlari yonida turadi. Tug‘ilgan kunlar va yubileylar har yili qaytadan boshlanadi, o‘tib ketgan kun esa necha kun o‘tganini sanaydi.",
+  "name": "Sanoq",
+  "summary": "Muhim kunlargacha necha kun qolgani: sayohatlar, imtihonlar, tug‘ilgan kunlar."
+ },
+ "daily-poem": {
+  "about": "Shakespeare, Dickinson, Frost, Keats va boshqalarning satrlari; xitoy tilidagi qurilmalarda esa vertikal ustunlarda yozilgan mumtoz xitoy she’rlari. Barchasi poems.js faylida — o‘zingiznikini ham qo‘shishingiz mumkin.",
+  "name": "Kunlik she’r",
+  "summary": "Bosh ekraningizda har kuni yangilanadigan ikkita mashhur satr."
+ },
+ "daily-word": {
+  "about": "Odamlar rostdan ham ishlatadigan oltmishdan ortiq so‘z va iboralar. Hammasi aylanib chiqmaguncha birortasi takrorlanmaydi. O‘zingiz o‘rganayotgan istalgan til uchun words.js fayliga qo‘shishingiz mumkin.",
+  "changes": "Ancha ko‘p so‘zlar: 64 ta xitoycha va 235 ta inglizcha so‘z — oylar davomida takrorlanmaydi.",
+  "name": "Kunlik so‘z",
+  "summary": "Har kuni bitta foydali xitoycha so‘z: talaffuzi, ma’nosi va misol gapi bilan."
+ },
+ "day-off": {
+  "about": "Hafta tartibingizni tanlang: shanba va yakshanba dam olish, faqat yakshanba yoki har ikki shanbadan biri. Ertalab bugunni, tushdan keyin ertani ko‘rsatadi. Bayramlar va ko‘chirilgan ish kunlari Apple’ning Xitoy uchun ochiq taqvimidan olinadi.",
+  "name": "Dam olish kunimi?",
+  "summary": "Ertaga ish kunimi yoki yo‘qligini bir qarashda ko‘ring — Xitoy bayramlari va ish kunlari ko‘chirilishi hisobga olingan."
+ },
+ "exchange-rate": {
+  "about": "25 ta valyuta. Kurslar Yevropa Markaziy bankining har ish kuni e’lon qilinadigan kunlik ma’lumot kurslari bo‘lib, faqat mo‘ljal uchun — bank olayotgan haqiqiy narx emas.",
+  "name": "Valyuta kursi",
+  "summary": "Siz tanlagan ikki valyuta o‘rtasidagi kurs va oxirgi 30 kunlik chiziqli grafik."
+ },
+ "expenses": {
+  "about": "Ishga tushiring, summani yozing, nimaga sarflaganingizni tanlang: tayyor. Keyingisini qo‘shish uchun vidjetni bosing. Barchasi Numbers va Excel ochadigan oddiy expenses.csv jadvalida saqlanadi va qurilmangizdan tashqariga chiqmaydi.",
+  "name": "Xarajatlar",
+  "summary": "Xarajatlaringizni bir necha soniyada yozib qo‘ying. Bugungi va shu oylik summa Bosh ekranda ko‘rinib turadi."
+ },
+ "focus-timer": {
+  "about": "25, 45, 60, 15 yoki 5 daqiqani tanlang va iPhone’ni qo‘ying: Cove yopiq bo‘lsa ham iOS sanashda davom etadi. Muddatidan oldin to‘xtatish uchun qayta ishga tushiring. Qulflangan ekrandagi sanoq iPhone uchun; iPad’ga xabar keladi.",
+  "name": "Diqqat taymeri",
+  "summary": "Qulflangan ekran va Dynamic Island’da teskari sanoq, oxirida xabar bilan.",
+  "usage": [
+   "Ishga tushiring va davomiylikni tanlang.",
+   "iPhone’ni qulflang yoki boshqa ilovadan foydalaning. Vaqt ko‘rinib turadi.",
+   "Muddatidan oldin to‘xtatish uchun qayta ishga tushiring."
+  ]
+ },
+ "format-json": {
+  "about": "Tartibli, nomlar bo‘yicha saralangan yoki bitta qatorda. Ba’zi ID kabi uzun raqamlar o‘zgarib ketishidan oldin ogohlantiradi. Ma’lumotlaringizni hech qanday sayt ko‘rmaydi.",
+  "name": "JSON formatlash",
+  "summary": "Nusxalangan JSON’ni tekshiradi, chiroyli tartiblaydi va xato qayerdaligini ko‘rsatadi.",
+  "usage": [
+   "Biror JSON nusxalang.",
+   "Bu skriptni ishga tushiring va ko‘rinishni tanlang.",
+   "Natijani joylashtiring."
+  ]
+ },
+ "game-2048": {
+  "about": "To‘liq ekranda, sezilarli tebranish bilan. Yopsangiz ham o‘yiningiz saqlanadi va bitta yurishni bekor qilishingiz mumkin. Bu o‘qishga qulay bitta fayl, shuning uchun o‘z o‘yiningizni yaratishni boshlash uchun yaxshi namuna. Gabriele Cirulli g‘oyasi asosida; bu versiya noldan yozilgan.",
+  "name": "2048",
+  "summary": "Klassika: suring, qo‘shing, 2048 ga yeting. O‘yiningiz sizni kutib turadi.",
+  "usage": [
+   "Ishga tushiring va istalgan tomonga suring.",
+   "Bir xil raqamlar to‘qnashganda qo‘shiladi.",
+   "Yurish xato chiqsa, Bekor qilish tugmasidan foydalaning."
+  ]
+ },
+ "github-graph": {
+  "about": "Istalgan ochiq GitHub profilida ishlaydi — o‘zingizniki yoki birovniki. Profil sahifasidagi grafikni o‘qiydi, shuning uchun maxfiy hissalar faqat profilda ko‘rinsagina hisoblanadi.",
+  "name": "GitHub grafigi",
+  "summary": "Yashil kataklaringiz va ketma-ket kunlaringiz Bosh ekranda. Tizimga kirish shart emas."
+ },
+ "habits": {
+  "about": "Belgilash uchun doirani bosing, bekor qilish uchun yana bosing; Cove ochilmaydi. O‘rta vidjet oxirgi yetti kun va har bir odatning ketma-ket kunlarini ko‘rsatadi. Yozuvlaringiz shu qurilmada habits.json faylida saqlanadi.",
+  "name": "Odatlar",
+  "summary": "Bosh ekranda to‘rttagacha odatni belgilang va ketma-ketlikni saqlang."
+ },
+ "hacker-news": {
+  "about": "Maqolalar ballar bo‘yicha tartiblanadi. O‘rta va katta vidjetlarda har bir qator o‘z maqolasini ochadi; kichigi esa eng yuqori maqolani ochadi.",
+  "name": "Hacker News",
+  "summary": "Bosh sahifadagi eng dolzarb maqolalar. O‘qish uchun birini bosing."
+ },
+ "lunar-calendar": {
+  "about": "Hammasi qurilmangizda hisoblanadi, shuning uchun internet kerak emas. Katta vidjet butun oyni har bir kunning oy taqvimi sanasi bilan ko‘rsatadi.",
+  "name": "Oy taqvimi",
+  "summary": "Xitoy taqvimi bo‘yicha bugungi sana, quyosh davrlari va an’anaviy bayramlar."
+ },
+ "make-sticker": {
+  "about": "Bitta aniq obyekt bilan eng yaxshi ishlaydi. Besh xil hoshiya turi bor, orqa fon esa haqiqatan shaffof. Kesishni iPhone’ning o‘zi bajaradi, surat hech qayerga chiqmaydi. Barcha stikerlar Cove SDK/Stickers papkasida saqlanadi.",
+  "name": "Surat stikeri",
+  "summary": "Uy hayvoningiz, do‘stingiz yoki tushligingizni kesib olib, oq hoshiyali stiker qiladi.",
+  "usage": [
+   "Ishga tushiring va hoshiya rangini tanlang.",
+   "Surat tanlang yoki yangisini oling.",
+   "Stikerni nusxalang va chatga joylashtiring."
+  ]
+ },
+ "moon-phase": {
+  "about": "Faza qurilmangizda sana bo‘yicha hisoblanadi, internet kerak emas. Shimoliy yarimshardan ko‘ringandek chizilgan. Katta vidjet keyingi yetti kechani ham ko‘rsatadi.",
+  "name": "Oy fazasi",
+  "summary": "Bugun tungi oyning ko‘rinishi va keyingi to‘lin oy sanasi."
+ },
+ "morning-brief": {
+  "about": "Istalgan ruxsatni bermasangiz, o‘sha qism shunchaki tashlab ketiladi. Kerak bo‘lsa soyabon yoki kurtkani eslatadi. Budilnikda ishlashi uchun Siri yoki Tezkor buyruqlar avtomatlashtirishini sozlang. Ob-havo Apple Weather’dan olinadi.",
+  "name": "Tonggi xabar",
+  "summary": "Tayyorlanayotganingizda sizga ob-havo, bugungi tadbirlar va muhim ishlarni o‘qib beradi.",
+  "usage": [
+   "Ishga tushiring va nimani eshitishni xohlasangiz ruxsat bering.",
+   "Tinglang. Matn terminalda ham ko‘rinadi.",
+   "Har kuni ertalab eshitish uchun ushbu skriptni ishga tushiradigan Tezkor buyruqlar avtomatlashtirishini qo‘shing."
+  ]
+ },
+ "network-status": {
+  "about": "Ochiq IP manzil, hudud, javob vaqti hamda ChatGPT, Claude, Google, YouTube va GitHub javob berishini ko‘rsatadi. Ro‘yxatni skriptning boshida o‘zgartirishingiz mumkin. “Mavjud” degani server javob berganini bildiradi, hisobingizdan foydalanish mumkinligini emas.",
+  "name": "Tarmoq holati",
+  "summary": "Ochiq IP manzilingiz, hududi, javob vaqti hamda ChatGPT, YouTube, GitHub va boshqalar ochiladimi-yo‘qmi. Qayta tekshirish uchun bosing."
+ },
+ "off-work": {
+  "about": "Dushanbadan jumagacha hisoblaydi; boshqacha bo‘lsa widget.js boshidagi WORKDAYS’ni o‘zgartiring. Oylik maoshingizni kiritsangiz, u 21,75 ish kuniga bo‘linadi. Soatlaringiz va maoshingiz shu qurilmada settings.json faylida qoladi.",
+  "name": "Ishdan chiqish",
+  "summary": "Ish kuningiz tugashigacha teskari sanoq."
+ },
+ "password": {
+  "about": "Belgilar bilan uzunlari, oddiy harf va raqamlar, eslab qolish oson oltita so‘z yoki qulf uchun oltita raqam. Bir-biriga o‘xshash belgilar olib tashlangan. Maxfiy ma’lumotlar uchun qurilmaning tasodifiylik manbasidan foydalanadi va parol faylga ham, terminalga ham yozilmaydi.",
+  "name": "Parol",
+  "summary": "Kuchli parol yaratadi, nusxalaydi va darhol unutadi.",
+  "usage": [
+   "Ishga tushiring va turini tanlang.",
+   "Yoqqanigacha Boshqasi tugmasini bosing, keyin Nusxalashni bosing.",
+   "Joylashtiring va Parollar ilovasida saqlang."
+  ]
+ },
+ "photo-text": {
+  "about": "Hozirgina nusxalangan rasm, suratlaringizdan biri yoki yangi suratni oladi. Suratni o‘zingiz tanlaysiz, shuning uchun butun galereyaga ruxsat so‘ramaydi. Sahifada uzilib qolgan xitoycha qatorlarni nusxalashdan oldin birlashtirish mumkin.",
+  "name": "Suratdan matn",
+  "summary": "Surat yoki skrinshotdagi matnni o‘qib nusxalaydi. Rasm qurilmangizda qoladi.",
+  "usage": [
+   "Skriptni ishga tushiring va rasm tanlang.",
+   "Topilgan matnni tekshiring.",
+   "Nusxalash yoki Ulashish tugmasini bosing."
+  ]
+ },
+ "qr-code": {
+  "about": "Kod qurilmangizda o‘qish mumkin bo‘lgan qr.js orqali yaratiladi; hech qanday sayt qatnashmaydi, shuning uchun Wi-Fi parolingiz o‘zingizda qoladi. Taxminan 660 tagacha belgi sig‘adi. Rasm oq fonda qora va chop etish uchun yetarlicha tiniq.",
+  "name": "QR kod",
+  "summary": "Havola, matn yoki Wi-Fi tarmog‘ingizni saqlash yoki ulashish uchun QR kodga aylantiradi.",
+  "usage": [
+   "Ishga tushiring va havola, matn yoki Wi-Fi’ni tanlang.",
+   "Ekrandagi kodni tekshiring.",
+   "Suratlarga saqlang yoki ulashing."
+  ]
+ },
+ "repo-stars": {
+  "about": "Tizimga kirmasdan istalgan ochiq ombor. Ombor sahifasini ochish uchun vidjetni bosing. Ochiq muammolar soniga GitHub hisoblaganidek pull request’lar ham kiradi.",
+  "name": "Repo yulduzlari",
+  "summary": "Bosh ekraningizda GitHub omborining yulduzlari, fordlari va ochiq muammolari."
+ },
+ "scan-pdf": {
+  "about": "iOS ichidagi o‘rnatilgan skanerdan foydalanadi: chekkalarni o‘zi topib, sahifani tekislaydi. Suv belgisi yo‘q, pullik sahifa cheklovi yo‘q, hech narsa qurilmangizdan chiqmaydi. Fayllar oh-my-cove/scan-pdf/scans papkasida saqlanadi.",
+  "name": "PDF’ga skanerlash",
+  "summary": "Shartnoma, chek va eslatmalarni kamera bilan bitta PDF faylga skanerlang.",
+  "usage": [
+   "Ishga tushiring va kamerani sahifa ustida tuting.",
+   "Xohlaganingizcha sahifa skanerlang, so‘ng Saqlash tugmasini bosing.",
+   "Faylga nom bering va uni ulashing."
+  ]
+ },
+ "site-monitor": {
+  "about": "Sayt ishlamayapti deyishdan oldin ikki marta tekshiradi va telefoningiz internetsiz qolganda saytlaringizni ayblamaydi (buni bilish uchun apple.com saytiga murojaat qiladi). Tekshiruv qachon ishga tushishini iOS belgilaydi, shuning uchun u kechikishi mumkin: buni asosiy monitoring xizmati bilan birga ishlating. apple.com saytidan tashqari, u faqat siz kiritgan manzillarga ulanadi.",
+  "name": "Saytlar monitoringi",
+  "summary": "Beshtagacha veb-saytni kuzatib boradi va ulardan biri ishlamay qolsa xabar yuboradi."
+ },
+ "steps": {
+  "about": "Faqat Health ilovasidagi qadamlaringizni o‘qiydi va ular qurilmangizda qoladi. 5 000 dan 15 000 gacha maqsad tanlang. iPhone qulflangan paytda iOS Health ilovasini yopiq holda saqlaydi, shuning uchun raqam telefonni qulfdan chiqarganingizdan keyin yangilanadi.",
+  "name": "Qadamlar",
+  "summary": "Bugungi qadamlar, maqsadingizgacha qancha qolgani va oxirgi yetti kun natijasi."
+ },
+ "summarize": {
+  "about": "Bitta gap, uchta asosiy fikr, oddiy tushuntirish yoki xabarga javob. Qurilmangizdagi Apple modelidan foydalanadi: bepul, maxfiy va internetsiz ishlaydi. Model kichik, shuning uchun muhim ma’lumotlarni tekshirib oling. Apple Intelligence yoqilgan va iOS 26 o‘rnatilgan iPhone yoki iPad kerak.",
+  "name": "Xulosa",
+  "summary": "Nusxalangan uzun matnni iPhone’dagi maxfiy AI yordamida qisqartirib beradi.",
+  "usage": [
+   "Maqola yoki uzun xabarni nusxalang.",
+   "Skriptni ishga tushiring va kerakli natijani tanlang.",
+   "Natijani o‘qing va nusxalang."
+  ]
+ },
+ "sun-times": {
+  "about": "Oltin soat — kechqurun quyosh pastlab, yorug‘lik iliqlashadigan payt; vidjet uning qachon boshlanishini ko‘rsatadi. Hamma hisob-kitob qurilmangizda bajariladi. Safarga chiqqaningizdan keyin skriptni yana ishga tushiring.",
+  "name": "Quyosh chiqishi va botishi",
+  "summary": "Siz turgan joyda quyosh qachon chiqishi, botishi va suratga olish uchun oltin soat qachon boshlanishi."
+ },
+ "translate": {
+  "about": "iOS 26’ga o‘rnatilgan tarjimondan foydalanadi, shuning uchun u maxfiy va tillar yuklab olingach, samolyotda ham ishlaydi. O‘z tilingizdagi matnni yana o‘n bitta tilga o‘girish mumkin.",
+  "name": "Tarjimon",
+  "summary": "Nusxalangan matnni qurilmangizda tarjima qiladi va natijani nusxalaydi.",
+  "usage": [
+   "Biror matnni nusxalang.",
+   "Ushbu skriptni ishga tushiring.",
+   "Tarjimani o‘qing yoki biror joyga qo‘ying."
+  ]
+ },
+ "voice-note": {
+  "about": "Matnni saqlashdan oldin tuzatishingiz mumkin. Qaydlar oddiy matn sifatida notes.md faylida saqlanadi, oxirgisi esa darhol qo‘yish uchun nusxalab olinadi. Ovozni tanib olish uchun iOS uni Apple’ga yuborishi mumkin; skript yozuvni saqlamaydi.",
+  "name": "Ovozli qayd",
+  "summary": "Gapiring va u vaqti bilan birga yozib qo‘yiladi. Yo‘l-yo‘lakay fikrlarni saqlash uchun qulay.",
+  "usage": [
+   "Ishga tushiring va gapiring.",
+   "Yakunlash uchun ikki soniya jim turing.",
+   "Kerak bo‘lsa matnni tuzating, so‘ng Saqlash tugmasini bosing."
+  ]
+ },
+ "water": {
+  "about": "4 dan 12 stakanga qadar maqsad tanlang. Plus va minus tugmalari Cove’ni ochmasdan Home Screen’da ishlaydi. Lock Screen uchun halqa ko‘rinishi ham bor.",
+  "name": "Suv",
+  "summary": "Vidjetga bosib ichgan stakanlaringizni sanang. Har kuni qaytadan boshlanadi."
+ },
+ "weather": {
+  "about": "Joylashuvingiz bir marta so‘raladi, taxminan bir kilometrgacha yaxlitlanadi va shu qurilmada saqlanadi. Ob-havo va joy nomini bilish uchun u faqat Apple’ga yuboriladi. Boshqa shaharga borganingizda skriptni qayta ishga tushiring.",
+  "name": "Ob-havo",
+  "summary": "Apple Weather ma’lumotlari asosida turgan joyingizdagi va keyingi olti kunlik ob-havo."
+ },
+ "what-to-eat": {
+  "about": "16 ta g‘oyadan boshlanadi; skriptni ishga tushirganda sevimli joylaringizni qo‘shing yoki menu.txt faylini tahrirlang. Zar Cove’ni ochmasdan Home Screen’da ishlaydi va ketma-ket ikki marta bir xil javob bermaydi. Boshqa narsalarni tanlashda ham xuddi shunday yordam beradi.",
+  "name": "Nima yesam?",
+  "summary": "Tanlay olmayapsizmi? Zarni bosing, u siz uchun tanlab beradi."
+ },
+ "white-noise": {
+  "about": "Oltita ovoz, har birining alohida balandligi bor. Taymer tugagach, ovoz birdan to‘xtamasdan sekin pasayadi. Ovozlar tinglayotgan paytingizda skript tomonidan yaratiladi, shuning uchun hech narsa yuklab olinmaydi va ular sezilarli tarzda takrorlanmaydi. Tinglayotganda sahifani ochiq qoldiring.",
+  "name": "Oq shovqin",
+  "summary": "Ishlash yoki uxlash uchun yomg‘ir, to‘lqin, shamol va olov ovozlari. Ularni aralashtiring va taymer o‘rnating.",
+  "usage": [
+   "Ishga tushiring va biror ovozni tanlang. Aralashtirish uchun yana bir nechtasini bosing.",
+   "Har birining balandligini sozlash uchun slayderni suring.",
+   "Ovoz o‘zi sekin pasayib o‘chishi uchun taymer tanlang."
+  ]
+ },
+ "world-clock": {
+  "about": "Uzoqdagi odamga qo‘ng‘iroq qilishdan oldin qarab olish uchun qulay. 24 ta shahar ichidan tanlash mumkin, yana qo‘shish uchun world-clock.mjs faylining boshini tahrirlang. Yozgi vaqt avtomatik hisobga olinadi.",
+  "name": "Jahon soati",
+  "summary": "To‘rttagacha shahardagi vaqt va u yerda hozir kun yoki tun ekanligi."
+ },
+ "year-progress": {
+  "about": "Yorqin nuqtalar o‘tgan kunlarni, to‘q sariq nuqta esa bugunni bildiradi. Yarim tunda o‘zi oldinga siljiydi. Lock Screen uchun halqa ko‘rinishi ham bor.",
+  "name": "Yil jarayoni",
+  "summary": "Yilning har bir kuni uchun bitta nuqta — yildan qancha qolgani yaqqol ko‘rinadi."
+ }
+}

@@ -15,7 +15,7 @@ Whose birthday is next, from your contacts, with a message on the day.
 
 <img src="scripts/birthdays/preview.png" alt="Birthdays" width="420">
 
-[Source · 源码](scripts/birthdays) · 1.0.0 · mana-am
+[Source · 源码](scripts/birthdays) · 1.0.1 · mana-am
 
 ### Breathe | 呼吸练习
 
@@ -25,7 +25,7 @@ Follow the circle for a minute and calm down. The iPhone taps along.
 
 <img src="scripts/breathe/preview.png" alt="Breathe" width="420">
 
-[Source · 源码](scripts/breathe) · 1.0.0 · mana-am
+[Source · 源码](scripts/breathe) · 1.0.1 · mana-am
 
 ### Countdown | 倒数日
 
@@ -35,7 +35,7 @@ How many days until the dates that matter to you: trips, exams, birthdays.
 
 <img src="scripts/countdown/preview.png" alt="Countdown" width="420">
 
-[Source · 源码](scripts/countdown) · 1.0.0 · mana-am
+[Source · 源码](scripts/countdown) · 1.0.1 · mana-am
 
 ### Day Off? | 明天上班吗
 
@@ -45,7 +45,7 @@ See at a glance whether tomorrow is a workday, with China's public holidays and 
 
 <img src="scripts/day-off/preview.png" alt="Day Off?" width="420">
 
-[Source · 源码](scripts/day-off) · 1.0.0 · mana-am
+[Source · 源码](scripts/day-off) · 1.0.1 · mana-am
 
 ### Exchange Rate | 汇率
 
@@ -55,7 +55,7 @@ The rate between two currencies you choose, with the last 30 days as a line.
 
 <img src="scripts/exchange-rate/preview.png" alt="Exchange Rate" width="420">
 
-[Source · 源码](scripts/exchange-rate) · 1.0.0 · mana-am
+[Source · 源码](scripts/exchange-rate) · 1.0.1 · mana-am
 
 ### Lunar Calendar | 农历
 
@@ -65,7 +65,7 @@ Today in the Chinese calendar, with solar terms and traditional festivals.
 
 <img src="scripts/lunar-calendar/preview.png" alt="Lunar Calendar" width="420">
 
-[Source · 源码](scripts/lunar-calendar) · 1.0.0 · mana-am
+[Source · 源码](scripts/lunar-calendar) · 1.0.1 · mana-am
 
 ### Morning Brief | 早安播报
 
@@ -75,7 +75,7 @@ Reads you the weather, today’s events and what is due, while you get ready.
 
 <img src="scripts/morning-brief/preview.png" alt="Morning Brief" width="420">
 
-[Source · 源码](scripts/morning-brief) · 1.0.0 · mana-am
+[Source · 源码](scripts/morning-brief) · 1.0.1 · mana-am
 
 ### Steps | 今天走了多少
 
@@ -85,7 +85,7 @@ Today’s steps, how far you are from your goal, and the last seven days.
 
 <img src="scripts/steps/preview.png" alt="Steps" width="420">
 
-[Source · 源码](scripts/steps) · 1.0.0 · mana-am
+[Source · 源码](scripts/steps) · 1.0.1 · mana-am
 
 ### Sunrise & Sunset | 日出日落
 
@@ -95,7 +95,7 @@ When the sun rises and sets where you are, and when the light is golden for phot
 
 <img src="scripts/sun-times/preview.png" alt="Sunrise & Sunset" width="420">
 
-[Source · 源码](scripts/sun-times) · 1.0.0 · mana-am
+[Source · 源码](scripts/sun-times) · 1.0.1 · mana-am
 
 ### Water | 喝水
 
@@ -105,7 +105,7 @@ Count the glasses you drink with a tap on the widget. Starts again every day.
 
 <img src="scripts/water/preview.png" alt="Water" width="420">
 
-[Source · 源码](scripts/water) · 1.0.0 · mana-am
+[Source · 源码](scripts/water) · 1.0.1 · mana-am
 
 ### Weather | 天气
 
@@ -115,7 +115,7 @@ The weather where you are and the next six days, from Apple Weather.
 
 <img src="scripts/weather/preview.png" alt="Weather" width="420">
 
-[Source · 源码](scripts/weather) · 1.0.0 · mana-am
+[Source · 源码](scripts/weather) · 1.0.1 · mana-am
 
 ### White Noise | 白噪音
 
@@ -125,7 +125,7 @@ Rain, waves, wind and a fire to work or sleep to. Mix them and set a timer.
 
 <img src="scripts/white-noise/preview.png" alt="White Noise" width="420">
 
-[Source · 源码](scripts/white-noise) · 1.0.0 · mana-am
+[Source · 源码](scripts/white-noise) · 1.0.1 · mana-am
 
 ### World Clock | 世界时间
 
@@ -135,7 +135,7 @@ The time in up to four cities, and whether it is day or night there.
 
 <img src="scripts/world-clock/preview.png" alt="World Clock" width="420">
 
-[Source · 源码](scripts/world-clock) · 1.0.0 · mana-am
+[Source · 源码](scripts/world-clock) · 1.0.1 · mana-am
 
 ### Year Progress | 今年进度
 
@@ -145,7 +145,7 @@ A dot for every day of the year, so you see how much of it is left.
 
 <img src="scripts/year-progress/preview.png" alt="Year Progress" width="420">
 
-[Source · 源码](scripts/year-progress) · 1.0.0 · mana-am
+[Source · 源码](scripts/year-progress) · 1.0.1 · mana-am
 
 ## Productivity | 效率
 
@@ -157,7 +157,7 @@ What is left of today: events and due reminders in one list. Finish a reminder w
 
 <img src="scripts/agenda/preview.png" alt="Today" width="420">
 
-[Source · 源码](scripts/agenda) · 1.0.0 · mana-am
+[Source · 源码](scripts/agenda) · 1.0.1 · mana-am
 
 ### Clean Link | 清理链接
 
@@ -167,7 +167,7 @@ Takes the tracking codes out of the link you copied, so it is short and private.
 
 <img src="scripts/clean-link/preview.png" alt="Clean Link" width="420">
 
-[Source · 源码](scripts/clean-link) · 1.0.0 · mana-am
+[Source · 源码](scripts/clean-link) · 1.0.1 · mana-am
 
 ### Expenses | 随手记账
 
@@ -177,7 +177,7 @@ Note what you spend in seconds. Today and this month stay in view on the Home Sc
 
 <img src="scripts/expenses/preview.png" alt="Expenses" width="420">
 
-[Source · 源码](scripts/expenses) · 1.0.0 · mana-am
+[Source · 源码](scripts/expenses) · 1.0.1 · mana-am
 
 ### Focus Timer | 专注计时
 
@@ -187,7 +187,7 @@ A countdown on the Lock Screen and in the Dynamic Island, with a message at the 
 
 <img src="scripts/focus-timer/preview.png" alt="Focus Timer" width="420">
 
-[Source · 源码](scripts/focus-timer) · 1.0.0 · mana-am
+[Source · 源码](scripts/focus-timer) · 1.0.1 · mana-am
 
 ### Habits | 每日打卡
 
@@ -197,7 +197,7 @@ Tick off up to four habits on the Home Screen and keep the streak going.
 
 <img src="scripts/habits/preview.png" alt="Habits" width="420">
 
-[Source · 源码](scripts/habits) · 1.0.0 · mana-am
+[Source · 源码](scripts/habits) · 1.0.1 · mana-am
 
 ### Password | 生成密码
 
@@ -207,7 +207,7 @@ Makes a strong password, copies it and forgets it.
 
 <img src="scripts/password/preview.png" alt="Password" width="420">
 
-[Source · 源码](scripts/password) · 1.0.0 · mana-am
+[Source · 源码](scripts/password) · 1.0.1 · mana-am
 
 ### Text from a Photo | 图片取字
 
@@ -217,7 +217,7 @@ Reads the text in a photo or screenshot and copies it. The picture stays on your
 
 <img src="scripts/photo-text/preview.png" alt="Text from a Photo" width="420">
 
-[Source · 源码](scripts/photo-text) · 1.0.0 · mana-am
+[Source · 源码](scripts/photo-text) · 1.0.1 · mana-am
 
 ### QR Code | 生成二维码
 
@@ -227,7 +227,7 @@ Turns a link, some text or your Wi-Fi into a QR code to save or share.
 
 <img src="scripts/qr-code/preview.png" alt="QR Code" width="420">
 
-[Source · 源码](scripts/qr-code) · 1.0.0 · mana-am
+[Source · 源码](scripts/qr-code) · 1.0.1 · mana-am
 
 ### Scan to PDF | 扫描成 PDF
 
@@ -237,7 +237,7 @@ Scan contracts, receipts and notes with the camera into one PDF.
 
 <img src="scripts/scan-pdf/preview.png" alt="Scan to PDF" width="420">
 
-[Source · 源码](scripts/scan-pdf) · 1.0.0 · mana-am
+[Source · 源码](scripts/scan-pdf) · 1.0.1 · mana-am
 
 ### Summarize | 一句话总结
 
@@ -247,7 +247,7 @@ Makes the long text you copied short, with the private AI in your iPhone.
 
 <img src="scripts/summarize/preview.png" alt="Summarize" width="420">
 
-[Source · 源码](scripts/summarize) · 1.0.0 · mana-am
+[Source · 源码](scripts/summarize) · 1.0.1 · mana-am
 
 ### Translate | 随手翻译
 
@@ -257,7 +257,7 @@ Translates the text you copied, on your device, and copies the result.
 
 <img src="scripts/translate/preview.png" alt="Translate" width="420">
 
-[Source · 源码](scripts/translate) · 1.0.0 · mana-am
+[Source · 源码](scripts/translate) · 1.0.1 · mana-am
 
 ### Voice Note | 说话记事
 
@@ -267,7 +267,7 @@ Say it and it is written down, with the time. Good for ideas on the move.
 
 <img src="scripts/voice-note/preview.png" alt="Voice Note" width="420">
 
-[Source · 源码](scripts/voice-note) · 1.0.0 · mana-am
+[Source · 源码](scripts/voice-note) · 1.0.1 · mana-am
 
 ## Developer | 开发
 
@@ -279,7 +279,7 @@ Checks the JSON you copied, lays it out neatly and shows where a mistake is.
 
 <img src="scripts/format-json/preview.png" alt="Format JSON" width="420">
 
-[Source · 源码](scripts/format-json) · 1.0.0 · mana-am
+[Source · 源码](scripts/format-json) · 1.0.1 · mana-am
 
 ### GitHub Graph | GitHub 贡献图
 
@@ -289,7 +289,7 @@ Your green squares and your streak on the Home Screen. No sign-in needed.
 
 <img src="scripts/github-graph/preview.png" alt="GitHub Graph" width="420">
 
-[Source · 源码](scripts/github-graph) · 1.0.0 · mana-am
+[Source · 源码](scripts/github-graph) · 1.0.1 · mana-am
 
 ### Hacker News | Hacker News
 
@@ -299,7 +299,7 @@ The stories on the front page now. Tap one to read it.
 
 <img src="scripts/hacker-news/preview.png" alt="Hacker News" width="420">
 
-[Source · 源码](scripts/hacker-news) · 1.0.0 · mana-am
+[Source · 源码](scripts/hacker-news) · 1.0.1 · mana-am
 
 ### Network Status | 网络状态
 
@@ -309,7 +309,7 @@ Your public IP, its region, the response time, and whether ChatGPT, YouTube, Git
 
 <img src="scripts/network-status/preview.png" alt="Network Status" width="420">
 
-[Source · 源码](scripts/network-status) · 1.0.0 · mana-am
+[Source · 源码](scripts/network-status) · 1.0.1 · mana-am
 
 ### Repo Stars | 仓库星标
 
@@ -319,7 +319,7 @@ The stars, forks and open issues of a GitHub repository on your Home Screen.
 
 <img src="scripts/repo-stars/preview.png" alt="Repo Stars" width="420">
 
-[Source · 源码](scripts/repo-stars) · 1.0.0 · mana-am
+[Source · 源码](scripts/repo-stars) · 1.0.1 · mana-am
 
 ### Site Monitor | 网站监控
 
@@ -329,7 +329,7 @@ Watches up to five websites and sends a message when one goes down.
 
 <img src="scripts/site-monitor/preview.png" alt="Site Monitor" width="420">
 
-[Source · 源码](scripts/site-monitor) · 1.0.0 · mana-am
+[Source · 源码](scripts/site-monitor) · 1.0.1 · mana-am
 
 ## Fun | 趣味
 
@@ -341,7 +341,7 @@ Two famous lines on your Home Screen, new every day.
 
 <img src="scripts/daily-poem/preview.png" alt="Daily Poem" width="420">
 
-[Source · 源码](scripts/daily-poem) · 1.0.0 · mana-am
+[Source · 源码](scripts/daily-poem) · 1.0.1 · mana-am
 
 ### Daily Word | 每天一个词
 
@@ -351,7 +351,7 @@ A useful Chinese word every day, with its sound, meaning and a sentence.
 
 <img src="scripts/daily-word/preview.png" alt="Daily Word" width="420">
 
-[Source · 源码](scripts/daily-word) · 1.1.0 · mana-am
+[Source · 源码](scripts/daily-word) · 1.1.1 · mana-am
 
 ### 2048 | 2048
 
@@ -361,7 +361,7 @@ The classic: slide, add up, reach 2048. Your game waits for you.
 
 <img src="scripts/game-2048/preview.png" alt="2048" width="420">
 
-[Source · 源码](scripts/game-2048) · 1.0.0 · mana-am
+[Source · 源码](scripts/game-2048) · 1.0.1 · mana-am
 
 ### Photo Sticker | 照片变贴纸
 
@@ -371,7 +371,7 @@ Cuts out your pet, friend or lunch and gives it a sticker’s white edge.
 
 <img src="scripts/make-sticker/preview.png" alt="Photo Sticker" width="420">
 
-[Source · 源码](scripts/make-sticker) · 1.0.0 · mana-am
+[Source · 源码](scripts/make-sticker) · 1.0.1 · mana-am
 
 ### Moon Phase | 今晚月亮
 
@@ -381,7 +381,7 @@ Tonight’s moon, drawn as it looks, and the date of the next full moon.
 
 <img src="scripts/moon-phase/preview.png" alt="Moon Phase" width="420">
 
-[Source · 源码](scripts/moon-phase) · 1.0.0 · mana-am
+[Source · 源码](scripts/moon-phase) · 1.0.1 · mana-am
 
 ### Off Work | 几点下班
 
@@ -391,7 +391,7 @@ A countdown to the end of your working day.
 
 <img src="scripts/off-work/preview.png" alt="Off Work" width="420">
 
-[Source · 源码](scripts/off-work) · 1.0.0 · mana-am
+[Source · 源码](scripts/off-work) · 1.0.1 · mana-am
 
 ### What to Eat | 今天吃什么
 
@@ -401,7 +401,7 @@ Cannot decide? Tap the dice and it decides for you.
 
 <img src="scripts/what-to-eat/preview.png" alt="What to Eat" width="420">
 
-[Source · 源码](scripts/what-to-eat) · 1.0.0 · mana-am
+[Source · 源码](scripts/what-to-eat) · 1.0.1 · mana-am
 
 <!-- scripts:end -->
 

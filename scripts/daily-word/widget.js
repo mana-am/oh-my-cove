@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// daily-word.mjs puts two lines above this code: WORDS (the list) and CHINESE (the language).
+// daily-word.mjs puts two lines above this code: WORDS (the list) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -18,7 +18,7 @@ function wordOf(date) {
 function layout(date, family) {
   const [word, sound, meaning, sentence, translation] = wordOf(date);
   if (family === 'accessoryInline') return { node: text(`${word} · ${meaning}`) };
-  if (family === 'accessoryCircular') return { node: stack('zstack', {}, [{ type: 'accessoryWidgetBackground' }, text(CHINESE ? 'Aa' : '字', { size: 20, weight: 'bold', design: 'serif' })]) };
+  if (family === 'accessoryCircular') return { node: stack('zstack', {}, [{ type: 'accessoryWidgetBackground' }, text(LANGUAGE.chinese ? 'Aa' : '字', { size: 20, weight: 'bold', design: 'serif' })]) };
   if (family === 'accessoryRectangular') return { node: stack('vstack', { alignment: 'leading', spacing: 1, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(word, { size: 17, weight: 'bold', design: 'serif', lineLimit: 1, minimumScaleFactor: 0.6 }), text(meaning, { size: 12, lineLimit: 2 })]) };
   const small = family === 'small', INK = '#2A2140|#EFEAFB', ACCENT = '#6D4AC9|#B9A2FF';
   const head = [

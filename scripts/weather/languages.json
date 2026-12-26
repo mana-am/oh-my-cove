@@ -1,0 +1,677 @@
+{
+ "af": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klaar. Druk en hou die Tuisskerm › Wysig › Voeg legstuk by › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Reën {0}%",
+  "Today": "Vandag",
+  "Weather": "Weer",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sonder jou ligging is daar geen plek om op te soek nie. Laat dit toe in Instellings › Cove › Ligging.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "druk en hou dan die legstuk › Wysig legstuk en kies \"weather\"."
+ },
+ "am": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ተጠናቅቋል። የመነሻ ስክሪንን ነክተው ይያዙ › አርትዕ › ዊጀት አክል › Cove › \"Cove Script\"፣",
+  "H {0} L {1}": "ከፍ {0} ዝቅ {1}",
+  "Rain {0}%": "ዝናብ {0}%",
+  "Today": "ዛሬ",
+  "Weather": "የአየር ሁኔታ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "አካባቢዎ ሳይኖር የሚፈለግ ቦታ የለም። በ ቅንብሮች › Cove › አካባቢ ውስጥ ይፍቀዱት።",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ከዚያ ዊጀቱን ነክተው ይያዙ › ዊጀት አርትዕ እና \"weather\" ይምረጡ።"
+ },
+ "ar": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "تم. المس الشاشة الرئيسية مع الاستمرار › تعديل › إضافة أداة › Cove › \"Cove Script\"،",
+  "H {0} L {1}": "العظمى {0} الصغرى {1}",
+  "Rain {0}%": "أمطار {0}%",
+  "Today": "اليوم",
+  "Weather": "الطقس",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "بدون موقعك لا يوجد مكان للبحث عنه. اسمح به من الإعدادات › Cove › الموقع.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ثم المس الأداة مع الاستمرار › تعديل الأداة واختر \"weather\"."
+ },
+ "az": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hazırdır. Ana Ekrana toxunub saxlayın › Redaktə et › Vidcet əlavə et › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Y {0} A {1}",
+  "Rain {0}%": "Yağış {0}%",
+  "Today": "Bu gün",
+  "Weather": "Hava",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Məkan icazəsi olmadan hara baxacağımızı bilmirik. Parametrlər › Cove › Məkan bölməsindən icazə verin.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "sonra vidcetə toxunub saxlayın › Vidceti redaktə et və \"weather\" seçin."
+ },
+ "be": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Гатова. Націсніце і ўтрымлівайце Галоўны экран › Змяніць › Дадаць віджэт › Cove › \"Cove Script\",",
+  "H {0} L {1}": "М {0} Н {1}",
+  "Rain {0}%": "Ападкі {0}%",
+  "Today": "Сёння",
+  "Weather": "Надвор’е",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без вашай геалакацыі нельга даведацца надвор’е. Дазвольце яе ў Налады › Cove › Геалакацыя.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "потым націсніце і ўтрымлівайце віджэт › Змяніць віджэт і выберыце \"weather\"."
+ },
+ "bg": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Докоснете и задръжте Началния екран › Редактиране › Добавяне на уиджет › Cove › \"Cove Script\",",
+  "H {0} L {1}": "М {0} Н {1}",
+  "Rain {0}%": "Дъжд {0}%",
+  "Today": "Днес",
+  "Weather": "Време",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без местоположението ви няма как да потърсим прогноза. Разрешете го в Настройки › Cove › Местоположение.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "след това докоснете и задръжте уиджета › Редактиране на уиджет и изберете \"weather\"."
+ },
+ "bn": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "হয়ে গেছে। হোম স্ক্রিন চেপে ধরে রাখুন › সম্পাদনা › উইজেট যোগ করুন › Cove › \"Cove Script\",",
+  "H {0} L {1}": "সর্বোচ্চ {0} সর্বনিম্ন {1}",
+  "Rain {0}%": "বৃষ্টি {0}%",
+  "Today": "আজ",
+  "Weather": "আবহাওয়া",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "আপনার অবস্থান ছাড়া কোন জায়গার আবহাওয়া দেখব তা বোঝা যাবে না। সেটিংস › Cove › অবস্থান-এ গিয়ে অনুমতি দিন।",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "তারপর উইজেটটি চেপে ধরে রাখুন › উইজেট সম্পাদনা করুন এবং \"weather\" বেছে নিন।"
+ },
+ "bs": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotovo. Dodirnite i zadržite Početni ekran › Uredi › Dodaj widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "M {0} m {1}",
+  "Rain {0}%": "Kiša {0}%",
+  "Today": "Danas",
+  "Weather": "Vrijeme",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez vaše lokacije nema mjesta za pretragu. Dozvolite je u Postavke › Cove › Lokacija.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "zatim dodirnite i zadržite widget › Uredi widget i odaberite \"weather\"."
+ },
+ "ca": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fet. Mantén premuda la pantalla d'inici › Edita › Afegeix un giny › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Màx. {0} Mín. {1}",
+  "Rain {0}%": "Pluja {0}%",
+  "Today": "Avui",
+  "Weather": "El temps",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sense la teva ubicació no se sap on cercar el temps. Permet-ho a Configuració › Cove › Ubicació.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "després mantén premut el giny › Edita el giny i tria \"weather\"."
+ },
+ "cs": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hotovo. Podržte prst na ploše › Upravit › Přidat widget › Cove › „Cove Script“,",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Déšť {0} %",
+  "Today": "Dnes",
+  "Weather": "Počasí",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez přístupu k poloze nevím, kde počasí hledat. Povolte ji v Nastavení › Cove › Poloha.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "pak podržte prst na widgetu › Upravit widget a vyberte „weather“."
+ },
+ "cy": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Wedi'i wneud. Cyffyrddwch a daliwch y Sgrin Gartref › Golygu › Ychwanegu Teclyn › Cove › \"Cove Script\",",
+  "H {0} L {1}": "U {0} I {1}",
+  "Rain {0}%": "Glaw {0}%",
+  "Today": "Heddiw",
+  "Weather": "Tywydd",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Heb eich lleoliad, does dim lle i'w chwilio. Caniatâwch ef yn Gosodiadau › Cove › Lleoliad.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "yna cyffyrddwch a daliwch y teclyn › Golygu Teclyn a dewiswch \"weather\"."
+ },
+ "da": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Færdig. Tryk og hold på hjemmeskærmen › Rediger › Tilføj widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Regn {0}%",
+  "Today": "I dag",
+  "Weather": "Vejr",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Uden din lokalitet er der intet sted at slå op. Tillad det i Indstillinger › Cove › Lokalitet.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "tryk og hold derefter på widgetten › Rediger widget og vælg \"weather\"."
+ },
+ "de": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fertig. Halte den Home-Bildschirm gedrückt › Bearbeiten › Widget hinzufügen › Cove › „Cove Script“,",
+  "H {0} L {1}": "H {0} T {1}",
+  "Rain {0}%": "Regen {0} %",
+  "Today": "Heute",
+  "Weather": "Wetter",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Ohne deinen Standort kann kein Wetter abgerufen werden. Erlaube ihn unter Einstellungen › Cove › Standort.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "halte dann das Widget gedrückt › Widget bearbeiten und wähle „weather“."
+ },
+ "el": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Έτοιμο. Αγγίξτε παρατεταμένα την Οθόνη Αφετηρίας › Επεξεργασία › Προσθήκη widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Υ {0} Χ {1}",
+  "Rain {0}%": "Βροχή {0}%",
+  "Today": "Σήμερα",
+  "Weather": "Καιρός",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Χωρίς την τοποθεσία σας δεν υπάρχει μέρος για αναζήτηση. Επιτρέψτε την στις Ρυθμίσεις › Cove › Τοποθεσία.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "έπειτα αγγίξτε παρατεταμένα το widget › Επεξεργασία widget και επιλέξτε \"weather\"."
+ },
+ "es": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Listo. Mantén pulsada la pantalla de inicio › Editar › Añadir widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Máx. {0} Mín. {1}",
+  "Rain {0}%": "Lluvia {0} %",
+  "Today": "Hoy",
+  "Weather": "Tiempo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sin tu ubicación no hay ningún lugar que buscar. Permítelo en Ajustes › Cove › Ubicación.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "luego mantén pulsado el widget › Editar widget y elige \"weather\"."
+ },
+ "et": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Valmis. Puudutage ja hoidke avakuva › Muuda › Lisa vidin › Cove › \"Cove Script\",",
+  "H {0} L {1}": "K {0} M {1}",
+  "Rain {0}%": "Vihm {0}%",
+  "Today": "Täna",
+  "Weather": "Ilm",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Ilma asukohata pole kohta, mida otsida. Lubage see menüüs Seaded › Cove › Asukoht.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "seejärel puudutage ja hoidke vidinat › Muuda vidinat ja valige \"weather\"."
+ },
+ "eu": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Eginda. Eduki sakatuta Hasierako pantaila › Editatu › Gehitu widgeta › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Mx {0} Mn {1}",
+  "Rain {0}%": "Euria %{0}",
+  "Today": "Gaur",
+  "Weather": "Eguraldia",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Zure kokapenik gabe ez dago nondik bilatu. Baimendu Ezarpenak › Cove › Kokapena atalean.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "eta gero eduki sakatuta widgeta › Editatu widgeta eta aukeratu \"weather\"."
+ },
+ "fa": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "انجام شد. صفحهٔ اصلی را لمس کرده و نگه دارید › ویرایش › افزودن ویجت › Cove › «Cove Script»،",
+  "H {0} L {1}": "بیش {0} کم {1}",
+  "Rain {0}%": "باران {0}%",
+  "Today": "امروز",
+  "Weather": "آب‌وهوا",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "بدون دسترسی به موقعیت مکانی، جایی برای جستجوی آب‌وهوا وجود ندارد. آن را در تنظیمات › Cove › موقعیت مکانی فعال کنید.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "سپس ویجت را لمس کرده و نگه دارید › ویرایش ویجت و «weather» را انتخاب کنید."
+ },
+ "fi": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Valmis. Pidä Koti-valikkoa painettuna › Muokkaa › Lisää widgetti › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Y {0} A {1}",
+  "Rain {0}%": "Sade {0} %",
+  "Today": "Tänään",
+  "Weather": "Sää",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Ilman sijaintiasi ei ole paikkaa, josta hakea sää. Salli se kohdassa Asetukset › Cove › Sijainti.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "pidä sitten widgettiä painettuna › Muokkaa widgettiä ja valitse \"weather\"."
+ },
+ "fil": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Tapos na. Pindutin nang matagal ang Home Screen › I-edit › Magdagdag ng Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Ulan {0}%",
+  "Today": "Ngayon",
+  "Weather": "Panahon",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Kung wala ang lokasyon mo, walang lugar na mahahanap. Payagan ito sa Settings › Cove › Location.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "pagkatapos ay pindutin nang matagal ang widget › I-edit ang Widget at piliin ang \"weather\"."
+ },
+ "fr": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "C’est prêt. Maintenez le doigt sur l’écran d’accueil › Modifier › Ajouter un widget › Cove › « Cove Script »,",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Pluie {0} %",
+  "Today": "Aujourd’hui",
+  "Weather": "Météo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sans votre position, impossible de chercher la météo. Autorisez-la dans Réglages › Cove › Position.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "puis maintenez le doigt sur le widget › Modifier le widget et choisissez « weather »."
+ },
+ "ga": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Déanta. Coinnigh do mhéar ar an Scáileán Baile › Cuir in Eagar › Cuir Giuirléid Leis › Cove › \"Cove Script\",",
+  "H {0} L {1}": "A {0} Í {1}",
+  "Rain {0}%": "Báisteach {0}%",
+  "Today": "Inniu",
+  "Weather": "Aimsir",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Gan do shuíomh, níl áit ann le cuardach. Ceadaigh é in Socruithe › Cove › Suíomh.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ansin coinnigh do mhéar ar an ngiuirléid › Cuir Giuirléid in Eagar agus roghnaigh \"weather\"."
+ },
+ "gl": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Feito. Mantén premida a pantalla de inicio › Editar › Engadir widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Máx. {0} Mín. {1}",
+  "Rain {0}%": "Chuvia {0}%",
+  "Today": "Hoxe",
+  "Weather": "Tempo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sen a túa localización non hai ningún lugar que consultar. Permíteo en Axustes › Cove › Localización.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "logo mantén premido o widget › Editar widget e escolle \"weather\"."
+ },
+ "gu": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "થઈ ગયું. હોમ સ્ક્રીનને ટચ કરી દબાવી રાખો › ફેરફાર કરો › વિજેટ ઉમેરો › Cove › \"Cove Script\",",
+  "H {0} L {1}": "મહત્તમ {0} લઘુત્તમ {1}",
+  "Rain {0}%": "વરસાદ {0}%",
+  "Today": "આજે",
+  "Weather": "હવામાન",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "તમારા સ્થાન વિના હવામાન શોધી શકાતું નથી. સેટિંગ્સ › Cove › સ્થાન માં તેને મંજૂરી આપો.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "પછી વિજેટને ટચ કરી દબાવી રાખો › વિજેટમાં ફેરફાર કરો અને \"weather\" પસંદ કરો."
+ },
+ "he": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "סיימנו. לחץ והחזק במסך הבית › עריכה › הוספת ווידג'ט › Cove › \"Cove Script\",",
+  "H {0} L {1}": "גבוה {0} נמוך {1}",
+  "Rain {0}%": "גשם {0}%",
+  "Today": "היום",
+  "Weather": "מזג אוויר",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ללא המיקום שלך אין מקום לחפש. אפשר לאשר גישה דרך הגדרות › Cove › מיקום.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ואז לחץ והחזק על הווידג'ט › ערוך ווידג'ט ובחר \"weather\"."
+ },
+ "hi": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "हो गया। Home Screen को दबाकर रखें › Edit › Add Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "अधिकतम {0} न्यूनतम {1}",
+  "Rain {0}%": "बारिश {0}%",
+  "Today": "आज",
+  "Weather": "मौसम",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "आपकी लोकेशन के बिना मौसम नहीं देखा जा सकता। Settings › Cove › Location में इसे चालू करें।",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "फिर विजेट को दबाकर रखें › Edit Widget और \"weather\" चुनें।"
+ },
+ "hr": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotovo. Dodirnite i držite početni zaslon › Uredi › Dodaj widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "V {0} N {1}",
+  "Rain {0}%": "Kiša {0}%",
+  "Today": "Danas",
+  "Weather": "Vrijeme",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez vaše lokacije ne znamo za koje mjesto potražiti prognozu. Dopustite je u Postavke › Cove › Lokacija.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "zatim dodirnite i držite widget › Uredi widget i odaberite \"weather\"."
+ },
+ "hu": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Kész. Tartsa hosszan nyomva a Főképernyőt › Szerkesztés › Widget hozzáadása › Cove › „Cove Script”,",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Eső {0}%",
+  "Today": "Ma",
+  "Weather": "Időjárás",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Helymeghatározás nélkül nincs mire rákeresni. Engedélyezze a Beállítások › Cove › Helymeghatározás menüpontban.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "majd tartsa hosszan nyomva a widgetet › Widget szerkesztése, és válassza a „weather” lehetőséget."
+ },
+ "hy": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Պատրաստ է։ Սեղմեք և պահեք Գլխավոր էկրանին › Խմբագրել › Ավելացնել վիջեթ › Cove › «Cove Script»,",
+  "H {0} L {1}": "Առ {0} Նվ {1}",
+  "Rain {0}%": "Անձրև {0}%",
+  "Today": "Այսօր",
+  "Weather": "Եղանակ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Առանց ձեր տեղադրության չենք կարող որոնել եղանակը։ Թույլատրեք այն Կարգավորումներ › Cove › Տեղադրություն բաժնում։",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ապա սեղմեք և պահեք վիջեթը › Խմբագրել վիջեթը և ընտրեք «weather»։"
+ },
+ "id": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Selesai. Sentuh dan tahan Layar Utama › Edit › Tambah Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "T {0} R {1}",
+  "Rain {0}%": "Hujan {0}%",
+  "Today": "Hari ini",
+  "Weather": "Cuaca",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Tanpa lokasi Anda, tidak ada tempat yang dapat dicari. Izinkan di Pengaturan › Cove › Lokasi.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "lalu sentuh dan tahan widget › Edit Widget dan pilih \"weather\"."
+ },
+ "is": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Lokið. Haltu inni á heimaskjánum › Breyta › Bæta við græju › Cove › „Cove Script“,",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Rigning {0}%",
+  "Today": "Í dag",
+  "Weather": "Veður",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Án staðsetningar er enginn staður til að fletta upp. Leyfðu hana í Stillingar › Cove › Staðsetning.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "haltu svo inni á græjunni › Breyta græju og veldu „weather“."
+ },
+ "it": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fatto. Tieni premuto sulla schermata Home › Modifica › Aggiungi widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Pioggia {0}%",
+  "Today": "Oggi",
+  "Weather": "Meteo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Senza la tua posizione non c'è un luogo da cercare. Consentila in Impostazioni › Cove › Posizione.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "poi tieni premuto il widget › Modifica widget e scegli \"weather\"."
+ },
+ "ja": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "完了です。ホーム画面を長押し › 編集 › ウィジェットを追加 › Cove › 「Cove Script」を選び、",
+  "H {0} L {1}": "最高 {0} 最低 {1}",
+  "Rain {0}%": "降水 {0}%",
+  "Today": "今日",
+  "Weather": "天気",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "位置情報が許可されていないため、天気を調べられません。設定 › Cove › 位置情報 で許可してください。",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "次にウィジェットを長押し › ウィジェットを編集 で「weather」を選んでください。"
+ },
+ "ka": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "მზადაა. დააჭირეთ და გეჭიროთ მთავარ ეკრანზე › რედაქტირება › ვიჯეტის დამატება › Cove › \"Cove Script\",",
+  "H {0} L {1}": "მაქს {0} მინ {1}",
+  "Rain {0}%": "წვიმა {0}%",
+  "Today": "დღეს",
+  "Weather": "ამინდი",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "მდებარეობის გარეშე ამინდს ვერ მოვძებნით. დაუშვით პარამეტრები › Cove › მდებარეობა.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "შემდეგ დააჭირეთ და გეჭიროთ ვიჯეტზე › ვიჯეტის რედაქტირება და აირჩიეთ \"weather\"."
+ },
+ "kk": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Дайын. Басты экранды басып тұрыңыз › Өңдеу › Виджет қосу › Cove › «Cove Script»,",
+  "H {0} L {1}": "Ж {0} Т {1}",
+  "Rain {0}%": "Жауын {0}%",
+  "Today": "Бүгін",
+  "Weather": "Ауа райы",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Геолокациясыз ауа райын іздеу мүмкін емес. Оған Реттеулер › Cove › Геолокация бөлімінде рұқсат беріңіз.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "содан кейін виджетті басып тұрыңыз › Виджетті өңдеу тармағына өтіп, «weather» таңдаңыз."
+ },
+ "km": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "រួចរាល់។ ប៉ះឱ្យជាប់លើអេក្រង់ដើម › កែសម្រួល › បន្ថែមធាតុក្រាហ្វិក › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ខ្ពស់ {0} ទាប {1}",
+  "Rain {0}%": "ភ្លៀង {0}%",
+  "Today": "ថ្ងៃនេះ",
+  "Weather": "អាកាសធាតុ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ដោយគ្មានទីតាំងរបស់អ្នក មិនអាចរកមើលកន្លែងណាបានទេ។ អនុញ្ញាតវានៅក្នុង ការកំណត់ › Cove › ទីតាំង។",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "បន្ទាប់មកប៉ះឱ្យជាប់លើធាតុក្រាហ្វិក › កែសម្រួលធាតុក្រាហ្វិក ហើយជ្រើស \"weather\"។"
+ },
+ "kn": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ಮುಗಿಯಿತು. ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ › ಸಂಪಾದಿಸಿ › ವಿಜೆಟ್ ಸೇರಿಸಿ › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ಗರಿಷ್ಠ {0} ಕನಿಷ್ಠ {1}",
+  "Rain {0}%": "ಮಳೆ {0}%",
+  "Today": "ಇಂದು",
+  "Weather": "ಹವಾಮಾನ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ನಿಮ್ಮ ಸ್ಥಳದ ಅನುಮತಿ ಇಲ್ಲದೆ ಹವಾಮಾನ ಹುಡುಕಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು › Cove › ಸ್ಥಳದಲ್ಲಿ ಇದನ್ನು ಅನುಮತಿಸಿ.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ನಂತರ ವಿಜೆಟ್ ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ › ವಿಜೆಟ್ ಸಂಪಾದಿಸಿ ಮತ್ತು \"weather\" ಆಯ್ಕೆಮಾಡಿ."
+ },
+ "ko": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "완료되었습니다. 홈 화면을 길게 누른 다음 편집 › 위젯 추가 › Cove › \"Cove Script\"를 선택하고,",
+  "H {0} L {1}": "최고 {0} 최저 {1}",
+  "Rain {0}%": "강수 {0}%",
+  "Today": "오늘",
+  "Weather": "날씨",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "위치 권한이 없어 날씨를 찾을 수 없습니다. 설정 › Cove › 위치에서 허용해 주세요.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "위젯을 길게 눌러 위젯 편집 › \"weather\"를 선택하세요."
+ },
+ "ky": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Даяр. Башкы экранды басып туруңуз › Өзгөртүү › Виджет кошуу › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Ж {0} Т {1}",
+  "Rain {0}%": "Жамгыр {0}%",
+  "Today": "Бүгүн",
+  "Weather": "Аба ырайы",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Жайгашкан жериңизсиз кайсы жерди издөөнү билбейбиз. Ага Тууралоолор › Cove › Жайгашкан жер бөлүмүнөн уруксат бериңиз.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "андан кийин виджетти басып туруңуз › Виджетти өзгөртүү жана \"weather\" тандаңыз."
+ },
+ "lo": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ແລ້ວໆ. ແຕະຄ້າງທີ່ ໜ້າຈໍຫຼັກ › ແກ້ໄຂ › ເພີ່ມວິດເຈັດ › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ສູງ {0} ຕ່ຳ {1}",
+  "Rain {0}%": "ຝົນ {0}%",
+  "Today": "ມື້ນີ້",
+  "Weather": "ສະພາບອາກາດ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ຖ້າບໍ່ມີຕຳແໜ່ງທີ່ຕັ້ງ ກໍບໍ່ຮູ້ຈະຄົ້ນຫາບ່ອນໃດ. ອະນຸຍາດໄດ້ໃນ ການຕັ້ງຄ່າ › Cove › ຕຳແໜ່ງທີ່ຕັ້ງ.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ແລ້ວແຕະຄ້າງທີ່ວິດເຈັດ › ແກ້ໄຂວິດເຈັດ ແລະເລືອກ \"weather\"."
+ },
+ "lt": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Atlikta. Palieskite ir palaikykite pagrindinį ekraną › Redaguoti › Pridėti valdiklį › Cove › „Cove Script“,",
+  "H {0} L {1}": "A {0} Ž {1}",
+  "Rain {0}%": "Lietus {0}%",
+  "Today": "Šiandien",
+  "Weather": "Orai",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Be jūsų vietos nėra kur ieškoti. Leiskite tai skiltyje Nustatymai › Cove › Vieta.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "tada palieskite ir palaikykite valdiklį › Redaguoti valdiklį ir pasirinkite „weather“."
+ },
+ "lv": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gatavs. Pieskarieties sākuma ekrānam un turiet › Rediģēt › Pievienot logrīku › Cove › \"Cove Script\",",
+  "H {0} L {1}": "A {0} Z {1}",
+  "Rain {0}%": "Lietus {0}%",
+  "Today": "Šodien",
+  "Weather": "Laikapstākļi",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez jūsu atrašanās vietas nevar meklēt laikapstākļus. Atļaujiet to sadaļā Iestatījumi › Cove › Atrašanās vieta.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "pēc tam pieskarieties logrīkam un turiet › Rediģēt logrīku un izvēlieties \"weather\"."
+ },
+ "mk": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Допрете и задржете на Почетен екран › Уреди › Додај виџет › Cove › \"Cove Script\",",
+  "H {0} L {1}": "В {0} Н {1}",
+  "Rain {0}%": "Дожд {0}%",
+  "Today": "Денес",
+  "Weather": "Време",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без вашата локација нема место за пребарување. Дозволете ја во Поставки › Cove › Локација.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "потоа допрете и задржете го виџетот › Уреди виџет и изберете \"weather\"."
+ },
+ "ml": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "പൂർത്തിയായി. Home Screen-ൽ അമർത്തിപ്പിടിക്കുക › Edit › Add Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ഉയർ. {0} താഴ്. {1}",
+  "Rain {0}%": "മഴ {0}%",
+  "Today": "ഇന്ന്",
+  "Weather": "കാലാവസ്ഥ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "നിങ്ങളുടെ ലൊക്കേഷൻ ഇല്ലാതെ സ്ഥലം കണ്ടെത്താനാകില്ല. Settings › Cove › Location എന്നതിൽ ഇത് അനുവദിക്കുക.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "തുടർന്ന് വിഡ്ജറ്റിൽ അമർത്തിപ്പിടിക്കുക › Edit Widget എന്നതിൽ \"weather\" തിരഞ്ഞെടുക്കുക."
+ },
+ "mn": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Боллоо. Үндсэн дэлгэц дээр удаан дар › Засах › Виджет нэмэх › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Дээд {0} Доод {1}",
+  "Rain {0}%": "Бороо {0}%",
+  "Today": "Өнөөдөр",
+  "Weather": "Цаг агаар",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Байршлын зөвшөөрөлгүй бол хаанахийн цаг агаарыг хайхаа мэдэхгүй. Тохиргоо › Cove › Байршил хэсгээс зөвшөөрнө үү.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "дараа нь виджет дээр удаан дар › Виджет засах гэж ороод \"weather\"-ийг сонгоно уу."
+ },
+ "mr": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "झाले. Home Screen वर दाबून धरा › संपादित करा › विजेट जोडा › Cove › \"Cove Script\",",
+  "H {0} L {1}": "कमाल {0} किमान {1}",
+  "Rain {0}%": "पाऊस {0}%",
+  "Today": "आज",
+  "Weather": "हवामान",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "तुमच्या स्थानाशिवाय हवामान शोधता येणार नाही. Settings › Cove › Location मध्ये परवानगी द्या.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "नंतर विजेटवर दाबून धरा › विजेट संपादित करा आणि \"weather\" निवडा."
+ },
+ "ms": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Selesai. Sentuh dan tahan Skrin Utama › Edit › Tambah Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "T {0} R {1}",
+  "Rain {0}%": "Hujan {0}%",
+  "Today": "Hari ini",
+  "Weather": "Cuaca",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Tanpa lokasi anda, tiada tempat untuk dicari. Benarkannya dalam Seting › Cove › Lokasi.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "kemudian sentuh dan tahan widget › Edit Widget dan pilih \"weather\"."
+ },
+ "my": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ပြီးပါပြီ။ ပင်မမျက်နှာပြင်ကို ဖိထားပါ › တည်းဖြတ် › ဝစ်ဂျက်ထည့် › Cove › \"Cove Script\"၊",
+  "H {0} L {1}": "အမြင့် {0} အနိမ့် {1}",
+  "Rain {0}%": "မိုး {0}%",
+  "Today": "ယနေ့",
+  "Weather": "မိုးလေဝသ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "သင့်တည်နေရာ မရှိပါက ရှာဖွေရန် နေရာမရှိပါ။ ဆက်တင် › Cove › တည်နေရာ တွင် ခွင့်ပြုပါ။",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ထို့နောက် ဝစ်ဂျက်ကို ဖိထား › ဝစ်ဂျက်တည်းဖြတ် ပြီး \"weather\" ကို ရွေးပါ။"
+ },
+ "nb": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Ferdig. Trykk og hold på Hjem-skjermen › Rediger › Legg til widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Regn {0}%",
+  "Today": "I dag",
+  "Weather": "Vær",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Uten posisjonen din er det ingen steder å slå opp. Tillat det i Innstillinger › Cove › Sted.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "trykk og hold deretter på widgeten › Rediger widget og velg \"weather\"."
+ },
+ "ne": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "भयो। गृह स्क्रिनमा थिचिराख्नुहोस् › सम्पादन गर्नुहोस् › विजेट थप्नुहोस् › Cove › \"Cove Script\",",
+  "H {0} L {1}": "अधिकतम {0} न्यूनतम {1}",
+  "Rain {0}%": "वर्षा {0}%",
+  "Today": "आज",
+  "Weather": "मौसम",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "तपाईंको स्थान बिना मौसम हेर्न सकिँदैन। सेटिङहरू › Cove › स्थान मा गएर अनुमति दिनुहोस्।",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "त्यसपछि विजेटमा थिचिराख्नुहोस् › विजेट सम्पादन गर्नुहोस् र \"weather\" छान्नुहोस्।"
+ },
+ "nl": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klaar. Houd je vinger op het beginscherm › Wijzig › Voeg widget toe › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Regen {0}%",
+  "Today": "Vandaag",
+  "Weather": "Weer",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Zonder je locatie weten we niet welke plek we moeten opzoeken. Sta dit toe in Instellingen › Cove › Locatie.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "houd je vinger daarna op de widget › Wijzig widget en kies \"weather\"."
+ },
+ "or": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ହୋଇଗଲା। ହୋମ୍ ସ୍କ୍ରିନ୍‌କୁ ଛୁଇଁ ଧରି ରଖନ୍ତୁ › ସମ୍ପାଦନ › ୱିଜେଟ୍ ଯୋଡ଼ନ୍ତୁ › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ସର୍ବାଧିକ {0} ସର୍ବନିମ୍ନ {1}",
+  "Rain {0}%": "ବର୍ଷା {0}%",
+  "Today": "ଆଜି",
+  "Weather": "ପାଣିପାଗ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ଆପଣଙ୍କ ଅବସ୍ଥାନ ବିନା କେଉଁ ଜାଗାର ପାଣିପାଗ ଦେଖିହେବ ନାହିଁ। ସେଟିଂସ୍ › Cove › ଅବସ୍ଥାନରେ ଏହାକୁ ଅନୁମତି ଦିଅନ୍ତୁ।",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ତାପରେ ୱିଜେଟ୍‌କୁ ଛୁଇଁ ଧରି ରଖନ୍ତୁ › ୱିଜେଟ୍ ସମ୍ପାଦନ କରନ୍ତୁ ଏବଂ \"weather\" ବାଛନ୍ତୁ।"
+ },
+ "pa": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ਹੋ ਗਿਆ। ਹੋਮ ਸਕ੍ਰੀਨ ਨੂੰ ਛੋਹ ਕੇ ਰੱਖੋ › ਸੰਪਾਦਿਤ ਕਰੋ › ਵਿਜੇਟ ਸ਼ਾਮਲ ਕਰੋ › Cove › \"Cove Script\",",
+  "H {0} L {1}": "ਉੱਚ {0} ਨੀਵਾਂ {1}",
+  "Rain {0}%": "ਮੀਂਹ {0}%",
+  "Today": "ਅੱਜ",
+  "Weather": "ਮੌਸਮ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਤੋਂ ਬਿਨਾਂ ਮੌਸਮ ਲੱਭਣ ਲਈ ਕੋਈ ਥਾਂ ਨਹੀਂ ਹੈ। ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ › Cove › ਟਿਕਾਣਾ ਵਿੱਚ ਆਗਿਆ ਦਿਓ।",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ਫਿਰ ਵਿਜੇਟ ਨੂੰ ਛੋਹ ਕੇ ਰੱਖੋ › ਵਿਜੇਟ ਸੰਪਾਦਿਤ ਕਰੋ ਅਤੇ \"weather\" ਚੁਣੋ।"
+ },
+ "pl": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotowe. Dotknij i przytrzymaj ekran główny › Edytuj › Dodaj widżet › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Maks. {0} Min. {1}",
+  "Rain {0}%": "Opady {0}%",
+  "Today": "Dziś",
+  "Weather": "Pogoda",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez lokalizacji nie ma czego szukać. Włącz ją w Ustawieniach › Cove › Położenie.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "a następnie dotknij i przytrzymaj widżet › Edytuj widżet i wybierz \"weather\"."
+ },
+ "pt-BR": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Pronto. Mantenha a Tela de Início pressionada › Editar › Adicionar Widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Máx. {0} Mín. {1}",
+  "Rain {0}%": "Chuva {0}%",
+  "Today": "Hoje",
+  "Weather": "Tempo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sem sua localização não há como buscar o tempo. Permita em Ajustes › Cove › Localização.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "depois mantenha o widget pressionado › Editar Widget e escolha \"weather\"."
+ },
+ "pt-PT": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Pronto. Mantenha o ecrã principal premido › Editar › Adicionar widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Máx. {0} Mín. {1}",
+  "Rain {0}%": "Chuva {0}%",
+  "Today": "Hoje",
+  "Weather": "Meteorologia",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Sem a sua localização não há local a pesquisar. Permita-a em Definições › Cove › Localização.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "depois mantenha o widget premido › Editar widget e escolha \"weather\"."
+ },
+ "ro": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gata. Țineți apăsat pe ecranul principal › Editați › Adăugați widget › Cove › „Cove Script”,",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Ploaie {0}%",
+  "Today": "Azi",
+  "Weather": "Vreme",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Fără localizare nu știm unde să căutăm vremea. Permiteți accesul în Configurări › Cove › Localizare.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "apoi țineți apăsat pe widget › Editați widgetul și alegeți „weather”."
+ },
+ "ru": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Коснитесь экрана «Домой» и удерживайте › Изменить › Добавить виджет › Cove › «Cove Script»,",
+  "H {0} L {1}": "Макс. {0} Мин. {1}",
+  "Rain {0}%": "Осадки {0}%",
+  "Today": "Сегодня",
+  "Weather": "Погода",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без геопозиции неизвестно, где искать погоду. Разрешите доступ в меню Настройки › Cove › Геопозиция.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "затем коснитесь виджета и удерживайте › Изменить виджет и выберите «weather»."
+ },
+ "si": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "අවසන්. මුල් තිරය ඔබාගෙන සිට › සංස්කරණය › විජට් එකතු කරන්න › Cove › \"Cove Script\",",
+  "H {0} L {1}": "උපරිම {0} අවම {1}",
+  "Rain {0}%": "වැසි {0}%",
+  "Today": "අද",
+  "Weather": "කාලගුණය",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "ඔබේ ස්ථාන අවසරය නොමැතිව කාලගුණය සොයා බැලිය නොහැක. සැකසීම් › Cove › ස්ථානය තුළ එයට ඉඩ දෙන්න.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ඉන්පසු විජට් එක ඔබාගෙන සිට › විජට් සංස්කරණය තෝරා \"weather\" තෝරන්න."
+ },
+ "sk": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hotovo. Podržte prst na ploche › Upraviť › Pridať widget › Cove › „Cove Script“,",
+  "H {0} L {1}": "Max {0} Min {1}",
+  "Rain {0}%": "Dážď {0} %",
+  "Today": "Dnes",
+  "Weather": "Počasie",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bez prístupu k polohe neviem vyhľadať počasie. Povoľte ju v Nastavenia › Cove › Poloha.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "potom podržte prst na widgete › Upraviť widget a vyberte „weather“."
+ },
+ "sl": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Končano. Pridržite domači zaslon › Uredi › Dodaj gradnik › Cove › \"Cove Script\",",
+  "H {0} L {1}": "V {0} N {1}",
+  "Rain {0}%": "Dež {0}%",
+  "Today": "Danes",
+  "Weather": "Vreme",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Brez vaše lokacije ni kraja za iskanje. Dovolite jo v Nastavitve › Cove › Lokacija.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "nato pridržite gradnik › Uredi gradnik in izberite \"weather\"."
+ },
+ "sq": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "U krye. Prekni dhe mbani Ekranin kryesor › Ndrysho › Shto miniaplikacion › Cove › \"Cove Script\",",
+  "H {0} L {1}": "M {0} U {1}",
+  "Rain {0}%": "Shi {0}%",
+  "Today": "Sot",
+  "Weather": "Moti",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Pa vendndodhjen tuaj nuk ka vend për të kërkuar. Lejojeni te Cilësimet › Cove › Vendndodhja.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "pastaj prekni dhe mbani miniaplikacionin › Ndrysho miniaplikacionin dhe zgjidhni \"weather\"."
+ },
+ "sr": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Додирните и задржите Почетни екран › Уреди › Додај виџет › Cove › \"Cove Script\",",
+  "H {0} L {1}": "М {0} Н {1}",
+  "Rain {0}%": "Киша {0}%",
+  "Today": "Данас",
+  "Weather": "Време",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без ваше локације нема места за претрагу. Дозволите је у Подешавања › Cove › Локација.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "затим додирните и задржите виџет › Уреди виџет и изаберите \"weather\"."
+ },
+ "sv": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klart. Håll på hemskärmen › Redigera › Lägg till widget › Cove › \"Cove Script\",",
+  "H {0} L {1}": "H {0} L {1}",
+  "Rain {0}%": "Regn {0} %",
+  "Today": "Idag",
+  "Weather": "Väder",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Utan din plats finns det inget ställe att söka upp. Tillåt det i Inställningar › Cove › Plats.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "håll sedan på widgeten › Redigera widget och välj \"weather\"."
+ },
+ "sw": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Imekamilika. Gusa na ushikilie Skrini ya Kwanza › Hariri › Ongeza Wijeti › Cove › \"Cove Script\",",
+  "H {0} L {1}": "J {0} C {1}",
+  "Rain {0}%": "Mvua {0}%",
+  "Today": "Leo",
+  "Weather": "Hali ya hewa",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Bila mahali ulipo hakuna sehemu ya kutafuta. Iruhusu katika Mipangilio › Cove › Mahali.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "kisha gusa na ushikilie wijeti › Hariri Wijeti na uchague \"weather\"."
+ },
+ "ta": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "முடிந்தது. முகப்புத் திரையைத் தொட்டுப் பிடிக்கவும் › திருத்து › விட்ஜெட்டைச் சேர் › Cove › \"Cove Script\",",
+  "H {0} L {1}": "உ {0} கு {1}",
+  "Rain {0}%": "மழை {0}%",
+  "Today": "இன்று",
+  "Weather": "வானிலை",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "உங்கள் இருப்பிடம் இல்லாமல் வானிலையைப் பார்க்க முடியாது. அமைப்புகள் › Cove › இருப்பிடம் என்பதில் அனுமதிக்கவும்.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "பின்னர் விட்ஜெட்டைத் தொட்டுப் பிடித்து › விட்ஜெட்டைத் திருத்து என்பதில் \"weather\" ஐத் தேர்ந்தெடுக்கவும்."
+ },
+ "te": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "పూర్తయింది. హోమ్ స్క్రీన్‌ను నొక్కి పట్టుకోండి › ఎడిట్ › విడ్జెట్ జోడించు › Cove › \"Cove Script\",",
+  "H {0} L {1}": "గరిష్ట {0} కనిష్ట {1}",
+  "Rain {0}%": "వర్షం {0}%",
+  "Today": "ఈరోజు",
+  "Weather": "వాతావరణం",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "మీ లొకేషన్ లేకుండా వాతావరణం వెతకడం సాధ్యం కాదు. సెట్టింగ్‌లు › Cove › లొకేషన్‌లో దీన్ని అనుమతించండి.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ఆపై విడ్జెట్‌ను నొక్కి పట్టుకోండి › విడ్జెట్ ఎడిట్ చేసి \"weather\" ఎంచుకోండి."
+ },
+ "th": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "เสร็จแล้ว แตะหน้าจอโฮมค้างไว้ › แก้ไข › เพิ่มวิดเจ็ต › Cove › \"Cove Script\"",
+  "H {0} L {1}": "สูง {0} ต่ำ {1}",
+  "Rain {0}%": "ฝน {0}%",
+  "Today": "วันนี้",
+  "Weather": "สภาพอากาศ",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "หากไม่มีตำแหน่งที่ตั้งของคุณ จะไม่รู้ว่าต้องดูสภาพอากาศที่ไหน โปรดอนุญาตในการตั้งค่า › Cove › ตำแหน่งที่ตั้ง",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "จากนั้นแตะวิดเจ็ตค้างไว้ › แก้ไขวิดเจ็ต แล้วเลือก \"weather\""
+ },
+ "tr": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Bitti. Ana Ekran'a dokunup basılı tutun › Düzenle › Araç Takımı Ekle › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Y {0} D {1}",
+  "Rain {0}%": "Yağmur %{0}",
+  "Today": "Bugün",
+  "Weather": "Hava Durumu",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Konumunuz olmadan bakılacak bir yer yok. Ayarlar › Cove › Konum bölümünden izin verin.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "ardından araç takımına dokunup basılı tutun › Araç Takımını Düzenle ve \"weather\" seçin."
+ },
+ "uk": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Натисніть і утримуйте Початковий екран › Редагувати › Додати віджет › Cove › «Cove Script»,",
+  "H {0} L {1}": "Макс {0} Мін {1}",
+  "Rain {0}%": "Опади {0}%",
+  "Today": "Сьогодні",
+  "Weather": "Погода",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Без вашої геолокації неможливо дізнатися погоду. Дозвольте її в Параметри › Cove › Геолокація.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "потім натисніть і утримуйте віджет › Змінити віджет і виберіть «weather»."
+ },
+ "ur": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ہو گیا۔ ہوم اسکرین کو چھو کر دبائے رکھیں › ترمیم › وجٹ شامل کریں › Cove › \"Cove Script\"،",
+  "H {0} L {1}": "زیادہ {0} کم {1}",
+  "Rain {0}%": "بارش {0}%",
+  "Today": "آج",
+  "Weather": "موسم",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "آپ کے مقام کے بغیر موسم تلاش کرنے کے لیے کوئی جگہ نہیں۔ اسے Settings › Cove › Location میں اجازت دیں۔",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "پھر وجٹ کو چھو کر دبائے رکھیں › وجٹ میں ترمیم کریں اور \"weather\" منتخب کریں۔"
+ },
+ "uz": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Tayyor. Bosh ekranni bosib turing › Tahrirlash › Vidjet qoʻshish › Cove › \"Cove Script\",",
+  "H {0} L {1}": "Y {0} P {1}",
+  "Rain {0}%": "Yomgʻir {0}%",
+  "Today": "Bugun",
+  "Weather": "Ob-havo",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Joylashuv ruxsatisiz qaysi joyning ob-havosini qidirishni bilib boʻlmaydi. Sozlamalar › Cove › Joylashuv boʻlimida ruxsat bering.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "soʻng vidjetni bosib turing › Vidjetni tahrirlash va \"weather\" ni tanlang."
+ },
+ "vi": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Xong. Chạm và giữ Màn hình chính › Sửa › Thêm tiện ích › Cove › \"Cove Script\",",
+  "H {0} L {1}": "C {0} T {1}",
+  "Rain {0}%": "Mưa {0}%",
+  "Today": "Hôm nay",
+  "Weather": "Thời tiết",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Không có quyền vị trí thì không biết tra thời tiết ở đâu. Hãy cho phép trong Cài đặt › Cove › Vị trí.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "sau đó chạm và giữ tiện ích › Sửa tiện ích và chọn \"weather\"."
+ },
+ "zh-Hant": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "完成。按住主畫面 › 編輯 › 加入小工具 › Cove › 「Cove Script」，",
+  "H {0} L {1}": "高 {0} 低 {1}",
+  "Rain {0}%": "降雨 {0}%",
+  "Today": "今天",
+  "Weather": "天氣",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "沒有定位權限，無法查詢天氣。可在「設定」› Cove › 位置 中開啟。",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "然後按住小工具 › 編輯小工具，選擇「weather」。"
+ },
+ "zu": {
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Kwenziwe. Cindezela ubambe Isikrini Sasekhaya › Hlela › Engeza Iwijethi › Cove › \"Cove Script\",",
+  "H {0} L {1}": "P {0} N {1}",
+  "Rain {0}%": "Imvula {0}%",
+  "Today": "Namuhla",
+  "Weather": "Isimo sezulu",
+  "Without your location there is no place to look up. Allow it in Settings › Cove › Location.": "Ngaphandle kwendawo okuyo akukho ndawo yokubheka isimo sezulu. Kuvumele kokuthi Izilungiselelo › Cove › Indawo.",
+  "then touch and hold the widget › Edit Widget and choose \"weather\".": "bese ucindezela ubambe iwijethi › Hlela Iwijethi ukhethe \"weather\"."
+ }
+}

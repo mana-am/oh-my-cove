@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// sun-times.mjs puts two lines above this code: PLACE and CHINESE (the language).
+// sun-times.mjs puts two lines above this code: PLACE and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -7,7 +7,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const RAD = Math.PI / 180, DAY = 86400000;
 
 /** When the sun stands `height` degrees above the horizon on this day, in the morning and evening (NOAA's method). */
@@ -27,7 +27,7 @@ function sun(date, height) {
   return { rise: new Date(transit - half), set: new Date(transit + half), transit: new Date(transit) };
 }
 const time = (d) => d ? `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}` : '–';
-const span = (ms) => { const m = Math.round(ms / 60000); return say(`${Math.floor(m / 60)} 小时 ${m % 60} 分`, `${Math.floor(m / 60)} h ${m % 60} min`); };
+const span = (ms) => { const m = Math.round(ms / 60000); return say('{0} 小时 {1} 分', '{0} h {1} min', Math.floor(m / 60), m % 60); };
 
 function layout(now, family) {
   const today = sun(now, -0.833), golden = sun(now, 6);
@@ -56,7 +56,7 @@ function layout(now, family) {
     ]);
   };
   const main = stack('vstack', { alignment: 'leading', spacing: 1, ...fill }, [
-    white(next[1], 13, { weight: 'semibold', opacity: 0.9 }), white(time(next[2]), 34, { weight: 'bold', design: 'rounded' }), spacer, family === 'small' && arc(138, 44), family !== 'small' && white(say(`白天 ${span(today.set - today.rise)}`, `Daylight ${span(today.set - today.rise)}`), 11, { opacity: 0.8 }),
+    white(next[1], 13, { weight: 'semibold', opacity: 0.9 }), white(time(next[2]), 34, { weight: 'bold', design: 'rounded' }), spacer, family === 'small' && arc(138, 44), family !== 'small' && white(say('白天 {0}', 'Daylight {0}', span(today.set - today.rise)), 11, { opacity: 0.8 }),
   ]);
   if (family === 'small') return { node: main, containerBackground: background };
   const fact = (name, label, value) => stack('hstack', { spacing: 7 }, [symbol(name, 13, 'white', { width: 18 }), white(label, 12, { opacity: 0.85 }), spacer, white(value, 13, { weight: 'semibold', design: 'rounded' })]);

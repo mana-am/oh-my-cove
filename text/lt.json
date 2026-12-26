@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Pasibaigę įvykiai dingsta, o vėluojantys priminimai rodomi viršuje raudonai. Palietus apskritimą priminimas užbaigiamas ir programoje „Priminimai“, neatidarant Cove. Niekas nepalieka jūsų įrenginio.",
+  "name": "Šiandien",
+  "summary": "Kas liko šiandienai: įvykiai ir priminimai viename sąraše. Priminimą pažymėkite vienu palietimu."
+ },
+ "birthdays": {
+  "about": "Naudoja jūsų kontaktuose išsaugotus gimtadienius; niekas niekur nesiunčiama. Pranešimai apima artimiausius dešimt gimtadienių, todėl retkarčiais paleiskite scenarijų dar kartą, kad pridėtumėte vėlesnius.",
+  "name": "Gimtadieniai",
+  "summary": "Kieno gimtadienis artėja iš jūsų kontaktų, su pranešimu tą dieną."
+ },
+ "breathe": {
+  "about": "Trys gerai žinomi ritmai: lėtas nusiraminimui, vienodos dalys susikaupimui ir 4-7-8 užmigimui. Galite užsimerkti: vibracija praneša, kada keisti fazę. Sustokite, jei pajutote galvos svaigimą. Tai skirta atsipalaidavimui ir nėra medicininė konsultacija.",
+  "name": "Kvėpavimas",
+  "summary": "Sekite apskritimą minutę ir nusiraminkite. iPhone švelniai vibruoja pagal ritmą.",
+  "usage": [
+   "Paleiskite ir pasirinkite ritmą.",
+   "Palieskite „Pradėti“ ir kvėpuokite kartu su apskritimu.",
+   "Jei norite, užsimerkite – jus ves vibracijos."
+  ]
+ },
+ "clean-link": {
+  "about": "Atpažįsta dažniausių reklamų ir naujienlaiškių, taip pat Amazon, X, YouTube, Bilibili, Taobao ir kitų kodus. Visa, ko neatpažįsta, lieka, kad nuorodos toliau veiktų. Veikia ir su visa žinute. Trumpos nuorodos (pvz., b23.tv) nėra atidaromos, todėl lieka nepakeistos.",
+  "name": "Švari nuoroda",
+  "summary": "Pašalina sekimo kodus iš nukopijuotos nuorodos, kad ji būtų trumpa ir privati.",
+  "usage": [
+   "Nukopijuokite nuorodą arba žinutę su nuoroda.",
+   "Paleiskite šį scenarijų.",
+   "Įklijuokite. Švari nuoroda jau paruošta."
+  ]
+ },
+ "countdown": {
+  "about": "Pridėkite tiek dienų, kiek norite. Artimiausia rodoma dideliu šriftu; vidutinio ir didelio dydžio valdikliuose šalia išvardytos kitos. Gimtadieniai ir sukaktys kasmet prasideda iš naujo, o praėjusi diena skaičiuojama pirmyn.",
+  "name": "Atgalinis skaičiavimas",
+  "summary": "Kiek dienų liko iki jums svarbių datų: kelionių, egzaminų, gimtadienių."
+ },
+ "daily-poem": {
+  "about": "Eilutės iš Shakespeare, Dickinson, Frost, Keats ir kitų; įrenginyje kinų kalba – klasikinė kinų poezija vertikaliais stulpeliais. Visa tai yra faile poems.js, kuriame galite pridėti ir savų.",
+  "name": "Dienos eilėraštis",
+  "summary": "Dvi garsios eilutės jūsų pradžios ekrane – kasdien vis naujos."
+ },
+ "daily-word": {
+  "about": "Daugiau nei šešiasdešimt žodžių ir frazių, kuriuos žmonės iš tiesų sako. Prieš pasikartojant parodomi visi. Pridėkite savų faile words.js – bet kokiai kalbai, kurią mokotės.",
+  "changes": "Daugiau žodžių: 64 kiniški ir 235 angliški, todėl nė vienas nepasikartos ištisus mėnesius.",
+  "name": "Dienos žodis",
+  "summary": "Naudingas kinų kalbos žodis kasdien su tarimu, reikšme ir sakiniu."
+ },
+ "day-off": {
+  "about": "Pasirinkite savo savaitę: laisvas šeštadienis ir sekmadienis, tik sekmadienis arba kas antras šeštadienis. Ryte rodoma šiandiena, nuo vidurdienio – rytojus. Šventės ir atidirbimo dienos paimamos iš viešo Apple Kinijos kalendoriaus.",
+  "name": "Ar laisvadienis?",
+  "summary": "Iš pirmo žvilgsnio matykite, ar rytoj darbo diena, įskaitant Kinijos valstybines šventes ir atidirbimo dienas."
+ },
+ "exchange-rate": {
+  "about": "25 valiutos. Tai Europos Centrinio Banko kasdieniai orientaciniai kursai, skelbiami kiekvieną darbo dieną, todėl jie yra tik orientaciniai ir gali skirtis nuo banko taikomo kurso.",
+  "name": "Valiutų kursas",
+  "summary": "Dviejų pasirinktų valiutų kursas su pastarųjų 30 dienų grafiku."
+ },
+ "expenses": {
+  "about": "Paleiskite, įveskite sumą, pasirinkite kategoriją – ir baigta. Palieskite valdiklį, kad pridėtumėte kitą. Viskas saugoma paprastoje lentelėje expenses.csv, kurią atidaro Numbers ir Excel, ir niekas nepalieka jūsų įrenginio.",
+  "name": "Išlaidos",
+  "summary": "Užsirašykite išlaidas per kelias sekundes. Šios dienos ir mėnesio suma visada matoma pradžios ekrane."
+ },
+ "focus-timer": {
+  "about": "Pasirinkite 25, 45, 60, 15 arba 5 minutes ir padėkite iPhone: iOS skaičiuoja toliau net uždarius Cove. Paleiskite dar kartą, kad sustabdytumėte anksčiau. Atgalinis skaičiavimas užrakinimo ekrane skirtas iPhone; iPad gauna pranešimą.",
+  "name": "Susikaupimo laikmatis",
+  "summary": "Atgalinis skaičiavimas užrakinimo ekrane ir „Dynamic Island“ su pranešimu pabaigoje.",
+  "usage": [
+   "Paleiskite ir pasirinkite trukmę.",
+   "Užrakinkite iPhone arba naudokite kitą programą. Laikas liks matomas.",
+   "Paleiskite dar kartą, kad sustabdytumėte anksčiau."
+  ]
+ },
+ "format-json": {
+  "about": "Tvarkingai, su surikiuotais pavadinimais arba vienoje eilutėje. Įspėja, jei ilgi skaičiai, pavyzdžiui, kai kurie ID, gali pasikeisti. Jokia svetainė nemato jūsų duomenų.",
+  "name": "Formatuoti JSON",
+  "summary": "Patikrina nukopijuotą JSON, tvarkingai jį išdėsto ir parodo, kur yra klaida.",
+  "usage": [
+   "Nukopijuokite JSON.",
+   "Paleiskite šį scenarijų ir pasirinkite išdėstymą.",
+   "Įklijuokite rezultatą."
+  ]
+ },
+ "game-2048": {
+  "about": "Visame ekrane, su jaučiama vibracija. Žaidimas išsaugomas jį uždarius, be to, galima atšaukti vieną ėjimą. Tai vienas lengvai skaitomas failas, todėl puiki pradžia, jei norite sukurti savo žaidimą. Sukurta pagal Gabriele Cirulli idėją; ši versija parašyta nuo nulio.",
+  "name": "2048",
+  "summary": "Klasika: braukite, sudėkite ir pasiekite 2048. Jūsų žaidimas jūsų laukia.",
+  "usage": [
+   "Paleiskite ir braukite bet kuria kryptimi.",
+   "Vienodi skaičiai susideda, kai susitinka.",
+   "Naudokite „Atšaukti“, jei ėjimas buvo klaidingas."
+  ]
+ },
+ "github-graph": {
+  "about": "Veikia su bet kuriuo viešu GitHub profiliu – jūsų ar kito žmogaus. Nuskaito tą patį grafiką, kurį rodo profilio puslapis, todėl privatūs indėliai įskaičiuojami tik tada, kai jie rodomi profilyje.",
+  "name": "GitHub grafikas",
+  "summary": "Jūsų žali kvadratai ir serija pradžios ekrane. Prisijungti nereikia."
+ },
+ "habits": {
+  "about": "Palieskite apskritimą, kad pažymėtumėte; palieskite dar kartą, kad atšauktumėte – Cove neatidaroma. Vidutinio dydžio valdiklis rodo pastarąsias septynias dienas ir kiekvieno įpročio seriją. Jūsų įrašai lieka faile habits.json šiame įrenginyje.",
+  "name": "Įpročiai",
+  "summary": "Pažymėkite iki keturių įpročių pradžios ekrane ir palaikykite seriją."
+ },
+ "hacker-news": {
+  "about": "Istorijos surikiuotos pagal taškus. Vidutinio ir didelio dydžio valdikliuose kiekviena eilutė atidaro savo istoriją; mažasis atidaro populiariausią.",
+  "name": "Hacker News",
+  "summary": "Šiuo metu populiariausios istorijos pirmajame puslapyje. Palieskite, kad perskaitytumėte."
+ },
+ "lunar-calendar": {
+  "about": "Viskas apskaičiuojama jūsų įrenginyje, todėl interneto nereikia. Didelis valdiklis rodo visą mėnesį su kiekvienos dienos mėnulio kalendoriaus data.",
+  "name": "Mėnulio kalendorius",
+  "summary": "Šiandiena pagal kinų kalendorių su saulės laikotarpiais ir tradicinėmis šventėmis."
+ },
+ "make-sticker": {
+  "about": "Geriausiai veikia, kai yra vienas aiškus objektas. Penki kraštelių tipai, o fonas išties permatomas. Iškirpimą atlieka jūsų iPhone, todėl nuotrauka niekur neišsiunčiama. Visi lipdukai saugomi Cove SDK/Stickers.",
+  "name": "Nuotraukos lipdukas",
+  "summary": "Iškerpa jūsų augintinį, draugą ar pietus ir prideda lipduko baltą kraštelį.",
+  "usage": [
+   "Paleiskite ir pasirinkite kraštelio spalvą.",
+   "Pasirinkite nuotrauką arba nufotografuokite.",
+   "Nukopijuokite lipduką ir įklijuokite į pokalbį."
+  ]
+ },
+ "moon-phase": {
+  "about": "Fazė apskaičiuojama jūsų įrenginyje pagal datą, todėl interneto nereikia. Vaizduojama taip, kaip matoma šiaurės pusrutulyje. Didelis valdiklis taip pat rodo kitas septynias naktis.",
+  "name": "Mėnulio fazė",
+  "summary": "Šios nakties mėnulis toks, koks atrodo, ir kitos pilnaties data."
+ },
+ "morning-brief": {
+  "about": "Atsisakykite bet kurio leidimo ir ta dalis tiesiog bus praleista. Primena apie skėtį ar striukę, kai jų reikia. Paprašykite Siri arba „Spartieji veiksmai“ automatizavimo paleisti ją skambant žadintuvui. Orai iš Apple Weather.",
+  "name": "Ryto santrauka",
+  "summary": "Paskaito orus, šios dienos įvykius ir užduotis, kol ruošiatės.",
+  "usage": [
+   "Paleiskite ir leiskite tai, ką norite girdėti.",
+   "Klausykitės. Tekstas taip pat rodomas terminale.",
+   "Norėdami girdėti ją kasryt, pridėkite „Spartieji veiksmai“ automatizavimą, kuris paleidžia šį scenarijų."
+  ]
+ },
+ "network-status": {
+  "about": "Rodo jūsų viešąjį IP adresą, jo regioną, atsako laiką ir ar atsako ChatGPT, Claude, Google, YouTube bei GitHub. Sąrašą galite pakeisti scenarijaus viršuje. „Pasiekiamas“ reiškia, kad serveris atsakė, o ne kad jūsų paskyra gali juo naudotis.",
+  "name": "Tinklo būsena",
+  "summary": "Jūsų viešasis IP, jo regionas, atsako laikas ir ar pasiekiami ChatGPT, YouTube, GitHub ir kiti. Palieskite, kad patikrintumėte dar kartą."
+ },
+ "off-work": {
+  "about": "Skaičiuoja nuo pirmadienio iki penktadienio; jei dirbate kitaip, pakeiskite WORKDAYS widget.js viršuje. Jei įvesite mėnesio atlyginimą, jis bus padalytas iš 21,75 darbo dienos. Jūsų valandos ir atlyginimas lieka faile settings.json šiame įrenginyje.",
+  "name": "Darbo pabaiga",
+  "summary": "Atgalinis skaičiavimas iki jūsų darbo dienos pabaigos."
+ },
+ "password": {
+  "about": "Ilgi su simboliais, paprastos raidės ir skaičiai, šeši lengvai įsimenami žodžiai arba šeši skaitmenys užraktui. Panašiai atrodantys simboliai praleidžiami. Naudojamas įrenginio atsitiktinumo šaltinis, o slaptažodis neįrašomas į failą ar terminalą.",
+  "name": "Slaptažodis",
+  "summary": "Sukuria stiprų slaptažodį, jį nukopijuoja ir pamiršta.",
+  "usage": [
+   "Paleiskite ir pasirinkite tipą.",
+   "Spauskite „Kitas“, kol patiks, tada „Kopijuoti“.",
+   "Įklijuokite ir išsaugokite programoje „Slaptažodžiai“."
+  ]
+ },
+ "photo-text": {
+  "about": "Paima ką tik nukopijuotą paveikslėlį, vieną iš jūsų nuotraukų arba naują. Nuotrauką pasirenkate patys, todėl nereikia prieigos prie visos bibliotekos. Prieš kopijuojant galima sujungti puslapyje lūžusias kinų kalbos eilutes.",
+  "name": "Tekstas iš nuotraukos",
+  "summary": "Nuskaito tekstą iš nuotraukos ar ekrano nuotraukos ir jį nukopijuoja. Vaizdas lieka jūsų įrenginyje.",
+  "usage": [
+   "Paleiskite šį scenarijų ir pasirinkite paveikslėlį.",
+   "Patikrinkite rastą tekstą.",
+   "Palieskite „Kopijuoti“ arba „Bendrinti“."
+  ]
+ },
+ "qr-code": {
+  "about": "Kodą jūsų įrenginyje sukuria qr.js, kurį galite perskaityti; nenaudojama jokia svetainė, todėl jūsų Wi-Fi slaptažodis lieka tik jums. Telpa maždaug 660 raidžių. Paveikslėlis yra juodas baltame fone ir pakankamai ryškus spausdinti.",
+  "name": "QR kodas",
+  "summary": "Paverčia nuorodą, tekstą arba jūsų Wi-Fi į QR kodą, kurį galite išsaugoti ar bendrinti.",
+  "usage": [
+   "Paleiskite ir pasirinkite nuorodą, tekstą arba Wi-Fi.",
+   "Patikrinkite kodą ekrane.",
+   "Išsaugokite programoje „Nuotraukos“ arba bendrinkite."
+  ]
+ },
+ "repo-stars": {
+  "about": "Bet kuri vieša saugykla be prisijungimo. Palieskite valdiklį, kad atidarytumėte saugyklą. Atvirų problemų skaičius apima ir sujungimo užklausas (pull requests), kaip skaičiuoja GitHub.",
+  "name": "Saugyklos žvaigždutės",
+  "summary": "GitHub saugyklos žvaigždutės, šakos ir atviros problemos jūsų pradžios ekrane."
+ },
+ "scan-pdf": {
+  "about": "Naudoja iOS integruotą skaitytuvą: pats suranda kraštus ir ištiesina puslapį. Jokių vandens ženklų, mokamų puslapių limitų ir niekas nepalieka jūsų įrenginio. Failai saugomi oh-my-cove/scan-pdf/scans.",
+  "name": "Nuskaityti į PDF",
+  "summary": "Nuskaitykite sutartis, kvitus ir užrašus kamera į vieną PDF.",
+  "usage": [
+   "Paleiskite ir nukreipkite kamerą į puslapį.",
+   "Nuskaitykite tiek puslapių, kiek reikia, tada palieskite „Išsaugoti“.",
+   "Pavadinkite failą ir bendrinkite jį."
+  ]
+ },
+ "site-monitor": {
+  "about": "Prieš pranešdama, kad svetainė neveikia, patikrina du kartus ir nekaltina svetainių, jei jūsų telefonas neturi ryšio (tai patikrina per apple.com). Patikros laiką parenka iOS, todėl ji gali vėluoti – naudokite kartu su tikra stebėjimo paslauga. Be apple.com, jungiamasi tik prie jūsų įvestų adresų.",
+  "name": "Svetainių stebėjimas",
+  "summary": "Stebi iki penkių svetainių ir praneša, kai kuri nors iš jų nustoja veikti."
+ },
+ "steps": {
+  "about": "Skaito tik jūsų žingsnius iš programos „Sveikata“, ir jie lieka jūsų įrenginyje. Pasirinkite tikslą nuo 5 000 iki 15 000. Kol iPhone užrakintas, iOS neleidžia pasiekti „Sveikatos“, todėl skaičius atsinaujina atrakinus telefoną.",
+  "name": "Žingsniai",
+  "summary": "Šiandienos žingsniai, kiek liko iki tikslo ir pastarosios septynios dienos."
+ },
+ "summarize": {
+  "about": "Vienas sakinys, trys punktai, paprastas paaiškinimas arba atsakymas į žinutę. Naudojamas Apple modelis jūsų įrenginyje: nemokamas, privatus ir veikiantis be interneto. Tai mažas modelis, todėl svarbius faktus patikrinkite. Reikia iOS 26 su įjungta „Apple Intelligence“.",
+  "name": "Apibendrinimas",
+  "summary": "Sutrumpina nukopijuotą ilgą tekstą naudojant privatų AI jūsų iPhone.",
+  "usage": [
+   "Nukopijuokite straipsnį arba ilgą žinutę.",
+   "Paleiskite ir pasirinkite, ko norite.",
+   "Perskaitykite rezultatą ir nukopijuokite jį."
+  ]
+ },
+ "sun-times": {
+  "about": "Auksinė valanda – tai vakaro metas, kai saulė žemai, o šviesa šilta; valdiklis rodo, kada ji prasideda. Viskas apskaičiuojama jūsų įrenginyje. Nukeliavę kitur, paleiskite scenarijų dar kartą.",
+  "name": "Saulėtekis ir saulėlydis",
+  "summary": "Kada teka ir leidžiasi saulė jūsų vietovėje ir kada prasideda auksinė valanda nuotraukoms."
+ },
+ "translate": {
+  "about": "Naudoja iOS 26 integruotą vertimą, todėl tai privatu ir atsisiuntus kalbas veikia net lėktuve. Tekstą savo kalba galite išversti į vienuolika kitų kalbų.",
+  "name": "Vertimas",
+  "summary": "Išverčia nukopijuotą tekstą jūsų įrenginyje ir nukopijuoja rezultatą.",
+  "usage": [
+   "Nukopijuokite tekstą.",
+   "Paleiskite šį scenarijų.",
+   "Perskaitykite vertimą arba įklijuokite jį kur nors."
+  ]
+ },
+ "voice-note": {
+  "about": "Prieš išsaugodami tekstą, galite jį pataisyti. Pastabos saugomos kaip paprastas tekstas faile notes.md, o paskutinė automatiškai nukopijuojama, kad galėtumėte iškart įklijuoti. Atpažįstant kalbą iOS gali siųsti garsą Apple; pats scenarijus įrašo nesaugo.",
+  "name": "Balso pastaba",
+  "summary": "Pasakykite ir tai bus užrašyta su laiku. Puikiai tinka idėjoms kelyje.",
+  "usage": [
+   "Paleiskite ir kalbėkite.",
+   "Norėdami baigti, padarykite dviejų sekundžių pauzę.",
+   "Jei reikia, pataisykite tekstą, tada palieskite „Išsaugoti“."
+  ]
+ },
+ "water": {
+  "about": "Pasirinkite tikslą nuo 4 iki 12 stiklinių. Pliuso ir minuso mygtukai veikia pagrindiniame ekrane neatidarant Cove. Yra ir žiedas užrakto ekranui.",
+  "name": "Vanduo",
+  "summary": "Skaičiuokite išgertas stiklines vienu valdiklio palietimu. Kasdien pradedama iš naujo."
+ },
+ "weather": {
+  "about": "Jūsų vietos paprašoma tik vieną kartą, ji suapvalinama maždaug iki kilometro ir saugoma šiame įrenginyje. Ji siunčiama tik Apple, kad būtų patikrinti orai ir vietovės pavadinimas. Nuvykę į kitą miestą, paleiskite scenarijų dar kartą.",
+  "name": "Orai",
+  "summary": "Dabartiniai orai jūsų vietovėje ir artimiausių šešių dienų prognozė iš „Apple Weather“."
+ },
+ "what-to-eat": {
+  "about": "Pradedama su 16 idėjų; paleidę galite pridėti mėgstamas vietas arba redaguoti menu.txt. Kauliukas veikia pagrindiniame ekrane neatidarant Cove ir niekada neduoda to paties atsakymo du kartus iš eilės. Jis puikiai tinka spręsti ir dėl kitų dalykų.",
+  "name": "Ką valgyti",
+  "summary": "Negalite apsispręsti? Palieskite kauliuką ir jis nuspręs už jus."
+ },
+ "white-noise": {
+  "about": "Šeši garsai, kiekvienas su atskiru garsumu. Laikmatis garsą nutildo pamažu, o ne staiga. Garsai kuriami klausantis, todėl nieko nereikia atsisiųsti ir jie niekada pastebimai nesikartoja. Kol klausotės, palikite puslapį atidarytą.",
+  "name": "Baltasis triukšmas",
+  "summary": "Lietus, bangos, vėjas ir laužas darbui ar miegui. Maišykite juos ir nustatykite laikmatį.",
+  "usage": [
+   "Paleiskite ir palieskite garsą. Palieskite kelis, kad juos sumaišytumėte.",
+   "Slinkikliu reguliuokite kiekvieno garso garsumą.",
+   "Pasirinkite laikmatį, kad garsas pamažu išsijungtų pats."
+  ]
+ },
+ "world-clock": {
+  "about": "Patogu prieš skambinant kam nors toli. Galima rinktis iš 24 miestų, o daugiau pridėti failo world-clock.mjs viršuje. Vasaros laikas apskaičiuojamas automatiškai.",
+  "name": "Pasaulio laikrodis",
+  "summary": "Laikas iki keturių miestų ir ar ten dabar diena, ar naktis."
+ },
+ "year-progress": {
+  "about": "Šviesūs taškai – jau praėjusios dienos, oranžinis – šiandiena. Vidurnaktį jis pasistumia pats. Yra ir žiedas užrakto ekranui.",
+  "name": "Metų eiga",
+  "summary": "Po tašką kiekvienai metų dienai, kad matytumėte, kiek jų dar liko."
+ }
+}

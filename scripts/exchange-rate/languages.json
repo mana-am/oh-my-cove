@@ -1,0 +1,752 @@
+{
+ "af": {
+  "30 days": "30 dae",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klaar. Raak en hou die Tuisskerm › Wysig › Voeg legstuk by › Cove › \"Cove Script\",",
+  "From which currency?": "Van watter geldeenheid?",
+  "No rate": "Geen koers",
+  "Nothing changed.": "Niks het verander nie.",
+  "The rate could not be read. It will try again.": "Die koers kon nie gelees word nie. Dit sal weer probeer.",
+  "To which currency?": "Na watter geldeenheid?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "raak en hou dan die legstuk › Wysig legstuk en kies \"exchange-rate\"."
+ },
+ "am": {
+  "30 days": "30 ቀናት",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ተከናውኗል። መነሻ ማያ ገጹን ነክተው ይያዙ › አርትዕ › ዊጅት አክል › Cove › \"Cove Script\"፣",
+  "From which currency?": "ከየትኛው ምንዛሬ?",
+  "No rate": "ምንዛሬ የለም",
+  "Nothing changed.": "ምንም አልተለወጠም።",
+  "The rate could not be read. It will try again.": "ምንዛሬውን ማንበብ አልተቻለም። እንደገና ይሞክራል።",
+  "To which currency?": "ወደ የትኛው ምንዛሬ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ከዚያ ዊጅቱን ነክተው ይያዙ › ዊጅት አርትዕ እና \"exchange-rate\"ን ይምረጡ።"
+ },
+ "ar": {
+  "30 days": "30 يومًا",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "تم. اضغط مطولًا على الشاشة الرئيسية › تحرير › إضافة أداة › Cove › \"Cove Script\"،",
+  "From which currency?": "من أي عملة؟",
+  "No rate": "لا يوجد سعر",
+  "Nothing changed.": "لم يتغيّر شيء.",
+  "The rate could not be read. It will try again.": "تعذّرت قراءة السعر. ستتم المحاولة مجددًا.",
+  "To which currency?": "إلى أي عملة؟",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ثم اضغط مطولًا على الأداة › تحرير الأداة واختر \"exchange-rate\"."
+ },
+ "az": {
+  "30 days": "30 gün",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hazırdır. Əsas ekrana basıb saxlayın › Redaktə et › Vidcet əlavə et › Cove › \"Cove Script\",",
+  "From which currency?": "Hansı valyutadan?",
+  "No rate": "Məzənnə yoxdur",
+  "Nothing changed.": "Heç nə dəyişmədi.",
+  "The rate could not be read. It will try again.": "Məzənnə oxuna bilmədi. Yenidən cəhd ediləcək.",
+  "To which currency?": "Hansı valyutaya?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "sonra vidcetə basıb saxlayın › Vidceti redaktə et və \"exchange-rate\" seçin."
+ },
+ "be": {
+  "30 days": "30 дзён",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Гатова. Націсніце і ўтрымлівайце Галоўны экран › Змяніць › Дадаць віджэт › Cove › \"Cove Script\",",
+  "From which currency?": "З якой валюты?",
+  "No rate": "Няма курсу",
+  "Nothing changed.": "Нічога не змянілася.",
+  "The rate could not be read. It will try again.": "Не ўдалося атрымаць курс. Паспрабуем яшчэ раз.",
+  "To which currency?": "У якую валюту?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "затым націсніце і ўтрымлівайце віджэт › Змяніць віджэт і выберыце \"exchange-rate\"."
+ },
+ "bg": {
+  "30 days": "30 дни",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Задръжте на Началния екран › Редактиране › Добавяне на уиджет › Cove › „Cove Script“,",
+  "From which currency?": "От коя валута?",
+  "No rate": "Няма курс",
+  "Nothing changed.": "Нищо не е променено.",
+  "The rate could not be read. It will try again.": "Курсът не можа да бъде прочетен. Ще опита отново.",
+  "To which currency?": "В коя валута?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "след това задръжте уиджета › Редактирай уиджет и изберете „exchange-rate“."
+ },
+ "bn": {
+  "30 days": "৩০ দিন",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "হয়ে গেছে। হোম স্ক্রিন টাচ করে ধরে রাখুন › সম্পাদনা › উইজেট যোগ করুন › Cove › \"Cove Script\",",
+  "From which currency?": "কোন মুদ্রা থেকে?",
+  "No rate": "কোনো রেট নেই",
+  "Nothing changed.": "কিছুই বদলায়নি।",
+  "The rate could not be read. It will try again.": "রেটটি পড়া যায়নি। আবার চেষ্টা করা হবে।",
+  "To which currency?": "কোন মুদ্রায়?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "তারপর উইজেটটি টাচ করে ধরে রাখুন › উইজেট সম্পাদনা এবং \"exchange-rate\" বেছে নিন।"
+ },
+ "bs": {
+  "30 days": "30 dana",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotovo. Dodirnite i držite Početni ekran › Uredi › Dodaj widget › Cove › \"Cove Script\",",
+  "From which currency?": "Iz koje valute?",
+  "No rate": "Nema kursa",
+  "Nothing changed.": "Ništa nije promijenjeno.",
+  "The rate could not be read. It will try again.": "Kurs se nije mogao učitati. Pokušat će ponovo.",
+  "To which currency?": "U koju valutu?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "zatim dodirnite i držite widget › Uredi widget i odaberite \"exchange-rate\"."
+ },
+ "ca": {
+  "30 days": "30 dies",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fet. Mantén premuda la pantalla d'inici › Edita › Afegeix un giny › Cove › «Cove Script»,",
+  "From which currency?": "De quina moneda?",
+  "No rate": "Sense tipus",
+  "Nothing changed.": "No ha canviat res.",
+  "The rate could not be read. It will try again.": "No s'ha pogut llegir el tipus de canvi. Es tornarà a intentar.",
+  "To which currency?": "A quina moneda?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "després mantén premut el giny › Edita el giny i tria «exchange-rate»."
+ },
+ "cs": {
+  "30 days": "30 dní",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hotovo. Podržte prst na ploše › Upravit › Přidat widget › Cove › „Cove Script“,",
+  "From which currency?": "Z jaké měny?",
+  "No rate": "Bez kurzu",
+  "Nothing changed.": "Nic se nezměnilo.",
+  "The rate could not be read. It will try again.": "Kurz se nepodařilo načíst. Zkusí se to znovu.",
+  "To which currency?": "Do jaké měny?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "pak podržte prst na widgetu › Upravit widget a vyberte „exchange-rate“."
+ },
+ "cy": {
+  "30 days": "30 diwrnod",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Wedi gorffen. Pwyswch a daliwch y Sgrin Gartref › Golygu › Ychwanegu Widsed › Cove › \"Cove Script\",",
+  "From which currency?": "O ba arian cyfred?",
+  "No rate": "Dim cyfradd",
+  "Nothing changed.": "Dim byd wedi newid.",
+  "The rate could not be read. It will try again.": "Ni ellid darllen y gyfradd. Bydd yn ceisio eto.",
+  "To which currency?": "I ba arian cyfred?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "yna pwyswch a daliwch y widsed › Golygu Widsed a dewiswch \"exchange-rate\"."
+ },
+ "da": {
+  "30 days": "30 dage",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Færdig. Hold fingeren på Hjemmeskærm › Rediger › Tilføj widget › Cove › \"Cove Script\",",
+  "From which currency?": "Fra hvilken valuta?",
+  "No rate": "Ingen kurs",
+  "Nothing changed.": "Intet ændret.",
+  "The rate could not be read. It will try again.": "Kursen kunne ikke læses. Det prøves igen.",
+  "To which currency?": "Til hvilken valuta?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "og hold derefter fingeren på widgetten › Rediger widget, og vælg \"exchange-rate\"."
+ },
+ "de": {
+  "30 days": "30 Tage",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fertig. Halte den Home-Bildschirm gedrückt › Bearbeiten › Widget hinzufügen › Cove › „Cove Script“,",
+  "From which currency?": "Von welcher Währung?",
+  "No rate": "Kein Kurs",
+  "Nothing changed.": "Nichts geändert.",
+  "The rate could not be read. It will try again.": "Der Kurs konnte nicht geladen werden. Es wird erneut versucht.",
+  "To which currency?": "In welche Währung?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "halte dann das Widget gedrückt › Widget bearbeiten und wähle „exchange-rate“."
+ },
+ "el": {
+  "30 days": "30 ημέρες",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Έτοιμο. Αγγίξτε παρατεταμένα την Οθόνη Αφετηρίας › Επεξεργασία › Προσθήκη widget › Cove › «Cove Script»,",
+  "From which currency?": "Από ποιο νόμισμα;",
+  "No rate": "Χωρίς ισοτιμία",
+  "Nothing changed.": "Δεν άλλαξε τίποτα.",
+  "The rate could not be read. It will try again.": "Δεν ήταν δυνατή η ανάγνωση της ισοτιμίας. Θα γίνει νέα προσπάθεια.",
+  "To which currency?": "Σε ποιο νόμισμα;",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "έπειτα αγγίξτε παρατεταμένα το widget › Επεξεργασία widget και επιλέξτε «exchange-rate»."
+ },
+ "es": {
+  "30 days": "30 días",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Listo. Mantén pulsada la pantalla de inicio › Editar › Añadir widget › Cove › \"Cove Script\",",
+  "From which currency?": "¿Desde qué moneda?",
+  "No rate": "Sin cambio",
+  "Nothing changed.": "No ha cambiado nada.",
+  "The rate could not be read. It will try again.": "No se ha podido leer el tipo de cambio. Se volverá a intentar.",
+  "To which currency?": "¿A qué moneda?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "y luego mantén pulsado el widget › Editar widget y elige \"exchange-rate\"."
+ },
+ "et": {
+  "30 days": "30 päeva",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Valmis. Puuduta ja hoia all Avakuva › Muuda › Lisa vidin › Cove › \"Cove Script\",",
+  "From which currency?": "Millisest valuutast?",
+  "No rate": "Kurssi pole",
+  "Nothing changed.": "Midagi ei muudetud.",
+  "The rate could not be read. It will try again.": "Kurssi ei saanud lugeda. Proovitakse uuesti.",
+  "To which currency?": "Millisesse valuutasse?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "seejärel puuduta ja hoia all vidinat › Muuda vidinat ja vali \"exchange-rate\"."
+ },
+ "eu": {
+  "30 days": "30 egun",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Eginda. Eduki sakatuta Hasierako pantaila › Editatu › Gehitu widgeta › Cove › \"Cove Script\",",
+  "From which currency?": "Zein dibisatatik?",
+  "No rate": "Tasarík ez",
+  "Nothing changed.": "Ez da ezer aldatu.",
+  "The rate could not be read. It will try again.": "Tasa ezin izan da irakurri. Berriro saiatuko da.",
+  "To which currency?": "Zein dibisatara?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "gero eduki sakatuta widgeta › Editatu widgeta eta aukeratu \"exchange-rate\"."
+ },
+ "fa": {
+  "30 days": "۳۰ روز",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "انجام شد. صفحه اصلی را لمس کرده و نگه دارید › ویرایش › افزودن ابزارک › Cove › «Cove Script»،",
+  "From which currency?": "از کدام ارز؟",
+  "No rate": "بدون نرخ",
+  "Nothing changed.": "تغییری انجام نشد.",
+  "The rate could not be read. It will try again.": "نرخ خوانده نشد. دوباره تلاش می‌کند.",
+  "To which currency?": "به کدام ارز؟",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "سپس ابزارک را لمس کرده و نگه دارید › ویرایش ابزارک و «exchange-rate» را انتخاب کنید."
+ },
+ "fi": {
+  "30 days": "30 päivää",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Valmis. Pidä Koti-valikkoa painettuna › Muokkaa › Lisää widgetti › Cove › \"Cove Script\",",
+  "From which currency?": "Mistä valuutasta?",
+  "No rate": "Ei kurssia",
+  "Nothing changed.": "Mikään ei muuttunut.",
+  "The rate could not be read. It will try again.": "Kurssia ei voitu hakea. Yritetään uudelleen.",
+  "To which currency?": "Mihin valuuttaan?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "pidä sitten widgettiä painettuna › Muokkaa widgettiä ja valitse \"exchange-rate\"."
+ },
+ "fil": {
+  "30 days": "30 araw",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Tapos na. Pindutin at idiin ang Home Screen › Edit › Add Widget › Cove › \"Cove Script\",",
+  "From which currency?": "Mula sa anong pera?",
+  "No rate": "Walang rate",
+  "Nothing changed.": "Walang binago.",
+  "The rate could not be read. It will try again.": "Hindi mabasa ang rate. Susubukan ulit mamaya.",
+  "To which currency?": "Papunta sa anong pera?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "tapos pindutin at idiin ang widget › Edit Widget at piliin ang \"exchange-rate\"."
+ },
+ "fr": {
+  "30 days": "30 jours",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Terminé. Touchez longuement l’Écran d’accueil › Modifier › Ajouter un widget › Cove › « Cove Script »,",
+  "From which currency?": "Depuis quelle devise ?",
+  "No rate": "Aucun taux",
+  "Nothing changed.": "Aucun changement.",
+  "The rate could not be read. It will try again.": "Le taux n’a pas pu être lu. Nouvelle tentative bientôt.",
+  "To which currency?": "Vers quelle devise ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "puis touchez longuement le widget › Modifier le widget et choisissez « exchange-rate »."
+ },
+ "ga": {
+  "30 days": "30 lá",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Déanta. Brúigh is coinnigh an Scáileán Baile › Cuir in Eagar › Cuir Giuirléid Leis › Cove › \"Cove Script\",",
+  "From which currency?": "Cén airgeadra uaidh?",
+  "No rate": "Gan ráta",
+  "Nothing changed.": "Níor athraíodh aon rud.",
+  "The rate could not be read. It will try again.": "Níorbh fhéidir an ráta a léamh. Bainfidh sé triail as arís.",
+  "To which currency?": "Cén airgeadra chuige?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ansin brúigh is coinnigh an ghiuirléid › Cuir Giuirléid in Eagar agus roghnaigh \"exchange-rate\"."
+ },
+ "gl": {
+  "30 days": "30 días",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Feito. Mantén premida a pantalla de inicio › Editar › Engadir widget › Cove › \"Cove Script\",",
+  "From which currency?": "Desde que moeda?",
+  "No rate": "Sen cambio",
+  "Nothing changed.": "Non cambiou nada.",
+  "The rate could not be read. It will try again.": "Non se puido ler o tipo de cambio. Tentarase de novo.",
+  "To which currency?": "A que moeda?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "despois mantén premido o widget › Editar widget e escolle \"exchange-rate\"."
+ },
+ "gu": {
+  "30 days": "30 દિવસ",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "થઈ ગયું. હોમ સ્ક્રીન દબાવી રાખો › ફેરફાર કરો › વિજેટ ઉમેરો › Cove › \"Cove Script\",",
+  "From which currency?": "કયા ચલણમાંથી?",
+  "No rate": "કોઈ દર નથી",
+  "Nothing changed.": "કંઈ બદલાયું નથી.",
+  "The rate could not be read. It will try again.": "દર વાંચી શકાયો નથી. તે ફરી પ્રયાસ કરશે.",
+  "To which currency?": "કયા ચલણમાં?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "પછી વિજેટ દબાવી રાખો › વિજેટમાં ફેરફાર કરો અને \"exchange-rate\" પસંદ કરો."
+ },
+ "he": {
+  "30 days": "30 יום",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "בוצע. גע/י והחזק/י את מסך הבית › עריכה › הוספת וידג׳ט › Cove › \"Cove Script\",",
+  "From which currency?": "מאיזה מטבע?",
+  "No rate": "אין שער",
+  "Nothing changed.": "לא שונה דבר.",
+  "The rate could not be read. It will try again.": "לא ניתן לקרוא את השער. המערכת תנסה שוב.",
+  "To which currency?": "לאיזה מטבע?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ואז גע/י והחזק/י את הווידג׳ט › עריכת וידג׳ט ובחר/י \"exchange-rate\"."
+ },
+ "hi": {
+  "30 days": "30 दिन",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "हो गया। होम स्क्रीन को टच और होल्ड करें › संपादित करें › विजेट जोड़ें › Cove › \"Cove Script\",",
+  "From which currency?": "किस मुद्रा से?",
+  "No rate": "कोई दर नहीं",
+  "Nothing changed.": "कुछ नहीं बदला।",
+  "The rate could not be read. It will try again.": "विनिमय दर नहीं पढ़ी जा सकी। यह फिर से कोशिश करेगा।",
+  "To which currency?": "किस मुद्रा में?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "फिर विजेट को टच और होल्ड करें › विजेट संपादित करें और \"exchange-rate\" चुनें।"
+ },
+ "hr": {
+  "30 days": "30 dana",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotovo. Dodirnite i zadržite Početni zaslon › Uredi › Dodaj widget › Cove › \"Cove Script\",",
+  "From which currency?": "Iz koje valute?",
+  "No rate": "Nema tečaja",
+  "Nothing changed.": "Ništa nije promijenjeno.",
+  "The rate could not be read. It will try again.": "Tečaj se ne može učitati. Pokušat će ponovno.",
+  "To which currency?": "U koju valutu?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "zatim dodirnite i zadržite widget › Uredi widget i odaberite \"exchange-rate\"."
+ },
+ "hu": {
+  "30 days": "30 nap",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Kész. Érintsd meg és tartsd lenyomva a Főképernyőt › Szerkesztés › Widget hozzáadása › Cove › „Cove Script”,",
+  "From which currency?": "Melyik pénznemből?",
+  "No rate": "Nincs árfolyam",
+  "Nothing changed.": "Semmi sem változott.",
+  "The rate could not be read. It will try again.": "Az árfolyam nem olvasható be. Újra fogja próbálni.",
+  "To which currency?": "Melyik pénznembe?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "majd tartsd lenyomva a widgetet › Widget szerkesztése, és válaszd az „exchange-rate” lehetőséget."
+ },
+ "hy": {
+  "30 days": "30 օր",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Պատրաստ է։ Սեղմեք և պահեք Գլխավոր էկրանին › Խմբագրել › Ավելացնել վիջեթ › Cove › \"Cove Script\",",
+  "From which currency?": "Ո՞ր արժույթից",
+  "No rate": "Փոխարժեք չկա",
+  "Nothing changed.": "Ոչինչ չի փոխվել։",
+  "The rate could not be read. It will try again.": "Փոխարժեքը հնարավոր չեղավ կարդալ։ Այն նորից կփորձի։",
+  "To which currency?": "Ո՞ր արժույթի",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ապա սեղմեք և պահեք վիջեթը › Խմբագրել վիջեթը և ընտրեք \"exchange-rate\"։"
+ },
+ "id": {
+  "30 days": "30 hari",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Selesai. Sentuh dan tahan Layar Utama › Edit › Tambah Widget › Cove › \"Cove Script\",",
+  "From which currency?": "Dari mata uang apa?",
+  "No rate": "Tanpa kurs",
+  "Nothing changed.": "Tidak ada yang berubah.",
+  "The rate could not be read. It will try again.": "Kurs tidak dapat dibaca. Akan dicoba lagi.",
+  "To which currency?": "Ke mata uang apa?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "lalu sentuh dan tahan widget › Edit Widget dan pilih \"exchange-rate\"."
+ },
+ "is": {
+  "30 days": "30 dagar",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Búið. Haltu fingri á Heimaskjá › Breyta › Bæta við græju › Cove › \"Cove Script\",",
+  "From which currency?": "Úr hvaða gjaldmiðli?",
+  "No rate": "Ekkert gengi",
+  "Nothing changed.": "Ekkert breyttist.",
+  "The rate could not be read. It will try again.": "Ekki tókst að lesa gengið. Reynt verður aftur.",
+  "To which currency?": "Í hvaða gjaldmiðil?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "haltu svo fingri á græjunni › Breyta græju og veldu \"exchange-rate\"."
+ },
+ "it": {
+  "30 days": "30 giorni",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Fatto. Tocca e tieni premuta la schermata Home › Modifica › Aggiungi widget › Cove › \"Cove Script\",",
+  "From which currency?": "Da quale valuta?",
+  "No rate": "Nessun tasso",
+  "Nothing changed.": "Nessuna modifica.",
+  "The rate could not be read. It will try again.": "Impossibile leggere il tasso di cambio. Riproverò più tardi.",
+  "To which currency?": "In quale valuta?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "poi tocca e tieni premuto il widget › Modifica widget e scegli \"exchange-rate\"."
+ },
+ "ja": {
+  "30 days": "30日間",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "完了です。ホーム画面を長押し ›「編集」›「ウィジェットを追加」› Cove ›「Cove Script」、",
+  "From which currency?": "どの通貨から？",
+  "No rate": "レートなし",
+  "Nothing changed.": "変更はありませんでした。",
+  "The rate could not be read. It will try again.": "レートを取得できませんでした。再試行します。",
+  "To which currency?": "どの通貨へ？",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "次にウィジェットを長押し ›「ウィジェットを編集」で「exchange-rate」を選択してください。"
+ },
+ "ka": {
+  "30 days": "30 დღე",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "მზადაა. შეეხეთ და გეჭიროთ მთავარი ეკრანი › რედაქტირება › ვიჯეტის დამატება › Cove › „Cove Script“,",
+  "From which currency?": "რომელი ვალუტიდან?",
+  "No rate": "კურსი არ არის",
+  "Nothing changed.": "არაფერი შეცვლილა.",
+  "The rate could not be read. It will try again.": "კურსი ვერ წაიკითხა. სცდის თავიდან.",
+  "To which currency?": "რომელ ვალუტაში?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "შემდეგ შეეხეთ და გეჭიროთ ვიჯეტი › ვიჯეტის რედაქტირება და აირჩიეთ „exchange-rate“."
+ },
+ "kk": {
+  "30 days": "30 күн",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Дайын. Басты экранды басып тұрыңыз › Өңдеу › Виджет қосу › Cove › \"Cove Script\",",
+  "From which currency?": "Қай валютадан?",
+  "No rate": "Бағам жоқ",
+  "Nothing changed.": "Ештеңе өзгермеді.",
+  "The rate could not be read. It will try again.": "Бағамды оқу мүмкін болмады. Кейінірек қайталайды.",
+  "To which currency?": "Қай валютаға?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "содан кейін виджетті басып тұрыңыз › Виджетті өңдеу және \"exchange-rate\" таңдаңыз."
+ },
+ "km": {
+  "30 days": "30 ថ្ងៃ",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "រួចរាល់។ ចុចឱ្យជាប់លើអេក្រង់ដើម › កែសម្រួល › បន្ថែមវីដជិត › Cove › \"Cove Script\",",
+  "From which currency?": "ពីរូបិយប័ណ្ណណា?",
+  "No rate": "គ្មានអត្រា",
+  "Nothing changed.": "គ្មានការផ្លាស់ប្តូរទេ។",
+  "The rate could not be read. It will try again.": "មិនអាចអានអត្រាប្តូរប្រាក់បានទេ។ វានឹងព្យាយាមម្តងទៀត។",
+  "To which currency?": "ទៅរូបិយប័ណ្ណណា?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "បន្ទាប់មកចុចឱ្យជាប់លើវីដជិត › កែសម្រួលវីដជិត ហើយជ្រើសរើស \"exchange-rate\"។"
+ },
+ "kn": {
+  "30 days": "30 ದಿನಗಳು",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ಮುಗಿಯಿತು. ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಸ್ಪರ್ಶಿಸಿ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ › ತಿದ್ದು › ವಿಜೆಟ್ ಸೇರಿಸಿ › Cove › \"Cove Script\",",
+  "From which currency?": "ಯಾವ ಕರೆನ್ಸಿಯಿಂದ?",
+  "No rate": "ದರ ಇಲ್ಲ",
+  "Nothing changed.": "ಏನೂ ಬದಲಾಗಿಲ್ಲ.",
+  "The rate could not be read. It will try again.": "ದರವನ್ನು ಓದಲಾಗಲಿಲ್ಲ. ಅದು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುತ್ತದೆ.",
+  "To which currency?": "ಯಾವ ಕರೆನ್ಸಿಗೆ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ನಂತರ ವಿಜೆಟ್ ಅನ್ನು ಸ್ಪರ್ಶಿಸಿ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ › ವಿಜೆಟ್ ತಿದ್ದು ಮತ್ತು \"exchange-rate\" ಆಯ್ಕೆಮಾಡಿ."
+ },
+ "ko": {
+  "30 days": "30일",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "완료. 홈 화면 길게 누르기 › 편집 › 위젯 추가 › Cove › \"Cove Script\",",
+  "From which currency?": "기준 통화는?",
+  "No rate": "환율 없음",
+  "Nothing changed.": "변경된 내용이 없습니다.",
+  "The rate could not be read. It will try again.": "환율을 불러올 수 없습니다. 나중에 다시 시도합니다.",
+  "To which currency?": "변환할 통화는?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "그다음 위젯을 길게 누르기 › 위젯 편집에서 \"exchange-rate\"을 선택하세요."
+ },
+ "ky": {
+  "30 days": "30 күн",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Даяр. Башкы экранды басып туруңуз › Өзгөртүү › Виджет кошуу › Cove › \"Cove Script\",",
+  "From which currency?": "Кайсы валютадан?",
+  "No rate": "Курс жок",
+  "Nothing changed.": "Эч нерсе өзгөргөн жок.",
+  "The rate could not be read. It will try again.": "Курсту окуй алган жок. Кайра аракет кылат.",
+  "To which currency?": "Кайсы валютага?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "андан кийин виджетти басып туруңуз › Виджетти өзгөртүү жана \"exchange-rate\" тандаңыз."
+ },
+ "lo": {
+  "30 days": "30 ມື້",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ແລ້ວໆ. ແຕະຄ້າງທີ່ໜ້າຈໍຫຼັກ › ແກ້ໄຂ › ເພີ່ມວິດເຈັດ › Cove › \"Cove Script\",",
+  "From which currency?": "ຈາກສະກຸນເງິນໃດ?",
+  "No rate": "ບໍ່ມີອັດຕາ",
+  "Nothing changed.": "ບໍ່ມີຫຍັງປ່ຽນແປງ.",
+  "The rate could not be read. It will try again.": "ອ່ານອັດຕາແລກປ່ຽນບໍ່ໄດ້. ຈະລອງໃໝ່ພາຍຫຼັງ.",
+  "To which currency?": "ເປັນສະກຸນເງິນໃດ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ຈາກນັ້ນແຕະຄ້າງທີ່ວິດເຈັດ › ແກ້ໄຂວິດເຈັດ ແລະ ເລືອກ \"exchange-rate\"."
+ },
+ "lt": {
+  "30 days": "30 dienų",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Atlikta. Palieskite ir palaikykite Pradžios ekraną › Redaguoti › Pridėti valdiklį › Cove › „Cove Script“,",
+  "From which currency?": "Iš kokios valiutos?",
+  "No rate": "Nėra kurso",
+  "Nothing changed.": "Nieko nepakeista.",
+  "The rate could not be read. It will try again.": "Kurso nepavyko nuskaityti. Bus bandoma dar kartą.",
+  "To which currency?": "Į kokią valiutą?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "tada palieskite ir palaikykite valdiklį › Redaguoti valdiklį ir pasirinkite „exchange-rate“."
+ },
+ "lv": {
+  "30 days": "30 dienas",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gatavs. Pieskarieties un turiet Sākuma ekrānu › Rediģēt › Pievienot logrīku › Cove › \"Cove Script\",",
+  "From which currency?": "No kuras valūtas?",
+  "No rate": "Nav kursa",
+  "Nothing changed.": "Nekas netika mainīts.",
+  "The rate could not be read. It will try again.": "Kursu nevarēja nolasīt. Mēģinās vēlreiz.",
+  "To which currency?": "Uz kuru valūtu?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "pēc tam pieskarieties un turiet logrīku › Rediģēt logrīku un izvēlieties \"exchange-rate\"."
+ },
+ "mk": {
+  "30 days": "30 дена",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Допрете и задржете на Почетниот екран › Уреди › Додај виџет › Cove › „Cove Script“,",
+  "From which currency?": "Од која валута?",
+  "No rate": "Нема курс",
+  "Nothing changed.": "Ништо не е променето.",
+  "The rate could not be read. It will try again.": "Курсот не можеше да се прочита. Ќе се обиде повторно.",
+  "To which currency?": "Во која валута?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "потоа допрете и задржете го виџетот › Уреди виџет и изберете „exchange-rate“."
+ },
+ "ml": {
+  "30 days": "30 ദിവസം",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "കഴിഞ്ഞു. Home Screen തൊട്ടുപിടിക്കുക › Edit › Add Widget › Cove › \"Cove Script\",",
+  "From which currency?": "ഏത് കറൻസിയിൽ നിന്ന്?",
+  "No rate": "നിരക്കില്ല",
+  "Nothing changed.": "ഒന്നും മാറ്റിയിട്ടില്ല.",
+  "The rate could not be read. It will try again.": "വിനിമയ നിരക്ക് വായിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കും.",
+  "To which currency?": "ഏത് കറൻസിയിലേക്ക്?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "എന്നിട്ട് വിഡ്ജറ്റ് തൊട്ടുപിടിക്കുക › Edit Widget എന്നതിൽ \"exchange-rate\" തിരഞ്ഞെടുക്കുക."
+ },
+ "mn": {
+  "30 days": "30 хоног",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Боллоо. Үндсэн дэлгэц дээр удаан дарж › Засах › Виджет нэмэх › Cove › \"Cove Script\",",
+  "From which currency?": "Аль валютаас?",
+  "No rate": "Ханш алга",
+  "Nothing changed.": "Юу ч өөрчлөгдөөгүй.",
+  "The rate could not be read. It will try again.": "Ханшийг уншиж чадсангүй. Дахин оролдоно.",
+  "To which currency?": "Аль валют руу?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "дараа нь виджет дээр удаан дарж › Виджет засах › \"exchange-rate\"-г сонгоно уу."
+ },
+ "mr": {
+  "30 days": "30 दिवस",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "झाले. होम स्क्रीन दाबून धरा › संपादित करा › विजेट जोडा › Cove › \"Cove Script\",",
+  "From which currency?": "कोणत्या चलनातून?",
+  "No rate": "दर नाही",
+  "Nothing changed.": "काहीही बदलले नाही.",
+  "The rate could not be read. It will try again.": "विनिमय दर वाचता आला नाही. पुन्हा प्रयत्न केला जाईल.",
+  "To which currency?": "कोणत्या चलनात?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "नंतर विजेट दाबून धरा › विजेट संपादित करा आणि \"exchange-rate\" निवडा."
+ },
+ "ms": {
+  "30 days": "30 hari",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Selesai. Sentuh dan tahan Skrin Utama › Edit › Tambah Widget › Cove › \"Cove Script\",",
+  "From which currency?": "Dari mata wang mana?",
+  "No rate": "Tiada kadar",
+  "Nothing changed.": "Tiada yang berubah.",
+  "The rate could not be read. It will try again.": "Kadar tidak dapat dibaca. Ia akan mencuba lagi.",
+  "To which currency?": "Ke mata wang mana?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "kemudian sentuh dan tahan widget › Edit Widget dan pilih \"exchange-rate\"."
+ },
+ "my": {
+  "30 days": "ရက် ၃၀",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ပြီးပါပြီ။ Home Screen ကို ဖိထားပါ › တည်းဖြတ်ရန် › ဝစ်ဂျက်ထည့်ရန် › Cove › \"Cove Script\"၊",
+  "From which currency?": "ဘယ်ငွေကြေးမှလဲ။",
+  "No rate": "နှုန်းမရှိပါ",
+  "Nothing changed.": "ဘာမှမပြောင်းလဲပါ။",
+  "The rate could not be read. It will try again.": "ငွေလဲနှုန်းကို ဖတ်မရပါ။ ထပ်ကြိုးစားပါမည်။",
+  "To which currency?": "ဘယ်ငွေကြေးသို့လဲ။",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ထို့နောက် ဝစ်ဂျက်ကို ဖိထားပြီး › ဝစ်ဂျက်တည်းဖြတ်ရန် › \"exchange-rate\" ကို ရွေးပါ။"
+ },
+ "nb": {
+  "30 days": "30 dager",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Ferdig. Trykk og hold på Hjem-skjermen › Rediger › Legg til widget › Cove › «Cove Script»,",
+  "From which currency?": "Fra hvilken valuta?",
+  "No rate": "Ingen kurs",
+  "Nothing changed.": "Ingenting endret.",
+  "The rate could not be read. It will try again.": "Kursen kunne ikke leses. Prøver igjen.",
+  "To which currency?": "Til hvilken valuta?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "trykk deretter og hold på widgeten › Rediger widget, og velg «exchange-rate»."
+ },
+ "ne": {
+  "30 days": "३० दिन",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "भयो। गृह स्क्रिनमा थिचेर राख्नुहोस् › सम्पादन › विजेट थप्नुहोस् › Cove › \"Cove Script\",",
+  "From which currency?": "कुन मुद्राबाट?",
+  "No rate": "दर छैन",
+  "Nothing changed.": "केही परिवर्तन भएन।",
+  "The rate could not be read. It will try again.": "विनिमय दर पढ्न सकिएन। फेरि प्रयास गरिनेछ।",
+  "To which currency?": "कुन मुद्रामा?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "त्यसपछि विजेटमा थिचेर राख्नुहोस् › विजेट सम्पादन गर्नुहोस् र \"exchange-rate\" छान्नुहोस्।"
+ },
+ "nl": {
+  "30 days": "30 dagen",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klaar. Houd het beginscherm ingedrukt › Wijzig › Voeg widget toe › Cove › \"Cove Script\",",
+  "From which currency?": "Van welke valuta?",
+  "No rate": "Geen koers",
+  "Nothing changed.": "Niets gewijzigd.",
+  "The rate could not be read. It will try again.": "De koers kon niet worden gelezen. Het wordt opnieuw geprobeerd.",
+  "To which currency?": "Naar welke valuta?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "houd daarna de widget ingedrukt › Wijzig widget en kies \"exchange-rate\"."
+ },
+ "or": {
+  "30 days": "30 ଦିନ",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ହୋଇଗଲା। ହୋମ୍ ସ୍କ୍ରିନ୍‌ରେ ଦବାଇ ଧରି ରଖନ୍ତୁ › ସମ୍ପାଦନ › ୱିଜେଟ୍ ଯୋଡ଼ନ୍ତୁ › Cove › \"Cove Script\",",
+  "From which currency?": "କେଉଁ ମୁଦ୍ରାରୁ?",
+  "No rate": "ଦର ନାହିଁ",
+  "Nothing changed.": "କିଛି ବଦଳି ନାହିଁ।",
+  "The rate could not be read. It will try again.": "ଦର ପଢ଼ାଯାଇପାରିଲା ନାହିଁ। ଏହା ପୁଣି ଚେଷ୍ଟା କରିବ।",
+  "To which currency?": "କେଉଁ ମୁଦ୍ରାକୁ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ତାପରେ ୱିଜେଟ୍‌କୁ ଦବାଇ ଧରି ରଖନ୍ତୁ › ୱିଜେଟ୍ ସମ୍ପାଦନ କରନ୍ତୁ ଏବଂ \"exchange-rate\" ବାଛନ୍ତୁ।"
+ },
+ "pa": {
+  "30 days": "30 ਦਿਨ",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ਹੋ ਗਿਆ। ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਦਬਾ ਕੇ ਰੱਖੋ › ਸੋਧੋ › ਵਿਜੇਟ ਸ਼ਾਮਲ ਕਰੋ › Cove › \"Cove Script\",",
+  "From which currency?": "ਕਿਹੜੀ ਮੁਦਰਾ ਤੋਂ?",
+  "No rate": "ਕੋਈ ਦਰ ਨਹੀਂ",
+  "Nothing changed.": "ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।",
+  "The rate could not be read. It will try again.": "ਦਰ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਇਹ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੇਗਾ।",
+  "To which currency?": "ਕਿਹੜੀ ਮੁਦਰਾ ਵਿੱਚ?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ਫਿਰ ਵਿਜੇਟ 'ਤੇ ਦਬਾ ਕੇ ਰੱਖੋ › ਵਿਜੇਟ ਸੋਧੋ ਅਤੇ \"exchange-rate\" ਚੁਣੋ।"
+ },
+ "pl": {
+  "30 days": "30 dni",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gotowe. Dotknij i przytrzymaj ekran główny › Edytuj › Dodaj widżet › Cove › \"Cove Script\",",
+  "From which currency?": "Z jakiej waluty?",
+  "No rate": "Brak kursu",
+  "Nothing changed.": "Nic nie zmieniono.",
+  "The rate could not be read. It will try again.": "Nie udało się wczytać kursu. Spróbujemy ponownie.",
+  "To which currency?": "Na jaką walutę?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "a potem dotknij i przytrzymaj widżet › Edycja widżetu i wybierz \"exchange-rate\"."
+ },
+ "pt-BR": {
+  "30 days": "30 dias",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Pronto. Mantenha pressionada a Tela de Início › Editar › Adicionar Widget › Cove › \"Cove Script\",",
+  "From which currency?": "De qual moeda?",
+  "No rate": "Sem cotação",
+  "Nothing changed.": "Nada alterado.",
+  "The rate could not be read. It will try again.": "Não foi possível ler a cotação. Tentaremos novamente.",
+  "To which currency?": "Para qual moeda?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "depois mantenha pressionado o widget › Editar Widget e escolha \"exchange-rate\"."
+ },
+ "pt-PT": {
+  "30 days": "30 dias",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Concluído. Mantenha premido o ecrã principal › Editar › Adicionar widget › Cove › \"Cove Script\",",
+  "From which currency?": "De que moeda?",
+  "No rate": "Sem taxa",
+  "Nothing changed.": "Nada foi alterado.",
+  "The rate could not be read. It will try again.": "Não foi possível ler a taxa. Vai tentar novamente.",
+  "To which currency?": "Para que moeda?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "depois mantenha premido o widget › Editar widget e escolha \"exchange-rate\"."
+ },
+ "ro": {
+  "30 days": "30 de zile",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Gata. Ține apăsat pe ecranul principal › Editați › Adăugați un widget › Cove › \"Cove Script\",",
+  "From which currency?": "Din ce monedă?",
+  "No rate": "Fără curs",
+  "Nothing changed.": "Nimic schimbat.",
+  "The rate could not be read. It will try again.": "Cursul nu a putut fi citit. Va încerca din nou.",
+  "To which currency?": "În ce monedă?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "apoi ține apăsat pe widget › Editați widgetul și alege \"exchange-rate\"."
+ },
+ "ru": {
+  "30 days": "30 дней",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Коснитесь и удерживайте экран «Домой» › Изменить › Добавить виджет › Cove › «Cove Script»,",
+  "From which currency?": "Из какой валюты?",
+  "No rate": "Нет курса",
+  "Nothing changed.": "Ничего не изменилось.",
+  "The rate could not be read. It will try again.": "Не удалось загрузить курс. Попробуем снова позже.",
+  "To which currency?": "В какую валюту?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "затем коснитесь и удерживайте виджет › Изменить виджет и выберите «exchange-rate»."
+ },
+ "si": {
+  "30 days": "දින 30",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "අවසන්. මුල් තිරය ඔබාගෙන සිට › සංස්කරණය › විජට් එක් කරන්න › Cove › \"Cove Script\" තෝරන්න,",
+  "From which currency?": "කුමන මුදල් ඒකකයෙන්ද?",
+  "No rate": "අනුපාතය නැත",
+  "Nothing changed.": "කිසිවක් වෙනස් වී නැත.",
+  "The rate could not be read. It will try again.": "අනුපාතය කියවීමට නොහැකි විය. නැවත උත්සාහ කරනු ඇත.",
+  "To which currency?": "කුමන මුදල් ඒකකයටද?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ඉන්පසු විජට් එක ඔබාගෙන සිට › විජට් සංස්කරණය කරන්න ගොස් \"exchange-rate\" තෝරන්න."
+ },
+ "sk": {
+  "30 days": "30 dní",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hotovo. Podržte prst na ploche › Upraviť › Pridať widget › Cove › „Cove Script“,",
+  "From which currency?": "Z ktorej meny?",
+  "No rate": "Bez kurzu",
+  "Nothing changed.": "Nič sa nezmenilo.",
+  "The rate could not be read. It will try again.": "Kurz sa nepodarilo načítať. Skúsi sa to znova.",
+  "To which currency?": "Na ktorú menu?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "potom podržte widget › Upraviť widget a vyberte „exchange-rate“."
+ },
+ "sl": {
+  "30 days": "30 dni",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Končano. Pritisnite in pridržite na začetnem zaslonu › Uredi › Dodaj pripomoček › Cove › »Cove Script«,",
+  "From which currency?": "Iz katere valute?",
+  "No rate": "Ni tečaja",
+  "Nothing changed.": "Nič se ni spremenilo.",
+  "The rate could not be read. It will try again.": "Tečaja ni bilo mogoče prebrati. Poskusilo bo znova.",
+  "To which currency?": "V katero valuto?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "nato pritisnite in pridržite pripomoček › Uredi pripomoček in izberite »exchange-rate«."
+ },
+ "sq": {
+  "30 days": "30 ditë",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "U krye. Prek dhe mbaj Ekranin bazë › Ndrysho › Shto miniaplikacion › Cove › \"Cove Script\",",
+  "From which currency?": "Nga cila monedhë?",
+  "No rate": "Pa kurs",
+  "Nothing changed.": "Asgjë nuk ndryshoi.",
+  "The rate could not be read. It will try again.": "Kursi nuk u lexua dot. Do të provohet sërish.",
+  "To which currency?": "Në cilën monedhë?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "pastaj prek dhe mbaj miniaplikacionin › Ndrysho miniaplikacionin dhe zgjidh \"exchange-rate\"."
+ },
+ "sr": {
+  "30 days": "30 дана",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Додирните и задржите Почетни екран › Уреди › Додај виџет › Cove › „Cove Script”,",
+  "From which currency?": "Из које валуте?",
+  "No rate": "Нема курса",
+  "Nothing changed.": "Ништа није промењено.",
+  "The rate could not be read. It will try again.": "Курс није могао да се учита. Покушаће поново.",
+  "To which currency?": "У коју валуту?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "затим додирните и задржите виџет › Уреди виџет и изаберите „exchange-rate”."
+ },
+ "sv": {
+  "30 days": "30 dagar",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Klart. Håll på hemskärmen › Redigera › Lägg till widget › Cove › \"Cove Script\",",
+  "From which currency?": "Från vilken valuta?",
+  "No rate": "Ingen kurs",
+  "Nothing changed.": "Inget ändrades.",
+  "The rate could not be read. It will try again.": "Kursen kunde inte läsas. Försöker igen.",
+  "To which currency?": "Till vilken valuta?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "håll sedan på widgeten › Redigera widget och välj \"exchange-rate\"."
+ },
+ "sw": {
+  "30 days": "Siku 30",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Tayari. Gusa na ushikilie Skrini ya Mwanzo › Hariri › Ongeza Wijeti › Cove › \"Cove Script\",",
+  "From which currency?": "Kutoka sarafu gani?",
+  "No rate": "Hakuna kiwango",
+  "Nothing changed.": "Hakuna kilichobadilika.",
+  "The rate could not be read. It will try again.": "Kiwango hakikuweza kusomwa. Itajaribu tena.",
+  "To which currency?": "Kwenda sarafu gani?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "kisha gusa na ushikilie wijeti › Hariri Wijeti na uchague \"exchange-rate\"."
+ },
+ "ta": {
+  "30 days": "30 நாட்கள்",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "முடிந்தது. முகப்புத் திரையைத் தொட்டுப் பிடிக்கவும் › திருத்து › விட்ஜெட் சேர் › Cove › \"Cove Script\",",
+  "From which currency?": "எந்த நாணயத்திலிருந்து?",
+  "No rate": "மாற்று விகிதம் இல்லை",
+  "Nothing changed.": "எதுவும் மாறவில்லை.",
+  "The rate could not be read. It will try again.": "மாற்று விகிதத்தைப் படிக்க இயலவில்லை. மீண்டும் முயற்சிக்கும்.",
+  "To which currency?": "எந்த நாணயத்திற்கு?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "பின்னர் விட்ஜெட்டைத் தொட்டுப் பிடிக்கவும் › விட்ஜெட்டைத் திருத்து › \"exchange-rate\" என்பதைத் தேர்ந்தெடுக்கவும்."
+ },
+ "te": {
+  "30 days": "30 రోజులు",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "అయింది. హోమ్ స్క్రీన్‌ను నొక్కి పట్టుకోండి › సవరించు › విడ్జెట్ జోడించు › Cove › \"Cove Script\",",
+  "From which currency?": "ఏ కరెన్సీ నుండి?",
+  "No rate": "రేటు లేదు",
+  "Nothing changed.": "ఏమీ మారలేదు.",
+  "The rate could not be read. It will try again.": "రేటును చదవడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నిస్తుంది.",
+  "To which currency?": "ఏ కరెన్సీలోకి?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ఆపై విడ్జెట్‌ను నొక్కి పట్టుకోండి › విడ్జెట్ సవరించు, \"exchange-rate\" ఎంచుకోండి."
+ },
+ "th": {
+  "30 days": "30 วัน",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "เสร็จแล้ว แตะค้างที่หน้าจอโฮม › แก้ไข › เพิ่มวิดเจ็ต › Cove › \"Cove Script\"",
+  "From which currency?": "จากสกุลเงินไหน?",
+  "No rate": "ไม่มีอัตราแลกเปลี่ยน",
+  "Nothing changed.": "ไม่มีอะไรเปลี่ยนแปลง",
+  "The rate could not be read. It will try again.": "โหลดอัตราแลกเปลี่ยนไม่ได้ จะลองใหม่อีกครั้ง",
+  "To which currency?": "เป็นสกุลเงินไหน?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "จากนั้นแตะค้างที่วิดเจ็ต › แก้ไขวิดเจ็ต แล้วเลือก \"exchange-rate\""
+ },
+ "tr": {
+  "30 days": "30 gün",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Hazır. Ana Ekran'a dokunup basılı tutun › Düzenle › Araç Takımı Ekle › Cove › \"Cove Script\",",
+  "From which currency?": "Hangi para biriminden?",
+  "No rate": "Kur yok",
+  "Nothing changed.": "Hiçbir şey değişmedi.",
+  "The rate could not be read. It will try again.": "Kur okunamadı. Tekrar denenecek.",
+  "To which currency?": "Hangi para birimine?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "ardından araç takımına dokunup basılı tutun › Araç Takımını Düzenle ve \"exchange-rate\" seçeneğini belirleyin."
+ },
+ "uk": {
+  "30 days": "30 днів",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Готово. Торкніть і утримуйте Початковий екран › Змінити › Додати віджет › Cove › \"Cove Script\",",
+  "From which currency?": "З якої валюти?",
+  "No rate": "Немає курсу",
+  "Nothing changed.": "Нічого не змінилося.",
+  "The rate could not be read. It will try again.": "Не вдалося отримати курс. Спробуємо ще раз.",
+  "To which currency?": "У яку валюту?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "а потім торкніть і утримуйте віджет › Редагувати віджет і виберіть \"exchange-rate\"."
+ },
+ "ur": {
+  "30 days": "30 دن",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "ہو گیا۔ ہوم اسکرین کو دبا کر رکھیں › ترمیم کریں › وجیٹ شامل کریں › Cove › \"Cove Script\"،",
+  "From which currency?": "کس کرنسی سے؟",
+  "No rate": "کوئی ریٹ نہیں",
+  "Nothing changed.": "کچھ تبدیل نہیں ہوا۔",
+  "The rate could not be read. It will try again.": "ریٹ پڑھا نہیں جا سکا۔ یہ دوبارہ کوشش کرے گا۔",
+  "To which currency?": "کس کرنسی میں؟",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "پھر وجیٹ کو دبا کر رکھیں › وجیٹ میں ترمیم کریں اور \"exchange-rate\" منتخب کریں۔"
+ },
+ "uz": {
+  "30 days": "30 kun",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Tayyor. Bosh ekranni bosib turing › Tahrirlash › Vidjet qo‘shish › Cove › \"Cove Script\",",
+  "From which currency?": "Qaysi valyutadan?",
+  "No rate": "Kurs yo‘q",
+  "Nothing changed.": "Hech narsa o‘zgarmadi.",
+  "The rate could not be read. It will try again.": "Kursni o‘qib bo‘lmadi. Keyinroq yana urinadi.",
+  "To which currency?": "Qaysi valyutaga?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "keyin vidjetni bosib turing › Vidjetni tahrirlash va \"exchange-rate\" ni tanlang."
+ },
+ "vi": {
+  "30 days": "30 ngày",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Xong. Chạm và giữ Màn hình chính › Sửa › Thêm tiện ích › Cove › \"Cove Script\",",
+  "From which currency?": "Từ loại tiền nào?",
+  "No rate": "Không có tỷ giá",
+  "Nothing changed.": "Không có gì thay đổi.",
+  "The rate could not be read. It will try again.": "Chưa đọc được tỷ giá. Sẽ thử lại sau.",
+  "To which currency?": "Sang loại tiền nào?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "sau đó chạm và giữ tiện ích › Sửa tiện ích rồi chọn \"exchange-rate\"."
+ },
+ "zh-Hant": {
+  "30 days": "近 30 天",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "完成了。回到主畫面，按住空白處 › 編輯 › 加入小工具 › Cove ›「Cove Script」，",
+  "From which currency?": "從哪種貨幣？",
+  "No rate": "無匯率",
+  "Nothing changed.": "沒有變更。",
+  "The rate could not be read. It will try again.": "目前無法讀取匯率，稍後會再試。",
+  "To which currency?": "換成哪種貨幣？",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "再按住小工具 › 編輯小工具，選擇「exchange-rate」。"
+ },
+ "zu": {
+  "30 days": "Izinsuku ezingu-30",
+  "Done. Touch and hold the Home Screen › Edit › Add Widget › Cove › \"Cove Script\",": "Kwenziwe. Cindezela ubambe Isikrini Sasekhaya › Hlela › Engeza Iwijethi › Cove › \"Cove Script\",",
+  "From which currency?": "Kusuka kuyiphi imali?",
+  "No rate": "Alikho inani",
+  "Nothing changed.": "Akukho okushintshile.",
+  "The rate could not be read. It will try again.": "Inani alifundekanga. Izophinda izame.",
+  "To which currency?": "Kuyiphi imali?",
+  "then touch and hold the widget › Edit Widget and choose \"exchange-rate\".": "bese ucindezela ubambe iwijethi › Hlela Iwijethi bese ukhetha \"exchange-rate\"."
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "A már véget ért események eltűnnek; a lejárt emlékeztetők piros színnel kerülnek előre. A körre koppintva az Emlékeztetők appban is késznek jelölöd, anélkül hogy megnyitnád a Cove-ot. Semmi nem hagyja el a készülékedet.",
+  "name": "Ma",
+  "summary": "Mi maradt mára: események és esedékes emlékeztetők egy listában. Egy koppintással pipálhatod ki."
+ },
+ "birthdays": {
+  "about": "A kontaktjaidban mentett születésnapokat használja; semmi nem kerül elküldésre. Az értesítések a következő tíz születésnapot fedik le, ezért futtasd újra néha a szkriptet a későbbi dátumok hozzáadásához.",
+  "name": "Születésnapok",
+  "summary": "Kinek a születésnapja következik a kontaktjaid közül, értesítéssel aznap."
+ },
+ "breathe": {
+  "about": "Három jól ismert ritmus: egy lassú a megnyugváshoz, egyenlő szakaszok a koncentráláshoz, és a 4-7-8 az elalváshoz. Becsukhatod a szemed: egy finom koppintás jelzi, mikor válts. Ha szédülsz, hagyd abba. Ez relaxációra szolgál, és nem orvosi tanács.",
+  "name": "Légzés",
+  "summary": "Kövesd a kört egy percig, és nyugodj meg. Az iPhone finom rezgésekkel segít.",
+  "usage": [
+   "Futtasd, és válassz egy ritmust.",
+   "Koppints az Indításra, és lélegezz a körrel.",
+   "Ha szeretnéd, csukd be a szemed; a rezgések vezetnek."
+  ]
+ },
+ "clean-link": {
+  "about": "Ismeri a gyakori hirdetések és hírlevelek, valamint az Amazon, az X, a YouTube, a Bilibili, a Taobao és más oldalak kódjait. Amit nem ismer, azt meghagyja, hogy a linkek továbbra is működjenek. Teljes üzenetekkel is működik. A rövid linkeket (például b23.tv) nem nyitja meg, így azok változatlanok maradnak.",
+  "name": "Tiszta link",
+  "summary": "Eltávolítja a követőkódokat a másolt linkből, így az rövid és biztonságos lesz.",
+  "usage": [
+   "Másold ki a linket, vagy egy linket tartalmazó üzenetet.",
+   "Futtasd ezt a szkriptet.",
+   "Illeszd be. A tiszta link lépett a helyére."
+  ]
+ },
+ "countdown": {
+  "about": "Annyi napot adhatsz hozzá, amennyit csak szeretnél. A legközelebbi nagyban látszik; a közepes és nagy widgetek a többit mellette sorolják fel. A születésnapok és évfordulók minden évben újrakezdődnek, a már elmúlt napok pedig felfelé számolnak.",
+  "name": "Visszaszámláló",
+  "summary": "Hány nap van hátra a számodra fontos dátumokig: utazások, vizsgák, születésnapok."
+ },
+ "daily-poem": {
+  "about": "Shakespeare, Dickinson, Frost, Keats és mások sorai; kínai nyelvű készüléken klasszikus kínai versek függőleges oszlopokban. Mind megtalálható a poems.js fájlban, ahol sajátokat is hozzáadhatsz.",
+  "name": "Napi vers",
+  "summary": "Két híres verssor a Főképernyődön, minden nap új."
+ },
+ "daily-word": {
+  "about": "Több mint hatvan olyan szó és kifejezés, amit az emberek tényleg használnak. Mind sorra kerül, mielőtt bármelyik ismétlődne. A words.js fájlban saját szavakat is hozzáadhatsz bármely nyelvhez, amit tanulsz.",
+  "changes": "Sokkal több szó: 64 kínai és 235 angol, így hónapokig nem ismétlődik egyik sem.",
+  "name": "Napi szó",
+  "summary": "Minden nap egy hasznos kínai szó, kiejtéssel, jelentéssel és példamondattal."
+ },
+ "day-off": {
+  "about": "Válaszd ki a heted: szombat és vasárnap szabad, csak vasárnap, vagy minden második szombat. Délelőtt a mait mutatja, déltől a holnapit. A munkaszüneti és áthelyezett munkanapok az Apple nyilvános kínai naptárából származnak.",
+  "name": "Szabadnap?",
+  "summary": "Egy pillantással láthatod, hogy a holnap munkanap-e, a kínai munkaszüneti és áthelyezett munkanapokkal együtt."
+ },
+ "exchange-rate": {
+  "about": "25 pénznem. Az árfolyamok az Európai Központi Bank napi referenciaárfolyamai, amelyek minden munkanapon megjelennek, így tájékoztató jellegűek, nem feltétlenül egyeznek a banki árfolyammal.",
+  "name": "Árfolyam",
+  "summary": "Az általad választott két pénznem árfolyama, az elmúlt 30 nap görbéjével."
+ },
+ "expenses": {
+  "about": "Futtasd, írd be az összeget, válaszd ki, mire költöttél: kész. A widgetre koppintva felveheted a következőt. Minden egy egyszerű táblázatba, az expenses.csv fájlba kerül, amit a Numbers és az Excel is megnyit, és soha nem hagyja el a készülékedet.",
+  "name": "Kiadások",
+  "summary": "Jegyezd fel másodpercek alatt, mire költöttél. A mai és az e havi összeg mindig látszik a Főképernyőn."
+ },
+ "focus-timer": {
+  "about": "Válassz 25, 45, 60, 15 vagy 5 percet, majd tedd le az iPhone-t: az iOS akkor is tovább számol, ha a Cove be van zárva. Futtasd újra a korábbi leállításhoz. A Zárolási képernyőn megjelenő visszaszámlálás iPhone-on érhető el; az iPad értesítést kap.",
+  "name": "Fókuszidőzítő",
+  "summary": "Visszaszámlálás a Zárolási képernyőn és a Dynamic Islandben, a végén értesítéssel.",
+  "usage": [
+   "Futtasd, és válaszd ki az időtartamot.",
+   "Zárold az iPhone-t, vagy használj másik appot. Az idő végig látható marad.",
+   "Futtasd újra, ha előbb szeretnéd leállítani."
+  ]
+ },
+ "format-json": {
+  "about": "Szépen tördelve, abc-sorrendbe rendezett nevekkel vagy egyetlen sorban. Figyelmeztet, mielőtt a hosszú számok (például egyes azonosítók) megváltoznának. Egyetlen weboldal sem látja az adataidat.",
+  "name": "JSON formázása",
+  "summary": "Ellenőrzi a másolt JSON-t, szépen elrendezi, és megmutatja, hol van hiba.",
+  "usage": [
+   "Másolj ki egy JSON-t.",
+   "Futtasd ezt a szkriptet, és válassz elrendezést.",
+   "Illeszd be az eredményt."
+  ]
+ },
+ "game-2048": {
+  "about": "Teljes képernyős, érezhető rezgésekkel. A játékod mentve marad, ha bezárod, és egy lépést vissza is vonhatsz. Egyetlen olvasható fájl, így remek kiindulópont, ha saját játékot szeretnél készíteni. Gabriele Cirulli ötlete alapján; ez a változat a nulláról készült.",
+  "name": "2048",
+  "summary": "A klasszikus játék: csúsztass, add össze, érd el a 2048-at. A játékod megvár.",
+  "usage": [
+   "Futtasd, és csúsztass bármelyik irányba.",
+   "Az egyforma számok összeadódnak, amikor találkoznak.",
+   "Használd a Visszavonást, ha rosszul léptél."
+  ]
+ },
+ "github-graph": {
+  "about": "Bármely nyilvános GitHub profillal működik, a sajátoddal vagy máséval. Ugyanazt a grafikont olvassa be, amit a profiloldal mutat, így a privát hozzájárulások csak akkor számítanak, ha a profil megjeleníti őket.",
+  "name": "GitHub grafikon",
+  "summary": "A zöld négyzeteid és a sorozatod a Főképernyőn. Bejelentkezés nélkül."
+ },
+ "habits": {
+  "about": "Koppints egy körre a kipipáláshoz, koppints újra a visszavonáshoz; a Cove nem nyílik meg. A közepes widget az elmúlt hét napot és az egyes szokások sorozatát mutatja. Az adataid a habits.json fájlban maradnak ezen a készüléken.",
+  "name": "Szokások",
+  "summary": "Pipálj ki legfeljebb négy szokást a Főképernyőn, és tartsd fenn a sorozatot."
+ },
+ "hacker-news": {
+  "about": "A cikkek pontszám szerint vannak rendezve. A közepes és nagy widgeteken minden sor a saját cikkét nyitja meg; a kicsi a legnépszerűbbet.",
+  "name": "Hacker News",
+  "summary": "A címlap aktuális hírei. Koppints egyre az elolvasásához."
+ },
+ "lunar-calendar": {
+  "about": "Minden a készülékeden számolódik ki, így nincs szükség internetre. A nagy widget az egész hónapot mutatja minden nap holdnaptári dátumával.",
+  "name": "Holdnaptár",
+  "summary": "A mai nap a kínai naptárban, napfordulókkal és hagyományos ünnepekkel."
+ },
+ "make-sticker": {
+  "about": "Egyetlen jól kivehető témával működik a legjobban. Ötféle szegély, valóban átlátszó háttérrel. A kivágást maga az iPhone végzi, így a fotó soha nem hagyja el. Minden matrica a Cove SDK/Stickers mappában marad.",
+  "name": "Fotómatrica",
+  "summary": "Kivágja a háziállatodat, barátodat vagy ebédedet, és fehér matricaszegélyt ad neki.",
+  "usage": [
+   "Futtasd, és válassz színt a szegélyhez.",
+   "Válassz egy fotót, vagy készíts egyet.",
+   "Másold ki a matricát, és illeszd be egy csevegésbe."
+  ]
+ },
+ "moon-phase": {
+  "about": "A fázist a készüléked a dátumból számítja ki, így nincs szükség internetre. Az északi féltekéről látható módon van megrajzolva. A nagy widget a következő hét éjszakát is megmutatja.",
+  "name": "Holdfázis",
+  "summary": "A ma esti Hold úgy megrajzolva, ahogy látszik, és a következő telihold dátuma."
+ },
+ "morning-brief": {
+  "about": "Ha egy engedélyt elutasítasz, az a rész egyszerűen kimarad. Szól, ha esernyőre vagy kabátra van szükséged. Kérd meg Sirit, vagy hozz létre egy Parancsok automatizálást, hogy az ébresztővel együtt induljon. Az időjárás az Apple Időjárásból származik.",
+  "name": "Reggeli összefoglaló",
+  "summary": "Felolvassa az időjárást, a mai eseményeket és a teendőket, miközben készülődsz.",
+  "usage": [
+   "Futtasd, és engedélyezd, amiről hallani szeretnél.",
+   "Hallgasd. A szöveg a terminálban is megjelenik.",
+   "Hogy minden reggel hallhasd, vegyél fel egy Parancsok automatizálást, ami futtatja ezt a szkriptet."
+  ]
+ },
+ "network-status": {
+  "about": "Megmutatja a nyilvános IP-címedet, a régióját, a válaszidőt, valamint hogy válaszol-e a ChatGPT, a Claude, a Google, a YouTube és a GitHub. A listát a szkript tetején módosíthatod. Az „Elérhető” azt jelenti, hogy a szerver válaszolt, nem azt, hogy a fiókod használhatja is.",
+  "name": "Hálózati állapot",
+  "summary": "A nyilvános IP-címed, a régiója, a válaszidő, valamint hogy elérhető-e a ChatGPT, a YouTube, a GitHub és mások. Koppints az újraellenőrzéshez."
+ },
+ "off-work": {
+  "about": "Hétfőtől péntekig számol; módosítsd a WORKDAYS értéket a widget.js tetején, ha máskor dolgozol. Ha megadod a havi fizetésedet, azt 21,75 munkanappal osztja el. A munkaidőd és a fizetésed a settings.json fájlban marad ezen a készüléken.",
+  "name": "Munkaidő vége",
+  "summary": "Visszaszámlálás a munkanapod végéig."
+ },
+ "password": {
+  "about": "Hosszú, írásjelekkel, egyszerű betűkkel és számokkal, hat megjegyezhető szóval, vagy hat számjeggyel zárhoz. A könnyen összetéveszthető karakterek ki vannak hagyva. A készülék biztonságos véletlenszám-forrását használja, és a jelszó nem kerül fájlba vagy a terminálba.",
+  "name": "Jelszó",
+  "summary": "Erős jelszót készít, kimásolja, majd elfelejti.",
+  "usage": [
+   "Futtasd, és válassz egy típust.",
+   "Koppints a Másik gombra, amíg megtetszik, majd a Másolásra.",
+   "Illeszd be, és mentsd el a Jelszavak appban."
+  ]
+ },
+ "photo-text": {
+  "about": "Használhatod az imént másolt képet, egyet a Fotók közül, vagy készíthetsz újat. Te választod ki a fotót, ezért nem kéri az egész könyvtárad elérését. A kínai szövegek sortöréseit másolás előtt egyesíteni tudja.",
+  "name": "Szöveg fotóból",
+  "summary": "Beolvassa a szöveget egy fotóból vagy képernyőfotóból, és kimásolja. A kép a készülékeden marad.",
+  "usage": [
+   "Futtasd ezt a szkriptet, és válassz egy képet.",
+   "Ellenőrizd a megtalált szöveget.",
+   "Koppints a Másolás vagy a Megosztás gombra."
+  ]
+ },
+ "qr-code": {
+  "about": "A kódot a qr.js készíti el a készülékeden, amelyet át is nézhetsz; nincs benne weboldal, így a Wi-Fi jelszavad nálad marad. Körülbelül 660 karaktert képes tárolni. A kép fekete-fehér, és elég éles a nyomtatáshoz.",
+  "name": "QR-kód",
+  "summary": "Egy linket, szöveget vagy a Wi-Fi hálózatodat QR-kóddá alakítja mentéshez vagy megosztáshoz.",
+  "usage": [
+   "Futtasd, és válassz linket, szöveget vagy Wi-Fi-t.",
+   "Ellenőrizd a kódot a képernyőn.",
+   "Mentsd el a Fotók közé, vagy oszd meg."
+  ]
+ },
+ "repo-stars": {
+  "about": "Bármely nyilvános repository, bejelentkezés nélkül. Koppints a widgetre a repository megnyitásához. A nyitott issue-k száma a pull requesteket is tartalmazza, ahogy a GitHub számolja őket.",
+  "name": "Repo csillagok",
+  "summary": "Egy GitHub repository csillagjai, forkjai és nyitott issue-i a Főképernyődön."
+ },
+ "scan-pdf": {
+  "about": "Az iOS beépített szkennerét használja: magától felismeri a széleket és kiegyenesíti az oldalt. Nincs vízjel, nincs fizetős oldalkorlát, és semmi nem hagyja el a készülékedet. A fájlok az oh-my-cove/scan-pdf/scans mappában maradnak.",
+  "name": "Szkennelés PDF-be",
+  "summary": "Szkennelj szerződéseket, blokkokat és jegyzeteket a kamerával egyetlen PDF-be.",
+  "usage": [
+   "Futtasd, és tartsd a kamerát az oldal fölé.",
+   "Szkennelj be annyi oldalt, amennyit csak szeretnél, majd koppints a Mentés gombra.",
+   "Nevezd el a fájlt, és oszd meg."
+  ]
+ },
+ "site-monitor": {
+  "about": "Kétszer próbálkozik, mielőtt egy weboldalt leálltnak nyilvánít, és nem hibáztatja az oldalaidat, ha a saját telefonod van offline (ehhez az apple.com-ot kérdezi meg). Az iOS dönti el, mikor fut le az ellenőrzés, ezért előfordulhat késés: használd egy valódi figyelőszolgáltatás mellett. Az apple.com-on kívül csak az általad megadott címekhez csatlakozik.",
+  "name": "Weboldalfigyelő",
+  "summary": "Akár öt weboldalt figyel, és értesítést küld, ha valamelyik leáll."
+ },
+ "steps": {
+  "about": "Csak a lépéseidet olvassa ki az Egészség appból, és azok az eszközödön maradnak. Válassz 5 000 és 15 000 közötti célt. Amíg az iPhone zárolva van, az iOS zárva tartja az Egészség appot, ezért a szám a feloldás után frissül.",
+  "name": "Lépések",
+  "summary": "A mai lépéseid, mennyire vagy a célodtól, és az elmúlt hét nap."
+ },
+ "summarize": {
+  "about": "Egy mondat, három pont, egyszerű magyarázat vagy válasz egy üzenetre. Az Apple saját, eszközön futó modelljét használja: ingyenes, privát és offline is működik. Kisebb modell, ezért a fontos tényeket ellenőrizd. iOS 26 és bekapcsolt Apple Intelligence szükséges egy iPhone-on vagy iPaden.",
+  "name": "Összefoglaló",
+  "summary": "Lerövidíti a kimásolt hosszú szöveget az iPhone-odon lévő privát AI segítségével.",
+  "usage": [
+   "Másold ki egy cikket vagy egy hosszú üzenetet.",
+   "Futtasd a szkriptet, és válaszd ki, mit szeretnél.",
+   "Olvasd el az eredményt, és másold ki."
+  ]
+ },
+ "sun-times": {
+  "about": "Az aranyóra az a kora esti időszak, amikor a nap alacsonyan áll és a fény meleg; a widget azt mutatja, mikor kezdődik. Minden az eszközödön történik. Utazás után futtasd újra a szkriptet.",
+  "name": "Napkelte és napnyugta",
+  "summary": "Mikor kel fel és nyugszik le a nap a tartózkodási helyeden, és mikor a legjobb a fény fotózáshoz."
+ },
+ "translate": {
+  "about": "Az iOS 26 beépített fordítóját használja, így privát, és a nyelvek letöltése után repülőn is működik. A saját nyelveden írt szöveget tizenegy másik nyelvre tudja lefordítani.",
+  "name": "Fordítás",
+  "summary": "Lefordítja a kimásolt szöveget az eszközödön, és kimásolja az eredményt.",
+  "usage": [
+   "Másolj ki egy szöveget.",
+   "Futtasd ezt a szkriptet.",
+   "Olvasd el a fordítást, vagy illeszd be valahova."
+  ]
+ },
+ "voice-note": {
+  "about": "Javíthatod a szöveget, mielőtt elmenti. A jegyzetek egyszerű szövegként kerülnek a notes.md fájlba, a legutóbbi pedig a vágólapra kerül, hogy azonnal beilleszthesd. Az iOS a hangot elküldheti az Apple-nek felismerésre; a szkript nem tárol hangfelvételt.",
+  "name": "Hangjegyzet",
+  "summary": "Mondd ki, és időbélyeggel együtt leírja. Remek ötletekhez útközben.",
+  "usage": [
+   "Futtasd, és beszélj.",
+   "Tarts két másodperc szünetet a befejezéshez.",
+   "Szükség esetén javítsd a szöveget, majd koppints a Megtartás gombra."
+  ]
+ },
+ "water": {
+  "about": "Válassz 4 és 12 pohár közötti célt. A plusz és mínusz gombok a Főképernyőn működnek a Cove megnyitása nélkül. A Zárolási képernyőre is van egy gyűrű.",
+  "name": "Víz",
+  "summary": "Számold a megivott poharakat egyetlen koppintással a widgeten. Minden nap újrakezdődik."
+ },
+ "weather": {
+  "about": "A helyzetedet egyszer kéri le, körülbelül egy kilométerre kerekíti, és az eszközön tárolja. Csak az Apple-nek küldi el, az időjárás és a településnév lekérdezéséhez. Ha másik városban jársz, futtasd újra a szkriptet.",
+  "name": "Időjárás",
+  "summary": "A jelenlegi időjárás a tartózkodási helyeden és a következő hat nap, az Apple Időjárástól."
+ },
+ "what-to-eat": {
+  "about": "16 ötlettel indul; futtatáskor hozzáadhatod a kedvenc helyeidet, vagy szerkesztheted a menu.txt fájlt. A kocka a Főképernyőn működik a Cove megnyitása nélkül, és soha nem adja ugyanazt a választ kétszer egymás után. Más dolgok eldöntéséhez is ugyanolyan jó.",
+  "name": "Mit együnk?",
+  "summary": "Nem tudsz dönteni? Koppints a kockára, és eldönti helyetted."
+ },
+ "white-noise": {
+  "about": "Hat hang, mindegyik saját hangerővel. Az időzítő lassan halkul el ahelyett, hogy hirtelen leállna. A hangokat a szkript generálja hallgatás közben, így semmit nem kell letölteni, és nem ismétlődnek feltűnően. Hallgatás közben hagyd nyitva az oldalt.",
+  "name": "Fehér zaj",
+  "summary": "Eső, hullámok, szél és tűz munkához vagy alváshoz. Keverd őket, és állíts be időzítőt.",
+  "usage": [
+   "Futtasd, és koppints egy hangra. Koppints több másikra a keveréshez.",
+   "A csúszkával állítsd be az egyes hangok hangerejét.",
+   "Válassz időzítőt, hogy magától halkuljon el."
+  ]
+ },
+ "world-clock": {
+  "about": "Hasznos, mielőtt valakit messze felhívsz. 24 város közül választhatsz, és újakat is hozzáadhatsz a world-clock.mjs fájl tetején. A nyári időszámítást automatikusan kezeli.",
+  "name": "Világóra",
+  "summary": "Az idő akár négy városban, és hogy ott nappal vagy éjszaka van-e."
+ },
+ "year-progress": {
+  "about": "A világos pontok az eltelt napok, a narancssárga a mai nap. Éjfélkor magától továbblép. A Zárolási képernyőre is van egy gyűrű.",
+  "name": "Az év állása",
+  "summary": "Egy pont az év minden napjára, hogy lásd, mennyi van még hátra."
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Các sự kiện đã qua sẽ tự biến mất; lời nhắc quá hạn hiện lên đầu tiên, màu đỏ. Chạm vào vòng tròn để hoàn thành lời nhắc trong cả ứng dụng Lời nhắc mà không cần mở Cove. Không có dữ liệu nào rời khỏi thiết bị của bạn.",
+  "name": "Hôm nay",
+  "summary": "Những việc còn lại trong ngày: sự kiện và lời nhắc đến hạn trong cùng một danh sách. Hoàn thành lời nhắc chỉ với một lần chạm."
+ },
+ "birthdays": {
+  "about": "Sử dụng ngày sinh đã lưu trong danh bạ của bạn; không có gì được gửi ra ngoài. Thông báo chỉ bao gồm 10 sinh nhật tiếp theo, vì vậy hãy thỉnh thoảng chạy lại script để bổ sung các ngày sau.",
+  "name": "Sinh nhật",
+  "summary": "Xem sinh nhật tiếp theo của ai từ danh bạ, kèm thông báo vào đúng ngày."
+ },
+ "breathe": {
+  "about": "Ba nhịp thở quen thuộc: nhịp chậm để bình tĩnh, các thì bằng nhau để tập trung và 4-7-8 để dễ ngủ. Bạn có thể nhắm mắt: nhịp rung sẽ báo khi cần đổi hơi. Hãy dừng lại nếu thấy chóng mặt. Công cụ này chỉ dùng để thư giãn, không phải lời khuyên y tế.",
+  "name": "Hít thở",
+  "summary": "Làm theo vòng tròn trong một phút để thư giãn. iPhone sẽ rung nhẹ theo nhịp.",
+  "usage": [
+   "Chạy script và chọn một nhịp thở.",
+   "Chạm vào Bắt đầu và hít thở theo vòng tròn.",
+   "Bạn có thể nhắm mắt nếu muốn; nhịp rung sẽ hướng dẫn bạn."
+  ]
+ },
+ "clean-link": {
+  "about": "Nhận diện được mã của các quảng cáo, bản tin phổ biến cùng Amazon, X, YouTube, Bilibili, Taobao và nhiều trang khác. Những phần không nhận diện được sẽ giữ nguyên để liên kết vẫn hoạt động. Dùng được cho cả đoạn tin nhắn. Các liên kết rút gọn (như b23.tv) không bị mở ra nên vẫn giữ nguyên.",
+  "name": "Làm sạch liên kết",
+  "summary": "Xóa mã theo dõi khỏi liên kết bạn đã sao chép, giúp liên kết ngắn gọn và riêng tư hơn.",
+  "usage": [
+   "Sao chép một liên kết, hoặc tin nhắn có chứa liên kết.",
+   "Chạy script này.",
+   "Dán. Liên kết sạch đã thay thế liên kết cũ."
+  ]
+ },
+ "countdown": {
+  "about": "Thêm bao nhiêu ngày tùy thích. Ngày gần nhất hiện cỡ lớn; tiện ích cỡ vừa và lớn sẽ liệt kê thêm các ngày khác bên cạnh. Sinh nhật và ngày kỷ niệm tự động lặp lại hằng năm, còn ngày đã qua sẽ đếm tiến.",
+  "name": "Đếm ngược",
+  "summary": "Còn bao nhiêu ngày đến những dịp quan trọng của bạn: chuyến đi, kỳ thi, sinh nhật."
+ },
+ "daily-poem": {
+  "about": "Trích thơ của Shakespeare, Dickinson, Frost, Keats và nhiều tác giả khác; trên thiết bị dùng tiếng Trung sẽ hiển thị thơ cổ điển theo hàng dọc. Tất cả nằm trong poems.js để bạn tự thêm câu yêu thích.",
+  "name": "Thơ mỗi ngày",
+  "summary": "Hai câu thơ nổi tiếng trên Màn hình chính của bạn, đổi mới mỗi ngày."
+ },
+ "daily-word": {
+  "about": "Hơn sáu mươi từ và cụm từ thường dùng trong đời sống. Tất cả sẽ xuất hiện hết một lượt trước khi lặp lại. Bạn có thể tự thêm từ vào words.js cho bất kỳ ngôn ngữ nào đang học.",
+  "changes": "Thêm rất nhiều từ mới: 64 từ tiếng Trung và 235 từ tiếng Anh, giúp bạn học nhiều tháng không lặp lại.",
+  "name": "Từ vựng mỗi ngày",
+  "summary": "Một từ tiếng Trung hữu ích mỗi ngày, kèm cách phát âm, nghĩa và câu ví dụ."
+ },
+ "day-off": {
+  "about": "Chọn lịch làm việc của bạn: nghỉ thứ Bảy và Chủ Nhật, chỉ nghỉ Chủ Nhật, hoặc nghỉ thứ Bảy cách tuần. Buổi sáng hiện hôm nay, từ trưa trở đi hiện ngày mai. Ngày nghỉ lễ và làm bù lấy từ lịch công khai của Apple cho Trung Quốc.",
+  "name": "Mai có nghỉ không?",
+  "summary": "Xem nhanh ngày mai có phải ngày làm việc không, tính cả ngày nghỉ lễ và ngày làm bù tại Trung Quốc."
+ },
+ "exchange-rate": {
+  "about": "Hỗ trợ 25 loại tiền tệ. Tỷ giá là tỷ giá tham khảo hằng ngày của Ngân hàng Trung ương Châu Âu, cập nhật mỗi ngày làm việc, nên chỉ mang tính tham khảo chứ không phải mức giá ngân hàng thu của bạn.",
+  "name": "Tỷ giá",
+  "summary": "Tỷ giá giữa hai loại tiền tệ bạn chọn, kèm biểu đồ đường 30 ngày gần nhất."
+ },
+ "expenses": {
+  "about": "Chạy script, nhập số tiền, chọn hạng mục: xong. Chạm vào tiện ích để thêm khoản tiếp theo. Mọi dữ liệu nằm trong một bảng đơn giản là expenses.csv, mở được bằng Numbers và Excel, và không bao giờ rời khỏi thiết bị của bạn.",
+  "name": "Chi tiêu",
+  "summary": "Ghi lại khoản chi chỉ trong vài giây. Tổng chi hôm nay và tháng này luôn hiện trên Màn hình chính."
+ },
+ "focus-timer": {
+  "about": "Chọn 25, 45, 60, 15 hoặc 5 phút rồi đặt iPhone xuống: iOS vẫn tiếp tục đếm ngay cả khi đã đóng Cove. Chạy lại để dừng sớm. Đếm ngược trên Màn hình khóa chỉ dành cho iPhone; iPad sẽ nhận thông báo.",
+  "name": "Hẹn giờ tập trung",
+  "summary": "Đồng hồ đếm ngược trên Màn hình khóa và trong Dynamic Island, kèm thông báo khi hết giờ.",
+  "usage": [
+   "Chạy script và chọn thời lượng.",
+   "Khóa iPhone hoặc dùng ứng dụng khác. Thời gian vẫn luôn hiển thị.",
+   "Chạy lại để dừng sớm."
+  ]
+ },
+ "format-json": {
+  "about": "Hiển thị gọn gàng, sắp xếp tên theo thứ tự hoặc nén thành một dòng. Script sẽ cảnh báo trước nếu các con số dài (như một số mã ID) có nguy cơ bị thay đổi. Không có trang web nào xem được dữ liệu của bạn.",
+  "name": "Định dạng JSON",
+  "summary": "Kiểm tra JSON bạn đã sao chép, sắp xếp gọn gàng và chỉ ra chỗ bị lỗi.",
+  "usage": [
+   "Sao chép một đoạn JSON.",
+   "Chạy script này và chọn kiểu hiển thị.",
+   "Dán kết quả."
+  ]
+ },
+ "game-2048": {
+  "about": "Chơi toàn màn hình với cảm giác rung nhẹ mỗi khi ghép ô. Ván chơi được lưu khi bạn đóng lại, và bạn có thể hoàn tác một nước đi. Toàn bộ là một tệp dễ đọc, rất phù hợp để bắt đầu nếu bạn muốn tự làm game. Lấy ý tưởng từ Gabriele Cirulli; phiên bản này được viết lại từ đầu.",
+  "name": "2048",
+  "summary": "Trò chơi kinh điển: trượt, cộng dồn và đạt tới 2048. Ván chơi luôn chờ bạn quay lại.",
+  "usage": [
+   "Chạy script và trượt theo bất kỳ hướng nào.",
+   "Các số giống nhau sẽ cộng lại khi chạm nhau.",
+   "Dùng Hoàn tác khi bạn đi nhầm nước."
+  ]
+ },
+ "github-graph": {
+  "about": "Dùng được cho mọi hồ sơ GitHub công khai, của bạn hoặc người khác. Script đọc đúng biểu đồ trên trang hồ sơ, nên đóng góp riêng tư chỉ được tính khi trang hồ sơ hiển thị chúng.",
+  "name": "Biểu đồ GitHub",
+  "summary": "Những ô vuông xanh và chuỗi ngày đóng góp của bạn trên Màn hình chính. Không cần đăng nhập."
+ },
+ "habits": {
+  "about": "Chạm vào vòng tròn để đánh dấu, chạm lần nữa để bỏ đánh dấu mà không mở Cove. Tiện ích cỡ vừa hiện 7 ngày gần nhất và chuỗi ngày của từng thói quen. Dữ liệu lưu trong habits.json trên thiết bị này.",
+  "name": "Thói quen",
+  "summary": "Đánh dấu tối đa bốn thói quen ngay trên Màn hình chính và duy trì chuỗi ngày."
+ },
+ "hacker-news": {
+  "about": "Bài viết được xếp theo điểm số. Ở tiện ích cỡ vừa và lớn, mỗi dòng mở đúng bài viết đó; tiện ích cỡ nhỏ mở bài có điểm cao nhất.",
+  "name": "Hacker News",
+  "summary": "Các bài viết đang nằm trên trang chủ. Chạm vào một bài để đọc."
+ },
+ "lunar-calendar": {
+  "about": "Mọi thứ được tính ngay trên thiết bị của bạn nên không cần internet. Tiện ích cỡ lớn hiển thị cả tháng cùng ngày âm lịch của từng ngày.",
+  "name": "Âm lịch",
+  "summary": "Ngày hôm nay theo lịch Trung Quốc, kèm tiết khí và các lễ hội truyền thống."
+ },
+ "make-sticker": {
+  "about": "Hiệu quả nhất với một chủ thể rõ nét. Có năm kiểu viền và nền trong suốt hoàn toàn. Việc tách nền do chính iPhone thực hiện nên ảnh không bao giờ rời khỏi máy. Mọi nhãn dán được lưu trong Cove SDK/Stickers.",
+  "name": "Nhãn dán từ ảnh",
+  "summary": "Tách thú cưng, bạn bè hay bữa trưa khỏi ảnh và thêm viền trắng kiểu nhãn dán.",
+  "usage": [
+   "Chạy script và chọn màu viền.",
+   "Chọn một ảnh hoặc chụp ảnh mới.",
+   "Sao chép nhãn dán và dán vào cuộc trò chuyện."
+  ]
+ },
+ "moon-phase": {
+  "about": "Pha trăng được tính ngay trên thiết bị dựa theo ngày nên không cần internet. Hình vẽ theo góc nhìn từ bắc bán cầu. Tiện ích cỡ lớn còn hiển thị bảy đêm tiếp theo.",
+  "name": "Pha Mặt Trăng",
+  "summary": "Hình dạng Mặt Trăng tối nay và ngày trăng tròn tiếp theo."
+ },
+ "morning-brief": {
+  "about": "Từ chối bất kỳ quyền nào thì phần đó sẽ được bỏ qua. Nhắc bạn mang ô hoặc áo khoác khi cần. Nhờ Siri hoặc tạo tự động hóa trong Phím tắt để chạy khi báo thức kêu. Dữ liệu thời tiết từ Apple Weather.",
+  "name": "Điểm tin sáng",
+  "summary": "Đọc cho bạn nghe thời tiết, sự kiện hôm nay và việc đến hạn trong lúc bạn chuẩn bị buổi sáng.",
+  "usage": [
+   "Chạy script và cho phép những mục bạn muốn nghe.",
+   "Lắng nghe. Nội dung chữ cũng hiện trong terminal.",
+   "Để nghe mỗi sáng, hãy thêm một tự động hóa trong Phím tắt để chạy script này."
+  ]
+ },
+ "network-status": {
+  "about": "Hiển thị địa chỉ IP công khai, khu vực, thời gian phản hồi và xem ChatGPT, Claude, Google, YouTube, GitHub có phản hồi không. Bạn có thể sửa danh sách ở đầu script. “Truy cập được” nghĩa là máy chủ có phản hồi, không đảm bảo tài khoản của bạn dùng được.",
+  "name": "Trạng thái mạng",
+  "summary": "Địa chỉ IP công khai, khu vực, thời gian phản hồi và tình trạng kết nối tới ChatGPT, YouTube, GitHub cùng nhiều trang khác. Chạm để kiểm tra lại."
+ },
+ "off-work": {
+  "about": "Tính từ thứ Hai đến thứ Sáu; sửa WORKDAYS ở đầu tệp widget.js nếu lịch của bạn khác. Nếu nhập lương tháng, số tiền sẽ chia cho 21,75 ngày làm việc. Giờ làm và lương lưu trong settings.json trên thiết bị này.",
+  "name": "Giờ tan làm",
+  "summary": "Đồng hồ đếm ngược đến lúc kết thúc ngày làm việc của bạn."
+ },
+ "password": {
+  "about": "Mật khẩu dài có ký tự đặc biệt, chữ và số đơn giản, sáu từ dễ nhớ hoặc sáu chữ số cho mã khóa. Các ký tự dễ nhầm được loại bỏ. Sử dụng nguồn ngẫu nhiên bảo mật của thiết bị, và mật khẩu không được ghi vào tệp hay terminal.",
+  "name": "Mật khẩu",
+  "summary": "Tạo mật khẩu mạnh, sao chép rồi quên đi.",
+  "usage": [
+   "Chạy script và chọn một loại mật khẩu.",
+   "Chạm vào Đổi mật khẩu khác cho đến khi ưng ý, rồi chọn Sao chép.",
+   "Dán mật khẩu và lưu vào ứng dụng Mật khẩu."
+  ]
+ },
+ "photo-text": {
+  "about": "Dùng ảnh vừa sao chép, ảnh từ thư viện hoặc chụp mới. Bạn tự chọn ảnh nên script không yêu cầu quyền truy cập toàn bộ thư viện. Các dòng tiếng Trung bị ngắt do trang có thể được nối lại trước khi sao chép.",
+  "name": "Lấy chữ từ ảnh",
+  "summary": "Đọc chữ trong ảnh hoặc ảnh chụp màn hình rồi sao chép. Ảnh luôn nằm trên thiết bị của bạn.",
+  "usage": [
+   "Chạy script này và chọn một ảnh.",
+   "Kiểm tra đoạn chữ vừa nhận diện.",
+   "Chạm vào Sao chép hoặc Chia sẻ."
+  ]
+ },
+ "qr-code": {
+  "about": "Mã được tạo ngay trên thiết bị của bạn bằng qr.js, mã nguồn mở để bạn xem; không qua trang web nào nên mật khẩu Wi-Fi luôn an toàn. Chứa tối đa khoảng 660 ký tự. Ảnh đen trên nền trắng, đủ sắc nét để in.",
+  "name": "Mã QR",
+  "summary": "Biến liên kết, văn bản hoặc Wi-Fi thành mã QR để lưu hoặc chia sẻ.",
+  "usage": [
+   "Chạy script và chọn liên kết, văn bản hoặc Wi-Fi.",
+   "Kiểm tra mã QR trên màn hình.",
+   "Lưu vào Ảnh hoặc chia sẻ."
+  ]
+ },
+ "repo-stars": {
+  "about": "Hỗ trợ mọi kho lưu trữ công khai, không cần đăng nhập. Chạm vào tiện ích để mở kho lưu trữ. Số lượng issue đang mở bao gồm cả pull request, đúng theo cách tính của GitHub.",
+  "name": "Số sao kho lưu trữ",
+  "summary": "Số sao, fork và issue đang mở của một kho lưu trữ GitHub trên Màn hình chính."
+ },
+ "scan-pdf": {
+  "about": "Sử dụng trình quét tích hợp sẵn của iOS: tự động tìm cạnh và căn thẳng trang giấy. Không hình mờ, không giới hạn số trang phải trả phí và không có dữ liệu nào rời khỏi thiết bị. Các tệp được lưu trong oh-my-cove/scan-pdf/scans.",
+  "name": "Quét thành PDF",
+  "summary": "Dùng camera quét hợp đồng, hóa đơn và ghi chú thành một tệp PDF duy nhất.",
+  "usage": [
+   "Chạy script và giữ camera hướng vào trang giấy.",
+   "Quét bao nhiêu trang tùy thích, sau đó chạm vào Lưu.",
+   "Đặt tên cho tệp rồi chia sẻ."
+  ]
+ },
+ "site-monitor": {
+  "about": "Tập lệnh thử lại hai lần trước khi báo một trang web không truy cập được và không báo sai khi chính điện thoại của bạn mất mạng (bằng cách kiểm tra apple.com). iOS quyết định thời điểm chạy nên có thể bị trễ: hãy dùng kèm với dịch vụ giám sát chuyên nghiệp. Ngoài apple.com, tập lệnh chỉ kết nối đến các địa chỉ bạn nhập.",
+  "name": "Giám sát trang web",
+  "summary": "Theo dõi tối đa năm trang web và gửi thông báo khi có trang gặp sự cố."
+ },
+ "steps": {
+  "about": "Chỉ đọc số bước chân từ ứng dụng Sức khỏe và giữ nguyên trên thiết bị. Chọn mục tiêu từ 5.000 đến 15.000 bước. Khi iPhone bị khóa, iOS đóng ứng dụng Sức khỏe nên con số sẽ cập nhật sau khi bạn mở khóa.",
+  "name": "Số bước chân",
+  "summary": "Số bước chân hôm nay, khoảng cách tới mục tiêu và bảy ngày gần nhất."
+ },
+ "summarize": {
+  "about": "Một câu, ba ý chính, lời giải thích đơn giản hoặc câu trả lời cho tin nhắn. Sử dụng mô hình của Apple trên thiết bị của bạn: miễn phí, riêng tư và ngoại tuyến. Vì là mô hình nhỏ, hãy kiểm tra lại các thông tin quan trọng. Cần iOS 26 trên iPhone hoặc iPad đã bật Apple Intelligence.",
+  "name": "Tóm tắt",
+  "summary": "Rút gọn văn bản dài bạn đã sao chép bằng AI riêng tư ngay trên iPhone.",
+  "usage": [
+   "Sao chép một bài viết hoặc tin nhắn dài.",
+   "Chạy tập lệnh và chọn kiểu kết quả bạn muốn.",
+   "Đọc kết quả rồi sao chép."
+  ]
+ },
+ "sun-times": {
+  "about": "Giờ vàng là khoảng thời gian buổi chiều tối khi mặt trời xuống thấp và ánh sáng ấm áp; tiện ích hiển thị thời điểm bắt đầu. Mọi thứ đều được tính toán ngay trên thiết bị. Hãy chạy lại tập lệnh sau khi bạn đi xa.",
+  "name": "Bình minh & Hoàng hôn",
+  "summary": "Giờ mặt trời mọc, lặn tại nơi bạn ở và khung giờ ánh sáng đẹp để chụp ảnh."
+ },
+ "translate": {
+  "about": "Sử dụng tính năng dịch tích hợp sẵn trong iOS 26, đảm bảo riêng tư và hoạt động ngay cả khi ngoại tuyến sau khi tải ngôn ngữ. Văn bản bằng ngôn ngữ của bạn có thể được dịch sang 11 ngôn ngữ khác.",
+  "name": "Dịch",
+  "summary": "Dịch văn bản bạn đã sao chép ngay trên thiết bị và tự động sao chép kết quả.",
+  "usage": [
+   "Sao chép một đoạn văn bản.",
+   "Chạy tập lệnh này.",
+   "Đọc bản dịch hoặc dán vào nơi khác."
+  ]
+ },
+ "voice-note": {
+  "about": "Bạn có thể sửa văn bản trước khi lưu. Ghi chú ở dạng văn bản thuần túy trong tệp notes.md, và mục mới nhất sẽ được sao chép để bạn dán ngay. iOS có thể gửi âm thanh đến Apple để nhận diện; tập lệnh không lưu bản ghi âm.",
+  "name": "Ghi chú giọng nói",
+  "summary": "Nói để chuyển thành văn bản kèm thời gian. Tiện lợi khi ghi lại ý tưởng lúc đang di chuyển.",
+  "usage": [
+   "Chạy tập lệnh và bắt đầu nói.",
+   "Ngừng nói khoảng hai giây để kết thúc.",
+   "Chỉnh sửa nếu cần rồi chạm vào Giữ."
+  ]
+ },
+ "water": {
+  "about": "Chọn mục tiêu từ 4 đến 12 cốc. Các nút cộng và trừ hoạt động ngay trên Màn hình chính mà không cần mở Cove. Có cả dạng vòng tròn cho Màn hình khóa.",
+  "name": "Uống nước",
+  "summary": "Đếm số cốc nước đã uống bằng một chạm trên tiện ích. Tự động đặt lại mỗi ngày."
+ },
+ "weather": {
+  "about": "Vị trí của bạn chỉ được hỏi một lần, làm tròn khoảng một km và lưu trên thiết bị. Thông tin chỉ được gửi đến Apple để tra cứu thời tiết và tên địa điểm. Hãy chạy lại tập lệnh khi bạn đến thành phố khác.",
+  "name": "Thời tiết",
+  "summary": "Thời tiết tại nơi bạn ở và sáu ngày tới, từ Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Có sẵn 16 gợi ý; bạn có thể thêm quán quen khi chạy hoặc sửa tệp menu.txt. Xúc xắc hoạt động ngay trên Màn hình chính mà không cần mở Cove và không bao giờ ra cùng một kết quả hai lần liên tiếp. Bạn cũng có thể dùng nó cho nhiều lựa chọn khác.",
+  "name": "Hôm nay ăn gì",
+  "summary": "Chưa biết chọn món gì? Chạm vào xúc xắc để nó quyết định giúp bạn."
+ },
+ "white-noise": {
+  "about": "Sáu loại âm thanh với âm lượng riêng biệt. Bộ hẹn giờ sẽ giảm âm lượng dần thay vì tắt đột ngột. Âm thanh được tạo trực tiếp khi bạn nghe nên không cần tải về và không lặp lại lộ liễu. Hãy giữ trang mở trong lúc nghe.",
+  "name": "Tiếng ồn trắng",
+  "summary": "Tiếng mưa, sóng biển, gió và lửa trại để làm việc hoặc dễ ngủ. Trộn âm thanh và hẹn giờ.",
+  "usage": [
+   "Chạy và chạm vào một âm thanh. Chạm thêm để trộn nhiều loại.",
+   "Kéo thanh trượt để chỉnh âm lượng cho từng loại.",
+   "Chọn bộ hẹn giờ để âm thanh tự nhỏ dần rồi tắt."
+  ]
+ },
+ "world-clock": {
+  "about": "Hữu ích trước khi gọi cho người ở xa. Có sẵn 24 thành phố và bạn có thể thêm nữa ở đầu tệp world-clock.mjs. Giờ mùa hè được tự động cập nhật.",
+  "name": "Giờ thế giới",
+  "summary": "Giờ tại tối đa bốn thành phố và xem nơi đó đang là ngày hay đêm."
+ },
+ "year-progress": {
+  "about": "Các chấm sáng là những ngày đã qua, chấm màu cam là hôm nay. Dấu chấm tự động chuyển sang ngày mới lúc nửa đêm. Có cả dạng vòng tròn cho Màn hình khóa.",
+  "name": "Tiến độ năm",
+  "summary": "Mỗi ngày trong năm là một chấm nhỏ, giúp bạn thấy rõ thời gian còn lại."
+ }
+}

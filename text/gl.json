@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Os eventos que xa remataron desaparecen; os recordatorios atrasados aparecen primeiro, en vermello. Ao tocar o círculo tamén se completa o recordatorio na app Recordatorios, sen abrir Cove. Nada sae do teu dispositivo.",
+  "name": "Hoxe",
+  "summary": "O que queda de hoxe: eventos e recordatorios pendentes nunha soa lista. Completa un cun toque."
+ },
+ "birthdays": {
+  "about": "Usa os aniversarios gardados nos teus contactos; non se envía nada a ningún sitio. Os avisos cobren os próximos dez aniversarios, así que volve executar o script de cando en vez para engadir os seguintes.",
+  "name": "Aniversarios",
+  "summary": "De quen é o próximo aniversario, segundo os teus contactos, cun aviso ese mesmo día."
+ },
+ "breathe": {
+  "about": "Tres ritmos ben coñecidos: un lento para relaxarse, partes iguais para concentrarse e 4-7-8 para durmir. Podes pechar os ollos: un toque indícache cando cambiar. Para se notas mareo. Isto é só para relaxarse e non é consello médico.",
+  "name": "Respirar",
+  "summary": "Segue o círculo durante un minuto para acougarte. O iPhone vibra ao ritmo.",
+  "usage": [
+   "Execútao e escolle un ritmo.",
+   "Toca Comezar e respira co círculo.",
+   "Pecha os ollos se queres; as vibracións guíante."
+  ]
+ },
+ "clean-link": {
+  "about": "Coñece os códigos de anuncios e boletíns habituais, ademais dos de Amazon, X, YouTube, Bilibili, Taobao e outros. Todo o que non recoñece queda como está para que as ligazóns sigan funcionando. Tamén serve cunha mensaxe enteira. As ligazóns curtas (como b23.tv) non se abren, así que quedan igual.",
+  "name": "Limpar ligazón",
+  "summary": "Elimina os códigos de seguimento da ligazón que copiaches para que quede curta e privada.",
+  "usage": [
+   "Copia unha ligazón ou unha mensaxe que conteña unha.",
+   "Executa este script.",
+   "Pega. A ligazón limpa ocupou o seu lugar."
+  ]
+ },
+ "countdown": {
+  "about": "Engade tantos días como queiras. O máis próximo aparece en grande; os widgets mediano e grande amosan os outros ao carón. Os aniversarios e celebracións anuais reinícianse cada ano, e un día que xa pasou conta cara adiante.",
+  "name": "Conta atrás",
+  "summary": "Cantos días faltan para as datas que che importan: viaxes, exames, aniversarios."
+ },
+ "daily-poem": {
+  "about": "Versos de Shakespeare, Dickinson, Frost, Keats e outros; nun dispositivo en chinés, poesía clásica chinesa en columnas verticais. Todo está en poems.js, onde podes engadir os teus.",
+  "name": "Poema do día",
+  "summary": "Dous versos célebres na túa pantalla de inicio, novos cada día."
+ },
+ "daily-word": {
+  "about": "Máis de sesenta palabras e expresións que se usan de verdade. Saen todas antes de que se repita ningunha. Engade as túas en words.js, para calquera idioma que esteas aprendendo.",
+  "changes": "Moitas máis palabras: 64 en chinés e 235 en inglés, para que ningunha volva saír durante meses.",
+  "name": "Palabra do día",
+  "summary": "Unha palabra útil en chinés cada día, co seu son, significado e unha frase."
+ },
+ "day-off": {
+  "about": "Escolle a túa semana: sábado e domingo libres, só domingo, ou un sábado si e outro non. Pola mañá amosa hoxe; a partir do mediodía, mañá. Os festivos e días compensatorios veñen do calendario público de Apple para China.",
+  "name": "É festivo?",
+  "summary": "Mira dunha ollada se mañá é laborable, cos festivos públicos de China e os días de traballo compensatorios."
+ },
+ "exchange-rate": {
+  "about": "25 moedas. Os tipos son os de referencia diarios do Banco Central Europeo, que se publican cada día laborable, así que son orientativos e non o que che cobrará un banco.",
+  "name": "Tipo de cambio",
+  "summary": "O cambio entre dúas moedas que escollas, cun gráfico dos últimos 30 días."
+ },
+ "expenses": {
+  "about": "Execútao, escribe o importe, escolle o concepto e listo. Toca o widget para engadir o seguinte. Todo é unha táboa sinxela, expenses.csv, que abren Numbers e Excel, e nunca sae do teu dispositivo.",
+  "name": "Gastos",
+  "summary": "Anota o que gastas en segundos. O total de hoxe e o deste mes quedan á vista na pantalla de inicio."
+ },
+ "focus-timer": {
+  "about": "Escolle 25, 45, 60, 15 ou 5 minutos e deixa o iPhone: iOS segue contando mesmo con Cove pechado. Execútao de novo para parar antes. A conta atrás na pantalla de bloqueo é para iPhone; o iPad recibe o aviso.",
+  "name": "Temporizador",
+  "summary": "Unha conta atrás na pantalla de bloqueo e na Illa dinámica, cun aviso ao rematar.",
+  "usage": [
+   "Execútao e escolle canto tempo.",
+   "Bloquea o iPhone ou usa outra app. O tempo segue á vista.",
+   "Execútao de novo para parar antes."
+  ]
+ },
+ "format-json": {
+  "about": "Ordenado, cos nomes en orde ou nunha soa liña. Avísate antes de que cambien números longos, como algúns identificadores. Ningún sitio web ve os teus datos.",
+  "name": "Formatar JSON",
+  "summary": "Comproba o JSON que copiaches, ordénao ben e amosa onde hai un erro.",
+  "usage": [
+   "Copia un texto en JSON.",
+   "Executa este script e escolle un formato.",
+   "Pega o resultado."
+  ]
+ },
+ "game-2048": {
+  "about": "A pantalla completa e cunha vibración sutil. A partida gárdase ao pechar e podes desfacer un movemento. É un único arquivo lexible, ideal para comezar se queres facer o teu propio xogo. Baseado na idea de Gabriele Cirulli; esta versión está escrita desde cero.",
+  "name": "2048",
+  "summary": "O clásico: desliza, suma e chega a 2048. A túa partida agarda por ti.",
+  "usage": [
+   "Execútao e desliza en calquera dirección.",
+   "Os números iguais súmanse ao xuntarse.",
+   "Usa Desfacer cando un movemento saia mal."
+  ]
+ },
+ "github-graph": {
+  "about": "Funciona para calquera perfil público de GitHub, teu ou alleo. Le a mesma gráfica que amosa o perfil, así que as contribucións privadas só contan se o perfil as mostra.",
+  "name": "Gráfica de GitHub",
+  "summary": "Os teus cadrados verdes e a túa xeira na pantalla de inicio. Sen iniciar sesión."
+ },
+ "habits": {
+  "about": "Toca un círculo para marcar e volve tocalo para desfacer; Cove non se abre. O widget mediano amosa os últimos sete días e a xeira de cada hábito. Os teus rexistros quedan en habits.json neste dispositivo.",
+  "name": "Hábitos",
+  "summary": "Marca ata catro hábitos na pantalla de inicio e mantén a xeira."
+ },
+ "hacker-news": {
+  "about": "As historias están ordenadas por puntos. Nos widgets mediano e grande cada liña abre a súa propia historia; o pequeno abre a principal.",
+  "name": "Hacker News",
+  "summary": "As historias da portada agora mesmo. Toca unha para lela."
+ },
+ "lunar-calendar": {
+  "about": "Todo se calcula no teu dispositivo, así que non necesita internet. O widget grande amosa o mes enteiro coa data lunar de cada día.",
+  "name": "Calendario lunar",
+  "summary": "Hoxe no calendario chinés, cos termos solares e as festas tradicionais."
+ },
+ "make-sticker": {
+  "about": "Funciona mellor cun só suxeito claro. Cinco tipos de bordo e fondo realmente transparente. O recorte faino o teu iPhone, así que a foto nunca sae del. Todos os adhesivos gárdanse en Cove SDK/Stickers.",
+  "name": "Adhesivo de foto",
+  "summary": "Recorta a túa mascota, amizade ou xantar e ponlle o bordo branco dun adhesivo.",
+  "usage": [
+   "Execútao e escolle unha cor para o bordo.",
+   "Escolle unha foto ou fai unha.",
+   "Copia o adhesivo e pégao nunha conversa."
+  ]
+ },
+ "moon-phase": {
+  "about": "A fase calcúlase no teu dispositivo a partir da data, así que non necesita internet. Está debuxada como se ve desde o hemisferio norte. O widget grande tamén amosa as próximas sete noites.",
+  "name": "Fase lunar",
+  "summary": "A lúa desta noite, debuxada tal como se ve, e a data da próxima lúa chea."
+ },
+ "morning-brief": {
+  "about": "Se negas algún permiso, esa parte simplemente sáltase. Lémbrache levar paraugas ou chaqueta cando cómpre. Pídelle a Siri ou a unha automatización de Atallos que o execute coa alarma. Tempo de Apple Weather.",
+  "name": "Resumo matinal",
+  "summary": "Leche o tempo, os eventos de hoxe e o que tes pendente mentres te preparas.",
+  "usage": [
+   "Execútao e permite o que queiras escoitar.",
+   "Escoita. O texto tamén aparece no terminal.",
+   "Para escoitalo cada mañá, engade unha automatización de Atallos que execute este script."
+  ]
+ },
+ "network-status": {
+  "about": "Amosa o teu enderezo IP público, a súa rexión, o tempo de resposta e se ChatGPT, Claude, Google, YouTube e GitHub responden. Podes cambiar a lista na parte superior do script. «Accesible» significa que o servidor respondeu, non que a túa conta poida usalo.",
+  "name": "Estado da rede",
+  "summary": "A túa IP pública, a súa rexión, o tempo de resposta e se se pode acceder a ChatGPT, YouTube, GitHub e outros. Toca para comprobar de novo."
+ },
+ "off-work": {
+  "about": "Conta de luns a venres; cambia WORKDAYS na parte superior de widget.js se os teus días son outros. Se introduces o salario mensual, divídese entre 21,75 días laborables. Os teus horarios e salario quedan en settings.json neste dispositivo.",
+  "name": "Fin da xornada",
+  "summary": "Unha conta atrás ata o final da túa xornada laboral."
+ },
+ "password": {
+  "about": "Longos con símbolos, só letras e díxitos, seis palabras fáciles de lembrar ou seis díxitos para un bloqueo. As letras que se parecen quedan fóra. Usa a fonte aleatoria segura do dispositivo e o contrasinal non se escribe en ningún arquivo nin no terminal.",
+  "name": "Contrasinal",
+  "summary": "Crea un contrasinal seguro, cópiao e esquéceo.",
+  "usage": [
+   "Execútao e escolle un tipo.",
+   "Toca Outro ata que che guste e despois Copiar.",
+   "Pega e gárdao na app Contrasinais."
+  ]
+ },
+ "photo-text": {
+  "about": "Colle a imaxe que acabas de copiar, unha das túas fotos ou unha nova. Escolles a foto ti mesmo, así que non pide acceso a toda a fototeca. As liñas en chinés cortadas pola páxina pódense xuntar antes de copiar.",
+  "name": "Texto dunha foto",
+  "summary": "Le o texto dunha foto ou captura de pantalla e cópiao. A imaxe queda no teu dispositivo.",
+  "usage": [
+   "Executa este script e escolle unha imaxe.",
+   "Comproba o texto que atopou.",
+   "Toca Copiar ou Compartir."
+  ]
+ },
+ "qr-code": {
+  "about": "O código créase no teu dispositivo mediante qr.js, que podes ler; non intervén ningún sitio web, así que o teu contrasinal do Wi-Fi queda contigo. Admite ata uns 660 caracteres. A imaxe é en branco e negro e o suficientemente nítida para imprimir.",
+  "name": "Código QR",
+  "summary": "Converte unha ligazón, un texto ou o teu Wi-Fi nun código QR para gardar ou compartir.",
+  "usage": [
+   "Execútao e escolle unha ligazón, texto ou Wi-Fi.",
+   "Comproba o código na pantalla.",
+   "Gárdao en Fotos ou compárteo."
+  ]
+ },
+ "repo-stars": {
+  "about": "Calquera repositorio público, sen iniciar sesión. Toca o widget para abrir o repositorio. O reconto de incidencias abertas inclúe os pull requests, tal como os conta GitHub.",
+  "name": "Estrelas do repo",
+  "summary": "As estrelas, bifurcacións e incidencias abertas dun repositorio de GitHub na túa pantalla de inicio."
+ },
+ "scan-pdf": {
+  "about": "Usa o escáner integrado en iOS: detecta os bordos e endereita a páxina só. Sen marca de auga, sen límite de páxinas de pago e nada sae do teu dispositivo. Os arquivos gárdanse en oh-my-cove/scan-pdf/scans.",
+  "name": "Escanear a PDF",
+  "summary": "Escanea contratos, recibos e notas coa cámara nun só PDF.",
+  "usage": [
+   "Execútao e apunta coa cámara á páxina.",
+   "Escanea todas as páxinas que queiras e logo toca en Gardar.",
+   "Ponlle un nome ao ficheiro e compárteo."
+  ]
+ },
+ "site-monitor": {
+  "about": "Inténtao dúas veces antes de avisar de que un sitio web caeu e non lles bota a culpa aos teus sitios cando o teu teléfono está sen conexión (consulta apple.com para comprobalo). iOS decide cando se executa a comprobación, polo que pode atrasarse: úsao xunto cun servizo de monitorización real. Ademais de apple.com, só se conecta aos enderezos que introduzas.",
+  "name": "Monitor de sitios web",
+  "summary": "Vixía ata cinco sitios web e avísate cunha mensaxe se algún cae."
+ },
+ "steps": {
+  "about": "Só le os teus pasos da app Saúde e non saen do teu dispositivo. Escolle un obxectivo de 5.000 a 15.000. Mentres o iPhone está bloqueado, iOS mantén Saúde pechada, así que a cifra actualízase cando o desbloqueas.",
+  "name": "Pasos",
+  "summary": "Os pasos de hoxe, canto che falta para o obxectivo e os últimos sete días."
+ },
+ "summarize": {
+  "about": "Unha frase, tres puntos, unha explicación sinxela ou unha resposta a unha mensaxe. Usa o modelo de Apple no teu dispositivo: gratuíto, privado e sen conexión. É un modelo pequeno, así que comproba os datos importantes. Require iOS 26 nun iPhone ou iPad con Apple Intelligence activado.",
+  "name": "Resumir",
+  "summary": "Acorta o texto longo que copiaches coa IA privada do teu iPhone.",
+  "usage": [
+   "Copia un artigo ou unha mensaxe longa.",
+   "Execútao e escolle o que queiras.",
+   "Le o resultado e cópiao."
+  ]
+ },
+ "sun-times": {
+  "about": "A hora dourada é ese intre da tarde cando o sol está baixo e a luz é cálida; o widget mostra cando comeza. Todo se calcula no teu dispositivo. Executa o script de novo despois de viaxar.",
+  "name": "Amencer e solpor",
+  "summary": "Cando sae e se pon o sol onde estás, e cando é a hora dourada para facer fotos."
+ },
+ "translate": {
+  "about": "Usa a tradución integrada en iOS 26, así que é privada e funciona nun avión unha vez descargados os idiomas. O texto no teu idioma pódese traducir a outros once.",
+  "name": "Traducir",
+  "summary": "Traduce o texto que copiaches no teu dispositivo e copia o resultado.",
+  "usage": [
+   "Copia un texto.",
+   "Executa este script.",
+   "Le a tradución ou pégaa nalgún sitio."
+  ]
+ },
+ "voice-note": {
+  "about": "Podes corrixir o texto antes de gardalo. As notas son texto plano en notes.md, e a última cópiase para que a poidas pegar de inmediato. iOS pode enviar o son a Apple para recoñecelo; o script non garda ningunha gravación.",
+  "name": "Nota de voz",
+  "summary": "Dillo e queda escrito, coa hora. Ideal para ideas en movemento.",
+  "usage": [
+   "Execútao e fala.",
+   "Fai unha pausa de dous segundos para rematar.",
+   "Corrixe o texto se fai falta e logo toca en Gardar."
+  ]
+ },
+ "water": {
+  "about": "Escolle un obxectivo de 4 a 12 vasos. Os botóns de máis e menos funcionan na pantalla de inicio sen abrir Cove. Tamén hai un anel para a pantalla de bloqueo.",
+  "name": "Auga",
+  "summary": "Conta os vasos que bebes cun toque no widget. Empeza de cero cada día."
+ },
+ "weather": {
+  "about": "Pídese a túa localización unha vez, arredondada a arredor dun quilómetro, e gárdase neste dispositivo. Só se envía a Apple para consultar o tempo e o nome do lugar. Executa o script de novo cando esteas noutra cidade.",
+  "name": "Tempo",
+  "summary": "O tempo que fai onde estás e os próximos seis días, de Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Comeza con 16 ideas; engade os teus sitios favoritos cando o executes ou edita menu.txt. O dado funciona na pantalla de inicio sen abrir Cove e nunca dá a mesma resposta dúas veces seguidas. Serve igual de ben para decidir outras cousas.",
+  "name": "Que comer",
+  "summary": "Non te decides? Toca o dado e el decide por ti."
+ },
+ "white-noise": {
+  "about": "Seis sons, cada un co seu propio volume. O temporizador baixa o volume pouco a pouco en vez de parar de golpe. Os sons créaos o script mentres escoitas, así que non se descarga nada e nunca se repiten dun xeito obvio. Mantén a páxina aberta mentres escoitas.",
+  "name": "Ruído branco",
+  "summary": "Choiva, ondas, vento e lume para traballar ou durmir. Mestúraos e pon un temporizador.",
+  "usage": [
+   "Execútao e toca un son. Toca máis para mesturalos.",
+   "Move o control desprazable para axustar o volume de cada un.",
+   "Escolle un temporizador para que se apague só pouco a pouco."
+  ]
+ },
+ "world-clock": {
+  "about": "Útil antes de chamar a alguén que está lonxe. 24 cidades para escoller, e podes engadir máis na parte superior de world-clock.mjs. O horario de verán calcúlase automaticamente.",
+  "name": "Reloxo mundial",
+  "summary": "A hora en ata catro cidades e se alí é de día ou de noite."
+ },
+ "year-progress": {
+  "about": "Os puntos brillantes son os días que xa pasaron e o laranxa é hoxe. Avanza só á medianoite. Tamén hai un anel para a pantalla de bloqueo.",
+  "name": "Progreso do ano",
+  "summary": "Un punto por cada día do ano, para que vexas canto queda."
+ }
+}

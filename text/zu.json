@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Izenzakalo eziphelile ziyanyamalala; izikhumbuzo ezephuzile ziza kuqala, ngokubomvu. Ukuthepha indilinga kuqeda isikhumbuzo kuhlelo lwe-Reminders nalo, ngaphandle kokuvula i-Cove. Akukho okuphuma kudivayisi yakho.",
+  "name": "Namuhla",
+  "summary": "Okusele namuhla: izenzakalo nezikhumbuzo ezifanele ohlwini olulodwa. Qeda isikhumbuzo ngokuthepha."
+ },
+ "birthdays": {
+  "about": "Isebenzisa izinsuku zokuzalwa ezigcinwe koxhumana nabo; akukho okuthunyelwa noma kuphi. Imilayezo ihlanganisa izinsuku zokuzalwa eziyishumi ezilandelayo, ngakho phinda usebenzise lesi skripthi ngezikhathi ezithile ukuze wengeze ezilandelayo.",
+  "name": "Izinsuku Zokuzalwa",
+  "summary": "Ukuthi ubani olandelayo ngosuku lokuzalwa, kusuka koxhumana nabo, nomlayezo ngalo lolo suku."
+ },
+ "breathe": {
+  "about": "Izigqi ezintathu ezaziwayo: esinensayo sokwehlisa umoya, esezingxenyeni ezilinganayo sokugxila, kanye no-4-7-8 sokulala. Ungavala amehlo akho: ukuthepha kukutshela ukuthi ushintshe nini. Yima uma uzizwa unesiyezi. Lokhu okokuphumula futhi akusona iseluleko sezokwelapha.",
+  "name": "Phefumula",
+  "summary": "Landela indilinga umzuzu owodwa wehlise umoya. I-iPhone iyathepha kanye nawe.",
+  "usage": [
+   "Sisebenzise bese ukhetha isigqi.",
+   "Thepha u-Start bese uphefumula nendilinga.",
+   "Ungavala amehlo akho uma uthanda; ukuthepha kuyakuqondisa."
+  ]
+ },
+ "clean-link": {
+  "about": "Iyawazi amakhodi ezikhangiso ezivamile nezincwadi zezindaba, kanye nawe-Amazon, X, YouTube, Bilibili, Taobao nezinye. Noma yini engayazi iyayishiya, ukuze izixhumanisi ziqhubeke zisebenza. Isebenza nomlayezo wonke futhi. Izixhumanisi ezimfushane (njenge-b23.tv) azivulwa, ngakho zihlala zinjalo.",
+  "name": "Hlanza Isixhumanisi",
+  "summary": "Khipha amakhodi okulandelela esixhumanisini osikopile, ukuze sibe sifushane futhi siyimfihlo.",
+  "usage": [
+   "Kopisha isixhumanisi, noma umlayezo onesixhumanisi kuwo.",
+   "Sebenzisa lesi skripthi.",
+   "Namathisela. Isixhumanisi esihlanzekile sithathe indawo yaso."
+  ]
+ },
+ "countdown": {
+  "about": "Engeza izinsuku eziningi ngendlela othanda ngayo. Eseduzane iboniswa ngokukhulu; amawijethi aphakathi nakhulu enza uhlu lwezinye eceleni kwayo. Izinsuku zokuzalwa nezikhumbuzo ziqala kabusha minyaka yonke, futhi usuku olwedlule lubala luya phezulu.",
+  "name": "Ukubala Okuyehlayo",
+  "summary": "Zingaki izinsuku ezisele ngaphambi kwezinsuku ezibalulekile kuwe: uhambo, izivivinyo, izinsuku zokuzalwa."
+ },
+ "daily-poem": {
+  "about": "Imigqa ka-Shakespeare, Dickinson, Frost, Keats nabanye; kudivayisi enolimi lwesiShayina, izinkondlo zakudala zesiShayina ezihlelwe ngezinkomo ezimile. Konke kuku-poems.js, lapho ungangeza khona ezakho.",
+  "name": "Inkondlo Yansuku Zonke",
+  "summary": "Imigqa emibili edumile ku-Home Screen yakho, emisha nsuku zonke."
+ },
+ "daily-word": {
+  "about": "Amagama nemishwana engaphezu kwamashumi ayisithupha abantu abayishoyo ngempela. Wonke ayavela ngaphambi kokuba kuphindwe elilodwa. Engeza awakho ku-words.js, kunoma yiluphi ulimi olufundayo.",
+  "changes": "Amagama amaningi kakhulu: angu-64 esiShayina nangu-235 esiNgisi, ukuze lingabuyi elilodwa izinyanga.",
+  "name": "Igama Lansuku Zonke",
+  "summary": "Igama lesiShayina eliwusizo nsuku zonke, nomsindo walo, incazelo nomusho."
+ },
+ "day-off": {
+  "about": "Khetha isonto lakho: uMgqibelo neSonto kuphunyulwa, iSonto kuphela, noma uMgqibelo owedlula owodwa. Ekuseni ibonisa namuhla, kusukela emini ibonisa kusasa. Amaholide nezinsuku zokubuyisela zivela kukhalenda lomphakathi le-Apple laseShayina.",
+  "name": "Usuku Lokuphumula?",
+  "summary": "Bona ngokubheka kanye ukuthi kusasa wusuku lomsebenzi yini, namaholide omphakathi aseShayina nezinsuku zokusebenza zokubuyisela."
+ },
+ "exchange-rate": {
+  "about": "Izimali ezingama-25. Amazinga angamareferensi ansuku zonke e-European Central Bank, aphuma kanye njalo ngosuku lomsebenzi, ngakho ayisiqondiso hhayi lokho ibhange elizokukhokhisa khona.",
+  "name": "Izinga Lokushintshanisa",
+  "summary": "Izinga phakathi kwezimali ezimbili ozikhethayo, nezinsuku ezingama-30 ezedlule njengomugqa."
+ },
+ "expenses": {
+  "about": "Sisebenzise, thayipha inani, khetha ukuthi beliyelani: kuqedile. Thepha iwijethi ukuze wengeze elilandelayo. Konke kuyithebula elilula, i-expenses.csv, elivulwa yi-Numbers ne-Excel, futhi alikaze liphume kudivayisi yakho.",
+  "name": "Izindleko",
+  "summary": "Bhala okusebenzisayo ngemizuzwana. Namuhla nale nyanga kuhlala kubonakala ku-Home Screen."
+ },
+ "focus-timer": {
+  "about": "Khetha imizuzu engama-25, 45, 60, 15 noma emi-5, bese ubeka phansi i-iPhone: i-iOS iyaqhubeka ibala ngisho nalapho i-Cove ivaliwe. Phinda usisebenzise ukuze ume ngaphambi kwesikhathi. Ukubala okuyehlayo kwe-Lock Screen okwe-iPhone; i-iPad ithola umlayezo.",
+  "name": "Isibali Sokugxila",
+  "summary": "Ukubala okuyehlayo ku-Lock Screen naku-Dynamic Island, nomlayezo ekugcineni.",
+  "usage": [
+   "Sisebenzise bese ukhetha ukuthi sibe side kangakanani.",
+   "Khiya i-iPhone noma sebenzisa olunye uhlelo lokusebenza. Isikhathi sihlala sibonakala.",
+   "Phinda usisebenzise ukuze ume ngaphambi kwesikhathi."
+  ]
+ },
+ "format-json": {
+  "about": "Icocekile, inamagama ngokulandelana, noma emugqeni owodwa. Iyakuxwayisa ngaphambi kokuba izinombolo ezinde, njengama-ID athile, zishintshe. Ayikho iwebhusayithi ebona idatha yakho.",
+  "name": "Hlela i-JSON",
+  "summary": "Ihlola i-JSON oyikopile, iyihlele kahle futhi ibonise lapho kukhona iphutha.",
+  "usage": [
+   "Kopisha i-JSON ethile.",
+   "Sebenzisa lesi skripthi bese ukhetha isakhiwo.",
+   "Namathisela umphumela."
+  ]
+ },
+ "game-2048": {
+  "about": "Isikrini esigcwele, nokuthepha okuzwayo. Umdlalo wakho uyagcinwa uma uwuvala, futhi ungabuyisela umnyakazo owodwa. Kuyifayela elilodwa elifundekayo, ngakho kuyindawo enhle yokuqala uma ufuna ukuzenzela umdlalo wakho. Ngemva kombono ka-Gabriele Cirulli; le nguqulo ibhalwe kusukela ekuqaleni.",
+  "name": "2048",
+  "summary": "Okwakudala: shelelezisa, hlanganisa, finyelela ku-2048. Umdlalo wakho ukulindile.",
+  "usage": [
+   "Sisebenzise bese ushelelezisa kunoma iyiphi indlela.",
+   "Izinombolo ezilinganayo ziyahlangana uma zihlangana.",
+   "Sebenzisa u-Undo uma umnyakazo ungahambi kahle."
+  ]
+ },
+ "github-graph": {
+  "about": "Isebenzela noma yiliphi iphrofayela yomphakathi ye-GitHub, eyakho noma eyomunye umuntu. Ifunda igrafu efanayo eboniswa yikhasi lephrofayela, ngakho iminikelo eyimfihlo ibalwa kuphela lapho iphrofayela iyibonisa.",
+  "name": "Igrafu Ye-GitHub",
+  "summary": "Izikwele zakho eziluhlaza nokulandelana kwakho ku-Home Screen. Akudingi ukungena ngemvume."
+ },
+ "habits": {
+  "about": "Thepha indilinga ukuze umake, phinda uthephe ukuze uyibuyisele emuva; i-Cove ayivuleki. Iwijethi ephakathi ibonisa izinsuku eziyisikhombisa ezedlule nokulandelana komkhuba ngamunye. Amarekhodi akho ahlala ku-habits.json kule divayisi.",
+  "name": "Imikhuba",
+  "summary": "Maka imikhuba efika kwemine ku-Home Screen bese ugcina ukulandelana kuqhubeka."
+ },
+ "hacker-news": {
+  "about": "Izindaba zihlelwe ngamaphoyinti. Kumawijethi aphakathi nakhulu umugqa ngamunye uvula indaba yawo; encane ivula indaba ephezulu.",
+  "name": "Hacker News",
+  "summary": "Izindaba ezisekhasini elingaphambili manje. Thepha eyodwa ukuze uyifunde."
+ },
+ "lunar-calendar": {
+  "about": "Konke kwenziwa kudivayisi yakho, ngakho akudingi i-inthanethi. Iwijethi enkulu ibonisa inyanga yonke nosuku lwenyanga losuku ngalunye.",
+  "name": "Ikhalenda Lenyanga",
+  "summary": "Namuhla kukhalenda laseShayina, nezikhathi zelanga nemikhosi yendabuko."
+ },
+ "make-sticker": {
+  "about": "Isebenza kahle kakhulu ngento eyodwa ecacile. Izinhlobo ezinhlanu zomngcele, futhi ingemuva liyabonakala ngempela. Ukusika kwenziwa yi-iPhone yakho, ngakho isithombe asikaze siphume kuyo. Zonke izitikha zigcinwa ku-Cove SDK/Stickers.",
+  "name": "Isitikha Sesithombe",
+  "summary": "Sisika isilwane sakho esifuywayo, umngani noma isidlo sasemini bese sisinika unqenqema olumhlophe lwesitikha.",
+  "usage": [
+   "Sisebenzise bese ukhetha umbala womngcele.",
+   "Khetha isithombe noma thatha esisha.",
+   "Kopisha isitikha bese usinamathisela engxoxweni."
+  ]
+ },
+ "moon-phase": {
+  "about": "Isigaba sibalwa kudivayisi yakho kusukela osukwini, ngakho asidingi i-inthanethi. Idwetshwe ngendlela ebonakala ngayo enyakatho ye-hemisphere. Iwijethi enkulu ibonisa nobusuku obuyisikhombisa obulandelayo.",
+  "name": "Isigaba Senyanga",
+  "summary": "Inyanga yanamuhla ebusuku, edwetshwe ngendlela ebukeka ngayo, nosuku lwenyanga egcwele elandelayo."
+ },
+ "morning-brief": {
+  "about": "Ithi cha kunoma iyiphi imvume futhi leyo ngxenye ivele ishiywe ngaphandle. Ikukhumbuza isambulela noma ibhantshi uma ulidinga. Cela i-Siri noma i-Shortcuts automation ukuba iyisebenzise ku-alamu yakho. Isimo sezulu sivela ku-Apple Weather.",
+  "name": "Umbiko Wasekuseni",
+  "summary": "Ikufundela isimo sezulu, izenzakalo zanamuhla nokufanele kwenziwe, ngenkathi uzilungiselela.",
+  "usage": [
+   "Sisebenzise bese uvumela ofuna ukukuzwa.",
+   "Lalela. Umbhalo uku-terminal nawo.",
+   "Ukuze uyizwe njalo ekuseni, engeza i-Shortcuts automation esebenzisa lesi skripthi."
+  ]
+ },
+ "network-status": {
+  "about": "Ibonisa ikheli lakho le-IP yomphakathi, isifunda sayo, isikhathi sokuphendula, nokuthi i-ChatGPT, Claude, Google, YouTube ne-GitHub ziyaphendula yini. Ungashintsha uhlu phezulu kweskripthi. \"Iyafinyeleleka\" kusho ukuthi iseva iphendulile, hhayi ukuthi i-akhawunti yakho ingayisebenzisa.",
+  "name": "Isimo Senethiwekhi",
+  "summary": "I-IP yakho yomphakathi, isifunda sayo, isikhathi sokuphendula, nokuthi i-ChatGPT, YouTube, GitHub nezinye ziyafinyeleleka yini. Thepha ukuze uphinde uhlole."
+ },
+ "off-work": {
+  "about": "Ibala uMsombuluko kuya kuLwesihlanu; shintsha i-WORKDAYS phezulu ku-widget.js uma ezakho zihlukile. Uma ufaka iholo lakho lenyanga, lihlukaniswa ngezinsuku zokusebenza ezingama-21.75. Amahora akho neholo kuhlala ku-settings.json kule divayisi.",
+  "name": "Ukuphuma Emsebenzini",
+  "summary": "Ukubala okuyehlayo kuze kube sekupheleni kosuku lwakho lomsebenzi."
+ },
+ "password": {
+  "about": "Ezinde ezinezimpawu, izinhlamvu ezilula nezinombolo, amagama ayisithupha ongawakhumbula, noma izinombolo eziyisithupha zokhiye. Izinhlamvu ezifanayo zishiywa ngaphandle. Isebenzisa umthombo wethuba wedivayisi wezimfihlo, futhi iphasiwedi ayibhalwa efayeleni noma ku-terminal.",
+  "name": "Iphasiwedi",
+  "summary": "Yenza iphasiwedi eqinile, iyikopishe bese iyayikhohlwa.",
+  "usage": [
+   "Sisebenzise bese ukhetha uhlobo.",
+   "Thepha u-Another uze uyithande, bese u-Copy.",
+   "Yinamathisele bese uyigcina kuhlelo lokusebenza lwe-Passwords."
+  ]
+ },
+ "photo-text": {
+  "about": "Ithatha isithombe osanda kusikopisha, esisodwa ezithombeni zakho, noma esisha. Ukhetha isithombe ngokwakho, ngakho ayiceli wonke umtapo wakho wezithombe. Imigqa yesiShayina ephulwe yikhasi ingahlanganiswa ngaphambi kokukopisha.",
+  "name": "Umbhalo Esithombeni",
+  "summary": "Ifunda umbhalo esithombeni noma esithombeni sesikrini bese iwukopisha. Isithombe sihlala kudivayisi yakho.",
+  "usage": [
+   "Sebenzisa lesi skripthi bese ukhetha isithombe.",
+   "Hlola umbhalo ewutholile.",
+   "Thepha u-Copy noma u-Share."
+  ]
+ },
+ "qr-code": {
+  "about": "Ikhodi yenziwa kudivayisi yakho yi-qr.js, ongayifunda; akukho webhusayithi ebandakanyekayo, ngakho iphasiwedi yakho ye-Wi-Fi ihlala kuwe. Iphatha izinhlamvu ezifika ku-660. Isithombe simnyama kokumhlophe futhi sicacile ngokwanele ukuba siphrintwe.",
+  "name": "Ikhodi Ye-QR",
+  "summary": "Iguqula isixhumanisi, umbhalo othile noma i-Wi-Fi yakho ibe yikhodi ye-QR yokugcina noma yokwabelana.",
+  "usage": [
+   "Sisebenzise bese ukhetha isixhumanisi, umbhalo noma i-Wi-Fi.",
+   "Hlola ikhodi esikrinini.",
+   "Yigcine ku-Photos noma wabelane ngayo."
+  ]
+ },
+ "repo-stars": {
+  "about": "Noma iyiphi indawo yokugcina yomphakathi, ngaphandle kokungena ngemvume. Thepha iwijethi ukuze uvule indawo yokugcina. Ukubalwa kwezinkinga ezivulekile kufaka izicelo ze-pull, njengoba i-GitHub izibala.",
+  "name": "Izinkanyezi Ze-Repo",
+  "summary": "Izinkanyezi, ama-fork nezinkinga ezivulekile zendawo yokugcina ye-GitHub ku-Home Screen yakho."
+ },
+ "scan-pdf": {
+  "about": "Isebenzisa isikena esakhelwe ku-iOS: ithola imiphetho futhi iqondise ikhasi ngokwayo. Ayikho i-watermark, awukho umkhawulo wamakhasi wokukhokhelwa, futhi akukho okuphuma kudivayisi yakho. Amafayela agcinwa ku-oh-my-cove/scan-pdf/scans.",
+  "name": "Skena Kube Yi-PDF",
+  "summary": "Skena izinkontileka, amarisidi namanothi ngekhamera kube yi-PDF eyodwa.",
+  "usage": [
+   "Sisebenzise bese ubamba ikhamera phezu kwekhasi.",
+   "Skena amakhasi amaningi ngendlela othanda ngayo, bese ucindezela Gcina.",
+   "Qamba ifayela bese wabelana ngalo."
+  ]
+ },
+ "site-monitor": {
+  "about": "Izama kabili ngaphambi kokuthi isho ukuthi iwebhusayithi ayisebenzi, futhi ayisoli amawebhusayithi akho uma ifoni yakho ingenayo i-inthanethi (ibuza i-apple.com ukuthi ihlole). I-iOS inquma ukuthi ukuhlolwa kwenzeka nini, ngakho kungase kwephuze: yisebenzise kanye nesevisi yangempela yokuqapha. Ngaphandle kwe-apple.com, ixhuma kuphela kumakheli owafakayo.",
+  "name": "Ukuqapha Amawebhusayithi",
+  "summary": "Iqapha amawebhusayithi afinyelela kwahlanu futhi ithumela umlayezo uma elilodwa lingasebenzi."
+ },
+ "steps": {
+  "about": "Ifunda kuphela izinyathelo zakho kuhlelo lokusebenza lwe-Health, futhi zihlala kudivayisi yakho. Khetha inhloso esukela ku-5,000 kuya ku-15,000. Ngenkathi iPhone ikhiyiwe, i-iOS igcina i-Health ivaliwe, ngakho inombolo ibuyela ezingeni eliyilo ngemva kokuyivula.",
+  "name": "Izinyathelo",
+  "summary": "Izinyathelo zanamuhla, ukuthi usekude kangakanani nenhloso yakho, nezinsuku eziyisikhombisa ezidlule."
+ },
+ "summarize": {
+  "about": "Umusho owodwa, amaphuzu amathathu, incazelo elula, noma impendulo emlayezweni. Isebenzisa imodeli ye-Apple kudivayisi yakho: imahhala, iyimfihlo futhi isebenza ngaphandle kwe-inthanethi. Iyimodeli encane, ngakho hlola amaqiniso abalulekile. Idinga i-iOS 26 ku-iPhone noma ku-iPad ene-Apple Intelligence evuliwe.",
+  "name": "Finyeza",
+  "summary": "Ienza umbhalo omude owukopishe ube mfishane, nge-AI eyimfihlo ekwi-iPhone yakho.",
+  "usage": [
+   "Kopisha isihloko noma umlayezo omude.",
+   "Qalisa lokhu bese ukhetha okufunayo.",
+   "Funda umphumela bese uwukopisha."
+  ]
+ },
+ "sun-times": {
+  "about": "Ihora legolide isikhathi sasekusihlwa lapho ilanga liphansi futhi ukukhanya kufudumele; iwijethi ibonisa ukuthi liqala nini. Konke kubalwa kudivayisi yakho. Phinda uqalise iskripthi ngemva kokuhamba.",
+  "name": "Ukuphuma Nokushona Kwelanga",
+  "summary": "Ukuthi ilanga liphuma futhi lishona nini lapho ukhona, nokuthi ukukhanya kuyigolide nini ngezithombe."
+ },
+ "translate": {
+  "about": "Isebenzisa ukuhumusha okwakhelwe ku-iOS 26, ngakho kuyimfihlo futhi kusebenza endizeni uma izilimi sezilandiwe. Umbhalo osesilimini lakho ungaguqulelwa kwezinye eziyishumi nanye.",
+  "name": "Humusha",
+  "summary": "Ihumusha umbhalo owukopishe, kudivayisi yakho, bese ikopisha umphumela.",
+  "usage": [
+   "Kopisha umbhalo othile.",
+   "Qalisa lesi skripthi.",
+   "Funda ukuhumusha, noma ukunamathisele kwenye indawo."
+  ]
+ },
+ "voice-note": {
+  "about": "Ungalungisa umbhalo ngaphambi kokuba ugcinwe. Amanothi angumbhalo ovamile ku-notes.md, futhi elokugcina liyakopishwa ukuze ukwazi ukulinamathisela ngokushesha. I-iOS ingathumela umsindo ku-Apple ukuze iwubone; iskripthi asigcini ukurekhoda.",
+  "name": "Inothi Yezwi",
+  "summary": "Kusho futhi kubhalwe phansi, kanye nesikhathi. Kuhle ngemibono uma usohambeni.",
+  "usage": [
+   "Kugijimise bese ukhuluma.",
+   "Yima imizuzwana emibili ukuze uqede.",
+   "Lungisa umbhalo uma kudingeka, bese ucindezela Gcina."
+  ]
+ },
+ "water": {
+  "about": "Khetha inhloso yezingilazi ezi-4 kuya kwezi-12. Izinkinobho zokwengeza nokususa zisebenza ku-Home Screen ngaphandle kokuvula i-Cove. Kukhona neringi ye-Lock Screen.",
+  "name": "Amanzi",
+  "summary": "Bala izingilazi oziphuzayo ngokucindezela iwijethi. Iqala kabusha nsuku zonke."
+ },
+ "weather": {
+  "about": "Indawo yakho icelwa kanye, isondezwe ebangeni elingaba ikhilomitha elilodwa futhi igcinwe kule divayisi. Iya ku-Apple kuphela, ukubheka isimo sezulu negama lendawo. Phinda uqalise iskripthi uma ukwelinye idolobha.",
+  "name": "Isimo Sezulu",
+  "summary": "Isimo sezulu lapho ukhona nezinsuku eziyisithupha ezilandelayo, kusuka ku-Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Iqala ngemibono eyi-16; engeza izindawo zakho ozithandayo uma uyisebenzisa, noma hlela i-menu.txt. Idayisi lisebenza ku-Home Screen ngaphandle kokuvula i-Cove, futhi alisoze linikeze impendulo efanayo kabili ilandelana. Lithatha izinqumo ngezinye izinto kahle nje futhi.",
+  "name": "Ngizodlani",
+  "summary": "Awukwazi ukuthatha isinqumo? Cindezela idayisi bese likuthatha isinqumo."
+ },
+ "white-noise": {
+  "about": "Imisindo eyisithupha, ngamunye unenolume yawo. Isibali sikhathi siphela kancane kunokuba sime ngokushesha. Imisindo yenziwa iskripthi ngenkathi ulalele, ngakho akukho okulandwayo futhi ayiphindwa ngendlela esobala. Gcina ikhasi livuliwe ngenkathi ulalele.",
+  "name": "Umsindo Omhlophe",
+  "summary": "Imvula, amagagasi, umoya nomlilo ukuze usebenze noma ulale. Kuhlanganise bese usetha isibali sikhathi.",
+  "usage": [
+   "Qalisa bese ucindezela umsindo. Cindezela eminye ukuze uyihlanganise.",
+   "Hambisa isilayida ukuze ulungise ukuthi ngamunye uzwakala kakhulu kangakanani.",
+   "Khetha isibali sikhathi ukuze siphele kancane ngokwaso."
+  ]
+ },
+ "world-clock": {
+  "about": "Iyasiza ngaphambi kokushayela umuntu okude. Amadolobha angama-24 ongakhetha kuwo, futhi ungangeza amanye phezulu ku-world-clock.mjs. Isikhathi sasehlobo siyanakekelwa.",
+  "name": "Iwashi Lomhlaba",
+  "summary": "Isikhathi emadolobheni afinyelela kwamane, nokuthi kusemini noma ebusuku lapho."
+ },
+ "year-progress": {
+  "about": "Amachashazi akhanyayo izinsuku esezidlulile, eliwolintshi yinamuhla. Liqhubekela phambili phakathi kwamabili ngokwalo. Kukhona neringi ye-Lock Screen.",
+  "name": "Inqubekela Yonyaka",
+  "summary": "Ichashazi ngosuku ngalunye lonyaka, ukuze ubone ukuthi kusele okungakanani."
+ }
+}

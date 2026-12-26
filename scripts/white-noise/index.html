@@ -25,7 +25,13 @@
 <div id="sounds"></div>
 <div id="timer"></div>
 <script>
-const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
+const tag = navigator.language, code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+let texts = {};
+try { const file = new XMLHttpRequest(); file.open('GET', 'languages.json', false); file.send(); texts = JSON.parse(file.responseText)[language] ?? {}; } catch {}
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
+if (/^(ar|fa|he|ur)$/.test(code)) document.documentElement.dir = 'rtl';
 const $ = (id) => document.getElementById(id);
 $('title').textContent = say('白噪音', 'White Noise');
 let audio, out;
@@ -52,12 +58,12 @@ const sway = (setting, seconds, depth) => { const o = audio.createOscillator(), 
 
 // How each sound is made. Every one returns what must be stopped again.
 const SOUNDS = [
-  ['🌧️', '下雨', 'Rain', (to) => [source(1, filter('highpass', 900, gain(1.1, to))), source(2, filter('lowpass', 500, gain(0.35, to))), drops(to, 0.05, 2600, 0.05)]],
-  ['🌊', '海浪', 'Waves', (to) => { const g = gain(0.55, to), f = filter('lowpass', 900, g); return [source(1, f), source(2, gain(0.4, to)), sway(g.gain, 9, 0.42), sway(f.frequency, 9, 550)]; }],
-  ['🍃', '风声', 'Wind', (to) => { const g = gain(0.8, to), f = filter('bandpass', 420, g, 1.6); return [source(1, f), sway(f.frequency, 13, 200), sway(g.gain, 7, 0.35)]; }],
-  ['🔥', '篝火', 'Fire', (to) => [source(2, filter('lowpass', 320, gain(0.7, to))), drops(to, 0.16, 1500, 0.35)]],
-  ['✈️', '飞机舱', 'Airplane', (to) => [source(2, filter('lowpass', 700, gain(1, to))), source(1, filter('bandpass', 240, gain(0.5, to), 2))]],
-  ['📻', '白噪音', 'White Noise', (to) => [source(0, gain(0.45, to))]],
+  ['🌧️', say('下雨', 'Rain'), (to) => [source(1, filter('highpass', 900, gain(1.1, to))), source(2, filter('lowpass', 500, gain(0.35, to))), drops(to, 0.05, 2600, 0.05)]],
+  ['🌊', say('海浪', 'Waves'), (to) => { const g = gain(0.55, to), f = filter('lowpass', 900, g); return [source(1, f), source(2, gain(0.4, to)), sway(g.gain, 9, 0.42), sway(f.frequency, 9, 550)]; }],
+  ['🍃', say('风声', 'Wind'), (to) => { const g = gain(0.8, to), f = filter('bandpass', 420, g, 1.6); return [source(1, f), sway(f.frequency, 13, 200), sway(g.gain, 7, 0.35)]; }],
+  ['🔥', say('篝火', 'Fire'), (to) => [source(2, filter('lowpass', 320, gain(0.7, to))), drops(to, 0.16, 1500, 0.35)]],
+  ['✈️', say('飞机舱', 'Airplane'), (to) => [source(2, filter('lowpass', 700, gain(1, to))), source(1, filter('bandpass', 240, gain(0.5, to), 2))]],
+  ['📻', say('白噪音', 'White Noise'), (to) => [source(0, gain(0.45, to))]],
 ];
 /** Short clicks at random moments: drops of rain, crackling wood. */
 function drops(to, pause, pitch, loud) {
@@ -87,13 +93,13 @@ async function toggle(i, card) {
   } else {
     out.gain.cancelScheduledValues(now); out.gain.setTargetAtTime(0.9, now, 0.1);
     const to = gain(0, out); to.gain.setTargetAtTime(levels[i] ?? 0.6, now, 0.4);
-    playing.set(i, { to, parts: SOUNDS[i][3](to) });
+    playing.set(i, { to, parts: SOUNDS[i][2](to) });
   }
   card.classList.toggle('on', playing.has(i)); card.querySelector('button').setAttribute('aria-pressed', playing.has(i)); tell();
 }
-SOUNDS.forEach(([icon, a, b], i) => {
+SOUNDS.forEach(([icon, name], i) => {
   const card = document.createElement('div'); card.className = 'sound';
-  card.innerHTML = `<button aria-pressed="false"><span aria-hidden="true">${icon}</span>${say(a, b)}</button><input type="range" min="0.05" max="1" step="0.01" aria-label="${say(a + '的音量', b + ' volume')}">`;
+  card.innerHTML = `<button aria-pressed="false"><span aria-hidden="true">${icon}</span>${name}</button><input type="range" min="0.05" max="1" step="0.01" aria-label="${say('{0}的音量', '{0} volume', name)}">`;
   const slider = card.querySelector('input'); slider.value = levels[i] ?? 0.6;
   slider.oninput = () => { levels[i] = Number(slider.value); playing.get(i)?.to.gain.setTargetAtTime(levels[i], audio.currentTime, 0.05); try { localStorage.setItem('levels', JSON.stringify(levels)); } catch {} };
   card.querySelector('button').onclick = () => toggle(i, card); $('sounds').append(card);
@@ -104,7 +110,7 @@ function stopAll() {
   setTimeout(() => { if (!until) document.querySelectorAll('.sound').forEach((card, i) => { if (playing.has(i)) toggle(i, card); }); }, 10000);
 }
 for (const minutes of [0, 15, 30, 60]) {
-  const button = document.createElement('button'); button.textContent = minutes ? say(`${minutes} 分钟`, `${minutes} min`) : say('一直放', 'No timer'); if (!minutes) button.className = 'on';
+  const button = document.createElement('button'); button.textContent = minutes ? say('{0} 分钟', '{0} min', minutes) : say('一直放', 'No timer'); if (!minutes) button.className = 'on';
   button.onclick = () => { until = minutes ? Date.now() + minutes * 60000 : 0; document.querySelectorAll('#timer button').forEach((b) => b.classList.toggle('on', b === button)); tell(); };
   $('timer').append(button);
 }
@@ -112,7 +118,7 @@ function tell() {
   clearTimeout(clock);
   const left = Math.ceil((until - Date.now()) / 60000);
   if (until && left <= 0) { until = 0; document.querySelectorAll('#timer button').forEach((b, i) => b.classList.toggle('on', i === 0)); stopAll(); }
-  $('line').textContent = !playing.size ? say('点一下就开始，可以几种一起放', 'Tap to start. You can mix several.') : until ? say(`${left} 分钟后慢慢停下`, `Fades out in ${left} min`) : say('正在播放', 'Playing');
+  $('line').textContent = !playing.size ? say('点一下就开始，可以几种一起放', 'Tap to start. You can mix several.') : until ? say('{0} 分钟后慢慢停下', 'Fades out in {0} min', left) : say('正在播放', 'Playing');
   if (until) clock = setTimeout(tell, 5000);
 }
 tell();

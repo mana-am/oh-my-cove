@@ -4,9 +4,12 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { device, media, ui } from 'cove';
 
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
 const { locale = 'en' } = await device.deviceInfo.getInfo();
-const chinese = locale.toLowerCase().startsWith('zh');
-const say = (zh, en) => chinese ? zh : en;
+const tag = locale.replaceAll('_', '-').replace(/@.*/, ''), code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+const texts = JSON.parse(readFileSync(new URL('./languages.json', import.meta.url), 'utf8'))[language] ?? {};
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 
 /** The width, height and number of colors of a JPEG, from its header. */
 function jpegInfo(data) {
@@ -45,7 +48,7 @@ const pages = await media.scan.document();
 if (!pages?.length) process.exit(0);
 const now = new Date(), pad = (n) => String(n).padStart(2, '0');
 const suggested = say('扫描 ', 'Scan ') + `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}.${pad(now.getMinutes())}`;
-const answer = await ui.prompt({ title: say('文件叫什么？', 'Name the file'), message: say(`${pages.length} 页`, pages.length === 1 ? '1 page' : `${pages.length} pages`), fields: [{ text: suggested, placeholder: suggested }] });
+const answer = await ui.prompt({ title: say('文件叫什么？', 'Name the file'), message: pages.length === 1 ? say('1 页', '1 page') : say('{0} 页', '{0} pages', pages.length), fields: [{ text: suggested, placeholder: suggested }] });
 const name = (answer?.trim() || suggested).replace(/[/:\\]/g, '-').replace(/^\.+/, '').slice(0, 80) || suggested;
 
 const folder = new URL('./scans/', import.meta.url);

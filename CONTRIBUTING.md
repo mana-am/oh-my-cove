@@ -37,11 +37,12 @@
 - `updated`: the day of this version. When you publish a new version, raise `version` and say what is new in `changes`: `{ "en": "…", "zh": "…" }`.
 - `about` (optional): more about the script. `usage` (optional): the steps to use it, as a list for each language. A widget needs none: Cove shows how to add it to the Home Screen.
 - A widget uses the folder's name as its widget id, so Cove can tell people which one to choose.
+- Texts in other languages: write English and Chinese in the code with `say('中文', 'English {0}', value)`, as the other scripts do. We translate them into `languages.json`, and your description into `text/`; corrections are welcome.
 - More pictures (optional) go in `previews/`, named `en-1.jpg`, `en-2.jpg`, `zh-1.jpg` and so on, up to 6 for each language and 400 KB each.
 - `permissions`: what the script asks iOS for: `calendar`, `reminders`, `contacts`, `photos`, `camera`, `microphone`, `speech`, `location`, `motion`, `health`, `bluetooth`, `notifications`.
 - `network`: every server it talks to.
 
-`en` 必填，最好也写 `zh`。`icon` 用 SF Symbol 的名字。`permissions` 写它会申请哪些系统权限，`network` 写它会连接哪些服务器，都要写全。`category` 选一个分类。发新版本时改 `version` 和 `updated`，在 `changes` 里写更新了什么。更多预览图放在 `previews/`，文件名用 `zh-1.jpg`、`en-1.jpg` 这样的格式。小组件的名字（id）要和文件夹同名。
+`en` 必填，最好也写 `zh`。`icon` 用 SF Symbol 的名字。`permissions` 写它会申请哪些系统权限，`network` 写它会连接哪些服务器，都要写全。`category` 选一个分类。发新版本时改 `version` 和 `updated`，在 `changes` 里写更新了什么。更多预览图放在 `previews/`，文件名用 `zh-1.jpg`、`en-1.jpg` 这样的格式。小组件的名字（id）要和文件夹同名。脚本里的文字用 `say('中文', 'English {0}', 值)` 写中英两种，其他语言由我们翻译，放在 `languages.json` 和 `text/` 里，欢迎指正。
 
 ## Rules | 规则
 

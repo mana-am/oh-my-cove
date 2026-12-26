@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Mae digwyddiadau sydd wedi dod i ben yn diflannu; mae nodiadau atgoffa hwyr yn dod yn gyntaf, mewn coch. Mae tapio'r cylch yn gorffen y nodyn atgoffa yn yr ap Reminders hefyd, heb agor Cove. Nid oes dim yn gadael eich dyfais.",
+  "name": "Heddiw",
+  "summary": "Beth sy'n weddill o heddiw: digwyddiadau a nodiadau atgoffa sy'n ddyledus mewn un rhestr. Gorffennwch nodyn atgoffa gyda thap."
+ },
+ "birthdays": {
+  "about": "Mae'n defnyddio'r pen-blwyddi sydd wedi'u cadw yn eich cysylltiadau; ni anfonir dim i unrhyw le. Mae'r negeseuon yn cynnwys y deg pen-blwydd nesaf, felly rhedwch y sgript eto o bryd i'w gilydd i ychwanegu rhai diweddarach.",
+  "name": "Pen-blwyddi",
+  "summary": "Pen-blwydd pwy sydd nesaf, o'ch cysylltiadau, gyda neges ar y diwrnod."
+ },
+ "breathe": {
+  "about": "Tri rhythm adnabyddus: un araf i dawelu, rhannau cyfartal i ganolbwyntio, a 4-7-8 i syrthio i gysgu. Gallwch gau eich llygaid: mae tap yn dweud wrthych pryd i newid. Stopiwch os ydych chi'n teimlo'n benysgafn. Mae hyn er mwyn ymlacio ac nid yw'n gyngor meddygol.",
+  "name": "Anadlu",
+  "summary": "Dilynwch y cylch am funud ac ymlaciwch. Mae'r iPhone yn tapio gyda chi.",
+  "usage": [
+   "Rhedwch hi a dewiswch rhythm.",
+   "Tapiwch Dechrau ac anadlwch gyda'r cylch.",
+   "Caewch eich llygaid os dymunwch; mae'r tapiau'n eich tywys."
+  ]
+ },
+ "clean-link": {
+  "about": "Mae'n adnabod codau hysbysebion a chylchlythyrau cyffredin, a rhai Amazon, X, YouTube, Bilibili, Taobao ac eraill. Mae beth bynnag nad yw'n ei adnabod yn aros, fel bod dolenni'n dal i weithio. Mae'n gweithio gyda neges gyfan hefyd. Nid yw dolenni byr (fel b23.tv) yn cael eu hagor, felly maen nhw'n aros fel y maent.",
+  "name": "Glanhau Dolen",
+  "summary": "Yn tynnu'r codau olrhain o'r ddolen y gwnaethoch ei chopïo, fel ei bod yn fyr ac yn breifat.",
+  "usage": [
+   "Copïwch ddolen, neu neges gyda dolen ynddi.",
+   "Rhedwch y sgript hon.",
+   "Gludwch. Mae'r ddolen lân wedi cymryd ei lle."
+  ]
+ },
+ "countdown": {
+  "about": "Ychwanegwch gymaint o ddyddiau ag y dymunwch. Dangosir yr un agosaf yn fawr; mae'r teclynnau canolig a mawr yn rhestru'r lleill wrth ei ochr. Mae pen-blwyddi a phenblwyddi priodas yn dechrau eto bob blwyddyn, ac mae diwrnod sydd wedi pasio yn cyfrif i fyny.",
+  "name": "Cyfrif i Lawr",
+  "summary": "Sawl diwrnod tan y dyddiadau sy'n bwysig i chi: teithiau, arholiadau, pen-blwyddi."
+ },
+ "daily-poem": {
+  "about": "Llinellau gan Shakespeare, Dickinson, Frost, Keats ac eraill; ar ddyfais yn Tsieinëeg, barddoniaeth Tsieinëeg glasurol mewn colofnau unionsyth. Mae'r cyfan yn poems.js, lle gallwch ychwanegu eich rhai eich hun.",
+  "name": "Cerdd y Dydd",
+  "summary": "Dwy linell enwog ar eich Sgrin Hafan, yn newydd bob dydd."
+ },
+ "daily-word": {
+  "about": "Dros drigain o eiriau ac ymadroddion y mae pobl yn eu dweud mewn gwirionedd. Mae pob un ohonynt yn dod o gwmpas cyn i un gael ei ailadrodd. Ychwanegwch eich rhai eich hun yn words.js, ar gyfer unrhyw iaith rydych chi'n ei dysgu.",
+  "changes": "Llawer mwy o eiriau: 64 yn Tsieinëeg a 235 yn Saesneg, fel nad oes yr un yn dychwelyd am fisoedd.",
+  "name": "Gair y Dydd",
+  "summary": "Gair Tsieinëeg defnyddiol bob dydd, gyda'i sain, ei ystyr a brawddeg."
+ },
+ "day-off": {
+  "about": "Dewiswch eich wythnos: dydd Sadwrn a dydd Sul i ffwrdd, dydd Sul yn unig, neu bob yn ail ddydd Sadwrn. Yn y bore mae'n dangos heddiw, o ganol dydd ymlaen yfory. Daw'r gwyliau a'r diwrnodau gwaith o galendr cyhoeddus Apple ar gyfer Tsieina.",
+  "name": "Diwrnod i Ffwrdd?",
+  "summary": "Gweld ar un cipolwg a yw yfory yn ddiwrnod gwaith, gyda gwyliau cyhoeddus Tsieina a diwrnodau gwaith i wneud iawn."
+ },
+ "exchange-rate": {
+  "about": "25 arian cyfred. Cyfraddau cyfeirio dyddiol Banc Canolog Ewrop yw'r cyfraddau, a gyhoeddir unwaith bob diwrnod gwaith, felly canllaw ydynt ac nid yr hyn y bydd banc yn ei godi arnoch.",
+  "name": "Cyfradd Gyfnewid",
+  "summary": "Y gyfradd rhwng dau arian cyfred a ddewiswch, gyda'r 30 diwrnod diwethaf fel llinell."
+ },
+ "expenses": {
+  "about": "Rhedwch hi, teipiwch y swm, dewiswch beth oedd e: wedi gorffen. Tapiwch y teclyn i ychwanegu'r un nesaf. Mae popeth yn dabl plaen, expenses.csv, y mae Numbers ac Excel yn ei agor, ac nid yw byth yn gadael eich dyfais.",
+  "name": "Treuliau",
+  "summary": "Nodwch yr hyn rydych chi'n ei wario mewn eiliadau. Mae heddiw a'r mis hwn yn aros mewn golwg ar y Sgrin Hafan."
+ },
+ "focus-timer": {
+  "about": "Dewiswch 25, 45, 60, 15 neu 5 munud, yna rhowch yr iPhone i lawr: mae iOS yn dal i gyfrif hyd yn oed pan fydd Cove ar gau. Rhedwch hi eto i stopio'n gynnar. Mae'r cyfrif i lawr ar y Sgrin Gloi ar gyfer iPhone; mae iPad yn cael y neges.",
+  "name": "Amserydd Ffocws",
+  "summary": "Cyfrif i lawr ar y Sgrin Gloi ac yn y Dynamic Island, gyda neges ar y diwedd.",
+  "usage": [
+   "Rhedwch hi a dewiswch pa mor hir.",
+   "Cloi'r iPhone neu defnyddiwch ap arall. Mae'r amser yn aros mewn golwg.",
+   "Rhedwch hi eto i stopio'n gynnar."
+  ]
+ },
+ "format-json": {
+  "about": "Yn daclus, gydag enwau mewn trefn, neu ar un llinell. Mae'n eich rhybuddio cyn i rifau hir, fel rhai ID, newid. Nid oes unrhyw wefan yn gweld eich data.",
+  "name": "Fformatio JSON",
+  "summary": "Yn gwirio'r JSON y gwnaethoch ei chopïo, yn ei gosod yn daclus ac yn dangos ble mae camgymeriad.",
+  "usage": [
+   "Copïwch ychydig o JSON.",
+   "Rhedwch y sgript hon a dewiswch gynllun.",
+   "Gludwch y canlyniad."
+  ]
+ },
+ "game-2048": {
+  "about": "Sgrin lawn, gyda thap y gallwch ei deimlo. Mae eich gêm yn cael ei chadw pan fyddwch chi'n ei chau, a gallwch fynd yn ôl un symudiad. Mae'n un ffeil ddarllenadwy, felly mae'n lle da i ddechrau os ydych chi am wneud eich gêm eich hun. Ar ôl y syniad gan Gabriele Cirulli; mae'r fersiwn hon wedi'i hysgrifennu o'r newydd.",
+  "name": "2048",
+  "summary": "Y clasur: llithrwch, adiwch, cyrhaeddwch 2048. Mae eich gêm yn aros amdanoch chi.",
+  "usage": [
+   "Rhedwch hi a llithrwch i unrhyw gyfeiriad.",
+   "Mae rhifau cyfartal yn adio i fyny pan maen nhw'n cwrdd.",
+   "Defnyddiwch Dadwneud pan aiff symudiad o'i le."
+  ]
+ },
+ "github-graph": {
+  "about": "Yn gweithio ar gyfer unrhyw broffil GitHub cyhoeddus, eich un chi neu un rhywun arall. Mae'n darllen yr un graff y mae'r dudalen broffil yn ei ddangos, felly dim ond pan fydd y proffil yn eu dangos y mae cyfraniadau preifat yn cyfrif.",
+  "name": "Graff GitHub",
+  "summary": "Eich sgwariau gwyrdd a'ch rhes ar y Sgrin Hafan. Nid oes angen mewngofnodi."
+ },
+ "habits": {
+  "about": "Tapiwch gylch i dicio, tapiwch eto i'w dynnu'n ôl; nid yw Cove yn agor. Mae'r teclyn canolig yn dangos y saith diwrnod diwethaf a rhes pob arfer. Mae eich cofnodion yn aros yn habits.json ar y ddyfais hon.",
+  "name": "Arferion",
+  "summary": "Ticiwch hyd at bedwar arfer ar y Sgrin Hafan a chadwch y rhes i fynd."
+ },
+ "hacker-news": {
+  "about": "Mae straeon yn cael eu trefnu yn ôl pwyntiau. Yn y teclynnau canolig a mawr mae pob llinell yn agor ei stori ei hun; mae'r un bach yn agor y brif stori.",
+  "name": "Hacker News",
+  "summary": "Y straeon ar y dudalen flaen nawr. Tapiwch un i'w darllen."
+ },
+ "lunar-calendar": {
+  "about": "Mae popeth yn cael ei gyfrifo ar eich dyfais, felly nid oes angen rhyngrwyd. Mae'r teclyn mawr yn dangos y mis cyfan gyda dyddiad lleuad pob dydd.",
+  "name": "Calendr Lleuad",
+  "summary": "Heddiw yng nghalendr Tsieina, gyda thymhorau solar a gwyliau traddodiadol."
+ },
+ "make-sticker": {
+  "about": "Yn gweithio orau gydag un pwnc clir. Pum math o ymyl, ac mae'r cefndir yn wirioneddol dryloyw. Mae'r torri allan yn cael ei wneud gan eich iPhone, felly nid yw'r llun byth yn ei adael. Cedwir pob sticer yn Cove SDK/Stickers.",
+  "name": "Sticer Llun",
+  "summary": "Yn torri allan eich anifail anwes, ffrind neu ginio ac yn rhoi ymyl gwyn sticer iddo.",
+  "usage": [
+   "Rhedwch hi a dewiswch liw ar gyfer yr ymyl.",
+   "Dewiswch lun neu tynnwch un.",
+   "Copïwch y sticer a'i gludo mewn sgwrs."
+  ]
+ },
+ "moon-phase": {
+  "about": "Cyfrifir y wedd ar eich dyfais o'r dyddiad, felly nid oes angen rhyngrwyd. Fe'i tynnir fel y'i gwelir o hemisffer y gogledd. Mae'r teclyn mawr hefyd yn dangos y saith noson nesaf.",
+  "name": "Gwedd y Lleuad",
+  "summary": "Lleuad heno, wedi'i tynnu fel y mae'n edrych, a dyddiad y lleuad lawn nesaf."
+ },
+ "morning-brief": {
+  "about": "Dywedwch na wrth unrhyw ganiatâd ac mae'r rhan honno'n cael ei gadael allan. Mae'n eich atgoffa o ymbarél neu siaced pan fydd angen un arnoch. Gofynnwch i Siri neu awtomeiddio Shortcuts i'w rhedeg wrth eich larwm. Tywydd gan Apple Weather.",
+  "name": "Crynodeb Bore",
+  "summary": "Yn darllen y tywydd, digwyddiadau heddiw a'r hyn sy'n ddyledus i chi, tra byddwch chi'n paratoi.",
+  "usage": [
+   "Rhedwch hi a chaniatáu'r hyn rydych chi am glywed amdano.",
+   "Gwrandewch. Mae'r testun yn y derfynell hefyd.",
+   "I'w glywed bob bore, ychwanegwch awtomeiddio Shortcuts sy'n rhedeg y sgript hon."
+  ]
+ },
+ "network-status": {
+  "about": "Mae'n dangos eich cyfeiriad IP cyhoeddus, ei ranbarth, yr amser ymateb, ac a yw ChatGPT, Claude, Google, YouTube a GitHub yn ateb. Gallwch newid y rhestr ar frig y sgript. Mae “Reachable” yn golygu bod y gweinydd wedi ateb, nid bod eich cyfrif yn gallu ei ddefnyddio.",
+  "name": "Statws Rhwydwaith",
+  "summary": "Eich IP cyhoeddus, ei ranbarth, yr amser ymateb, ac a ellir cyrraedd ChatGPT, YouTube, GitHub ac eraill. Tapiwch i wirio eto."
+ },
+ "off-work": {
+  "about": "Yn cyfrif o ddydd Llun i ddydd Gwener; newidiwch WORKDAYS ar frig widget.js os yw eich rhai chi yn wahanol. Os byddwch yn nodi eich cyflog misol, caiff ei rannu â 21.75 diwrnod gwaith. Mae eich oriau a'ch cyflog yn aros yn settings.json ar y ddyfais hon.",
+  "name": "Gorffen Gwaith",
+  "summary": "Cyfrif i lawr i ddiwedd eich diwrnod gwaith."
+ },
+ "password": {
+  "about": "Rhai hir gydag arwyddion, llythrennau a digidau plaen, chwe gair y gallwch eu cofio, neu chwe digid ar gyfer clo. Gadewir llythrennau sy'n edrych yn debyg allan. Mae'n defnyddio ffynhonnell hap y ddyfais ar gyfer cyfrinachau, ac nid yw'r cyfrinair yn cael ei ysgrifennu i ffeil nac i'r derfynell.",
+  "name": "Cyfrinair",
+  "summary": "Yn gwneud cyfrinair cryf, yn ei gopïo ac yn ei anghofio.",
+  "usage": [
+   "Rhedwch hi a dewiswch fath.",
+   "Tapiwch Arall nes eich bod yn ei hoffi, yna Copïo.",
+   "Gludwch e a'i gadw yn yr ap Passwords."
+  ]
+ },
+ "photo-text": {
+  "about": "Yn cymryd y llun y gwnaethoch ei gopïo, un o'ch lluniau, neu un newydd. Rydych chi'n dewis y llun eich hun, felly nid yw'n gofyn am eich llyfrgell gyfan. Gellir uno llinellau Tsieinëeg a gafodd eu torri gan y dudalen cyn copïo.",
+  "name": "Testun o Lun",
+  "summary": "Yn darllen y testun mewn llun neu sgrinlun ac yn ei gopïo. Mae'r llun yn aros ar eich dyfais.",
+  "usage": [
+   "Rhedwch y sgript hon a dewiswch lun.",
+   "Gwiriwch y testun a ganfu.",
+   "Tapiwch Copïo neu Rhannu."
+  ]
+ },
+ "qr-code": {
+  "about": "Mae'r cod yn cael ei wneud ar eich dyfais gan qr.js, y gallwch ei ddarllen; nid oes unrhyw wefan yn rhan o'r broses, felly mae eich cyfrinair Wi-Fi yn aros gyda chi. Mae'n dal hyd at tua 660 o lythrennau. Mae'r llun yn ddu ar wyn ac yn ddigon miniog i'w argraffu.",
+  "name": "Cod QR",
+  "summary": "Yn troi dolen, ychydig o destun neu'ch Wi-Fi yn god QR i'w gadw neu ei rannu.",
+  "usage": [
+   "Rhedwch hi a dewiswch ddolen, testun neu Wi-Fi.",
+   "Gwiriwch y cod ar y sgrin.",
+   "Cadwch ef i Photos neu rhennwch ef."
+  ]
+ },
+ "repo-stars": {
+  "about": "Unrhyw storfa gyhoeddus, heb fewngofnodi. Tapiwch y teclyn i agor y storfa. Mae cyfrif y materion agored yn cynnwys ceisiadau tynnu, fel y mae GitHub yn eu cyfrif.",
+  "name": "Sêr y Storfa",
+  "summary": "Sêr, ffyrc a materion agored storfa GitHub ar eich Sgrin Hafan."
+ },
+ "scan-pdf": {
+  "about": "Mae'n defnyddio'r sganiwr sydd wedi'i adeiladu yn iOS: mae'n dod o hyd i'r ymylon ac yn sythu'r dudalen ar ei ben ei hun. Dim dyfrnod, dim terfyn tudalen i dalu amdano, ac nid oes dim yn gadael eich dyfais. Cedwir y ffeiliau yn oh-my-cove/scan-pdf/scans.",
+  "name": "Sganio i PDF",
+  "summary": "Sganiwch gontractau, derbynebau a nodiadau gyda'r camera yn un PDF.",
+  "usage": [
+   "Rhedwch hi a daliwch y camera dros y dudalen.",
+   "Sganiwch gymaint o dudalennau ag y dymunwch, yna tapiwch Cadw.",
+   "Rhowch enw i'r ffeil a'i rhannu."
+  ]
+ },
+ "site-monitor": {
+  "about": "Yn ceisio ddwywaith cyn dweud bod gwefan i lawr, ac nid yw'n beio'ch gwefannau pan fydd eich ffôn eich hun all-lein (mae'n gofyn i apple.com i wybod). Mae iOS yn penderfynu pryd mae'r gwiriad yn rhedeg, felly gall fod yn hwyr: defnyddiwch ef ochr yn ochr â gwasanaeth monitro go iawn. Ar wahân i apple.com, dim ond â'r cyfeiriadau rydych chi'n eu nodi y mae'n cysylltu.",
+  "name": "Monitro Gwefannau",
+  "summary": "Yn gwylio hyd at bum gwefan ac yn anfon neges pan fydd un yn mynd i lawr."
+ },
+ "steps": {
+  "about": "Dim ond eich camau o'r ap Health y mae'n eu darllen, ac maen nhw'n aros ar eich dyfais. Dewiswch nod rhwng 5,000 a 15,000. Tra bod yr iPhone wedi'i gloi, mae iOS yn cadw Health ar gau, felly mae'r nifer yn dal i fyny ar ôl i chi ei ddatgloi.",
+  "name": "Camau",
+  "summary": "Camau heddiw, pa mor bell ydych chi o'ch nod, a'r saith diwrnod diwethaf."
+ },
+ "summarize": {
+  "about": "Un frawddeg, tri phwynt, esboniad syml, neu ateb i neges. Mae'n defnyddio model Apple ar eich dyfais: am ddim, yn breifat ac all-lein. Model bach ydyw, felly gwiriwch ffeithiau pwysig. Mae angen iOS 26 ar iPhone neu iPad gydag Apple Intelligence wedi'i droi ymlaen.",
+  "name": "Crynhoi",
+  "summary": "Yn gwneud y testun hir rydych chi wedi'i gopïo yn fyr, gyda'r AI preifat yn eich iPhone.",
+  "usage": [
+   "Copïwch erthygl neu neges hir.",
+   "Rhedwch hwn a dewiswch beth rydych chi ei eisiau.",
+   "Darllenwch y canlyniad a'i gopïo."
+  ]
+ },
+ "sun-times": {
+  "about": "Yr awr euraidd yw'r amser gyda'r nos pan fo'r haul yn isel a'r golau'n gynnes; mae'r widged yn dangos pryd mae'n dechrau. Mae popeth yn cael ei gyfrifo ar eich dyfais. Rhedwch y sgript eto ar ôl i chi deithio.",
+  "name": "Codiad a Machlud Haul",
+  "summary": "Pryd mae'r haul yn codi ac yn machlud lle rydych chi, a phryd mae'r golau'n euraidd ar gyfer lluniau."
+ },
+ "translate": {
+  "about": "Yn defnyddio'r cyfieithu sydd wedi'i adeiladu i mewn i iOS 26, felly mae'n breifat ac yn gweithio ar awyren unwaith y bydd yr ieithoedd wedi'u lawrlwytho. Gellir troi testun yn eich iaith eich hun i un ar ddeg o ieithoedd eraill.",
+  "name": "Cyfieithu",
+  "summary": "Yn cyfieithu'r testun rydych chi wedi'i gopïo, ar eich dyfais, ac yn copïo'r canlyniad.",
+  "usage": [
+   "Copïwch rywfaint o destun.",
+   "Rhedwch y sgript hwn.",
+   "Darllenwch y cyfieithiad, neu gludwch ef yn rhywle."
+  ]
+ },
+ "voice-note": {
+  "about": "Gallwch gywiro'r testun cyn iddo gael ei gadw. Testun plaen yn notes.md yw'r nodiadau, ac mae'r un olaf yn cael ei gopïo fel y gallwch ei gludo ar unwaith. Gall iOS anfon y sain at Apple i'w hadnabod; nid yw'r sgript yn cadw unrhyw recordiad.",
+  "name": "Nodyn Llais",
+  "summary": "Dywedwch ef ac mae'n cael ei ysgrifennu i lawr, gyda'r amser. Da ar gyfer syniadau wrth symud.",
+  "usage": [
+   "Rhedwch ef a siaradwch.",
+   "Oedwch am ddwy eiliad i orffen.",
+   "Cywirwch y testun os oes angen, yna tapiwch Cadw."
+  ]
+ },
+ "water": {
+  "about": "Dewiswch nod o 4 i 12 gwydraid. Mae'r botymau plws a minws yn gweithio ar y Sgrin Gartref heb agor Cove. Mae cylch ar gyfer y Sgrin Gloi hefyd.",
+  "name": "Dŵr",
+  "summary": "Cyfrifwch y gwydraid rydych chi'n eu hyfed gyda thap ar y widged. Yn dechrau eto bob dydd."
+ },
+ "weather": {
+  "about": "Gofynnir am eich lleoliad unwaith, caiff ei dalgrynnu i tua chilometr a'i gadw ar y ddyfais hon. Dim ond at Apple y mae'n mynd, i edrych am y tywydd ac enw'r lle. Rhedwch y sgript eto pan fyddwch chi mewn dinas arall.",
+  "name": "Tywydd",
+  "summary": "Y tywydd lle rydych chi a'r chwe diwrnod nesaf, gan Apple Weather."
+ },
+ "what-to-eat": {
+  "about": "Yn dechrau gyda 16 o syniadau; ychwanegwch eich hoff leoedd pan fyddwch chi'n ei redeg, neu golygwch menu.txt. Mae'r dis yn gweithio ar y Sgrin Gartref heb agor Cove, ac nid yw byth yn rhoi'r un ateb ddwywaith yn olynol. Mae'n penderfynu pethau eraill yr un mor dda.",
+  "name": "Beth i'w Fwyta",
+  "summary": "Methu penderfynu? Tapiwch y dis ac mae'n penderfynu drosoch chi."
+ },
+ "white-noise": {
+  "about": "Chwe sain, pob un â'i lefel sain ei hun. Mae'r amserydd yn pylu'n araf yn lle stopio ar unwaith. Mae'r synau'n cael eu gwneud gan y sgript wrth i chi wrando, felly nid oes dim yn cael ei lawrlwytho ac nid ydynt byth yn ailadrodd mewn ffordd amlwg. Cadwch y dudalen ar agor wrth i chi wrando.",
+  "name": "Sŵn Gwyn",
+  "summary": "Glaw, tonnau, gwynt a thân i weithio neu gysgu iddynt. Cymysgwch nhw a gosodwch amserydd.",
+  "usage": [
+   "Rhedwch ef a thapiwch sain. Tapiwch fwy i'w cymysgu.",
+   "Symudwch y llithrydd ar gyfer pa mor uchel yw pob un.",
+   "Dewiswch amserydd iddo bylu allan ar ei ben ei hun."
+  ]
+ },
+ "world-clock": {
+  "about": "Defnyddiol cyn i chi ffonio rhywun ymhell i ffwrdd. 24 o ddinasoedd i ddewis ohonynt, a gallwch ychwanegu mwy ar frig world-clock.mjs. Mae amser haf yn cael ei drefnu'n awtomatig.",
+  "name": "Cloc y Byd",
+  "summary": "Yr amser mewn hyd at bedair dinas, ac a yw hi'n ddydd neu'n nos yno."
+ },
+ "year-progress": {
+  "about": "Y dotiau llachar yw'r dyddiau sydd wedi mynd heibio, yr un oren yw heddiw. Mae'n symud ymlaen am hanner nos ar ei ben ei hun. Mae cylch ar gyfer y Sgrin Gloi hefyd.",
+  "name": "Cynnydd y Flwyddyn",
+  "summary": "Dot ar gyfer pob diwrnod o'r flwyddyn, fel eich bod chi'n gweld faint sydd ar ôl ohoni."
+ }
+}

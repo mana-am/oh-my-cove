@@ -6,7 +6,7 @@ const stack = (type, props, children) => ({ type, ...props, children: children.f
 const spacer = { type: 'spacer', minLength: 0 };
 const fill = { maxWidth: 'infinity', maxHeight: 'infinity', frameAlignment: 'topLeading' };
 
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const NIGHT = 'linear:top-bottom:#0B1026,#1B2450,#33376B';
 const DAY = 86400000;
 const rad = Math.PI / 180;
@@ -31,13 +31,13 @@ function next(target, from) {
   return new Date(high);
 }
 
-const NAMES = [['新月', 'New Moon'], ['蛾眉月', 'Waxing Crescent'], ['上弦月', 'First Quarter'], ['盈凸月', 'Waxing Gibbous'], ['满月', 'Full Moon'], ['亏凸月', 'Waning Gibbous'], ['下弦月', 'Last Quarter'], ['残月', 'Waning Crescent']];
+const NAMES = [say('新月', 'New Moon'), say('蛾眉月', 'Waxing Crescent'), say('上弦月', 'First Quarter'), say('盈凸月', 'Waxing Gibbous'), say('满月', 'Full Moon'), say('亏凸月', 'Waning Gibbous'), say('下弦月', 'Last Quarter'), say('残月', 'Waning Crescent')];
 function nameOf(angle) {
   // The four main phases last about a day; the others fill the time between.
   const quarter = Math.round(angle / 90) % 4;
   const off = Math.abs(((angle - quarter * 90 + 540) % 360) - 180);
   const place = off < 7 ? quarter * 2 : Math.floor(angle / 90) * 2 + 1;
-  return say(...NAMES[place]);
+  return NAMES[place];
 }
 
 /** The lit part as a many-sided shape: one edge is the moon's rim, the other the shadow's edge. */
@@ -58,17 +58,17 @@ function moon(angle, size) {
   ]);
 }
 
-const dateText = (d) => CHINESE ? `${d.getMonth() + 1}月${d.getDate()}日` : `${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()]} ${d.getDate()}`;
+const dateText = (d) => d.toLocaleDateString(LANGUAGE.tag, { month: 'short', day: 'numeric' });
 
 function layout(now, family) {
   const angle = elongation(now);
   const lit = Math.round((1 - Math.cos(angle * rad)) / 2 * 100);
   const name = nameOf(angle);
-  const litText = say(`亮面 ${lit}%`, `${lit}% lit`);
+  const litText = say('亮面 {0}%', '{0}% lit', lit);
   if (family === 'accessoryInline') return { node: text(`${name} · ${lit}%`) };
   if (family === 'accessoryCircular') return { node: { type: 'gauge', value: lit, min: 0, max: 100, label: say('月', 'Moon'), currentValueLabel: `${lit}%`, gaugeStyle: 'circularCapacity' } };
   const full = next(180, now), fresh = next(0, now);
-  const fullText = say(`${dateText(full)} 满月`, `Full on ${dateText(full)}`);
+  const fullText = say('{0} 满月', 'Full on {0}', dateText(full));
   if (family === 'accessoryRectangular') return { node: stack('vstack', { alignment: 'leading', spacing: 1, maxWidth: 'infinity', frameAlignment: 'leading' }, [text(name, { size: 16, weight: 'bold' }), text(litText, { size: 12 }), text(fullText, { size: 12 })]) };
 
   const white = (value, size, opacity, props) => text(value, { size, color: 'white', opacity, lineLimit: 1, minimumScaleFactor: 0.7, ...props });
@@ -76,7 +76,7 @@ function layout(now, family) {
   const side = family === 'medium' ? 'leading' : 'center';
   const facts = stack('vstack', { alignment: side, spacing: 5, maxWidth: 'infinity', frameAlignment: side }, [
     white(name, 22, 1, { weight: 'bold' }), white(litText, 13, 0.75),
-    stack('vstack', { alignment: side, spacing: 3, paddingTop: 6 }, [white(fullText, 12, 0.9), white(say(`${dateText(fresh)} 新月`, `New on ${dateText(fresh)}`), 12, 0.9)]),
+    stack('vstack', { alignment: side, spacing: 3, paddingTop: 6 }, [white(fullText, 12, 0.9), white(say('{0} 新月', 'New on {0}', dateText(fresh)), 12, 0.9)]),
   ]);
   if (family === 'medium') return { node: stack('hstack', { spacing: 22, ...fill, frameAlignment: 'center' }, [moon(angle, 118), facts]), containerBackground: NIGHT };
   const week = Array.from({ length: 7 }, (_, i) => new Date(now.getTime() + (i + 1) * DAY));

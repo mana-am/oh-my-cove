@@ -1,0 +1,273 @@
+{
+ "agenda": {
+  "about": "Evenimentele încheiate dispar; mementourile întârziate apar primele, cu roșu. Atingând cercul, mementoul se bifează și în aplicația Memento, fără a deschide Cove. Nimic nu părăsește dispozitivul.",
+  "name": "Astăzi",
+  "summary": "Ce a mai rămas din zi: evenimente și mementouri scadente într-o singură listă. Bifează un memento cu o atingere."
+ },
+ "birthdays": {
+  "about": "Folosește zilele de naștere salvate în contacte; nimic nu este trimis nicăieri. Mesajele acoperă următoarele zece aniversări, așa că rulează din nou scriptul din când în când pentru a le adăuga pe celelalte.",
+  "name": "Zile de naștere",
+  "summary": "Cine urmează să își serbeze ziua de naștere, din contactele tale, cu un mesaj în ziua respectivă."
+ },
+ "breathe": {
+  "about": "Trei ritmuri cunoscute: unul lent pentru calmare, părți egale pentru concentrare și 4-7-8 pentru a adormi. Poți închide ochii: o vibrație îți spune când să schimbi. Oprește-te dacă amețești. Este pentru relaxare, nu un sfat medical.",
+  "name": "Respirație",
+  "summary": "Urmărește cercul un minut și calmează-te. iPhone-ul bate ritmul cu vibrații.",
+  "usage": [
+   "Rulează-l și alege un ritm.",
+   "Atinge Start și respiră odată cu cercul.",
+   "Poți închide ochii; vibrațiile te ghidează."
+  ]
+ },
+ "clean-link": {
+  "about": "Cunoaște codurile reclamelor și newsletterelor obișnuite, precum și pe cele de la Amazon, X, YouTube, Bilibili, Taobao și altele. Tot ce nu recunoaște rămâne, ca linkurile să funcționeze în continuare. Merge și cu un mesaj întreg. Linkurile scurte (precum b23.tv) nu sunt deschise, așa că rămân neschimbate.",
+  "name": "Curăță linkul",
+  "summary": "Elimină codurile de urmărire din linkul copiat, ca să fie scurt și privat.",
+  "usage": [
+   "Copiază un link sau un mesaj care conține un link.",
+   "Rulează acest script.",
+   "Lipește. Linkul curat i-a luat locul."
+  ]
+ },
+ "countdown": {
+  "about": "Adaugă câte zile dorești. Cea mai apropiată apare mare; widgeturile mediu și mare le afișează pe celelalte alături. Zilele de naștere și aniversările o iau de la capăt în fiecare an, iar o dată trecută numără în sus.",
+  "name": "Numărătoare inversă",
+  "summary": "Câte zile mai sunt până la datele importante pentru tine: călătorii, examene, aniversări."
+ },
+ "daily-poem": {
+  "about": "Versuri de Shakespeare, Dickinson, Frost, Keats și alții; pe un dispozitiv în chineză, poezie clasică chineză aranjată în coloane verticale. Totul se află în poems.js, unde poți adăuga și versurile tale.",
+  "name": "Poemul zilei",
+  "summary": "Două versuri celebre pe ecranul principal, noi în fiecare zi."
+ },
+ "daily-word": {
+  "about": "Peste șaizeci de cuvinte și expresii folosite cu adevărat. Toate trec pe rând înainte ca unul să se repete. Adaugă-le pe ale tale în words.js, pentru orice limbă pe care o înveți.",
+  "changes": "Mult mai multe cuvinte: 64 în chineză și 235 în engleză, astfel încât niciunul nu revine timp de luni de zile.",
+  "name": "Cuvântul zilei",
+  "summary": "Un cuvânt util în chineză în fiecare zi, cu pronunție, sens și un exemplu."
+ },
+ "day-off": {
+  "about": "Alege-ți săptămâna: sâmbătă și duminică liber, doar duminică sau o sâmbătă da și una nu. Dimineața arată ziua de azi, iar de la prânz pe cea de mâine. Sărbătorile și recuperările provin din calendarul public Apple pentru China.",
+  "name": "Zi liberă?",
+  "summary": "Vezi dintr-o privire dacă mâine este zi lucrătoare, cu sărbătorile legale și zilele de recuperare din China."
+ },
+ "exchange-rate": {
+  "about": "25 de monede. Cursurile sunt cele de referință zilnice ale Băncii Centrale Europene, publicate în fiecare zi lucrătoare, deci sunt orientative și nu reprezintă exact ce îți va percepe o bancă.",
+  "name": "Curs valutar",
+  "summary": "Cursul dintre două monede alese de tine, cu evoluția din ultimele 30 de zile."
+ },
+ "expenses": {
+  "about": "Rulează-l, scrie suma, alege pentru ce a fost: gata. Atinge widgetul pentru a adăuga următoarea cheltuială. Totul este într-un tabel simplu, expenses.csv, pe care Numbers și Excel îl deschid, și nu părăsește dispozitivul.",
+  "name": "Cheltuieli",
+  "summary": "Notează ce cheltuiești în câteva secunde. Totalul de azi și de luna aceasta rămâne vizibil pe ecranul principal."
+ },
+ "focus-timer": {
+  "about": "Alege 25, 45, 60, 15 sau 5 minute, apoi lasă iPhone-ul jos: iOS continuă să numere chiar și când Cove este închis. Rulează-l din nou pentru a opri mai devreme. Numărătoarea pe ecranul de blocare este pentru iPhone; iPad primește mesajul.",
+  "name": "Cronometru focus",
+  "summary": "O numărătoare inversă pe ecranul de blocare și în Dynamic Island, cu un mesaj la final.",
+  "usage": [
+   "Rulează-l și alege durata.",
+   "Blochează iPhone-ul sau folosește altă aplicație. Timpul rămâne vizibil.",
+   "Rulează-l din nou pentru a opri mai devreme."
+  ]
+ },
+ "format-json": {
+  "about": "Ordonat, cu cheile în ordine alfabetică sau pe un singur rând. Te avertizează înainte ca numerele lungi, cum ar fi anumite ID-uri, să se modifice. Niciun site nu îți vede datele.",
+  "name": "Formatează JSON",
+  "summary": "Verifică JSON-ul copiat, îl așază ordonat și îți arată unde este o greșeală.",
+  "usage": [
+   "Copiază un text JSON.",
+   "Rulează acest script și alege formatul.",
+   "Lipește rezultatul."
+  ]
+ },
+ "game-2048": {
+  "about": "Pe tot ecranul, cu o vibrație discretă. Partida se păstrează când îl închizi și poți anula o mutare. Este un singur fișier ușor de citit, bun ca punct de pornire dacă vrei să-ți faci propriul joc. După ideea lui Gabriele Cirulli; această versiune este scrisă de la zero.",
+  "name": "2048",
+  "summary": "Jocul clasic: glisează, adună, ajungi la 2048. Partida te așteaptă.",
+  "usage": [
+   "Rulează-l și glisează în orice direcție.",
+   "Numerele egale se adună când se întâlnesc.",
+   "Folosește Anulează dacă o mutare nu a ieșit bine."
+  ]
+ },
+ "github-graph": {
+  "about": "Funcționează pentru orice profil public GitHub, al tău sau al altcuiva. Citește același grafic pe care îl arată pagina de profil, așa că contribuțiile private contează doar dacă profilul le afișează.",
+  "name": "Grafic GitHub",
+  "summary": "Pătrățelele tale verzi și seria de zile pe ecranul principal. Fără autentificare."
+ },
+ "habits": {
+  "about": "Atinge un cerc pentru a bifa, atinge din nou pentru a anula; Cove nu se deschide. Widgetul mediu arată ultimele șapte zile și seria fiecărui obicei. Înregistrările rămân în habits.json pe acest dispozitiv.",
+  "name": "Obiceiuri",
+  "summary": "Bifează până la patru obiceiuri pe ecranul principal și păstrează seria."
+ },
+ "hacker-news": {
+  "about": "Articolele sunt ordonate după puncte. În widgeturile mediu și mare, fiecare rând deschide propriul articol; cel mic îl deschide pe cel din top.",
+  "name": "Hacker News",
+  "summary": "Știrile de pe prima pagină acum. Atinge una pentru a o citi."
+ },
+ "lunar-calendar": {
+  "about": "Totul se calculează pe dispozitiv, fără internet. Widgetul mare afișează întreaga lună cu data lunară a fiecărei zile.",
+  "name": "Calendar lunar",
+  "summary": "Ziua de azi în calendarul chinezesc, cu termeni solari și sărbători tradiționale."
+ },
+ "make-sticker": {
+  "about": "Funcționează cel mai bine cu un singur subiect clar. Cinci tipuri de contur, iar fundalul este cu adevărat transparent. Decuparea se face pe iPhone, așa că poza nu pleacă nicăieri. Toate stickerele sunt păstrate în Cove SDK/Stickers.",
+  "name": "Sticker din poză",
+  "summary": "Decupează animalul de companie, un prieten sau prânzul și îi pune un contur alb de sticker.",
+  "usage": [
+   "Rulează-l și alege o culoare pentru contur.",
+   "Alege o poză sau fă una pe loc.",
+   "Copiază stickerul și lipește-l într-o conversație."
+  ]
+ },
+ "moon-phase": {
+  "about": "Faza este calculată pe dispozitiv din dată, fără internet. Este desenată așa cum se vede din emisfera nordică. Widgetul mare arată și următoarele șapte nopți.",
+  "name": "Fazele lunii",
+  "summary": "Luna din seara aceasta, desenată așa cum arată, și data următoarei luni pline."
+ },
+ "morning-brief": {
+  "about": "Refuză orice permisiune și partea aceea va fi pur și simplu omisă. Îți amintește de umbrelă sau geacă atunci când e cazul. Cere-i lui Siri sau unei automatizări din Scurtături să îl ruleze când sună alarma. Vremea vine de la Apple Weather.",
+  "name": "Briefing de dimineață",
+  "summary": "Îți citește vremea, evenimentele de azi și ce ai de făcut, cât timp te pregătești.",
+  "usage": [
+   "Rulează-l și permite ce vrei să auzi.",
+   "Ascultă. Textul apare și în terminal.",
+   "Pentru a-l auzi în fiecare dimineață, adaugă o automatizare în Scurtături care rulează acest script."
+  ]
+ },
+ "network-status": {
+  "about": "Arată adresa IP publică, regiunea, timpul de răspuns și dacă ChatGPT, Claude, Google, YouTube și GitHub răspund. Poți schimba lista la începutul scriptului. „Accesibil” înseamnă că serverul a răspuns, nu neapărat că îți poți folosi contul.",
+  "name": "Stare rețea",
+  "summary": "IP-ul tău public, regiunea lui, timpul de răspuns și dacă ChatGPT, YouTube, GitHub și altele pot fi accesate. Atinge pentru a verifica din nou."
+ },
+ "off-work": {
+  "about": "Numără de luni până vineri; schimbă WORKDAYS la începutul lui widget.js dacă programul tău este altul. Dacă introduci salariul lunar, acesta se împarte la 21,75 zile lucrătoare. Orele și salariul rămân în settings.json pe acest dispozitiv.",
+  "name": "Sfârșitul programului",
+  "summary": "O numărătoare inversă până la finalul zilei de lucru."
+ },
+ "password": {
+  "about": "Lungi cu simboluri, simple cu litere și cifre, șase cuvinte ușor de reținut sau șase cifre pentru un blocaj. Caracterele care seamănă între ele sunt excluse. Folosește sursa aleatorie a dispozitivului pentru secrete, iar parola nu este scrisă în niciun fișier sau în terminal.",
+  "name": "Parolă",
+  "summary": "Creează o parolă puternică, o copiază și o uită.",
+  "usage": [
+   "Rulează-l și alege un tip.",
+   "Atinge Alta până îți place, apoi Copiază.",
+   "Lipește-o și salvează-o în aplicația Parole."
+  ]
+ },
+ "photo-text": {
+  "about": "Ia imaginea tocmai copiată, una din pozele tale sau una nouă. Alegi chiar tu poza, așa că nu cere acces la toată biblioteca. Rândurile în chineză rupte de pagină pot fi unite înainte de copiere.",
+  "name": "Text din poză",
+  "summary": "Citește textul dintr-o poză sau captură de ecran și îl copiază. Imaginea rămâne pe dispozitiv.",
+  "usage": [
+   "Rulează acest script și alege o imagine.",
+   "Verifică textul găsit.",
+   "Atinge Copiază sau Partajează."
+  ]
+ },
+ "qr-code": {
+  "about": "Codul este generat pe dispozitiv de qr.js, pe care îl poți citi; niciun site nu este implicat, așa că parola ta Wi-Fi rămâne la tine. Ține până la aproximativ 660 de caractere. Imaginea este alb-negru și suficient de clară pentru tipărit.",
+  "name": "Cod QR",
+  "summary": "Transformă un link, un text sau rețeaua Wi-Fi într-un cod QR de salvat sau partajat.",
+  "usage": [
+   "Rulează-l și alege un link, un text sau Wi-Fi.",
+   "Verifică codul pe ecran.",
+   "Salvează-l în Poze sau partajează-l."
+  ]
+ },
+ "repo-stars": {
+  "about": "Orice depozit public, fără autentificare. Atinge widgetul pentru a deschide depozitul. Numărul de probleme deschise include pull request-urile, așa cum le numără GitHub.",
+  "name": "Stele repo",
+  "summary": "Stelele, fork-urile și problemele deschise ale unui depozit GitHub pe ecranul principal."
+ },
+ "scan-pdf": {
+  "about": "Folosește scanerul integrat în iOS: detectează marginile și îndreaptă pagina singur. Fără filigran, fără limită de pagini pe bani și nimic nu părăsește dispozitivul. Fișierele sunt păstrate în oh-my-cove/scan-pdf/scans.",
+  "name": "Scanează în PDF",
+  "summary": "Scanează contracte, chitanțe și notițe cu camera într-un singur PDF.",
+  "usage": [
+   "Rulează-l și ține camera deasupra paginii.",
+   "Scanează câte pagini dorești, apoi atinge Salvează.",
+   "Denumește fișierul și partajează-l."
+  ]
+ },
+ "site-monitor": {
+  "about": "Încearcă de două ori înainte să spună că un site a picat și nu dă vina pe site-urile tale când telefonul tău este offline (întreabă apple.com ca să verifice). iOS decide când rulează verificarea, așa că poate întârzia: folosește-l alături de un serviciu real de monitorizare. În afară de apple.com, se conectează doar la adresele pe care le introduci.",
+  "name": "Monitor site-uri",
+  "summary": "Urmărește până la cinci site-uri web și trimite un mesaj când unul pică."
+ },
+ "steps": {
+  "about": "Citește doar pașii tăi din aplicația Sănătate, iar datele rămân pe dispozitiv. Alege un obiectiv între 5.000 și 15.000. Când iPhone-ul este blocat, iOS ține aplicația Sănătate închisă, așa că numărul se actualizează după ce îl deblochezi.",
+  "name": "Pași",
+  "summary": "Pașii de azi, cât mai ai până la obiectiv și ultimele șapte zile."
+ },
+ "summarize": {
+  "about": "O propoziție, trei idei principale, o explicație simplă sau un răspuns la un mesaj. Folosește modelul Apple de pe dispozitiv: gratuit, privat și offline. Este un model mic, așa că verifică informațiile importante. Necesită iOS 26 pe un iPhone sau iPad cu Apple Intelligence activat.",
+  "name": "Rezumat",
+  "summary": "Scurtează textul lung pe care l-ai copiat, cu ajutorul AI-ului privat din iPhone-ul tău.",
+  "usage": [
+   "Copiază un articol sau un mesaj lung.",
+   "Rulează scriptul și alege ce îți dorești.",
+   "Citește rezultatul și copiază-l."
+  ]
+ },
+ "sun-times": {
+  "about": "Ora de aur este momentul serii în care soarele este jos și lumina este caldă; widgetul arată când începe. Totul este calculat pe dispozitivul tău. Rulează scriptul din nou după ce călătorești.",
+  "name": "Răsărit și apus",
+  "summary": "Când răsare și apune soarele acolo unde ești și când este ora de aur pentru fotografii."
+ },
+ "translate": {
+  "about": "Folosește traducerea integrată în iOS 26, așa că este privată și funcționează și în avion odată ce limbile sunt descărcate. Textul în limba ta poate fi tradus în unsprezece alte limbi.",
+  "name": "Traducere",
+  "summary": "Traduce textul pe care l-ai copiat, direct pe dispozitiv, și copiază rezultatul.",
+  "usage": [
+   "Copiază un text.",
+   "Rulează acest script.",
+   "Citește traducerea sau lipește-o undeva."
+  ]
+ },
+ "voice-note": {
+  "about": "Poți corecta textul înainte să fie salvat. Notițele sunt text simplu în notes.md, iar ultima este copiată ca să o poți lipi imediat. iOS poate trimite sunetul către Apple pentru recunoaștere; scriptul nu păstrează nicio înregistrare.",
+  "name": "Notiță vocală",
+  "summary": "Spune ce ai în minte și este notat automat, împreună cu ora. Ideal pentru idei din mers.",
+  "usage": [
+   "Rulează-l și vorbește.",
+   "Fă o pauză de două secunde pentru a termina.",
+   "Corectează textul dacă este nevoie, apoi atinge Păstrează."
+  ]
+ },
+ "water": {
+  "about": "Alege un obiectiv de la 4 la 12 pahare. Butoanele plus și minus funcționează pe ecranul principal fără să deschizi Cove. Există și un inel pentru ecranul de blocare.",
+  "name": "Apă",
+  "summary": "Numără paharele de apă băute cu o atingere pe widget. O ia de la capăt în fiecare zi."
+ },
+ "weather": {
+  "about": "Locația îți este cerută o singură dată, rotunjită la aproximativ un kilometru și păstrată pe acest dispozitiv. Este trimisă doar către Apple, pentru a căuta vremea și numele locului. Rulează scriptul din nou când ești în alt oraș.",
+  "name": "Vremea",
+  "summary": "Vremea acolo unde ești și următoarele șase zile, de la Vremea Apple."
+ },
+ "what-to-eat": {
+  "about": "Începe cu 16 idei; adaugă locurile tale preferate când îl rulezi sau editează menu.txt. Zarul funcționează pe ecranul principal fără să deschizi Cove și nu dă niciodată același răspuns de două ori la rând. Decide la fel de bine și alte lucruri.",
+  "name": "Ce mâncăm",
+  "summary": "Nu te poți hotărî? Atinge zarul și alege el pentru tine."
+ },
+ "white-noise": {
+  "about": "Șase sunete, fiecare cu propriul volum. Temporizatorul reduce sunetul treptat în loc să se oprească brusc. Sunetele sunt create de script în timp ce asculți, așa că nu se descarcă nimic și nu se repetă într-un mod evident. Ține pagina deschisă cât asculți.",
+  "name": "Zgomot alb",
+  "summary": "Ploaie, valuri, vânt și foc de tabără pentru lucru sau somn. Combină-le și setează un temporizator.",
+  "usage": [
+   "Rulează-l și atinge un sunet. Atinge mai multe ca să le combini.",
+   "Mută glisorul pentru a regla volumul fiecăruia.",
+   "Alege un temporizator pentru a opri sunetul treptat, de la sine."
+  ]
+ },
+ "world-clock": {
+  "about": "Util înainte să suni pe cineva aflat departe. Ai 24 de orașe din care să alegi și poți adăuga altele la începutul fișierului world-clock.mjs. Ora de vară este gestionată automat.",
+  "name": "Ceas mondial",
+  "summary": "Ora în până la patru orașe și dacă este zi sau noapte acolo."
+ },
+ "year-progress": {
+  "about": "Punctele luminoase sunt zilele care au trecut, iar cel portocaliu este ziua de azi. Avansează singur la miezul nopții. Există și un inel pentru ecranul de blocare.",
+  "name": "Progresul anului",
+  "summary": "Un punct pentru fiecare zi a anului, ca să vezi cât a mai rămas."
+ }
+}

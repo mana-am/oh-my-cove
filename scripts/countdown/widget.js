@@ -1,5 +1,5 @@
 // The widget itself. It runs inside the widget, without opening Cove, each time iOS redraws it.
-// countdown.mjs puts two lines above this code: DAYS (your dates) and CHINESE (the language).
+// countdown.mjs puts two lines above this code: DAYS (your dates) and LANGUAGE.
 
 const text = (value, props) => ({ type: 'text', text: String(value), ...props });
 const symbol = (name, size, color, props) => ({ type: 'symbol', name, size, color, ...props });
@@ -11,7 +11,7 @@ const LOOKS = [
   'linear:topLeading-bottomTrailing:#7C6CF2,#4B3BC4',
   'linear:topLeading-bottomTrailing:#F2709C,#C73B73',
 ];
-const say = (zh, en) => CHINESE ? zh : en;
+const say = (zh, en, ...values) => (LANGUAGE.texts[en] ?? (LANGUAGE.chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const at = (key) => { const [y, m, d] = key.split('-').map(Number); return new Date(y, m - 1, d, 12); };
 
 /** The days from `now` to each date: 0 is today, below 0 is past. The nearest coming day is first. */
@@ -30,10 +30,8 @@ function count(now) {
   }).sort((a, b) => (a.left < 0) - (b.left < 0) || Math.abs(a.left) - Math.abs(b.left));
 }
 
-const dateText = (date) => CHINESE
-  ? `${date.getFullYear()}年${date.getMonth() + 1}月${date.getDate()}日`
-  : `${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][date.getMonth()]} ${date.getDate()}, ${date.getFullYear()}`;
-const unit = (left) => left === 0 ? say('就是今天', 'today') : left > 0 ? say('天后', left === 1 ? 'day to go' : 'days to go') : say('天了', left === -1 ? 'day ago' : 'days ago');
+const dateText = (date) => date.toLocaleDateString(LANGUAGE.tag, { year: 'numeric', month: 'short', day: 'numeric' });
+const unit = (left) => left === 0 ? say('就是今天', 'today') : left > 0 ? (left === 1 ? say('天后', 'day to go') : say('天后', 'days to go')) : (left === -1 ? say('天了', 'day ago') : say('天了', 'days ago'));
 
 function layout(now, family) {
   const all = count(now);
@@ -51,7 +49,7 @@ function layout(now, family) {
 
   const main = stack('vstack', { alignment: 'leading', spacing: 0, ...fill }, [
     text(first.name, { size: 15, weight: 'semibold', color: 'white', lineLimit: 2, minimumScaleFactor: 0.8 }),
-    first.years > 0 && text(say(`第 ${first.years} 年`, `Year ${first.years}`), { size: 11, color: 'white', opacity: 0.75, paddingTop: 2 }),
+    first.years > 0 && text(say('第 {0} 年', 'Year {0}', first.years), { size: 11, color: 'white', opacity: 0.75, paddingTop: 2 }),
     spacer,
     first.left === 0
       ? text(unit(0), { size: 30, weight: 'bold', design: 'rounded', color: 'white', lineLimit: 1, minimumScaleFactor: 0.5 })
@@ -66,7 +64,7 @@ function layout(now, family) {
   if (family === 'small' || !others.length) return { node: main, containerBackground };
   const row = (day) => stack('hstack', { spacing: 8 }, [
     text(day.name, { size: 13, color: 'white', lineLimit: 1 }), spacer,
-    text(day.left === 0 ? say('今天', 'today') : say(`${Math.abs(day.left)} 天${day.left < 0 ? '了' : ''}`, `${Math.abs(day.left)}d${day.left < 0 ? ' ago' : ''}`), { size: 13, weight: 'semibold', design: 'rounded', color: 'white', lineLimit: 1, fixedSize: true }),
+    text(day.left === 0 ? say('今天', 'today') : day.left < 0 ? say('{0} 天了', '{0}d ago', -day.left) : say('{0} 天', '{0}d', day.left), { size: 13, weight: 'semibold', design: 'rounded', color: 'white', lineLimit: 1, fixedSize: true }),
   ]);
   const list = stack('vstack', { spacing: 0, maxWidth: 'infinity', padding: { top: 4, bottom: 4, leading: 12, trailing: 12 }, background: '#FFFFFF26', cornerRadius: 14 },
     others.map((day) => stack('vstack', { spacing: 0, padding: { top: 7, bottom: 7, leading: 0, trailing: 0 } }, [row(day)])));

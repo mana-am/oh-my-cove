@@ -1,0 +1,752 @@
+{
+ "af": {
+  "Into which language?": "In watter taal?",
+  "Not translated": "Nie vertaal nie",
+  "OK": "OK",
+  "The translation is copied": "Die vertaling is gekopieer",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Dit vereis iOS 26 en die tale op jou toestel: Instellings › Toepassings › Vertaal › Afgelaaide tale.",
+  "Translating…": "Vertaal tans…",
+  "Type or paste some text": "Tik of plak teks",
+  "What to translate?": "Wat wil jy vertaal?"
+ },
+ "am": {
+  "Into which language?": "ወደ የትኛው ቋንቋ?",
+  "Not translated": "አልተተረጎመም",
+  "OK": "እሺ",
+  "The translation is copied": "ትርጉሙ ተቀድቷል",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ይህ iOS 26 እና በመሣሪያዎ ላይ የወረዱ ቋንቋዎችን ይፈልጋል፦ ቅንብሮች › መተግበሪያዎች › ትርጉም › የወረዱ ቋንቋዎች።",
+  "Translating…": "በመተርጎም ላይ…",
+  "Type or paste some text": "ጽሑፍ ይተይቡ ወይም ይለጥፉ",
+  "What to translate?": "ምን ይተርጎም?"
+ },
+ "ar": {
+  "Into which language?": "إلى أي لغة؟",
+  "Not translated": "تعذرت الترجمة",
+  "OK": "موافق",
+  "The translation is copied": "تم نسخ الترجمة",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "يتطلب هذا iOS 26 وتنزيل اللغات على جهازك: الإعدادات › التطبيقات › الترجمة › اللغات المنزلة.",
+  "Translating…": "جارٍ الترجمة…",
+  "Type or paste some text": "اكتب أو الصق نصاً",
+  "What to translate?": "ماذا تريد أن تترجم؟"
+ },
+ "az": {
+  "Into which language?": "Hansı dilə?",
+  "Not translated": "Tərcümə olunmadı",
+  "OK": "OK",
+  "The translation is copied": "Tərcümə kopyalandı",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Bunun üçün iOS 26 və cihazınızda dillər lazımdır: Parametrlər › Tətbiqlər › Tərcümə › Yüklənmiş dillər.",
+  "Translating…": "Tərcümə olunur…",
+  "Type or paste some text": "Mətn yazın və ya yapışdırın",
+  "What to translate?": "Nəyi tərcümə edək?"
+ },
+ "be": {
+  "Into which language?": "На якую мову?",
+  "Not translated": "Не перакладзена",
+  "OK": "ОК",
+  "The translation is copied": "Пераклад скапіяваны",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Патрэбна iOS 26 і спампаваныя мовы на прыладзе: Налады › Праграмы › Пераклад › Спампаваныя мовы.",
+  "Translating…": "Перакладаецца…",
+  "Type or paste some text": "Увядзіце або ўстаўце тэкст",
+  "What to translate?": "Што перакласці?"
+ },
+ "bg": {
+  "Into which language?": "На кой език?",
+  "Not translated": "Не е преведено",
+  "OK": "ОК",
+  "The translation is copied": "Преводът е копиран",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Необходими са iOS 26 и изтеглени езици на устройството: Настройки › Приложения › Превод › Изтеглени езици.",
+  "Translating…": "Превеждане…",
+  "Type or paste some text": "Въведете или поставете текст",
+  "What to translate?": "Какво да преведа?"
+ },
+ "bn": {
+  "Into which language?": "কোন ভাষায়?",
+  "Not translated": "অনুবাদ করা যায়নি",
+  "OK": "ঠিক আছে",
+  "The translation is copied": "অনুবাদটি কপি করা হয়েছে",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "এর জন্য iOS 26 এবং আপনার ডিভাইসে ভাষাগুলো ডাউনলোড করা থাকতে হবে: সেটিংস › অ্যাপ › অনুবাদ › ডাউনলোড করা ভাষা।",
+  "Translating…": "অনুবাদ করা হচ্ছে…",
+  "Type or paste some text": "কিছু লেখা টাইপ বা পেস্ট করুন",
+  "What to translate?": "কী অনুবাদ করবেন?"
+ },
+ "bs": {
+  "Into which language?": "Na koji jezik?",
+  "Not translated": "Nije prevedeno",
+  "OK": "U redu",
+  "The translation is copied": "Prevod je kopiran",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ovo zahtijeva iOS 26 i jezike na uređaju: Postavke › Aplikacije › Prevod › Preuzeti jezici.",
+  "Translating…": "Prevođenje…",
+  "Type or paste some text": "Upišite ili zalijepite tekst",
+  "What to translate?": "Šta prevesti?"
+ },
+ "ca": {
+  "Into which language?": "A quin idioma?",
+  "Not translated": "No s'ha traduït",
+  "OK": "D'acord",
+  "The translation is copied": "La traducció s'ha copiat",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Cal iOS 26 i tenir els idiomes al dispositiu: Configuració › Apps › Tradueix › Idiomes descarregats.",
+  "Translating…": "S'està traduint…",
+  "Type or paste some text": "Escriu o enganxa text",
+  "What to translate?": "Què vols traduir?"
+ },
+ "cs": {
+  "Into which language?": "Do jakého jazyka?",
+  "Not translated": "Nepřeloženo",
+  "OK": "OK",
+  "The translation is copied": "Překlad je zkopírován",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Vyžaduje iOS 26 a stažené jazyky v zařízení: Nastavení › Aplikace › Přeložit › Stažené jazyky.",
+  "Translating…": "Překládám…",
+  "Type or paste some text": "Zadejte nebo vložte text",
+  "What to translate?": "Co přeložit?"
+ },
+ "cy": {
+  "Into which language?": "I pa iaith?",
+  "Not translated": "Heb ei gyfieithu",
+  "OK": "Iawn",
+  "The translation is copied": "Mae'r cyfieithiad wedi'i gopïo",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Mae angen iOS 26 a'r ieithoedd ar eich dyfais ar gyfer hyn: Gosodiadau › Apiau › Cyfieithu › Ieithoedd wedi'u Lawrlwytho.",
+  "Translating…": "Yn cyfieithu…",
+  "Type or paste some text": "Teipiwch neu gludwch destun",
+  "What to translate?": "Beth i'w gyfieithu?"
+ },
+ "da": {
+  "Into which language?": "Til hvilket sprog?",
+  "Not translated": "Ikke oversat",
+  "OK": "OK",
+  "The translation is copied": "Oversættelsen er kopieret",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Dette kræver iOS 26 og sprogene på din enhed: Indstillinger › Apps › Oversæt › Downloadede sprog.",
+  "Translating…": "Oversætter…",
+  "Type or paste some text": "Skriv eller indsæt tekst",
+  "What to translate?": "Hvad skal oversættes?"
+ },
+ "de": {
+  "Into which language?": "In welche Sprache?",
+  "Not translated": "Nicht übersetzt",
+  "OK": "OK",
+  "The translation is copied": "Übersetzung kopiert",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Erfordert iOS 26 und geladene Sprachen: Einstellungen › Apps › Übersetzen › Geladene Sprachen.",
+  "Translating…": "Übersetzen …",
+  "Type or paste some text": "Text eingeben oder einsetzen",
+  "What to translate?": "Was übersetzen?"
+ },
+ "el": {
+  "Into which language?": "Σε ποια γλώσσα;",
+  "Not translated": "Δεν μεταφράστηκε",
+  "OK": "ΟΚ",
+  "The translation is copied": "Η μετάφραση αντιγράφηκε",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Αυτό απαιτεί iOS 26 και τις γλώσσες στη συσκευή σας: Ρυθμίσεις › Εφαρμογές › Μετάφραση › Γλώσσες που έχουν ληφθεί.",
+  "Translating…": "Μετάφραση…",
+  "Type or paste some text": "Πληκτρολογήστε ή επικολλήστε κείμενο",
+  "What to translate?": "Τι να μεταφραστεί;"
+ },
+ "es": {
+  "Into which language?": "¿A qué idioma?",
+  "Not translated": "Sin traducir",
+  "OK": "OK",
+  "The translation is copied": "Traducción copiada",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Requiere iOS 26 y tener los idiomas en el dispositivo: Ajustes › Apps › Traducir › Idiomas descargados.",
+  "Translating…": "Traduciendo…",
+  "Type or paste some text": "Escribe o pega texto",
+  "What to translate?": "¿Qué quieres traducir?"
+ },
+ "et": {
+  "Into which language?": "Mis keelde?",
+  "Not translated": "Ei tõlgitud",
+  "OK": "OK",
+  "The translation is copied": "Tõlge on kopeeritud",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Selleks on vaja iOS 26 ja seadmesse allalaaditud keeli: Seaded › Rakendused › Tõlkimine › Allalaaditud keeled.",
+  "Translating…": "Tõlkimine…",
+  "Type or paste some text": "Sisestage või kleepige tekst",
+  "What to translate?": "Mida tõlkida?"
+ },
+ "eu": {
+  "Into which language?": "Zein hizkuntzatara?",
+  "Not translated": "Ez da itzuli",
+  "OK": "Ados",
+  "The translation is copied": "Itzulpena kopiatuta",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Honek iOS 26 eta hizkuntzak gailuan deskargatuta behar ditu: Ezarpenak › Appak › Itzuli › Deskargatutako hizkuntzak.",
+  "Translating…": "Itzultzen…",
+  "Type or paste some text": "Idatzi edo itsatsi testua",
+  "What to translate?": "Zer itzuli?"
+ },
+ "fa": {
+  "Into which language?": "به کدام زبان؟",
+  "Not translated": "ترجمه نشد",
+  "OK": "تأیید",
+  "The translation is copied": "ترجمه کپی شد",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "این قابلیت به iOS 26 و زبان‌های دانلودشده روی دستگاه شما نیاز دارد: تنظیمات › برنامه‌ها › ترجمه › زبان‌های دانلودشده.",
+  "Translating…": "در حال ترجمه…",
+  "Type or paste some text": "متنی تایپ یا جای‌گذاری کنید",
+  "What to translate?": "چه چیزی ترجمه شود؟"
+ },
+ "fi": {
+  "Into which language?": "Mille kielelle?",
+  "Not translated": "Ei käännetty",
+  "OK": "OK",
+  "The translation is copied": "Käännös on kopioitu",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Tämä vaatii iOS 26:n ja kielet laitteellasi: Asetukset › Apit › Käännä › Ladatut kielet.",
+  "Translating…": "Käännetään…",
+  "Type or paste some text": "Kirjoita tai liitä tekstiä",
+  "What to translate?": "Mitä käännetään?"
+ },
+ "fil": {
+  "Into which language?": "Sa aling wika?",
+  "Not translated": "Hindi naisalin",
+  "OK": "OK",
+  "The translation is copied": "Nakopya na ang salin",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Kailangan nito ng iOS 26 at ng mga wika sa device mo: Settings › Apps › Translate › Downloaded Languages.",
+  "Translating…": "Isinasalin…",
+  "Type or paste some text": "Mag-type o mag-paste ng teksto",
+  "What to translate?": "Ano ang isasalin?"
+ },
+ "fr": {
+  "Into which language?": "Dans quelle langue ?",
+  "Not translated": "Non traduit",
+  "OK": "OK",
+  "The translation is copied": "La traduction est copiée",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Nécessite iOS 26 et les langues téléchargées : Réglages › Apps › Traduire › Langues téléchargées.",
+  "Translating…": "Traduction…",
+  "Type or paste some text": "Saisissez ou collez du texte",
+  "What to translate?": "Que traduire ?"
+ },
+ "ga": {
+  "Into which language?": "Cén teanga?",
+  "Not translated": "Gan aistriú",
+  "OK": "Ceart go leor",
+  "The translation is copied": "Cóipeáladh an t-aistriúchán",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Teastaíonn iOS 26 agus na teangacha ar do ghléas chuige seo: Socruithe › Aipeanna › Aistrigh › Teangacha Íoslódáilte.",
+  "Translating…": "Ag aistriú…",
+  "Type or paste some text": "Clóscríobh nó greamaigh téacs",
+  "What to translate?": "Cad atá le haistriú?"
+ },
+ "gl": {
+  "Into which language?": "A que idioma?",
+  "Not translated": "Non se traduciu",
+  "OK": "Aceptar",
+  "The translation is copied": "Copiouse a tradución",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Isto require iOS 26 e os idiomas no dispositivo: Axustes › Apps › Traducir › Idiomas descargados.",
+  "Translating…": "Traducindo…",
+  "Type or paste some text": "Escribe ou pega un texto",
+  "What to translate?": "Que queres traducir?"
+ },
+ "gu": {
+  "Into which language?": "કઈ ભાષામાં?",
+  "Not translated": "અનુવાદ થયો નથી",
+  "OK": "ઑકે",
+  "The translation is copied": "અનુવાદ કૉપિ થયો છે",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "આના માટે iOS 26 અને તમારા ઉપકરણ પર ભાષાઓ હોવી જરૂરી છે: સેટિંગ્સ › ઍપ્સ › અનુવાદ › ડાઉનલોડ કરેલી ભાષાઓ.",
+  "Translating…": "અનુવાદ થઈ રહ્યો છે…",
+  "Type or paste some text": "ટેક્સ્ટ ટાઇપ કરો અથવા પેસ્ટ કરો",
+  "What to translate?": "શું અનુવાદ કરવું છે?"
+ },
+ "he": {
+  "Into which language?": "לאיזו שפה?",
+  "Not translated": "לא תורגם",
+  "OK": "אישור",
+  "The translation is copied": "התרגום הועתק",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "נדרשת גרסת iOS 26 והשפות במכשיר שלך: הגדרות › יישומים › תרגום › שפות שהורדו.",
+  "Translating…": "מתרגם…",
+  "Type or paste some text": "הקלד או הדבק טקסט",
+  "What to translate?": "מה לתרגם?"
+ },
+ "hi": {
+  "Into which language?": "किस भाषा में?",
+  "Not translated": "अनुवाद नहीं हुआ",
+  "OK": "ठीक है",
+  "The translation is copied": "अनुवाद कॉपी हो गया",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "इसके लिए iOS 26 और आपके डिवाइस पर डाउनलोड की गई भाषाएँ चाहिए: Settings › Apps › Translate › Downloaded Languages.",
+  "Translating…": "अनुवाद हो रहा है…",
+  "Type or paste some text": "कुछ टेक्स्ट टाइप या पेस्ट करें",
+  "What to translate?": "क्या अनुवाद करना है?"
+ },
+ "hr": {
+  "Into which language?": "Na koji jezik?",
+  "Not translated": "Nije prevedeno",
+  "OK": "U redu",
+  "The translation is copied": "Prijevod je kopiran",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Za ovo je potreban iOS 26 i preuzeti jezici na uređaju: Postavke › Aplikacije › Prevoditelj › Preuzeti jezici.",
+  "Translating…": "Prevođenje…",
+  "Type or paste some text": "Upišite ili zalijepite tekst",
+  "What to translate?": "Što prevesti?"
+ },
+ "hu": {
+  "Into which language?": "Milyen nyelvre?",
+  "Not translated": "Nem sikerült lefordítani",
+  "OK": "OK",
+  "The translation is copied": "A fordítás a vágólapra másolva",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ehhez iOS 26 és a készülékre letöltött nyelvek szükségesek: Beállítások › Appok › Fordítás › Letöltött nyelvek.",
+  "Translating…": "Fordítás…",
+  "Type or paste some text": "Írjon be vagy illesszen be szöveget",
+  "What to translate?": "Mit fordítsak?"
+ },
+ "hy": {
+  "Into which language?": "Ո՞ր լեզվով թարգմանել",
+  "Not translated": "Չթարգմանվեց",
+  "OK": "Լավ",
+  "The translation is copied": "Թարգմանությունը պատճենվեց",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Սրա համար անհրաժեշտ է iOS 26 և սարքում ներբեռնված լեզուներ՝ Կարգավորումներ › Հավելվածներ › Թարգմանել › Ներբեռնված լեզուներ։",
+  "Translating…": "Թարգմանվում է…",
+  "Type or paste some text": "Մուտքագրեք կամ տեղադրեք տեքստ",
+  "What to translate?": "Ի՞նչ թարգմանել"
+ },
+ "id": {
+  "Into which language?": "Ke bahasa apa?",
+  "Not translated": "Tidak diterjemahkan",
+  "OK": "Oke",
+  "The translation is copied": "Terjemahan sudah disalin",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ini memerlukan iOS 26 dan bahasa yang sudah diunduh di perangkat Anda: Pengaturan › App › Terjemahkan › Bahasa yang Diunduh.",
+  "Translating…": "Menerjemahkan…",
+  "Type or paste some text": "Ketik atau tempel teks",
+  "What to translate?": "Apa yang ingin diterjemahkan?"
+ },
+ "is": {
+  "Into which language?": "Á hvaða tungumál?",
+  "Not translated": "Ekki þýtt",
+  "OK": "Í lagi",
+  "The translation is copied": "Þýðingin var afrituð",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Þetta krefst iOS 26 og að tungumálin séu á tækinu: Stillingar › Forrit › Þýða › Niðurhöluð tungumál.",
+  "Translating…": "Þýði…",
+  "Type or paste some text": "Sláðu inn eða límdu texta",
+  "What to translate?": "Hvað á að þýða?"
+ },
+ "it": {
+  "Into which language?": "In quale lingua?",
+  "Not translated": "Non tradotto",
+  "OK": "OK",
+  "The translation is copied": "Traduzione copiata",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Richiede iOS 26 e le lingue scaricate sul dispositivo: Impostazioni › App › Traduci › Lingue scaricate.",
+  "Translating…": "Traduzione…",
+  "Type or paste some text": "Scrivi o incolla del testo",
+  "What to translate?": "Cosa tradurre?"
+ },
+ "ja": {
+  "Into which language?": "どの言語に翻訳しますか？",
+  "Not translated": "翻訳できませんでした",
+  "OK": "OK",
+  "The translation is copied": "訳文をコピーしました",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "iOS 26 と言語のダウンロードが必要です：設定 › アプリ › 翻訳 › ダウンロードされた言語",
+  "Translating…": "翻訳中…",
+  "Type or paste some text": "テキストを入力またはペースト",
+  "What to translate?": "何を翻訳しますか？"
+ },
+ "ka": {
+  "Into which language?": "რომელ ენაზე?",
+  "Not translated": "ვერ ითარგმნა",
+  "OK": "კარგი",
+  "The translation is copied": "თარგმანი კოპირებულია",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ამისთვის საჭიროა iOS 26 და ჩამოტვირთული ენები: პარამეტრები › აპები › თარგმანი › ჩამოტვირთული ენები.",
+  "Translating…": "ითარგმნება…",
+  "Type or paste some text": "აკრიფეთ ან ჩასვით ტექსტი",
+  "What to translate?": "რა ვთარგმნოთ?"
+ },
+ "kk": {
+  "Into which language?": "Қай тілге?",
+  "Not translated": "Аударылмады",
+  "OK": "Жарайды",
+  "The translation is copied": "Аударма көшірілді",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Бұл үшін iOS 26 және құрылғыда жүктелген тілдер қажет: Реттеулер › Қолданбалар › Аударма › Жүктелген тілдер.",
+  "Translating…": "Аударылуда…",
+  "Type or paste some text": "Мәтінді теріңіз немесе қойыңыз",
+  "What to translate?": "Нені аудару керек?"
+ },
+ "km": {
+  "Into which language?": "បកប្រែទៅភាសាណា?",
+  "Not translated": "មិនបានបកប្រែទេ",
+  "OK": "យល់ព្រម",
+  "The translation is copied": "បានចម្លងការបកប្រែ",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ត្រូវការ iOS 26 និងភាសានៅលើឧបករណ៍របស់អ្នក៖ ការកំណត់ › កម្មវិធី › បកប្រែ › ភាសាដែលបានទាញយក។",
+  "Translating…": "កំពុងបកប្រែ…",
+  "Type or paste some text": "វាយ ឬបិទភ្ជាប់អត្ថបទ",
+  "What to translate?": "បកប្រែអ្វី?"
+ },
+ "kn": {
+  "Into which language?": "ಯಾವ ಭಾಷೆಗೆ?",
+  "Not translated": "ಅನುವಾದಿಸಲಾಗಿಲ್ಲ",
+  "OK": "ಸರಿ",
+  "The translation is copied": "ಅನುವಾದವನ್ನು ನಕಲಿಸಲಾಗಿದೆ",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ಇದಕ್ಕೆ iOS 26 ಮತ್ತು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಭಾಷೆಗಳು ಬೇಕಾಗುತ್ತವೆ: ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಆ್ಯಪ್‌ಗಳು › ಅನುವಾದ › ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಭಾಷೆಗಳು.",
+  "Translating…": "ಅನುವಾದಿಸಲಾಗುತ್ತಿದೆ…",
+  "Type or paste some text": "ಪಠ್ಯವನ್ನು ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ಪೇಸ್ಟ್ ಮಾಡಿ",
+  "What to translate?": "ಏನನ್ನು ಅನುವಾದಿಸಬೇಕು?"
+ },
+ "ko": {
+  "Into which language?": "어떤 언어로 번역할까요?",
+  "Not translated": "번역하지 못했습니다",
+  "OK": "확인",
+  "The translation is copied": "번역문이 복사되었습니다",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "iOS 26 및 기기에 다운로드된 언어가 필요합니다: 설정 › 앱 › 번역 › 다운로드한 언어.",
+  "Translating…": "번역 중…",
+  "Type or paste some text": "텍스트 입력 또는 붙여넣기",
+  "What to translate?": "무엇을 번역할까요?"
+ },
+ "ky": {
+  "Into which language?": "Кайсы тилге?",
+  "Not translated": "Которулган жок",
+  "OK": "Макул",
+  "The translation is copied": "Котормо көчүрүлдү",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Бул үчүн iOS 26 жана түзмөгүңүздө тилдер керек: Тууралоолор › Колдонмолор › Которуу › Жүктөлгөн тилдер.",
+  "Translating…": "Которулууда…",
+  "Type or paste some text": "Текст жазыңыз же чаптаңыз",
+  "What to translate?": "Эмнени которобуз?"
+ },
+ "lo": {
+  "Into which language?": "ແປເປັນພາສາໃດ?",
+  "Not translated": "ແປບໍ່ໄດ້",
+  "OK": "ຕົກລົງ",
+  "The translation is copied": "ສຳເນົາຄຳແປແລ້ວ",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ຕ້ອງໃຊ້ iOS 26 ແລະມີພາສາຢູ່ໃນອຸປະກອນ: ການຕັ້ງຄ່າ › ແອັບ › ແປພາສາ › ພາສາທີ່ດາວໂຫຼດແລ້ວ.",
+  "Translating…": "ກຳລັງແປ…",
+  "Type or paste some text": "ພິມ ຫຼື ວາງຂໍ້ຄວາມ",
+  "What to translate?": "ແປຫຍັງ?"
+ },
+ "lt": {
+  "Into which language?": "Į kurią kalbą?",
+  "Not translated": "Neišversta",
+  "OK": "Gerai",
+  "The translation is copied": "Vertimas nukopijuotas",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Reikia iOS 26 ir kalbų įrenginyje: Nustatymai › Programėlės › Vertimas › Atsisiųstos kalbos.",
+  "Translating…": "Verčiama…",
+  "Type or paste some text": "Įveskite arba įklijuokite tekstą",
+  "What to translate?": "Ką išversti?"
+ },
+ "lv": {
+  "Into which language?": "Uz kuru valodu?",
+  "Not translated": "Nav iztulkots",
+  "OK": "Labi",
+  "The translation is copied": "Tulkojums ir nokopēts",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Nepieciešama iOS 26 un ierīcē lejupielādētas valodas: Iestatījumi › Lietotnes › Tulkot › Lejupielādētās valodas.",
+  "Translating…": "Tulko…",
+  "Type or paste some text": "Ierakstiet vai ielīmējiet tekstu",
+  "What to translate?": "Ko tulkot?"
+ },
+ "mk": {
+  "Into which language?": "На кој јазик?",
+  "Not translated": "Не е преведено",
+  "OK": "Во ред",
+  "The translation is copied": "Преводот е копиран",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ова бара iOS 26 и преземени јазици на уредот: Поставки › Апликации › Превод › Преземени јазици.",
+  "Translating…": "Се преведува…",
+  "Type or paste some text": "Напишете или залепете текст",
+  "What to translate?": "Што да се преведе?"
+ },
+ "ml": {
+  "Into which language?": "ഏത് ഭാഷയിലേക്ക്?",
+  "Not translated": "വിവർത്തനം ചെയ്തില്ല",
+  "OK": "ശരി",
+  "The translation is copied": "വിവർത്തനം കോപ്പി ചെയ്തു",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ഇതിന് iOS 26-ഉം നിങ്ങളുടെ ഉപകരണത്തിൽ ഭാഷകളും ആവശ്യമാണ്: Settings › Apps › Translate › Downloaded Languages.",
+  "Translating…": "വിവർത്തനം ചെയ്യുന്നു…",
+  "Type or paste some text": "ടെക്സ്റ്റ് ടൈപ്പ് ചെയ്യുകയോ പേസ്റ്റ് ചെയ്യുകയോ ചെയ്യുക",
+  "What to translate?": "എന്താണ് വിവർത്തനം ചെയ്യേണ്ടത്?"
+ },
+ "mn": {
+  "Into which language?": "Ямар хэл рүү орчуулах вэ?",
+  "Not translated": "Орчуулж чадсангүй",
+  "OK": "За",
+  "The translation is copied": "Орчуулгыг хууллаа",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Үүнд iOS 26 болон төхөөрөмжид татагдсан хэлнүүд хэрэгтэй: Тохиргоо › Аппууд › Орчуулга › Татсан хэлнүүд.",
+  "Translating…": "Орчуулж байна…",
+  "Type or paste some text": "Текст бичих эсвэл буулгах",
+  "What to translate?": "Юу орчуулах вэ?"
+ },
+ "mr": {
+  "Into which language?": "कोणत्या भाषेत?",
+  "Not translated": "भाषांतर झाले नाही",
+  "OK": "ठीक आहे",
+  "The translation is copied": "भाषांतर कॉपी केले आहे",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "यासाठी iOS 26 आणि तुमच्या डिव्हाइसवर भाषा असणे आवश्यक आहे: Settings › Apps › भाषांतर › डाउनलोड केलेल्या भाषा.",
+  "Translating…": "भाषांतर करत आहे…",
+  "Type or paste some text": "मजकूर टाइप करा किंवा पेस्ट करा",
+  "What to translate?": "काय भाषांतर करायचे?"
+ },
+ "ms": {
+  "Into which language?": "Ke bahasa apa?",
+  "Not translated": "Tidak diterjemah",
+  "OK": "OK",
+  "The translation is copied": "Terjemahan telah disalin",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ini memerlukan iOS 26 dan bahasa pada peranti anda: Seting › App › Terjemah › Bahasa Dimuat Turun.",
+  "Translating…": "Menterjemah…",
+  "Type or paste some text": "Taip atau tampal teks",
+  "What to translate?": "Apa yang hendak diterjemah?"
+ },
+ "my": {
+  "Into which language?": "မည်သည့်ဘာသာသို့?",
+  "Not translated": "ဘာသာမပြန်နိုင်ပါ",
+  "OK": "အိုကေ",
+  "The translation is copied": "ဘာသာပြန်ချက်ကို ကူးယူပြီးပါပြီ",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "iOS 26 နှင့် စက်ပေါ်ရှိ ဘာသာစကားများ လိုအပ်သည်- ဆက်တင် › အက်ပ်များ › ဘာသာပြန် › ဒေါင်းလုဒ်လုပ်ထားသော ဘာသာစကားများ။",
+  "Translating…": "ဘာသာပြန်နေသည်…",
+  "Type or paste some text": "စာသားရိုက်ထည့်ပါ သို့မဟုတ် ကူးထည့်ပါ",
+  "What to translate?": "ဘာကို ဘာသာပြန်မလဲ?"
+ },
+ "nb": {
+  "Into which language?": "Til hvilket språk?",
+  "Not translated": "Ikke oversatt",
+  "OK": "OK",
+  "The translation is copied": "Oversettelsen er kopiert",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Dette krever iOS 26 og språkene på enheten: Innstillinger › Apper › Oversett › Nedlastede språk.",
+  "Translating…": "Oversetter…",
+  "Type or paste some text": "Skriv eller lim inn tekst",
+  "What to translate?": "Hva vil du oversette?"
+ },
+ "ne": {
+  "Into which language?": "कुन भाषामा?",
+  "Not translated": "अनुवाद भएन",
+  "OK": "ठीक छ",
+  "The translation is copied": "अनुवाद कपी गरियो",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "यसका लागि iOS 26 र तपाईंको डिभाइसमा भाषाहरू डाउनलोड हुनुपर्छ: सेटिङहरू › एपहरू › अनुवाद › डाउनलोड गरिएका भाषाहरू।",
+  "Translating…": "अनुवाद हुँदैछ…",
+  "Type or paste some text": "केही पाठ टाइप वा पेस्ट गर्नुहोस्",
+  "What to translate?": "के अनुवाद गर्ने?"
+ },
+ "nl": {
+  "Into which language?": "Naar welke taal?",
+  "Not translated": "Niet vertaald",
+  "OK": "OK",
+  "The translation is copied": "De vertaling is gekopieerd",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Hiervoor heb je iOS 26 en de talen op je apparaat nodig: Instellingen › Apps › Vertaal › Gedownloade talen.",
+  "Translating…": "Vertalen…",
+  "Type or paste some text": "Typ of plak tekst",
+  "What to translate?": "Wat wil je vertalen?"
+ },
+ "or": {
+  "Into which language?": "କେଉଁ ଭାଷାକୁ?",
+  "Not translated": "ଅନୁବାଦ ହେଲା ନାହିଁ",
+  "OK": "ଠିକ୍ ଅଛି",
+  "The translation is copied": "ଅନୁବାଦ କପି ହୋଇଯାଇଛି",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ଏଥିପାଇଁ iOS 26 ଏବଂ ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ ଭାଷାଗୁଡ଼ିକ ଦରକାର: ସେଟିଂସ୍ › ଆପ୍‌ଗୁଡ଼ିକ › ଅନୁବାଦ › ଡାଉନଲୋଡ୍ ହୋଇଥିବା ଭାଷା।",
+  "Translating…": "ଅନୁବାଦ ହେଉଛି…",
+  "Type or paste some text": "କିଛି ଲେଖା ଟାଇପ୍ କିମ୍ବା ପେଷ୍ଟ କରନ୍ତୁ",
+  "What to translate?": "କଣ ଅନୁବାଦ କରିବେ?"
+ },
+ "pa": {
+  "Into which language?": "ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ?",
+  "Not translated": "ਅਨੁਵਾਦ ਨਹੀਂ ਹੋਇਆ",
+  "OK": "ਠੀਕ ਹੈ",
+  "The translation is copied": "ਅਨੁਵਾਦ ਕਾਪੀ ਹੋ ਗਿਆ ਹੈ",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ਇਸ ਲਈ iOS 26 ਅਤੇ ਤੁਹਾਡੀ ਡਿਵਾਈਸ 'ਤੇ ਭਾਸ਼ਾਵਾਂ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ: ਸੈਟਿੰਗਾਂ › ਐਪਸ › ਅਨੁਵਾਦ › ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਭਾਸ਼ਾਵਾਂ।",
+  "Translating…": "ਅਨੁਵਾਦ ਹੋ ਰਿਹਾ ਹੈ…",
+  "Type or paste some text": "ਕੋਈ ਟੈਕਸਟ ਟਾਈਪ ਜਾਂ ਪੇਸਟ ਕਰੋ",
+  "What to translate?": "ਕੀ ਅਨੁਵਾਦ ਕਰਨਾ ਹੈ?"
+ },
+ "pl": {
+  "Into which language?": "Na jaki język?",
+  "Not translated": "Nie przetłumaczono",
+  "OK": "OK",
+  "The translation is copied": "Tłumaczenie zostało skopiowane",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Wymaga systemu iOS 26 i pobranych języków: Ustawienia › Aplikacje › Tłumacz › Pobrane języki.",
+  "Translating…": "Tłumaczenie…",
+  "Type or paste some text": "Wpisz lub wklej tekst",
+  "What to translate?": "Co przetłumaczyć?"
+ },
+ "pt-BR": {
+  "Into which language?": "Para qual idioma?",
+  "Not translated": "Não traduzido",
+  "OK": "OK",
+  "The translation is copied": "Tradução copiada",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "É necessário o iOS 26 e os idiomas no dispositivo: Ajustes › Apps › Traduzir › Idiomas Baixados.",
+  "Translating…": "Traduzindo…",
+  "Type or paste some text": "Digite ou cole um texto",
+  "What to translate?": "O que traduzir?"
+ },
+ "pt-PT": {
+  "Into which language?": "Para que idioma?",
+  "Not translated": "Não traduzido",
+  "OK": "OK",
+  "The translation is copied": "A tradução foi copiada",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Isto requer o iOS 26 e os idiomas no dispositivo: Definições › Apps › Traduzir › Idiomas descarregados.",
+  "Translating…": "A traduzir…",
+  "Type or paste some text": "Escreva ou cole algum texto",
+  "What to translate?": "O que traduzir?"
+ },
+ "ro": {
+  "Into which language?": "În ce limbă?",
+  "Not translated": "Nu s-a tradus",
+  "OK": "OK",
+  "The translation is copied": "Traducerea a fost copiată",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Necesită iOS 26 și limbile descărcate pe dispozitiv: Configurări › Aplicații › Traducere › Limbi descărcate.",
+  "Translating…": "Se traduce…",
+  "Type or paste some text": "Tastați sau lipiți text",
+  "What to translate?": "Ce traducem?"
+ },
+ "ru": {
+  "Into which language?": "На какой язык?",
+  "Not translated": "Не переведено",
+  "OK": "ОК",
+  "The translation is copied": "Перевод скопирован",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Нужна iOS 26 и загруженные языки: Настройки › Приложения › Перевод › Загруженные языки.",
+  "Translating…": "Перевод…",
+  "Type or paste some text": "Введите или вставьте текст",
+  "What to translate?": "Что перевести?"
+ },
+ "si": {
+  "Into which language?": "කුමන භාෂාවටද?",
+  "Not translated": "පරිවර්තනය නොවීය",
+  "OK": "හරි",
+  "The translation is copied": "පරිවර්තනය පිටපත් කරන ලදී",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "මේ සඳහා iOS 26 සහ ඔබේ උපාංගයේ භාෂා අවශ්‍ය වේ: සැකසීම් › යෙදුම් › පරිවර්තනය › බාගත කළ භාෂා.",
+  "Translating…": "පරිවර්තනය කරමින්…",
+  "Type or paste some text": "පෙළක් ටයිප් කරන්න හෝ අලවන්න",
+  "What to translate?": "පරිවර්තනය කළ යුත්තේ කුමක්ද?"
+ },
+ "sk": {
+  "Into which language?": "Do akého jazyka?",
+  "Not translated": "Nepreložené",
+  "OK": "OK",
+  "The translation is copied": "Preklad je skopírovaný",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Vyžaduje iOS 26 a stiahnuté jazyky v zariadení: Nastavenia › Apky › Preložiť › Stiahnuté jazyky.",
+  "Translating…": "Prekladám…",
+  "Type or paste some text": "Napíšte alebo vložte text",
+  "What to translate?": "Čo preložiť?"
+ },
+ "sl": {
+  "Into which language?": "V kateri jezik?",
+  "Not translated": "Ni prevedeno",
+  "OK": "V redu",
+  "The translation is copied": "Prevod je kopiran",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "To zahteva iOS 26 in jezike v napravi: Nastavitve › Aplikacije › Prevajanje › Preneseni jeziki.",
+  "Translating…": "Prevajanje…",
+  "Type or paste some text": "Vnesite ali prilepite besedilo",
+  "What to translate?": "Kaj želite prevesti?"
+ },
+ "sq": {
+  "Into which language?": "Në cilën gjuhë?",
+  "Not translated": "Nuk u përkthye",
+  "OK": "OK",
+  "The translation is copied": "Përkthimi u kopjua",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Kjo kërkon iOS 26 dhe gjuhët në pajisjen tuaj: Cilësimet › Aplikacionet › Përkthe › Gjuhët e shkarkuara.",
+  "Translating…": "Duke përkthyer…",
+  "Type or paste some text": "Shkruani ose ngjitni një tekst",
+  "What to translate?": "Çfarë të përkthehet?"
+ },
+ "sr": {
+  "Into which language?": "На који језик?",
+  "Not translated": "Није преведено",
+  "OK": "У реду",
+  "The translation is copied": "Превод је копиран",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Ово захтева iOS 26 и преузете језике на уређају: Подешавања › Апликације › Преведи › Преузети језици.",
+  "Translating…": "Превођење…",
+  "Type or paste some text": "Унесите или налепите текст",
+  "What to translate?": "Шта превести?"
+ },
+ "sv": {
+  "Into which language?": "Till vilket språk?",
+  "Not translated": "Översattes inte",
+  "OK": "OK",
+  "The translation is copied": "Översättningen är kopierad",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Detta kräver iOS 26 och språken på din enhet: Inställningar › Appar › Översätt › Hämtade språk.",
+  "Translating…": "Översätter…",
+  "Type or paste some text": "Skriv eller klistra in text",
+  "What to translate?": "Vad ska översättas?"
+ },
+ "sw": {
+  "Into which language?": "Katika lugha gani?",
+  "Not translated": "Haikutafsiriwa",
+  "OK": "Sawa",
+  "The translation is copied": "Tafsiri imenakiliwa",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Hii inahitaji iOS 26 na lugha kwenye kifaa chako: Mipangilio › Programu › Tafsiri › Lugha Zilizopakuliwa.",
+  "Translating…": "Inatafsiri…",
+  "Type or paste some text": "Andika au bandika maandishi",
+  "What to translate?": "Utatafsiri nini?"
+ },
+ "ta": {
+  "Into which language?": "எந்த மொழியில்?",
+  "Not translated": "மொழிபெயர்க்கப்படவில்லை",
+  "OK": "சரி",
+  "The translation is copied": "மொழிபெயர்ப்பு நகலெடுக்கப்பட்டது",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "இதற்கு iOS 26 மற்றும் உங்கள் சாதனத்தில் மொழிகள் தேவை: அமைப்புகள் › செயலிகள் › மொழிபெயர்ப்பு › பதிவிறக்கப்பட்ட மொழிகள்.",
+  "Translating…": "மொழிபெயர்க்கிறது…",
+  "Type or paste some text": "உரையைத் தட்டச்சு செய்யவும் அல்லது ஒட்டவும்",
+  "What to translate?": "எதை மொழிபெயர்க்க?"
+ },
+ "te": {
+  "Into which language?": "ఏ భాషలోకి?",
+  "Not translated": "అనువదించబడలేదు",
+  "OK": "సరే",
+  "The translation is copied": "అనువాదం కాపీ చేయబడింది",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "దీనికి iOS 26 మరియు మీ పరికరంలో భాషలు అవసరం: సెట్టింగ్‌లు › యాప్‌లు › అనువదించు › డౌన్‌లోడ్ చేసిన భాషలు.",
+  "Translating…": "అనువదిస్తోంది…",
+  "Type or paste some text": "కొంత టెక్స్ట్ టైప్ చేయండి లేదా పేస్ట్ చేయండి",
+  "What to translate?": "ఏమి అనువదించాలి?"
+ },
+ "th": {
+  "Into which language?": "แปลเป็นภาษาอะไร?",
+  "Not translated": "ไม่ได้แปล",
+  "OK": "ตกลง",
+  "The translation is copied": "คัดลอกคำแปลแล้ว",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "ต้องใช้ iOS 26 และดาวน์โหลดภาษาไว้ในเครื่องก่อน: การตั้งค่า › แอป › แปลภาษา › ภาษาที่ดาวน์โหลด",
+  "Translating…": "กำลังแปล…",
+  "Type or paste some text": "พิมพ์หรือวางข้อความ",
+  "What to translate?": "แปลอะไรดี?"
+ },
+ "tr": {
+  "Into which language?": "Hangi dile?",
+  "Not translated": "Çevrilemedi",
+  "OK": "Tamam",
+  "The translation is copied": "Çeviri kopyalandı",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Bunun için iOS 26 ve aygıtınızda yüklü diller gerekir: Ayarlar › Uygulamalar › Çeviri › İndirilen Diller.",
+  "Translating…": "Çevriliyor…",
+  "Type or paste some text": "Bir metin yazın veya yapıştırın",
+  "What to translate?": "Ne çevrilsin?"
+ },
+ "uk": {
+  "Into which language?": "Якою мовою?",
+  "Not translated": "Не перекладено",
+  "OK": "OK",
+  "The translation is copied": "Переклад скопійовано",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Потрібна iOS 26 і завантажені мови на пристрої: Параметри › Програми › Переклад › Викачані мови.",
+  "Translating…": "Перекладаємо…",
+  "Type or paste some text": "Введіть або вставте текст",
+  "What to translate?": "Що перекласти?"
+ },
+ "ur": {
+  "Into which language?": "کس زبان میں؟",
+  "Not translated": "ترجمہ نہیں ہوا",
+  "OK": "ٹھیک ہے",
+  "The translation is copied": "ترجمہ کاپی ہو گیا",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "اس کے لیے iOS 26 اور آپ کے ڈیوائس پر زبانیں ڈاؤن لوڈ ہونا ضروری ہیں: Settings › Apps › Translate › Downloaded Languages۔",
+  "Translating…": "ترجمہ ہو رہا ہے…",
+  "Type or paste some text": "کچھ متن ٹائپ یا پیسٹ کریں",
+  "What to translate?": "کیا ترجمہ کرنا ہے؟"
+ },
+ "uz": {
+  "Into which language?": "Qaysi tilga?",
+  "Not translated": "Tarjima qilinmadi",
+  "OK": "OK",
+  "The translation is copied": "Tarjima nusxalandi",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Buning uchun iOS 26 va qurilmangizda yuklab olingan tillar kerak: Sozlamalar › Ilovalar › Tarjima › Yuklab olingan tillar.",
+  "Translating…": "Tarjima qilinmoqda…",
+  "Type or paste some text": "Matn kiriting yoki joylang",
+  "What to translate?": "Nimani tarjima qilish kerak?"
+ },
+ "vi": {
+  "Into which language?": "Dịch sang ngôn ngữ nào?",
+  "Not translated": "Chưa dịch được",
+  "OK": "OK",
+  "The translation is copied": "Đã sao chép bản dịch",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Cần iOS 26 và ngôn ngữ trên thiết bị: Cài đặt › Ứng dụng › Dịch thuật › Ngôn ngữ đã tải về.",
+  "Translating…": "Đang dịch…",
+  "Type or paste some text": "Nhập hoặc dán văn bản",
+  "What to translate?": "Dịch gì?"
+ },
+ "zh-Hant": {
+  "Into which language?": "翻譯成哪種語言？",
+  "Not translated": "未能翻譯",
+  "OK": "好",
+  "The translation is copied": "已拷貝譯文",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "需要 iOS 26 及已下載的語言：設定 › App › 翻譯 › 已下載的語言。",
+  "Translating…": "正在翻譯…",
+  "Type or paste some text": "輸入或貼上文字",
+  "What to translate?": "要翻譯什麼？"
+ },
+ "zu": {
+  "Into which language?": "Kuyiphi ilimi?",
+  "Not translated": "Akuhumushwanga",
+  "OK": "Kulungile",
+  "The translation is copied": "Ukuhunyushwa kukopishiwe",
+  "This needs iOS 26 and the languages on your device: Settings › Apps › Translate › Downloaded Languages.": "Lokhu kudinga iOS 26 nezilimi kudivayisi yakho: Izilungiselelo › Ama-app › Humusha › Izilimi Ezilandiwe.",
+  "Translating…": "Iyahumusha…",
+  "Type or paste some text": "Bhala noma unamathisele umbhalo",
+  "What to translate?": "Ufuna ukuhumusha ini?"
+ }
+}

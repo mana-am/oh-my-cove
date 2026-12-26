@@ -32,7 +32,13 @@
 <div id="board" role="img"><div id="over"><span id="overText"></span><button class="main" id="again" style="flex:0"></button></div></div>
 <footer><button id="undo"></button><button id="restart"></button></footer>
 <script>
-const zh = navigator.language.toLowerCase().startsWith('zh'), say = (a, b) => zh ? a : b;
+// Chinese and English are written here; the other languages are in languages.json, found by their English text.
+const tag = navigator.language, code = tag.split('-')[0], chinese = code === 'zh';
+const language = chinese ? (/Hant|TW|HK|MO/.test(tag) ? 'zh-Hant' : 'zh') : code === 'pt' ? (tag.includes('PT') ? 'pt-PT' : 'pt-BR') : code;
+let texts = {};
+try { const file = new XMLHttpRequest(); file.open('GET', 'languages.json', false); file.send(); texts = JSON.parse(file.responseText)[language] ?? {}; } catch {}
+const say = (zh, en, ...values) => (texts[en] ?? (chinese ? zh : en)).replace(/\{(\d)\}/g, (_, i) => values[i]);
+if (/^(ar|fa|he|ur)$/.test(code)) document.documentElement.dir = 'rtl';
 const $ = (id) => document.getElementById(id), board = $('board');
 $('scoreName').textContent = say('得分', 'Score'); $('bestName').textContent = say('最高', 'Best');
 $('undo').textContent = say('退一步', 'Undo'); $('restart').textContent = say('重新开始', 'New Game'); $('again').textContent = say('再来一局', 'Play Again');
