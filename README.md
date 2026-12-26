@@ -351,7 +351,7 @@ A useful Chinese word every day, with its sound, meaning and a sentence.
 
 <img src="scripts/daily-word/preview.png" alt="Daily Word" width="420">
 
-[Source · 源码](scripts/daily-word) · 1.0.0 · mana-am
+[Source · 源码](scripts/daily-word) · 1.1.0 · mana-am
 
 ### 2048 | 2048
 

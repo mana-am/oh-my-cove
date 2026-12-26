@@ -462,7 +462,7 @@
     },
     {
       "id": "daily-word",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updated": "2026-12-26",
       "name": {
         "en": "Daily Word",
@@ -473,8 +473,12 @@
         "zh": "每天一个实用的英语单词，带音标、释义和例句。"
       },
       "about": {
-        "en": "Twenty words and phrases people really say. All of them come round before one is repeated. Add your own in words.js, for any language you are learning.",
-        "zh": "选的都是平时真用得上的词，30 个轮完才会重复。单词都在 words.js 里，可以换成自己要背的，学别的语言也行。"
+        "en": "More than sixty words and phrases people really say. All of them come round before one is repeated. Add your own in words.js, for any language you are learning.",
+        "zh": "选的都是平时真用得上的词，235 个轮完才会重复。单词都在 words.js 里，可以换成自己要背的，学别的语言也行。"
+      },
+      "changes": {
+        "en": "Many more words: 64 Chinese and 235 English ones, so none comes back for months.",
+        "zh": "单词从 30 个加到 235 个，半年多都不会重复。"
       },
       "author": "mana-am",
       "icon": "character.book.closed.fill",
@@ -486,42 +490,42 @@
       "permissions": [],
       "network": [],
       "preview": {
-        "bytes": 83808,
-        "sha256": "26e50e414eccac92f86195018639a42fb8a1a9f8dffc0e5ab2fc50ef455a802c"
+        "bytes": 92603,
+        "sha256": "2a17300428b7a4724b67a8e2c58dabe6eff3c940e42bebbbad3557b63686a736"
       },
       "gallery": {
         "en": [
           {
             "path": "previews/en-1.jpg",
-            "bytes": 43684,
-            "sha256": "22f6f6bdfe360a77272675214e02fa9cce9cb479ddc803454dd07317db8d7b4f"
+            "bytes": 51279,
+            "sha256": "e536af849db69f8262eb1572f4cc8d253b2d894811e779a6be9b6673ab0744fb"
           },
           {
             "path": "previews/en-2.jpg",
-            "bytes": 47722,
-            "sha256": "e48d815137bae4cf225838cea877816c00f97d3cfe04def4020fac6c3c192ba0"
+            "bytes": 51344,
+            "sha256": "812ec46b31605c1c5767455c286ba3ae59ac1cb92c6149718f441cad76476766"
           },
           {
             "path": "previews/en-3.jpg",
-            "bytes": 42706,
-            "sha256": "7df815d12f374202e782d18fc3ac58a1d3706bfd55742b790730163503d35996"
+            "bytes": 50581,
+            "sha256": "e188d0123ec7371c281971c720d7588ecfa78e6e835eba0fd949780192160058"
           }
         ],
         "zh": [
           {
             "path": "previews/zh-1.jpg",
-            "bytes": 62427,
-            "sha256": "000bc1358fd59ca781a421d537098994db871a632f8805ed1009d645e676e0d2"
+            "bytes": 50667,
+            "sha256": "e3ee99024ed23c1bdd3e8e5b6ee373d7058b746140e3ccef32c28b0868b1cca0"
           },
           {
             "path": "previews/zh-2.jpg",
-            "bytes": 60097,
-            "sha256": "5b12fad205eb29e7f5983dcfdf5792e65ce822c68a49e5371809445d71d7ea26"
+            "bytes": 50330,
+            "sha256": "ced3e98cbf0eb499be092583987c325c6d5e4ae40e8e895d4735412f284e3126"
           },
           {
             "path": "previews/zh-3.jpg",
-            "bytes": 62292,
-            "sha256": "965448238d659181a96dcb8ffe036c0c5f03eee64a47ed84b956c04220e78270"
+            "bytes": 49897,
+            "sha256": "73dde3c46bc3c7ee75e667cf78d98c236cd2d1a76697c1c3ab0ca96bdb7eeaf7"
           }
         ]
       },
@@ -538,8 +542,8 @@
         },
         {
           "path": "words.js",
-          "bytes": 5953,
-          "sha256": "a3326769e95dc4d90e0090d1a43bae38ac22f31a5f9054b7e0518b42efd677b6"
+          "bytes": 33619,
+          "sha256": "ed3197666fe69fa924d1745e85703b1c6ac4d2b96ceb2c2feb5a5250e47b1d0d"
         }
       ]
     },
